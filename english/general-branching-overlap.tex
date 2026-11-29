@@ -1,0 +1,249 @@
+\documentclass[11pt]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amssymb,amsthm,hyperref}
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newcommand{\C}{\mathbb C}
+\newcommand{\rise}[2]{(#1)^{\overline{#2}}}
+\newcommand{\fall}[2]{(#1)_{\underline{#2}}}
+\title{A root-string moment proof of branching nonvanishing}
+\author{Ian Xiao}
+\date{Research note, \today}
+\begin{document}
+\maketitle
+\begin{abstract}
+We give an explicit nonzero root-power pairing between highest-weight lines
+for the two Levis omitting the first and second axes in an irreducible
+polynomial representation of $\mathrm{GL}_m$, for arbitrary $m\ge2$.
+The proof combines classical branching norms with an $SU(2)$ moment identity
+and a finite-difference evaluation. This is a local result in an investigation
+of the general Foulkes-module decomposition problem of Heged\"us and
+Madireddi~\cite{HM}; that full problem remains unresolved.
+Xiao's parabolic and generalized Mackey machinery~\cite{Xiao} supplies the
+weight-orbit reduction in the application, while the local norm input is
+classical. No worldwide novelty or completed Lean formalization is claimed.
+\end{abstract}
+\paragraph{AI disclosure.}
+Codex was used for ideation, proof development and review, drafting, and
+planning Lean formalization. The Foulkes application uses machinery developed
+by me in \emph{Bimodule String Diagrams and the Generalized Mackey
+Decomposition}~\cite{Xiao}. I take full responsibility for correctness.
+
+All indices for $GL_m$ are zero based. Let $\gamma_0\ge\cdots\ge
+\gamma_{m-1}\ge0$ be integers, $m\ge2$, and let $V=L_\gamma$ carry a
+positive $U(m)$-invariant Hermitian form, with $E_{ij}^*=E_{ji}$. Put
+$F=E_{10}$, $E=E_{01}$, $H=E_{00}-E_{11}$, and
+\[
+ W=\exp(F)\exp(-E)\exp(F).
+\]
+On the first two coordinates $W$ is the unitary matrix
+$\left(\begin{smallmatrix}0&-1\\1&0\end{smallmatrix}\right)$.
+For an empty product or sum below use one or zero, respectively.
+
+Choose integers $c_j$ for $2\le j\le m-1$ with
+\[
+ \gamma_{j-1}\ge c_j\ge\gamma_j.
+\]
+Define
+\[
+ p=\gamma_0-\gamma_1,\quad s_j=c_j-\gamma_j,\quad
+ S=\sum_{j=2}^{m-1}s_j,\quad k=p-S,\quad
+ b_j=\gamma_1-c_j+j,\quad a_j=b_j+s_j=\gamma_1-\gamma_j+j.
+\]
+Assume $k\ge0$. Each $b_j\ge j\ge2$.
+Let $w$ be a unit vector of weight
+\[
+ (\gamma_0-S,\gamma_1,c_2,\ldots,c_{m-1})
+\]
+highest for the Levi on rows $1,\ldots,m-1$; branching gives a unique
+such line. It has $H$-weight $k$.
+
+\begin{theorem}\label{main}
+For integers $b,d\ge0$ with $b+d\le k$, put
+\[
+ h=k-b-d,\qquad v_b=F^bw,\qquad z_d=WF^dw.
+\]
+These are nonzero highest vectors for the Levis omitting row $0$ and
+row $1$, of respective weights
+\[
+ (\gamma_0-S-b,\gamma_1+b,c_2,\ldots),\qquad
+ (\gamma_1+d,\gamma_0-S-d,c_2,\ldots).
+\]
+Their root-power overlap is
+\[
+ \boxed{\displaystyle
+ \langle z_d,F^h v_b\rangle
+ =(-1)^{S+d}\frac{p!}{\prod_{j=2}^{m-1}\rise{b_j}{s_j}}\ne0.}
+\]
+Consequently every admissible pair of highest lines for these two Levis,
+with the same tail and a nonnegative power of $F$, has nonzero overlap.
+\end{theorem}
+
+\paragraph{Exact branching input and the moment formula.}
+Order the coordinates as $1,2,\ldots,m-1,0$. Then $F$ becomes the
+matrix unit $E_{1m}$ in one-based notation. Apply Molev's explicit
+branching construction~\cite[Theorem~2.1, Lemma~2.6, Theorem~2.7,
+Lemma~2.13]{Molev}. Write $\xi_B$ for its highest vector of Levi type
+$(B,c_2,\ldots,c_{m-1})$, where $\gamma_1\le B\le\gamma_0$.
+The first raising operator is $z_{1m}=E_{1m}$, and Lemma~2.13 gives
+\[
+ F\xi_B=A_B\xi_{B+1},\qquad
+ A_B=(\gamma_0-B)\prod_{i=1}^{m-1}(B-\gamma_i+i).
+\tag{1}
+\]
+This formula is used for $B<\gamma_0$, and $F\xi_{\gamma_0}=0$.
+There is no projection or tensor-factor identification in (1):
+$[E_{ij},F]=0$ for $1\le i<j\le m-1$.
+
+For completeness, the $B$-dependent factors of the squared norm in
+Molev's Proposition~2.4 are
+\[
+ N_B=\|\xi_B\|^2
+ =K\frac{(\gamma_0-B)!}
+ {\displaystyle
+  \prod_{i=1}^{m-1}(B-\gamma_i+i-1)!
+  \prod_{j=2}^{m-1}(B-c_j+j-1)!},
+\tag{2}
+\]
+where $K>0$ is independent of $B$. Indeed all lower GT rows of a
+Levi-highest vector are prefixes of its Levi highest row, so their norm
+factors cancel; inspection of the remaining top row gives (2).
+Thus
+\[
+ \frac{N_{B+1}}{N_B}
+ =\frac1{A_B\prod_{j=2}^{m-1}(B-c_j+j)},
+\]
+and (1) implies
+\[
+ \frac{\|F\xi_B\|^2}{\|\xi_B\|^2}
+ =\frac{(\gamma_0-B)\prod_{i=1}^{m-1}(B-\gamma_i+i)}
+ {\prod_{j=2}^{m-1}(B-c_j+j)}.
+\tag{3}
+\]
+Iterating from $B=\gamma_1$, with $\|w\|=1$, gives
+\[
+ n_\ell:=\|F^\ell w\|^2
+ =\fall p\ell\,\ell!
+   \prod_{j=2}^{m-1}\frac{\rise{a_j}\ell}{\rise{b_j}\ell}
+ \quad(0\le\ell\le p),
+ \qquad F^{p+1}w=0.
+\tag{4}
+\]
+Every displayed moment is positive. All factorials in (2) and all
+factors in (1)--(4) are valid under interlacing. In particular (4)
+proves every $F^bw$ in the theorem is nonzero.
+
+\begin{lemma}[An $SU(2)$ moment identity]\label{moment}
+In a finite-dimensional $\mathfrak{sl}_2(\C)$-module equipped with an
+$SU(2)$-invariant positive Hermitian form and $E^*=F$, let $v$ have
+integral $H$-weight $k\ge0$. Define the finite
+polynomial
+\[
+ G_v(z)=\sum_{\ell\ge0}\frac{\|F^\ell v\|^2}{(\ell!)^2}z^\ell.
+\]
+Then
+\[
+ \langle Wv,F^kv\rangle=G_v^{(k)}(-1).
+\]
+\end{lemma}
+\begin{proof}
+Decompose orthogonally into irreducible $SU(2)$ modules. A weight-$k$
+component lies in a copy of $\operatorname{Sym}^{k+2r}\C^2$, $r\ge0$,
+and is a multiple of $u=x_0^{k+r}x_1^r$. Multiplicities cause no change,
+since the operators act trivially on the multiplicity factors. Directly,
+\[
+ \frac{\|F^\ell u\|^2}{\|u\|^2}
+ =\fall{k+r}\ell\,\rise{r+1}\ell,
+ \qquad
+ \frac{\langle Wu,F^ku\rangle}{\|u\|^2}
+ =(-1)^r\frac{(k+r)!}{r!}.
+\]
+The normalized moment polynomial is
+\[
+ \sum_\ell {k+r\choose\ell}{r+\ell\choose\ell}z^\ell
+ =\sum_{t=0}^r{k+r\choose t}{r\choose t}
+                   z^t(1+z)^{k+r-t}.
+\]
+To verify the equality, compare the coefficient of $z^\ell$ and use
+$\sum_t{\ell\choose t}{r\choose t}={r+\ell\choose\ell}$.
+Only $t=r$ survives $k$ derivatives at $z=-1$, giving precisely
+$(-1)^r(k+r)!/r!$. Summing the orthogonal components proves the lemma.
+\end{proof}
+
+\paragraph{Endpoint evaluation by a finite difference.}
+Apply Lemma~\ref{moment} to $w$ and use (4). Differentiating $k$ times
+and using $p-k=S$ gives
+\[
+ G_w^{(k)}(-1)
+ =\fall pk\prod_j\frac{\rise{a_j}k}{\rise{b_j}k}
+   \sum_{\ell=0}^S(-1)^\ell{S\choose\ell}
+         \prod_j\frac{\rise{a_j+k}\ell}{\rise{b_j+k}\ell}.
+\tag{5}
+\]
+Since $a_j=b_j+s_j$,
+\[
+ \frac{\rise{a_j+k}\ell}{\rise{b_j+k}\ell}
+ =\frac{\rise{b_j+k+\ell}{s_j}}{\rise{b_j+k}{s_j}}.
+\]
+The product in (5) is a polynomial in $\ell$ of degree $S$, with
+leading coefficient $1/\prod_j\rise{b_j+k}{s_j}$. The elementary finite-difference identity
+\[
+ \sum_{\ell=0}^S(-1)^\ell{S\choose\ell}Q(\ell)
+ =(-1)^SS![\ell^S]Q(\ell)
+ \quad(\deg Q\le S)
+\]
+therefore evaluates the sum. Using
+$\fall pk=p!/S!$ and
+$\rise{b_j}{k+s_j}=\rise{b_j}{s_j}\rise{b_j+s_j}k$
+yields
+\[
+ \langle Ww,F^kw\rangle
+ =(-1)^S\frac{p!}{\prod_j\rise{b_j}{s_j}}.
+\tag{6}
+\]
+All denominators are positive, so this is nonzero.
+
+\paragraph{Finish the changed-Levi statement.}
+$F$ commutes with all positive root operators of the Levi omitting $0$,
+so each $F^bw$ has the claimed highest property and weight.
+$W$ conjugates this Levi to the one omitting $1$, preserving its highest
+conditions up to harmless root-vector signs, and swaps the first two
+weights. Thus $WF^dw$ is the target highest vector. Also
+$WF^d=(-E)^dW$ and $E^*=F$, whence
+\[
+ \langle WF^dw,F^{k-d}w\rangle
+ =(-1)^d\langle Ww,F^kw\rangle.
+\]
+Since $b+h=k-d$, (6) proves Theorem~\ref{main}.
+Conversely, any admissible source branch
+$(B,c_2,\ldots)$ and target branch $(D,c_2,\ldots)$ has
+$b=B-\gamma_1$, $d=D-\gamma_1$ and
+$h=p-S-b-d$. Thus $h\ge0$ is exactly the theorem's inequality.
+
+\paragraph{Scope and regression.}
+This proof handles arbitrary rank and arbitrary dominant integral polynomial
+highest weight for this unweighted first-two-omission pair. It does not identify
+independently chosen GT bases with a rescaled tensor-product basis.
+In the full-flag regression $\gamma=(8,2,1,0)$ with common tail $(2,1)$,
+we have $p=6$, $S=2$, $k=4$, $(b_2,b_3)=(2,4)$, and (6) gives
+$\langle Ww,F^4w\rangle=90$ for unit $w$. The different canonical flag
+normalization previously gave the $h=3$ overlap $1080$; no normalization
+independence of absolute pairings is asserted. Exact rank-$3,4,5,6$
+checks are retained separately. This does not by itself prove the weighted
+higher-layer nonvanishing needed for a general compressed cancellation
+operator, nor a uniform positive Foulkes multiplicity rule.
+
+\begin{thebibliography}{9}
+\bibitem{Molev} A. I. Molev, \emph{Gelfand--Tsetlin bases for classical Lie
+algebras}, arXiv:math/0211289v2, Theorem~2.1, Proposition~2.4,
+equation~(2.9), Theorem~2.7 and Lemma~2.13 (equation~(2.28)).
+The exact raising and norm factors, not a generic factorization claim,
+are the external input used here.
+\bibitem{HM} P. Heged\"us and S. P. Madireddi,
+\emph{Some Properties of the Generalized Foulkes Module},
+\href{https://arxiv.org/abs/2110.01055v2}{arXiv:2110.01055v2}.
+\bibitem{Xiao} I. Xiao,
+\emph{Bimodule String Diagrams and the Generalized Mackey Decomposition},
+\href{https://github.com/Alphabeta-Math/mackey-bimodule-diagrams-lean}{paper and Lean sources}.
+\end{thebibliography}
+\end{document}

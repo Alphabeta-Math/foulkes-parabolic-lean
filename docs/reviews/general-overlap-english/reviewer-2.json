@@ -1,0 +1,92 @@
+{
+  "reviewer": "/root/foulkes_literature_route",
+  "review_kind": "independent full English mathematical review only",
+  "date": "2026-11-30",
+  "file": "/tmp/foulkes-general-changed-levi-overlap.tex",
+  "sha256": "d168d9003b78612de79829b75402a3b83ecbb39d4f3cac0c6b4935c8d9920b96",
+  "decision": "accept",
+  "repaired": false,
+  "mathematical_findings": [],
+  "statement_review": {
+    "accepted_statement": "For polynomial GL_m highestweight\u03b3, interlacedcommontailc withS=\u03a3(c_j\u2212\u03b3_j),p=\u03b30\u2212\u03b31,k=p\u2212S\u22650, unitold-Levihighestw atB=\u03b31, andb,d\u22650,b+d\u2264k, the literal vectorsv_b=F^bw,z_d=WF^dw obey <z_d,F^(k\u2212b\u2212d)v_b>=(-1)^(S+d)p!/\u03a0_j(b_j)_(s_j), withb_j=\u03b31\u2212c_j+j. Inparticularthispairingisnonzero.",
+    "hypotheses_checked": [
+      "Tailinterlacinggivesc_j\u2265c_(j+1),validLeviirreduciblebranch, andb_j\u2265j\u22652.",
+      "Thefullweightofw is(\u03b30\u2212S,\u03b31,c_tail), whoseHweightisk. ItsLevihighestlineexistsuniquelybymultiplicity-freebranching.",
+      "b+d\u2264k\u2264pensuresallF^bw,F^dwarenonzero; theirclaimedweightsarevalidnonnegativepolynomialweights.",
+      "Wpermutesrow0androw1withsignandconjugatespositiveLevirows1,... topositiveLevirows0,2,... withoutreversingtheinducedordering."
+    ]
+  },
+  "checks": [
+    {
+      "item": "Exact external branching and norm supplier",
+      "decision": "verified",
+      "argument": "Aftercoordinateorder(1,...,m\u22121,0), FisMolevE_(1,m)=z_(1,m), notaprojectedgenerictensorcomponent. MolevEq2.27andcommutativityEq2.18 give z_(m,1)\u03be_(\u03bc+e1)=\u03be_\u03bc. Lemma2.13 givesA_B=(\u03b30\u2212B)\u03a0_i(B\u2212\u03b3_i+i). Eq2.17CartanfactoronTARGET\u03bc+e1is\u03a0_(j\u22652)(B\u2212c_j+j), soadjointprojectiongivesEq3. ThedraftalternativeEq2fromProp2.4hasexactlytheB-dependentfactorials: alllowerLevi-highestGTrowsareprefixesandcontributeunitnormfactors; top-rowproductsleave(\u03b30\u2212B)!/[\u03a0_i(B\u2212\u03b3_i+i\u22121)!\u03a0_(j\u22652)(B\u2212c_j+j\u22121)!]. ItsN_(B+1)/N_Bisexactlythestatedreciprocal.",
+      "source": "MolevarXivmath/0211289v2,localPDF /tmp/lts-next-problem-20261130/molev-gt.pdf;PDF10\u201312,17\u201320 /printed8\u201310,15\u201318",
+      "source_pdf_sha256": "0bc32869eef4d31c4700ed80b0feda574a737dee014ca5b59b68080c041391b8"
+    },
+    {
+      "item": "Moment iteration Eq4",
+      "decision": "verified",
+      "argument": "AtB=\u03b31+t, stepnormratiois(p\u2212t)(t+1)\u03a0_j(a_j+t)/(b_j+t). Multiplyingt0..ell\u22121givesp_fallingell*ell!*\u03a0(a_j)_ell/(b_j)_ell. Allfactorspositiveuntilell=p; F^(p+1)w=0bytopbranch.",
+      "limits": "TargetedGTchainwaspreviouslycheckedbutisnotusedasproof."
+    },
+    {
+      "item": "SU2 moment identity",
+      "decision": "verified independently",
+      "argument": "Forweightkcomponentu=x0^(k+r)x1^r inSym^(k+2r), E*=F gives||F^ell u||\u00b2/||u||\u00b2=(k+r)_fallingell(r+1)_ell. W sendsu to(-1)^r x0^r x1^(k+r), givingoverlap(-1)^r(k+r)!/r!. CoefficientcomparisonintheclaimedpolynomialidentityusesC(k+r,t)C(k+r\u2212t,ell\u2212t)=C(k+r,ell)C(ell,t), thenVandermonde\u03a3_t C(ell,t)C(r,t)=C(r+ell,ell). Atz\u22121afterkderivativesonlyt=rsurvives,becauset<rleavespositivepowerof1+z. Thevalueis(-1)^r k!C(k+r,r)=(-1)^r(k+r)!/r!. Orthogonalirreducible/multiplicitydecompositionthenaddsbothexpressionswithidenticalsquaredcomponentnorms."
+    },
+    {
+      "item": "Derivative and finite-difference Eq5\u20136",
+      "decision": "verified independently",
+      "argument": "G_w(z)=\u03a3_ell C(p,ell)\u03a0(a_j)_ell/(b_j)_ell z^ell. Differentiatingk andreindexingell=k+t yieldsp_fallingk C(S,t)times\u03a0(a_j)_k/(b_j)_k and\u03a0(a_j+k)_t/(b_j+k)_t; evaluationsignis(-1)^t, not(-1)^(t+k). Thelatterproductequals\u03a0(b_j+k+t)_(s_j)/(b_j+k)_(s_j), polynomialdegreeS withleadingcoefficient1/\u03a0(b_j+k)_(s_j). Finitedifferencegives(-1)^S S!timesleadingcoefficient. p_fallingk=p!/S! and(b)_k(b+k)_s=(b)_(k+s)=(b)_s(b+s)_kcancelallremainingfactorstotheclaimedp!/\u03a0(b)_s."
+    },
+    {
+      "item": "Weyl sign and moving root powers",
+      "decision": "verified independently",
+      "argument": "W=[[0,\u22121],[1,0]] givesWFW^\u22121=\u2212E, henceWF^d=(-E)^dW. TakingadjointsE*=F in <(-E)^d Ww,F^(k\u2212d)w> gives(-1)^d<Ww,F^kw>. Sinceh+b=k\u2212d, Eq6becomesthetheoremwithsign(-1)^(S+d). NoextraWeylphaseisomitted."
+    },
+    {
+      "item": "Converse admissibility",
+      "decision": "verified independently",
+      "argument": "Anoldbranch(B,c)andtargetbranch(D,c)musthave\u03b31\u2264B,D\u2264\u03b30. Setb=B\u2212\u03b31,d=D\u2212\u03b31\u22650. Totalweightgivesoldrow0=\u03b30+\u03b31\u2212S\u2212B. Therootpowerneededtoreachthetargetrow0Dis h=\u03b30+\u03b31\u2212S\u2212B\u2212D=p\u2212S\u2212b\u2212d. Thush\u22650impliesk\u2265b+d\u22650andisexactlytheassumption; uniquehighestlinesarethenrepresentedbythenonzerov_b,z_d. Arbitraryindependentnormalizationsoftheselinesmultiplytheoverlapbynonzeroscalars,so nonvanishingpersists."
+    },
+    {
+      "item": "Boundary and empty cases",
+      "decision": "verified",
+      "cases": {
+        "m2_empty_tail": "S0,kp,andallproducts1. Formulais(-1)^d p!, agreeingwiththeliteralSym^pSU2rootstring(detshiftirrelevant).",
+        "S0_any_rank": "Alls_j0, a_j=b_j, G=(1+z)^p; k=pandG^(p)(\u22121)=p!.",
+        "p0": "k\u22650forcesS0,k0; b=d=h0andw isSU2trivial. Pairing1equals0!.",
+        "k0_Spossiblypositive": "b=d=h0. LemmausesG(\u22121); finitedifferenceofdegreeS=pstillgives(-1)^S p!/\u03a0(b_j)_(s_j), withpositivefinite denominators.",
+        "zeros_in_tail_or_equal_\u03b3": "Allfactorialsremainnonnegativebyinterlacing. DenominatorsB\u2212c_j+j\u2265j>0andb_j\u2265j; nohidden0/0orassumptionofstrictfullweights.",
+        "r0_in_SU2lemma": "Onlyt0survives,kderivativeof(1+z)^kisk!; overlapk!matches.",
+        "normalization": "Theoremusesoneunitw anditsliteralF/Wtranslates, sounitphaseofw cancels. Itdoesnotclaimabsoluteoverlapinvarianceunderindependentrenormalizationsofsourceandtarget."
+      }
+    }
+  ],
+  "regression_scope": {
+    "\u03b38210_tail21": "p6,S2,k4,b2=2,b3=4givesunit-wendpoint720/(2*4)=90. This arithmetic checks. The reportedearliercanonicalflagvalue1080isanexternalsessionregressionnotusedintheproof; noindependentnormalizationequivalenceisasserted."
+  },
+  "dependency_and_scope_review": {
+    "actual_external_dependencies": [
+      "Finite-dimensionalGL_mcompactHermitianform withEij*=Eji.",
+      "Multiplicity-freeGL_m\u2192GL_(m\u22121)branchingwithinterlacing(MolevTheorem2.1).",
+      "MolevnormalizedraisingoperatoractionLemma2.13andcontravariantGTnormProp2.4.",
+      "Classicalcomplete-reducibilityandweightstructureoffinite-dimensionalSU2irreducibles."
+    ],
+    "local_arguments_checked": [
+      "SU2momentpolynomialidentityandderivativeevaluation.",
+      "Finite-differenceidentityandfactorialcancellation.",
+      "Rootcommutation,Weylconjugation/sign,andconverseparameterization."
+    ],
+    "not_claimed": [
+      "FulluniformFoulkesSpechtmultiplicityrule.",
+      "Weightedcompressed-operatornonvanishinginhigherlayers.",
+      "Higher-rankprefixQinverseidentity.",
+      "Leantranslation,compilation,axiomaudit,nativeStep3orpublication.",
+      "Worldwidepriorityornoveltyofthelocaloverlaptheorem."
+    ]
+  },
+  "source_defects": "No new source defect found in the exact Molev passages used by this proof. Previously recorded defects in other consulted papers are outside this theorem\u2019s suppliers and are not silently imported.",
+  "acceptance_basis": "Independent algebraic reconstruction of every displayed identity andhypothesis; notauthoragreement,parentagreement,priorreviewverdicts,orfiniteGTtests."
+}

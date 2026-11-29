@@ -1,0 +1,14 @@
+{
+  "scope": "Two independent English mathematical proof reviews; no Lean or native Step3 acceptance",
+  "acceptedInputSha256": "d168d9003b78612de79829b75402a3b83ecbb39d4f3cac0c6b4935c8d9920b96",
+  "readableTexSha256": "39bdb241d6eea9b5c68675666fddc950cc66f23d03cb45ff328758aad5a8fe22",
+  "identicalMathematicalBodySha256": "10222b6adb1554895f556c5f92c0a925f758759f81881a65de33584a5e0b4a72",
+  "editorialChanges": [
+    "Ian Xiao title and author",
+    "Abstract, exact scope and full AI disclosure",
+    "Foulkes source and owner-paper context/bibliography"
+  ],
+  "fullProblemSolved": false,
+  "step3Resumed": false,
+  "readablePdfSha256": "97397e431044d31dac15977fa45d4da763e0307f470616c322602237fc0f008d"
+}

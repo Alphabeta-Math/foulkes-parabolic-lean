@@ -1,0 +1,21 @@
+{
+  "reviewer": "/root/foulkes_parabolic_route",
+  "artifact": "/tmp/foulkes-general-changed-levi-overlap.tex",
+  "sha256": "d168d9003b78612de79829b75402a3b83ecbb39d4f3cac0c6b4935c8d9920b96",
+  "decision": "accepted as a complete English proof of its stated unweighted local theorem",
+  "scope": "Polynomial irreducible GL_m modules with dominant integral highest weight, positive U(m)-invariant Hermitian metric, adjacent omitted rows 0 and 1, equal admissible tail, nonnegative root power.",
+  "independent_checks": [
+    "Read the complete argument, including branching input, SU(2) moment identity, finite difference, and coverage of admissible pairs.",
+    "The displayed factorial norm formula gives exactly the claimed norm ratio and moments.",
+    "Verified the SU(2) polynomial identity by coefficient extraction and Vandermonde; precisely the t=r summand survives the k-th derivative at -1.",
+    "Verified the degree-S finite difference and cancellation of rising factorials to the stated nonzero endpoint.",
+    "Verified the conjugation WF^d=(-E)^dW and transfer of adjoints, giving the final (-1)^d factor.",
+    "Verified converse parameters b,d,h cover every admissible first-two-omission fixed-tail pair with nonnegative root power."
+  ],
+  "dependencies": [
+    "Molev branching raising coefficient and GT norm formula as explicitly cited in the artifact; the external norm formula was also independently audited by the literature agent against the primary source.",
+    "Multiplicity-free GL_m to GL_(m-1) branching and orthogonal decomposition into unitary SU(2) irreducibles."
+  ],
+  "limitations": "This proves unweighted overlap nonvanishing only. It does not establish denominator-weighted nonminimal couplings, arbitrary-rank compressed-operator capacity, or a uniform positive Foulkes multiplicity rule. No novelty or Lean verification claim is made.",
+  "review_type": "Full English mathematical review; no formalization work."
+}
