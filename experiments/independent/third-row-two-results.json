@@ -1,0 +1,3749 @@
+{
+  "factorization_cases": 121,
+  "weight_checks": [
+    {
+      "a": 2,
+      "b": 4,
+      "partition": [
+        4,
+        2,
+        2
+      ],
+      "direct_jacobi_trudi": 1,
+      "factored_formula": 1,
+      "printed_DIK_4_8": 0,
+      "terms": [
+        {
+          "weight": [
+            4,
+            2,
+            2
+          ],
+          "sign": 1,
+          "weight_multiplicity": 6
+        },
+        {
+          "weight": [
+            4,
+            3,
+            1
+          ],
+          "sign": -1,
+          "weight_multiplicity": 4
+        },
+        {
+          "weight": [
+            5,
+            1,
+            2
+          ],
+          "sign": -1,
+          "weight_multiplicity": 3
+        },
+        {
+          "weight": [
+            5,
+            3,
+            0
+          ],
+          "sign": 1,
+          "weight_multiplicity": 2
+        },
+        {
+          "weight": [
+            6,
+            1,
+            1
+          ],
+          "sign": 1,
+          "weight_multiplicity": 2
+        },
+        {
+          "weight": [
+            6,
+            2,
+            0
+          ],
+          "sign": -1,
+          "weight_multiplicity": 2
+        }
+      ]
+    },
+    {
+      "a": 2,
+      "b": 4,
+      "partition": [
+        3,
+        3,
+        2
+      ],
+      "direct_jacobi_trudi": 0,
+      "factored_formula": 0,
+      "printed_DIK_4_8": 1,
+      "terms": [
+        {
+          "weight": [
+            3,
+            3,
+            2
+          ],
+          "sign": 1,
+          "weight_multiplicity": 6
+        },
+        {
+          "weight": [
+            3,
+            4,
+            1
+          ],
+          "sign": -1,
+          "weight_multiplicity": 4
+        },
+        {
+          "weight": [
+            4,
+            2,
+            2
+          ],
+          "sign": -1,
+          "weight_multiplicity": 6
+        },
+        {
+          "weight": [
+            4,
+            4,
+            0
+          ],
+          "sign": 1,
+          "weight_multiplicity": 3
+        },
+        {
+          "weight": [
+            5,
+            2,
+            1
+          ],
+          "sign": 1,
+          "weight_multiplicity": 3
+        },
+        {
+          "weight": [
+            5,
+            3,
+            0
+          ],
+          "sign": -1,
+          "weight_multiplicity": 2
+        }
+      ]
+    },
+    {
+      "a": 3,
+      "b": 3,
+      "partition": [
+        5,
+        2,
+        2
+      ],
+      "direct_jacobi_trudi": 1,
+      "factored_formula": 1,
+      "printed_DIK_4_8": 1,
+      "terms": [
+        {
+          "weight": [
+            5,
+            2,
+            2
+          ],
+          "sign": 1,
+          "weight_multiplicity": 7
+        },
+        {
+          "weight": [
+            5,
+            3,
+            1
+          ],
+          "sign": -1,
+          "weight_multiplicity": 5
+        },
+        {
+          "weight": [
+            6,
+            1,
+            2
+          ],
+          "sign": -1,
+          "weight_multiplicity": 4
+        },
+        {
+          "weight": [
+            6,
+            3,
+            0
+          ],
+          "sign": 1,
+          "weight_multiplicity": 3
+        },
+        {
+          "weight": [
+            7,
+            1,
+            1
+          ],
+          "sign": 1,
+          "weight_multiplicity": 2
+        },
+        {
+          "weight": [
+            7,
+            2,
+            0
+          ],
+          "sign": -1,
+          "weight_multiplicity": 2
+        }
+      ]
+    },
+    {
+      "a": 3,
+      "b": 3,
+      "partition": [
+        4,
+        3,
+        2
+      ],
+      "direct_jacobi_trudi": 0,
+      "factored_formula": 0,
+      "printed_DIK_4_8": 0,
+      "terms": [
+        {
+          "weight": [
+            4,
+            3,
+            2
+          ],
+          "sign": 1,
+          "weight_multiplicity": 9
+        },
+        {
+          "weight": [
+            4,
+            4,
+            1
+          ],
+          "sign": -1,
+          "weight_multiplicity": 6
+        },
+        {
+          "weight": [
+            5,
+            2,
+            2
+          ],
+          "sign": -1,
+          "weight_multiplicity": 7
+        },
+        {
+          "weight": [
+            5,
+            4,
+            0
+          ],
+          "sign": 1,
+          "weight_multiplicity": 3
+        },
+        {
+          "weight": [
+            6,
+            2,
+            1
+          ],
+          "sign": 1,
+          "weight_multiplicity": 4
+        },
+        {
+          "weight": [
+            6,
+            3,
+            0
+          ],
+          "sign": -1,
+          "weight_multiplicity": 3
+        }
+      ]
+    },
+    {
+      "a": 3,
+      "b": 4,
+      "partition": [
+        8,
+        2,
+        2
+      ],
+      "direct_jacobi_trudi": 1,
+      "factored_formula": 1,
+      "printed_DIK_4_8": 1,
+      "terms": [
+        {
+          "weight": [
+            8,
+            2,
+            2
+          ],
+          "sign": 1,
+          "weight_multiplicity": 8
+        },
+        {
+          "weight": [
+            8,
+            3,
+            1
+          ],
+          "sign": -1,
+          "weight_multiplicity": 6
+        },
+        {
+          "weight": [
+            9,
+            1,
+            2
+          ],
+          "sign": -1,
+          "weight_multiplicity": 4
+        },
+        {
+          "weight": [
+            9,
+            3,
+            0
+          ],
+          "sign": 1,
+          "weight_multiplicity": 3
+        },
+        {
+          "weight": [
+            10,
+            1,
+            1
+          ],
+          "sign": 1,
+          "weight_multiplicity": 2
+        },
+        {
+          "weight": [
+            10,
+            2,
+            0
+          ],
+          "sign": -1,
+          "weight_multiplicity": 2
+        }
+      ]
+    },
+    {
+      "a": 3,
+      "b": 4,
+      "partition": [
+        7,
+        3,
+        2
+      ],
+      "direct_jacobi_trudi": 1,
+      "factored_formula": 1,
+      "printed_DIK_4_8": 2,
+      "terms": [
+        {
+          "weight": [
+            7,
+            3,
+            2
+          ],
+          "sign": 1,
+          "weight_multiplicity": 12
+        },
+        {
+          "weight": [
+            7,
+            4,
+            1
+          ],
+          "sign": -1,
+          "weight_multiplicity": 8
+        },
+        {
+          "weight": [
+            8,
+            2,
+            2
+          ],
+          "sign": -1,
+          "weight_multiplicity": 8
+        },
+        {
+          "weight": [
+            8,
+            4,
+            0
+          ],
+          "sign": 1,
+          "weight_multiplicity": 4
+        },
+        {
+          "weight": [
+            9,
+            2,
+            1
+          ],
+          "sign": 1,
+          "weight_multiplicity": 4
+        },
+        {
+          "weight": [
+            9,
+            3,
+            0
+          ],
+          "sign": -1,
+          "weight_multiplicity": 3
+        }
+      ]
+    },
+    {
+      "a": 3,
+      "b": 4,
+      "partition": [
+        6,
+        4,
+        2
+      ],
+      "direct_jacobi_trudi": 1,
+      "factored_formula": 1,
+      "printed_DIK_4_8": 0,
+      "terms": [
+        {
+          "weight": [
+            6,
+            4,
+            2
+          ],
+          "sign": 1,
+          "weight_multiplicity": 16
+        },
+        {
+          "weight": [
+            6,
+            5,
+            1
+          ],
+          "sign": -1,
+          "weight_multiplicity": 9
+        },
+        {
+          "weight": [
+            7,
+            3,
+            2
+          ],
+          "sign": -1,
+          "weight_multiplicity": 12
+        },
+        {
+          "weight": [
+            7,
+            5,
+            0
+          ],
+          "sign": 1,
+          "weight_multiplicity": 4
+        },
+        {
+          "weight": [
+            8,
+            3,
+            1
+          ],
+          "sign": 1,
+          "weight_multiplicity": 6
+        },
+        {
+          "weight": [
+            8,
+            4,
+            0
+          ],
+          "sign": -1,
+          "weight_multiplicity": 4
+        }
+      ]
+    },
+    {
+      "a": 3,
+      "b": 4,
+      "partition": [
+        5,
+        5,
+        2
+      ],
+      "direct_jacobi_trudi": 0,
+      "factored_formula": 0,
+      "printed_DIK_4_8": 0,
+      "terms": [
+        {
+          "weight": [
+            5,
+            5,
+            2
+          ],
+          "sign": 1,
+          "weight_multiplicity": 16
+        },
+        {
+          "weight": [
+            5,
+            6,
+            1
+          ],
+          "sign": -1,
+          "weight_multiplicity": 9
+        },
+        {
+          "weight": [
+            6,
+            4,
+            2
+          ],
+          "sign": -1,
+          "weight_multiplicity": 16
+        },
+        {
+          "weight": [
+            6,
+            6,
+            0
+          ],
+          "sign": 1,
+          "weight_multiplicity": 5
+        },
+        {
+          "weight": [
+            7,
+            4,
+            1
+          ],
+          "sign": 1,
+          "weight_multiplicity": 8
+        },
+        {
+          "weight": [
+            7,
+            5,
+            0
+          ],
+          "sign": -1,
+          "weight_multiplicity": 4
+        }
+      ]
+    },
+    {
+      "a": 4,
+      "b": 3,
+      "partition": [
+        8,
+        2,
+        2
+      ],
+      "direct_jacobi_trudi": 1,
+      "factored_formula": 1,
+      "printed_DIK_4_8": 1,
+      "terms": [
+        {
+          "weight": [
+            8,
+            2,
+            2
+          ],
+          "sign": 1,
+          "weight_multiplicity": 8
+        },
+        {
+          "weight": [
+            8,
+            3,
+            1
+          ],
+          "sign": -1,
+          "weight_multiplicity": 6
+        },
+        {
+          "weight": [
+            9,
+            1,
+            2
+          ],
+          "sign": -1,
+          "weight_multiplicity": 4
+        },
+        {
+          "weight": [
+            9,
+            3,
+            0
+          ],
+          "sign": 1,
+          "weight_multiplicity": 3
+        },
+        {
+          "weight": [
+            10,
+            1,
+            1
+          ],
+          "sign": 1,
+          "weight_multiplicity": 2
+        },
+        {
+          "weight": [
+            10,
+            2,
+            0
+          ],
+          "sign": -1,
+          "weight_multiplicity": 2
+        }
+      ]
+    },
+    {
+      "a": 4,
+      "b": 3,
+      "partition": [
+        7,
+        3,
+        2
+      ],
+      "direct_jacobi_trudi": 0,
+      "factored_formula": 0,
+      "printed_DIK_4_8": 1,
+      "terms": [
+        {
+          "weight": [
+            7,
+            3,
+            2
+          ],
+          "sign": 1,
+          "weight_multiplicity": 11
+        },
+        {
+          "weight": [
+            7,
+            4,
+            1
+          ],
+          "sign": -1,
+          "weight_multiplicity": 8
+        },
+        {
+          "weight": [
+            8,
+            2,
+            2
+          ],
+          "sign": -1,
+          "weight_multiplicity": 8
+        },
+        {
+          "weight": [
+            8,
+            4,
+            0
+          ],
+          "sign": 1,
+          "weight_multiplicity": 4
+        },
+        {
+          "weight": [
+            9,
+            2,
+            1
+          ],
+          "sign": 1,
+          "weight_multiplicity": 4
+        },
+        {
+          "weight": [
+            9,
+            3,
+            0
+          ],
+          "sign": -1,
+          "weight_multiplicity": 3
+        }
+      ]
+    },
+    {
+      "a": 4,
+      "b": 3,
+      "partition": [
+        6,
+        4,
+        2
+      ],
+      "direct_jacobi_trudi": 1,
+      "factored_formula": 1,
+      "printed_DIK_4_8": 0,
+      "terms": [
+        {
+          "weight": [
+            6,
+            4,
+            2
+          ],
+          "sign": 1,
+          "weight_multiplicity": 15
+        },
+        {
+          "weight": [
+            6,
+            5,
+            1
+          ],
+          "sign": -1,
+          "weight_multiplicity": 9
+        },
+        {
+          "weight": [
+            7,
+            3,
+            2
+          ],
+          "sign": -1,
+          "weight_multiplicity": 11
+        },
+        {
+          "weight": [
+            7,
+            5,
+            0
+          ],
+          "sign": 1,
+          "weight_multiplicity": 4
+        },
+        {
+          "weight": [
+            8,
+            3,
+            1
+          ],
+          "sign": 1,
+          "weight_multiplicity": 6
+        },
+        {
+          "weight": [
+            8,
+            4,
+            0
+          ],
+          "sign": -1,
+          "weight_multiplicity": 4
+        }
+      ]
+    },
+    {
+      "a": 4,
+      "b": 3,
+      "partition": [
+        5,
+        5,
+        2
+      ],
+      "direct_jacobi_trudi": 0,
+      "factored_formula": 0,
+      "printed_DIK_4_8": 0,
+      "terms": [
+        {
+          "weight": [
+            5,
+            5,
+            2
+          ],
+          "sign": 1,
+          "weight_multiplicity": 15
+        },
+        {
+          "weight": [
+            5,
+            6,
+            1
+          ],
+          "sign": -1,
+          "weight_multiplicity": 9
+        },
+        {
+          "weight": [
+            6,
+            4,
+            2
+          ],
+          "sign": -1,
+          "weight_multiplicity": 15
+        },
+        {
+          "weight": [
+            6,
+            6,
+            0
+          ],
+          "sign": 1,
+          "weight_multiplicity": 5
+        },
+        {
+          "weight": [
+            7,
+            4,
+            1
+          ],
+          "sign": 1,
+          "weight_multiplicity": 8
+        },
+        {
+          "weight": [
+            7,
+            5,
+            0
+          ],
+          "sign": -1,
+          "weight_multiplicity": 4
+        }
+      ]
+    },
+    {
+      "a": 4,
+      "b": 4,
+      "partition": [
+        12,
+        2,
+        2
+      ],
+      "direct_jacobi_trudi": 1,
+      "factored_formula": 1,
+      "printed_DIK_4_8": 1,
+      "terms": [
+        {
+          "weight": [
+            12,
+            2,
+            2
+          ],
+          "sign": 1,
+          "weight_multiplicity": 9
+        },
+        {
+          "weight": [
+            12,
+            3,
+            1
+          ],
+          "sign": -1,
+          "weight_multiplicity": 7
+        },
+        {
+          "weight": [
+            13,
+            1,
+            2
+          ],
+          "sign": -1,
+          "weight_multiplicity": 4
+        },
+        {
+          "weight": [
+            13,
+            3,
+            0
+          ],
+          "sign": 1,
+          "weight_multiplicity": 3
+        },
+        {
+          "weight": [
+            14,
+            1,
+            1
+          ],
+          "sign": 1,
+          "weight_multiplicity": 2
+        },
+        {
+          "weight": [
+            14,
+            2,
+            0
+          ],
+          "sign": -1,
+          "weight_multiplicity": 2
+        }
+      ]
+    },
+    {
+      "a": 4,
+      "b": 4,
+      "partition": [
+        11,
+        3,
+        2
+      ],
+      "direct_jacobi_trudi": 1,
+      "factored_formula": 1,
+      "printed_DIK_4_8": 3,
+      "terms": [
+        {
+          "weight": [
+            11,
+            3,
+            2
+          ],
+          "sign": 1,
+          "weight_multiplicity": 14
+        },
+        {
+          "weight": [
+            11,
+            4,
+            1
+          ],
+          "sign": -1,
+          "weight_multiplicity": 10
+        },
+        {
+          "weight": [
+            12,
+            2,
+            2
+          ],
+          "sign": -1,
+          "weight_multiplicity": 9
+        },
+        {
+          "weight": [
+            12,
+            4,
+            0
+          ],
+          "sign": 1,
+          "weight_multiplicity": 5
+        },
+        {
+          "weight": [
+            13,
+            2,
+            1
+          ],
+          "sign": 1,
+          "weight_multiplicity": 4
+        },
+        {
+          "weight": [
+            13,
+            3,
+            0
+          ],
+          "sign": -1,
+          "weight_multiplicity": 3
+        }
+      ]
+    },
+    {
+      "a": 4,
+      "b": 4,
+      "partition": [
+        10,
+        4,
+        2
+      ],
+      "direct_jacobi_trudi": 2,
+      "factored_formula": 2,
+      "printed_DIK_4_8": 1,
+      "terms": [
+        {
+          "weight": [
+            10,
+            4,
+            2
+          ],
+          "sign": 1,
+          "weight_multiplicity": 22
+        },
+        {
+          "weight": [
+            10,
+            5,
+            1
+          ],
+          "sign": -1,
+          "weight_multiplicity": 13
+        },
+        {
+          "weight": [
+            11,
+            3,
+            2
+          ],
+          "sign": -1,
+          "weight_multiplicity": 14
+        },
+        {
+          "weight": [
+            11,
+            5,
+            0
+          ],
+          "sign": 1,
+          "weight_multiplicity": 5
+        },
+        {
+          "weight": [
+            12,
+            3,
+            1
+          ],
+          "sign": 1,
+          "weight_multiplicity": 7
+        },
+        {
+          "weight": [
+            12,
+            4,
+            0
+          ],
+          "sign": -1,
+          "weight_multiplicity": 5
+        }
+      ]
+    },
+    {
+      "a": 4,
+      "b": 4,
+      "partition": [
+        9,
+        5,
+        2
+      ],
+      "direct_jacobi_trudi": 1,
+      "factored_formula": 1,
+      "printed_DIK_4_8": 3,
+      "terms": [
+        {
+          "weight": [
+            9,
+            5,
+            2
+          ],
+          "sign": 1,
+          "weight_multiplicity": 27
+        },
+        {
+          "weight": [
+            9,
+            6,
+            1
+          ],
+          "sign": -1,
+          "weight_multiplicity": 16
+        },
+        {
+          "weight": [
+            10,
+            4,
+            2
+          ],
+          "sign": -1,
+          "weight_multiplicity": 22
+        },
+        {
+          "weight": [
+            10,
+            6,
+            0
+          ],
+          "sign": 1,
+          "weight_multiplicity": 7
+        },
+        {
+          "weight": [
+            11,
+            4,
+            1
+          ],
+          "sign": 1,
+          "weight_multiplicity": 10
+        },
+        {
+          "weight": [
+            11,
+            5,
+            0
+          ],
+          "sign": -1,
+          "weight_multiplicity": 5
+        }
+      ]
+    },
+    {
+      "a": 4,
+      "b": 4,
+      "partition": [
+        8,
+        6,
+        2
+      ],
+      "direct_jacobi_trudi": 2,
+      "factored_formula": 2,
+      "printed_DIK_4_8": -1,
+      "terms": [
+        {
+          "weight": [
+            8,
+            6,
+            2
+          ],
+          "sign": 1,
+          "weight_multiplicity": 33
+        },
+        {
+          "weight": [
+            8,
+            7,
+            1
+          ],
+          "sign": -1,
+          "weight_multiplicity": 17
+        },
+        {
+          "weight": [
+            9,
+            5,
+            2
+          ],
+          "sign": -1,
+          "weight_multiplicity": 27
+        },
+        {
+          "weight": [
+            9,
+            7,
+            0
+          ],
+          "sign": 1,
+          "weight_multiplicity": 7
+        },
+        {
+          "weight": [
+            10,
+            5,
+            1
+          ],
+          "sign": 1,
+          "weight_multiplicity": 13
+        },
+        {
+          "weight": [
+            10,
+            6,
+            0
+          ],
+          "sign": -1,
+          "weight_multiplicity": 7
+        }
+      ]
+    },
+    {
+      "a": 4,
+      "b": 4,
+      "partition": [
+        7,
+        7,
+        2
+      ],
+      "direct_jacobi_trudi": 0,
+      "factored_formula": 0,
+      "printed_DIK_4_8": 1,
+      "terms": [
+        {
+          "weight": [
+            7,
+            7,
+            2
+          ],
+          "sign": 1,
+          "weight_multiplicity": 33
+        },
+        {
+          "weight": [
+            7,
+            8,
+            1
+          ],
+          "sign": -1,
+          "weight_multiplicity": 17
+        },
+        {
+          "weight": [
+            8,
+            6,
+            2
+          ],
+          "sign": -1,
+          "weight_multiplicity": 33
+        },
+        {
+          "weight": [
+            8,
+            8,
+            0
+          ],
+          "sign": 1,
+          "weight_multiplicity": 8
+        },
+        {
+          "weight": [
+            9,
+            6,
+            1
+          ],
+          "sign": 1,
+          "weight_multiplicity": 16
+        },
+        {
+          "weight": [
+            9,
+            7,
+            0
+          ],
+          "sign": -1,
+          "weight_multiplicity": 7
+        }
+      ]
+    },
+    {
+      "a": 4,
+      "b": 5,
+      "partition": [
+        16,
+        2,
+        2
+      ],
+      "direct_jacobi_trudi": 1,
+      "factored_formula": 1,
+      "printed_DIK_4_8": 1,
+      "terms": [
+        {
+          "weight": [
+            16,
+            2,
+            2
+          ],
+          "sign": 1,
+          "weight_multiplicity": 9
+        },
+        {
+          "weight": [
+            16,
+            3,
+            1
+          ],
+          "sign": -1,
+          "weight_multiplicity": 7
+        },
+        {
+          "weight": [
+            17,
+            1,
+            2
+          ],
+          "sign": -1,
+          "weight_multiplicity": 4
+        },
+        {
+          "weight": [
+            17,
+            3,
+            0
+          ],
+          "sign": 1,
+          "weight_multiplicity": 3
+        },
+        {
+          "weight": [
+            18,
+            1,
+            1
+          ],
+          "sign": 1,
+          "weight_multiplicity": 2
+        },
+        {
+          "weight": [
+            18,
+            2,
+            0
+          ],
+          "sign": -1,
+          "weight_multiplicity": 2
+        }
+      ]
+    },
+    {
+      "a": 4,
+      "b": 5,
+      "partition": [
+        15,
+        3,
+        2
+      ],
+      "direct_jacobi_trudi": 1,
+      "factored_formula": 1,
+      "printed_DIK_4_8": 3,
+      "terms": [
+        {
+          "weight": [
+            15,
+            3,
+            2
+          ],
+          "sign": 1,
+          "weight_multiplicity": 15
+        },
+        {
+          "weight": [
+            15,
+            4,
+            1
+          ],
+          "sign": -1,
+          "weight_multiplicity": 11
+        },
+        {
+          "weight": [
+            16,
+            2,
+            2
+          ],
+          "sign": -1,
+          "weight_multiplicity": 9
+        },
+        {
+          "weight": [
+            16,
+            4,
+            0
+          ],
+          "sign": 1,
+          "weight_multiplicity": 5
+        },
+        {
+          "weight": [
+            17,
+            2,
+            1
+          ],
+          "sign": 1,
+          "weight_multiplicity": 4
+        },
+        {
+          "weight": [
+            17,
+            3,
+            0
+          ],
+          "sign": -1,
+          "weight_multiplicity": 3
+        }
+      ]
+    },
+    {
+      "a": 4,
+      "b": 5,
+      "partition": [
+        14,
+        4,
+        2
+      ],
+      "direct_jacobi_trudi": 3,
+      "factored_formula": 3,
+      "printed_DIK_4_8": 3,
+      "terms": [
+        {
+          "weight": [
+            14,
+            4,
+            2
+          ],
+          "sign": 1,
+          "weight_multiplicity": 25
+        },
+        {
+          "weight": [
+            14,
+            5,
+            1
+          ],
+          "sign": -1,
+          "weight_multiplicity": 15
+        },
+        {
+          "weight": [
+            15,
+            3,
+            2
+          ],
+          "sign": -1,
+          "weight_multiplicity": 15
+        },
+        {
+          "weight": [
+            15,
+            5,
+            0
+          ],
+          "sign": 1,
+          "weight_multiplicity": 6
+        },
+        {
+          "weight": [
+            16,
+            3,
+            1
+          ],
+          "sign": 1,
+          "weight_multiplicity": 7
+        },
+        {
+          "weight": [
+            16,
+            4,
+            0
+          ],
+          "sign": -1,
+          "weight_multiplicity": 5
+        }
+      ]
+    },
+    {
+      "a": 4,
+      "b": 5,
+      "partition": [
+        13,
+        5,
+        2
+      ],
+      "direct_jacobi_trudi": 2,
+      "factored_formula": 2,
+      "printed_DIK_4_8": 4,
+      "terms": [
+        {
+          "weight": [
+            13,
+            5,
+            2
+          ],
+          "sign": 1,
+          "weight_multiplicity": 34
+        },
+        {
+          "weight": [
+            13,
+            6,
+            1
+          ],
+          "sign": -1,
+          "weight_multiplicity": 20
+        },
+        {
+          "weight": [
+            14,
+            4,
+            2
+          ],
+          "sign": -1,
+          "weight_multiplicity": 25
+        },
+        {
+          "weight": [
+            14,
+            6,
+            0
+          ],
+          "sign": 1,
+          "weight_multiplicity": 8
+        },
+        {
+          "weight": [
+            15,
+            4,
+            1
+          ],
+          "sign": 1,
+          "weight_multiplicity": 11
+        },
+        {
+          "weight": [
+            15,
+            5,
+            0
+          ],
+          "sign": -1,
+          "weight_multiplicity": 6
+        }
+      ]
+    },
+    {
+      "a": 4,
+      "b": 5,
+      "partition": [
+        12,
+        6,
+        2
+      ],
+      "direct_jacobi_trudi": 4,
+      "factored_formula": 4,
+      "printed_DIK_4_8": 3,
+      "terms": [
+        {
+          "weight": [
+            12,
+            6,
+            2
+          ],
+          "sign": 1,
+          "weight_multiplicity": 46
+        },
+        {
+          "weight": [
+            12,
+            7,
+            1
+          ],
+          "sign": -1,
+          "weight_multiplicity": 24
+        },
+        {
+          "weight": [
+            13,
+            5,
+            2
+          ],
+          "sign": -1,
+          "weight_multiplicity": 34
+        },
+        {
+          "weight": [
+            13,
+            7,
+            0
+          ],
+          "sign": 1,
+          "weight_multiplicity": 9
+        },
+        {
+          "weight": [
+            14,
+            5,
+            1
+          ],
+          "sign": 1,
+          "weight_multiplicity": 15
+        },
+        {
+          "weight": [
+            14,
+            6,
+            0
+          ],
+          "sign": -1,
+          "weight_multiplicity": 8
+        }
+      ]
+    },
+    {
+      "a": 4,
+      "b": 5,
+      "partition": [
+        11,
+        7,
+        2
+      ],
+      "direct_jacobi_trudi": 2,
+      "factored_formula": 2,
+      "printed_DIK_4_8": 3,
+      "terms": [
+        {
+          "weight": [
+            11,
+            7,
+            2
+          ],
+          "sign": 1,
+          "weight_multiplicity": 53
+        },
+        {
+          "weight": [
+            11,
+            8,
+            1
+          ],
+          "sign": -1,
+          "weight_multiplicity": 27
+        },
+        {
+          "weight": [
+            12,
+            6,
+            2
+          ],
+          "sign": -1,
+          "weight_multiplicity": 46
+        },
+        {
+          "weight": [
+            12,
+            8,
+            0
+          ],
+          "sign": 1,
+          "weight_multiplicity": 11
+        },
+        {
+          "weight": [
+            13,
+            6,
+            1
+          ],
+          "sign": 1,
+          "weight_multiplicity": 20
+        },
+        {
+          "weight": [
+            13,
+            7,
+            0
+          ],
+          "sign": -1,
+          "weight_multiplicity": 9
+        }
+      ]
+    },
+    {
+      "a": 4,
+      "b": 5,
+      "partition": [
+        10,
+        8,
+        2
+      ],
+      "direct_jacobi_trudi": 3,
+      "factored_formula": 3,
+      "printed_DIK_4_8": 0,
+      "terms": [
+        {
+          "weight": [
+            10,
+            8,
+            2
+          ],
+          "sign": 1,
+          "weight_multiplicity": 61
+        },
+        {
+          "weight": [
+            10,
+            9,
+            1
+          ],
+          "sign": -1,
+          "weight_multiplicity": 29
+        },
+        {
+          "weight": [
+            11,
+            7,
+            2
+          ],
+          "sign": -1,
+          "weight_multiplicity": 53
+        },
+        {
+          "weight": [
+            11,
+            9,
+            0
+          ],
+          "sign": 1,
+          "weight_multiplicity": 11
+        },
+        {
+          "weight": [
+            12,
+            7,
+            1
+          ],
+          "sign": 1,
+          "weight_multiplicity": 24
+        },
+        {
+          "weight": [
+            12,
+            8,
+            0
+          ],
+          "sign": -1,
+          "weight_multiplicity": 11
+        }
+      ]
+    },
+    {
+      "a": 4,
+      "b": 5,
+      "partition": [
+        9,
+        9,
+        2
+      ],
+      "direct_jacobi_trudi": 0,
+      "factored_formula": 0,
+      "printed_DIK_4_8": 0,
+      "terms": [
+        {
+          "weight": [
+            9,
+            9,
+            2
+          ],
+          "sign": 1,
+          "weight_multiplicity": 62
+        },
+        {
+          "weight": [
+            9,
+            10,
+            1
+          ],
+          "sign": -1,
+          "weight_multiplicity": 29
+        },
+        {
+          "weight": [
+            10,
+            8,
+            2
+          ],
+          "sign": -1,
+          "weight_multiplicity": 61
+        },
+        {
+          "weight": [
+            10,
+            10,
+            0
+          ],
+          "sign": 1,
+          "weight_multiplicity": 12
+        },
+        {
+          "weight": [
+            11,
+            8,
+            1
+          ],
+          "sign": 1,
+          "weight_multiplicity": 27
+        },
+        {
+          "weight": [
+            11,
+            9,
+            0
+          ],
+          "sign": -1,
+          "weight_multiplicity": 11
+        }
+      ]
+    },
+    {
+      "a": 5,
+      "b": 4,
+      "partition": [
+        16,
+        2,
+        2
+      ],
+      "direct_jacobi_trudi": 1,
+      "factored_formula": 1,
+      "printed_DIK_4_8": 1,
+      "terms": [
+        {
+          "weight": [
+            16,
+            2,
+            2
+          ],
+          "sign": 1,
+          "weight_multiplicity": 9
+        },
+        {
+          "weight": [
+            16,
+            3,
+            1
+          ],
+          "sign": -1,
+          "weight_multiplicity": 7
+        },
+        {
+          "weight": [
+            17,
+            1,
+            2
+          ],
+          "sign": -1,
+          "weight_multiplicity": 4
+        },
+        {
+          "weight": [
+            17,
+            3,
+            0
+          ],
+          "sign": 1,
+          "weight_multiplicity": 3
+        },
+        {
+          "weight": [
+            18,
+            1,
+            1
+          ],
+          "sign": 1,
+          "weight_multiplicity": 2
+        },
+        {
+          "weight": [
+            18,
+            2,
+            0
+          ],
+          "sign": -1,
+          "weight_multiplicity": 2
+        }
+      ]
+    },
+    {
+      "a": 5,
+      "b": 4,
+      "partition": [
+        15,
+        3,
+        2
+      ],
+      "direct_jacobi_trudi": 1,
+      "factored_formula": 1,
+      "printed_DIK_4_8": 3,
+      "terms": [
+        {
+          "weight": [
+            15,
+            3,
+            2
+          ],
+          "sign": 1,
+          "weight_multiplicity": 15
+        },
+        {
+          "weight": [
+            15,
+            4,
+            1
+          ],
+          "sign": -1,
+          "weight_multiplicity": 11
+        },
+        {
+          "weight": [
+            16,
+            2,
+            2
+          ],
+          "sign": -1,
+          "weight_multiplicity": 9
+        },
+        {
+          "weight": [
+            16,
+            4,
+            0
+          ],
+          "sign": 1,
+          "weight_multiplicity": 5
+        },
+        {
+          "weight": [
+            17,
+            2,
+            1
+          ],
+          "sign": 1,
+          "weight_multiplicity": 4
+        },
+        {
+          "weight": [
+            17,
+            3,
+            0
+          ],
+          "sign": -1,
+          "weight_multiplicity": 3
+        }
+      ]
+    },
+    {
+      "a": 5,
+      "b": 4,
+      "partition": [
+        14,
+        4,
+        2
+      ],
+      "direct_jacobi_trudi": 2,
+      "factored_formula": 2,
+      "printed_DIK_4_8": 2,
+      "terms": [
+        {
+          "weight": [
+            14,
+            4,
+            2
+          ],
+          "sign": 1,
+          "weight_multiplicity": 24
+        },
+        {
+          "weight": [
+            14,
+            5,
+            1
+          ],
+          "sign": -1,
+          "weight_multiplicity": 15
+        },
+        {
+          "weight": [
+            15,
+            3,
+            2
+          ],
+          "sign": -1,
+          "weight_multiplicity": 15
+        },
+        {
+          "weight": [
+            15,
+            5,
+            0
+          ],
+          "sign": 1,
+          "weight_multiplicity": 6
+        },
+        {
+          "weight": [
+            16,
+            3,
+            1
+          ],
+          "sign": 1,
+          "weight_multiplicity": 7
+        },
+        {
+          "weight": [
+            16,
+            4,
+            0
+          ],
+          "sign": -1,
+          "weight_multiplicity": 5
+        }
+      ]
+    },
+    {
+      "a": 5,
+      "b": 4,
+      "partition": [
+        13,
+        5,
+        2
+      ],
+      "direct_jacobi_trudi": 2,
+      "factored_formula": 2,
+      "printed_DIK_4_8": 4,
+      "terms": [
+        {
+          "weight": [
+            13,
+            5,
+            2
+          ],
+          "sign": 1,
+          "weight_multiplicity": 33
+        },
+        {
+          "weight": [
+            13,
+            6,
+            1
+          ],
+          "sign": -1,
+          "weight_multiplicity": 20
+        },
+        {
+          "weight": [
+            14,
+            4,
+            2
+          ],
+          "sign": -1,
+          "weight_multiplicity": 24
+        },
+        {
+          "weight": [
+            14,
+            6,
+            0
+          ],
+          "sign": 1,
+          "weight_multiplicity": 8
+        },
+        {
+          "weight": [
+            15,
+            4,
+            1
+          ],
+          "sign": 1,
+          "weight_multiplicity": 11
+        },
+        {
+          "weight": [
+            15,
+            5,
+            0
+          ],
+          "sign": -1,
+          "weight_multiplicity": 6
+        }
+      ]
+    },
+    {
+      "a": 5,
+      "b": 4,
+      "partition": [
+        12,
+        6,
+        2
+      ],
+      "direct_jacobi_trudi": 3,
+      "factored_formula": 3,
+      "printed_DIK_4_8": 2,
+      "terms": [
+        {
+          "weight": [
+            12,
+            6,
+            2
+          ],
+          "sign": 1,
+          "weight_multiplicity": 44
+        },
+        {
+          "weight": [
+            12,
+            7,
+            1
+          ],
+          "sign": -1,
+          "weight_multiplicity": 24
+        },
+        {
+          "weight": [
+            13,
+            5,
+            2
+          ],
+          "sign": -1,
+          "weight_multiplicity": 33
+        },
+        {
+          "weight": [
+            13,
+            7,
+            0
+          ],
+          "sign": 1,
+          "weight_multiplicity": 9
+        },
+        {
+          "weight": [
+            14,
+            5,
+            1
+          ],
+          "sign": 1,
+          "weight_multiplicity": 15
+        },
+        {
+          "weight": [
+            14,
+            6,
+            0
+          ],
+          "sign": -1,
+          "weight_multiplicity": 8
+        }
+      ]
+    },
+    {
+      "a": 5,
+      "b": 4,
+      "partition": [
+        11,
+        7,
+        2
+      ],
+      "direct_jacobi_trudi": 2,
+      "factored_formula": 2,
+      "printed_DIK_4_8": 3,
+      "terms": [
+        {
+          "weight": [
+            11,
+            7,
+            2
+          ],
+          "sign": 1,
+          "weight_multiplicity": 51
+        },
+        {
+          "weight": [
+            11,
+            8,
+            1
+          ],
+          "sign": -1,
+          "weight_multiplicity": 27
+        },
+        {
+          "weight": [
+            12,
+            6,
+            2
+          ],
+          "sign": -1,
+          "weight_multiplicity": 44
+        },
+        {
+          "weight": [
+            12,
+            8,
+            0
+          ],
+          "sign": 1,
+          "weight_multiplicity": 11
+        },
+        {
+          "weight": [
+            13,
+            6,
+            1
+          ],
+          "sign": 1,
+          "weight_multiplicity": 20
+        },
+        {
+          "weight": [
+            13,
+            7,
+            0
+          ],
+          "sign": -1,
+          "weight_multiplicity": 9
+        }
+      ]
+    },
+    {
+      "a": 5,
+      "b": 4,
+      "partition": [
+        10,
+        8,
+        2
+      ],
+      "direct_jacobi_trudi": 2,
+      "factored_formula": 2,
+      "printed_DIK_4_8": -1,
+      "terms": [
+        {
+          "weight": [
+            10,
+            8,
+            2
+          ],
+          "sign": 1,
+          "weight_multiplicity": 58
+        },
+        {
+          "weight": [
+            10,
+            9,
+            1
+          ],
+          "sign": -1,
+          "weight_multiplicity": 29
+        },
+        {
+          "weight": [
+            11,
+            7,
+            2
+          ],
+          "sign": -1,
+          "weight_multiplicity": 51
+        },
+        {
+          "weight": [
+            11,
+            9,
+            0
+          ],
+          "sign": 1,
+          "weight_multiplicity": 11
+        },
+        {
+          "weight": [
+            12,
+            7,
+            1
+          ],
+          "sign": 1,
+          "weight_multiplicity": 24
+        },
+        {
+          "weight": [
+            12,
+            8,
+            0
+          ],
+          "sign": -1,
+          "weight_multiplicity": 11
+        }
+      ]
+    },
+    {
+      "a": 5,
+      "b": 4,
+      "partition": [
+        9,
+        9,
+        2
+      ],
+      "direct_jacobi_trudi": 0,
+      "factored_formula": 0,
+      "printed_DIK_4_8": 0,
+      "terms": [
+        {
+          "weight": [
+            9,
+            9,
+            2
+          ],
+          "sign": 1,
+          "weight_multiplicity": 59
+        },
+        {
+          "weight": [
+            9,
+            10,
+            1
+          ],
+          "sign": -1,
+          "weight_multiplicity": 29
+        },
+        {
+          "weight": [
+            10,
+            8,
+            2
+          ],
+          "sign": -1,
+          "weight_multiplicity": 58
+        },
+        {
+          "weight": [
+            10,
+            10,
+            0
+          ],
+          "sign": 1,
+          "weight_multiplicity": 12
+        },
+        {
+          "weight": [
+            11,
+            8,
+            1
+          ],
+          "sign": 1,
+          "weight_multiplicity": 27
+        },
+        {
+          "weight": [
+            11,
+            9,
+            0
+          ],
+          "sign": -1,
+          "weight_multiplicity": 11
+        }
+      ]
+    }
+  ],
+  "printed_formula_counterexamples": [
+    {
+      "a": 2,
+      "b": 4,
+      "partition": [
+        4,
+        2,
+        2
+      ],
+      "direct_jacobi_trudi": 1,
+      "factored_formula": 1,
+      "printed_DIK_4_8": 0,
+      "terms": [
+        {
+          "weight": [
+            4,
+            2,
+            2
+          ],
+          "sign": 1,
+          "weight_multiplicity": 6
+        },
+        {
+          "weight": [
+            4,
+            3,
+            1
+          ],
+          "sign": -1,
+          "weight_multiplicity": 4
+        },
+        {
+          "weight": [
+            5,
+            1,
+            2
+          ],
+          "sign": -1,
+          "weight_multiplicity": 3
+        },
+        {
+          "weight": [
+            5,
+            3,
+            0
+          ],
+          "sign": 1,
+          "weight_multiplicity": 2
+        },
+        {
+          "weight": [
+            6,
+            1,
+            1
+          ],
+          "sign": 1,
+          "weight_multiplicity": 2
+        },
+        {
+          "weight": [
+            6,
+            2,
+            0
+          ],
+          "sign": -1,
+          "weight_multiplicity": 2
+        }
+      ]
+    },
+    {
+      "a": 2,
+      "b": 4,
+      "partition": [
+        3,
+        3,
+        2
+      ],
+      "direct_jacobi_trudi": 0,
+      "factored_formula": 0,
+      "printed_DIK_4_8": 1,
+      "terms": [
+        {
+          "weight": [
+            3,
+            3,
+            2
+          ],
+          "sign": 1,
+          "weight_multiplicity": 6
+        },
+        {
+          "weight": [
+            3,
+            4,
+            1
+          ],
+          "sign": -1,
+          "weight_multiplicity": 4
+        },
+        {
+          "weight": [
+            4,
+            2,
+            2
+          ],
+          "sign": -1,
+          "weight_multiplicity": 6
+        },
+        {
+          "weight": [
+            4,
+            4,
+            0
+          ],
+          "sign": 1,
+          "weight_multiplicity": 3
+        },
+        {
+          "weight": [
+            5,
+            2,
+            1
+          ],
+          "sign": 1,
+          "weight_multiplicity": 3
+        },
+        {
+          "weight": [
+            5,
+            3,
+            0
+          ],
+          "sign": -1,
+          "weight_multiplicity": 2
+        }
+      ]
+    },
+    {
+      "a": 3,
+      "b": 4,
+      "partition": [
+        7,
+        3,
+        2
+      ],
+      "direct_jacobi_trudi": 1,
+      "factored_formula": 1,
+      "printed_DIK_4_8": 2,
+      "terms": [
+        {
+          "weight": [
+            7,
+            3,
+            2
+          ],
+          "sign": 1,
+          "weight_multiplicity": 12
+        },
+        {
+          "weight": [
+            7,
+            4,
+            1
+          ],
+          "sign": -1,
+          "weight_multiplicity": 8
+        },
+        {
+          "weight": [
+            8,
+            2,
+            2
+          ],
+          "sign": -1,
+          "weight_multiplicity": 8
+        },
+        {
+          "weight": [
+            8,
+            4,
+            0
+          ],
+          "sign": 1,
+          "weight_multiplicity": 4
+        },
+        {
+          "weight": [
+            9,
+            2,
+            1
+          ],
+          "sign": 1,
+          "weight_multiplicity": 4
+        },
+        {
+          "weight": [
+            9,
+            3,
+            0
+          ],
+          "sign": -1,
+          "weight_multiplicity": 3
+        }
+      ]
+    },
+    {
+      "a": 3,
+      "b": 4,
+      "partition": [
+        6,
+        4,
+        2
+      ],
+      "direct_jacobi_trudi": 1,
+      "factored_formula": 1,
+      "printed_DIK_4_8": 0,
+      "terms": [
+        {
+          "weight": [
+            6,
+            4,
+            2
+          ],
+          "sign": 1,
+          "weight_multiplicity": 16
+        },
+        {
+          "weight": [
+            6,
+            5,
+            1
+          ],
+          "sign": -1,
+          "weight_multiplicity": 9
+        },
+        {
+          "weight": [
+            7,
+            3,
+            2
+          ],
+          "sign": -1,
+          "weight_multiplicity": 12
+        },
+        {
+          "weight": [
+            7,
+            5,
+            0
+          ],
+          "sign": 1,
+          "weight_multiplicity": 4
+        },
+        {
+          "weight": [
+            8,
+            3,
+            1
+          ],
+          "sign": 1,
+          "weight_multiplicity": 6
+        },
+        {
+          "weight": [
+            8,
+            4,
+            0
+          ],
+          "sign": -1,
+          "weight_multiplicity": 4
+        }
+      ]
+    },
+    {
+      "a": 4,
+      "b": 3,
+      "partition": [
+        7,
+        3,
+        2
+      ],
+      "direct_jacobi_trudi": 0,
+      "factored_formula": 0,
+      "printed_DIK_4_8": 1,
+      "terms": [
+        {
+          "weight": [
+            7,
+            3,
+            2
+          ],
+          "sign": 1,
+          "weight_multiplicity": 11
+        },
+        {
+          "weight": [
+            7,
+            4,
+            1
+          ],
+          "sign": -1,
+          "weight_multiplicity": 8
+        },
+        {
+          "weight": [
+            8,
+            2,
+            2
+          ],
+          "sign": -1,
+          "weight_multiplicity": 8
+        },
+        {
+          "weight": [
+            8,
+            4,
+            0
+          ],
+          "sign": 1,
+          "weight_multiplicity": 4
+        },
+        {
+          "weight": [
+            9,
+            2,
+            1
+          ],
+          "sign": 1,
+          "weight_multiplicity": 4
+        },
+        {
+          "weight": [
+            9,
+            3,
+            0
+          ],
+          "sign": -1,
+          "weight_multiplicity": 3
+        }
+      ]
+    },
+    {
+      "a": 4,
+      "b": 3,
+      "partition": [
+        6,
+        4,
+        2
+      ],
+      "direct_jacobi_trudi": 1,
+      "factored_formula": 1,
+      "printed_DIK_4_8": 0,
+      "terms": [
+        {
+          "weight": [
+            6,
+            4,
+            2
+          ],
+          "sign": 1,
+          "weight_multiplicity": 15
+        },
+        {
+          "weight": [
+            6,
+            5,
+            1
+          ],
+          "sign": -1,
+          "weight_multiplicity": 9
+        },
+        {
+          "weight": [
+            7,
+            3,
+            2
+          ],
+          "sign": -1,
+          "weight_multiplicity": 11
+        },
+        {
+          "weight": [
+            7,
+            5,
+            0
+          ],
+          "sign": 1,
+          "weight_multiplicity": 4
+        },
+        {
+          "weight": [
+            8,
+            3,
+            1
+          ],
+          "sign": 1,
+          "weight_multiplicity": 6
+        },
+        {
+          "weight": [
+            8,
+            4,
+            0
+          ],
+          "sign": -1,
+          "weight_multiplicity": 4
+        }
+      ]
+    },
+    {
+      "a": 4,
+      "b": 4,
+      "partition": [
+        11,
+        3,
+        2
+      ],
+      "direct_jacobi_trudi": 1,
+      "factored_formula": 1,
+      "printed_DIK_4_8": 3,
+      "terms": [
+        {
+          "weight": [
+            11,
+            3,
+            2
+          ],
+          "sign": 1,
+          "weight_multiplicity": 14
+        },
+        {
+          "weight": [
+            11,
+            4,
+            1
+          ],
+          "sign": -1,
+          "weight_multiplicity": 10
+        },
+        {
+          "weight": [
+            12,
+            2,
+            2
+          ],
+          "sign": -1,
+          "weight_multiplicity": 9
+        },
+        {
+          "weight": [
+            12,
+            4,
+            0
+          ],
+          "sign": 1,
+          "weight_multiplicity": 5
+        },
+        {
+          "weight": [
+            13,
+            2,
+            1
+          ],
+          "sign": 1,
+          "weight_multiplicity": 4
+        },
+        {
+          "weight": [
+            13,
+            3,
+            0
+          ],
+          "sign": -1,
+          "weight_multiplicity": 3
+        }
+      ]
+    },
+    {
+      "a": 4,
+      "b": 4,
+      "partition": [
+        10,
+        4,
+        2
+      ],
+      "direct_jacobi_trudi": 2,
+      "factored_formula": 2,
+      "printed_DIK_4_8": 1,
+      "terms": [
+        {
+          "weight": [
+            10,
+            4,
+            2
+          ],
+          "sign": 1,
+          "weight_multiplicity": 22
+        },
+        {
+          "weight": [
+            10,
+            5,
+            1
+          ],
+          "sign": -1,
+          "weight_multiplicity": 13
+        },
+        {
+          "weight": [
+            11,
+            3,
+            2
+          ],
+          "sign": -1,
+          "weight_multiplicity": 14
+        },
+        {
+          "weight": [
+            11,
+            5,
+            0
+          ],
+          "sign": 1,
+          "weight_multiplicity": 5
+        },
+        {
+          "weight": [
+            12,
+            3,
+            1
+          ],
+          "sign": 1,
+          "weight_multiplicity": 7
+        },
+        {
+          "weight": [
+            12,
+            4,
+            0
+          ],
+          "sign": -1,
+          "weight_multiplicity": 5
+        }
+      ]
+    },
+    {
+      "a": 4,
+      "b": 4,
+      "partition": [
+        9,
+        5,
+        2
+      ],
+      "direct_jacobi_trudi": 1,
+      "factored_formula": 1,
+      "printed_DIK_4_8": 3,
+      "terms": [
+        {
+          "weight": [
+            9,
+            5,
+            2
+          ],
+          "sign": 1,
+          "weight_multiplicity": 27
+        },
+        {
+          "weight": [
+            9,
+            6,
+            1
+          ],
+          "sign": -1,
+          "weight_multiplicity": 16
+        },
+        {
+          "weight": [
+            10,
+            4,
+            2
+          ],
+          "sign": -1,
+          "weight_multiplicity": 22
+        },
+        {
+          "weight": [
+            10,
+            6,
+            0
+          ],
+          "sign": 1,
+          "weight_multiplicity": 7
+        },
+        {
+          "weight": [
+            11,
+            4,
+            1
+          ],
+          "sign": 1,
+          "weight_multiplicity": 10
+        },
+        {
+          "weight": [
+            11,
+            5,
+            0
+          ],
+          "sign": -1,
+          "weight_multiplicity": 5
+        }
+      ]
+    },
+    {
+      "a": 4,
+      "b": 4,
+      "partition": [
+        8,
+        6,
+        2
+      ],
+      "direct_jacobi_trudi": 2,
+      "factored_formula": 2,
+      "printed_DIK_4_8": -1,
+      "terms": [
+        {
+          "weight": [
+            8,
+            6,
+            2
+          ],
+          "sign": 1,
+          "weight_multiplicity": 33
+        },
+        {
+          "weight": [
+            8,
+            7,
+            1
+          ],
+          "sign": -1,
+          "weight_multiplicity": 17
+        },
+        {
+          "weight": [
+            9,
+            5,
+            2
+          ],
+          "sign": -1,
+          "weight_multiplicity": 27
+        },
+        {
+          "weight": [
+            9,
+            7,
+            0
+          ],
+          "sign": 1,
+          "weight_multiplicity": 7
+        },
+        {
+          "weight": [
+            10,
+            5,
+            1
+          ],
+          "sign": 1,
+          "weight_multiplicity": 13
+        },
+        {
+          "weight": [
+            10,
+            6,
+            0
+          ],
+          "sign": -1,
+          "weight_multiplicity": 7
+        }
+      ]
+    },
+    {
+      "a": 4,
+      "b": 4,
+      "partition": [
+        7,
+        7,
+        2
+      ],
+      "direct_jacobi_trudi": 0,
+      "factored_formula": 0,
+      "printed_DIK_4_8": 1,
+      "terms": [
+        {
+          "weight": [
+            7,
+            7,
+            2
+          ],
+          "sign": 1,
+          "weight_multiplicity": 33
+        },
+        {
+          "weight": [
+            7,
+            8,
+            1
+          ],
+          "sign": -1,
+          "weight_multiplicity": 17
+        },
+        {
+          "weight": [
+            8,
+            6,
+            2
+          ],
+          "sign": -1,
+          "weight_multiplicity": 33
+        },
+        {
+          "weight": [
+            8,
+            8,
+            0
+          ],
+          "sign": 1,
+          "weight_multiplicity": 8
+        },
+        {
+          "weight": [
+            9,
+            6,
+            1
+          ],
+          "sign": 1,
+          "weight_multiplicity": 16
+        },
+        {
+          "weight": [
+            9,
+            7,
+            0
+          ],
+          "sign": -1,
+          "weight_multiplicity": 7
+        }
+      ]
+    },
+    {
+      "a": 4,
+      "b": 5,
+      "partition": [
+        15,
+        3,
+        2
+      ],
+      "direct_jacobi_trudi": 1,
+      "factored_formula": 1,
+      "printed_DIK_4_8": 3,
+      "terms": [
+        {
+          "weight": [
+            15,
+            3,
+            2
+          ],
+          "sign": 1,
+          "weight_multiplicity": 15
+        },
+        {
+          "weight": [
+            15,
+            4,
+            1
+          ],
+          "sign": -1,
+          "weight_multiplicity": 11
+        },
+        {
+          "weight": [
+            16,
+            2,
+            2
+          ],
+          "sign": -1,
+          "weight_multiplicity": 9
+        },
+        {
+          "weight": [
+            16,
+            4,
+            0
+          ],
+          "sign": 1,
+          "weight_multiplicity": 5
+        },
+        {
+          "weight": [
+            17,
+            2,
+            1
+          ],
+          "sign": 1,
+          "weight_multiplicity": 4
+        },
+        {
+          "weight": [
+            17,
+            3,
+            0
+          ],
+          "sign": -1,
+          "weight_multiplicity": 3
+        }
+      ]
+    },
+    {
+      "a": 4,
+      "b": 5,
+      "partition": [
+        13,
+        5,
+        2
+      ],
+      "direct_jacobi_trudi": 2,
+      "factored_formula": 2,
+      "printed_DIK_4_8": 4,
+      "terms": [
+        {
+          "weight": [
+            13,
+            5,
+            2
+          ],
+          "sign": 1,
+          "weight_multiplicity": 34
+        },
+        {
+          "weight": [
+            13,
+            6,
+            1
+          ],
+          "sign": -1,
+          "weight_multiplicity": 20
+        },
+        {
+          "weight": [
+            14,
+            4,
+            2
+          ],
+          "sign": -1,
+          "weight_multiplicity": 25
+        },
+        {
+          "weight": [
+            14,
+            6,
+            0
+          ],
+          "sign": 1,
+          "weight_multiplicity": 8
+        },
+        {
+          "weight": [
+            15,
+            4,
+            1
+          ],
+          "sign": 1,
+          "weight_multiplicity": 11
+        },
+        {
+          "weight": [
+            15,
+            5,
+            0
+          ],
+          "sign": -1,
+          "weight_multiplicity": 6
+        }
+      ]
+    },
+    {
+      "a": 4,
+      "b": 5,
+      "partition": [
+        12,
+        6,
+        2
+      ],
+      "direct_jacobi_trudi": 4,
+      "factored_formula": 4,
+      "printed_DIK_4_8": 3,
+      "terms": [
+        {
+          "weight": [
+            12,
+            6,
+            2
+          ],
+          "sign": 1,
+          "weight_multiplicity": 46
+        },
+        {
+          "weight": [
+            12,
+            7,
+            1
+          ],
+          "sign": -1,
+          "weight_multiplicity": 24
+        },
+        {
+          "weight": [
+            13,
+            5,
+            2
+          ],
+          "sign": -1,
+          "weight_multiplicity": 34
+        },
+        {
+          "weight": [
+            13,
+            7,
+            0
+          ],
+          "sign": 1,
+          "weight_multiplicity": 9
+        },
+        {
+          "weight": [
+            14,
+            5,
+            1
+          ],
+          "sign": 1,
+          "weight_multiplicity": 15
+        },
+        {
+          "weight": [
+            14,
+            6,
+            0
+          ],
+          "sign": -1,
+          "weight_multiplicity": 8
+        }
+      ]
+    },
+    {
+      "a": 4,
+      "b": 5,
+      "partition": [
+        11,
+        7,
+        2
+      ],
+      "direct_jacobi_trudi": 2,
+      "factored_formula": 2,
+      "printed_DIK_4_8": 3,
+      "terms": [
+        {
+          "weight": [
+            11,
+            7,
+            2
+          ],
+          "sign": 1,
+          "weight_multiplicity": 53
+        },
+        {
+          "weight": [
+            11,
+            8,
+            1
+          ],
+          "sign": -1,
+          "weight_multiplicity": 27
+        },
+        {
+          "weight": [
+            12,
+            6,
+            2
+          ],
+          "sign": -1,
+          "weight_multiplicity": 46
+        },
+        {
+          "weight": [
+            12,
+            8,
+            0
+          ],
+          "sign": 1,
+          "weight_multiplicity": 11
+        },
+        {
+          "weight": [
+            13,
+            6,
+            1
+          ],
+          "sign": 1,
+          "weight_multiplicity": 20
+        },
+        {
+          "weight": [
+            13,
+            7,
+            0
+          ],
+          "sign": -1,
+          "weight_multiplicity": 9
+        }
+      ]
+    },
+    {
+      "a": 4,
+      "b": 5,
+      "partition": [
+        10,
+        8,
+        2
+      ],
+      "direct_jacobi_trudi": 3,
+      "factored_formula": 3,
+      "printed_DIK_4_8": 0,
+      "terms": [
+        {
+          "weight": [
+            10,
+            8,
+            2
+          ],
+          "sign": 1,
+          "weight_multiplicity": 61
+        },
+        {
+          "weight": [
+            10,
+            9,
+            1
+          ],
+          "sign": -1,
+          "weight_multiplicity": 29
+        },
+        {
+          "weight": [
+            11,
+            7,
+            2
+          ],
+          "sign": -1,
+          "weight_multiplicity": 53
+        },
+        {
+          "weight": [
+            11,
+            9,
+            0
+          ],
+          "sign": 1,
+          "weight_multiplicity": 11
+        },
+        {
+          "weight": [
+            12,
+            7,
+            1
+          ],
+          "sign": 1,
+          "weight_multiplicity": 24
+        },
+        {
+          "weight": [
+            12,
+            8,
+            0
+          ],
+          "sign": -1,
+          "weight_multiplicity": 11
+        }
+      ]
+    },
+    {
+      "a": 5,
+      "b": 4,
+      "partition": [
+        15,
+        3,
+        2
+      ],
+      "direct_jacobi_trudi": 1,
+      "factored_formula": 1,
+      "printed_DIK_4_8": 3,
+      "terms": [
+        {
+          "weight": [
+            15,
+            3,
+            2
+          ],
+          "sign": 1,
+          "weight_multiplicity": 15
+        },
+        {
+          "weight": [
+            15,
+            4,
+            1
+          ],
+          "sign": -1,
+          "weight_multiplicity": 11
+        },
+        {
+          "weight": [
+            16,
+            2,
+            2
+          ],
+          "sign": -1,
+          "weight_multiplicity": 9
+        },
+        {
+          "weight": [
+            16,
+            4,
+            0
+          ],
+          "sign": 1,
+          "weight_multiplicity": 5
+        },
+        {
+          "weight": [
+            17,
+            2,
+            1
+          ],
+          "sign": 1,
+          "weight_multiplicity": 4
+        },
+        {
+          "weight": [
+            17,
+            3,
+            0
+          ],
+          "sign": -1,
+          "weight_multiplicity": 3
+        }
+      ]
+    },
+    {
+      "a": 5,
+      "b": 4,
+      "partition": [
+        13,
+        5,
+        2
+      ],
+      "direct_jacobi_trudi": 2,
+      "factored_formula": 2,
+      "printed_DIK_4_8": 4,
+      "terms": [
+        {
+          "weight": [
+            13,
+            5,
+            2
+          ],
+          "sign": 1,
+          "weight_multiplicity": 33
+        },
+        {
+          "weight": [
+            13,
+            6,
+            1
+          ],
+          "sign": -1,
+          "weight_multiplicity": 20
+        },
+        {
+          "weight": [
+            14,
+            4,
+            2
+          ],
+          "sign": -1,
+          "weight_multiplicity": 24
+        },
+        {
+          "weight": [
+            14,
+            6,
+            0
+          ],
+          "sign": 1,
+          "weight_multiplicity": 8
+        },
+        {
+          "weight": [
+            15,
+            4,
+            1
+          ],
+          "sign": 1,
+          "weight_multiplicity": 11
+        },
+        {
+          "weight": [
+            15,
+            5,
+            0
+          ],
+          "sign": -1,
+          "weight_multiplicity": 6
+        }
+      ]
+    },
+    {
+      "a": 5,
+      "b": 4,
+      "partition": [
+        12,
+        6,
+        2
+      ],
+      "direct_jacobi_trudi": 3,
+      "factored_formula": 3,
+      "printed_DIK_4_8": 2,
+      "terms": [
+        {
+          "weight": [
+            12,
+            6,
+            2
+          ],
+          "sign": 1,
+          "weight_multiplicity": 44
+        },
+        {
+          "weight": [
+            12,
+            7,
+            1
+          ],
+          "sign": -1,
+          "weight_multiplicity": 24
+        },
+        {
+          "weight": [
+            13,
+            5,
+            2
+          ],
+          "sign": -1,
+          "weight_multiplicity": 33
+        },
+        {
+          "weight": [
+            13,
+            7,
+            0
+          ],
+          "sign": 1,
+          "weight_multiplicity": 9
+        },
+        {
+          "weight": [
+            14,
+            5,
+            1
+          ],
+          "sign": 1,
+          "weight_multiplicity": 15
+        },
+        {
+          "weight": [
+            14,
+            6,
+            0
+          ],
+          "sign": -1,
+          "weight_multiplicity": 8
+        }
+      ]
+    },
+    {
+      "a": 5,
+      "b": 4,
+      "partition": [
+        11,
+        7,
+        2
+      ],
+      "direct_jacobi_trudi": 2,
+      "factored_formula": 2,
+      "printed_DIK_4_8": 3,
+      "terms": [
+        {
+          "weight": [
+            11,
+            7,
+            2
+          ],
+          "sign": 1,
+          "weight_multiplicity": 51
+        },
+        {
+          "weight": [
+            11,
+            8,
+            1
+          ],
+          "sign": -1,
+          "weight_multiplicity": 27
+        },
+        {
+          "weight": [
+            12,
+            6,
+            2
+          ],
+          "sign": -1,
+          "weight_multiplicity": 44
+        },
+        {
+          "weight": [
+            12,
+            8,
+            0
+          ],
+          "sign": 1,
+          "weight_multiplicity": 11
+        },
+        {
+          "weight": [
+            13,
+            6,
+            1
+          ],
+          "sign": 1,
+          "weight_multiplicity": 20
+        },
+        {
+          "weight": [
+            13,
+            7,
+            0
+          ],
+          "sign": -1,
+          "weight_multiplicity": 9
+        }
+      ]
+    },
+    {
+      "a": 5,
+      "b": 4,
+      "partition": [
+        10,
+        8,
+        2
+      ],
+      "direct_jacobi_trudi": 2,
+      "factored_formula": 2,
+      "printed_DIK_4_8": -1,
+      "terms": [
+        {
+          "weight": [
+            10,
+            8,
+            2
+          ],
+          "sign": 1,
+          "weight_multiplicity": 58
+        },
+        {
+          "weight": [
+            10,
+            9,
+            1
+          ],
+          "sign": -1,
+          "weight_multiplicity": 29
+        },
+        {
+          "weight": [
+            11,
+            7,
+            2
+          ],
+          "sign": -1,
+          "weight_multiplicity": 51
+        },
+        {
+          "weight": [
+            11,
+            9,
+            0
+          ],
+          "sign": 1,
+          "weight_multiplicity": 11
+        },
+        {
+          "weight": [
+            12,
+            7,
+            1
+          ],
+          "sign": 1,
+          "weight_multiplicity": 24
+        },
+        {
+          "weight": [
+            12,
+            8,
+            0
+          ],
+          "sign": -1,
+          "weight_multiplicity": 11
+        }
+      ]
+    }
+  ],
+  "total_weight_checks": 34,
+  "all_factorization_and_direct_weight_checks_passed": true
+}

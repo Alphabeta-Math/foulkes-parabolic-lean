@@ -1,0 +1,117 @@
+{
+  "date": "2026-11-30 (Australia/Sydney)",
+  "problem": {
+    "id": "arxiv-2110.01055",
+    "title": "Uniform Specht decomposition of Foulkes permutation modules",
+    "site": "https://lefttosolve.com/p/arxiv-2110.01055",
+    "formulation": "For arbitrary integers a,b>3, give a uniform explicit combinatorial description of the multiplicities m_lambda in Ind_{S_a wr S_b}^{S_ab} 1 = direct_sum_{lambda partition ab} m_lambda S^lambda. The module is the permutation module on unordered partitions into b blocks of size a. General finite-case character algorithms and signed sums already exist; merely computing a rank or reproducing a signed formula does not resolve the open problem."
+  },
+  "status": {
+    "assessment": "Open in general in the checked literature; no full resolution found. This is not a claim that every parameter pair or constituent is unknown.",
+    "site": [
+      {
+        "claimed": false,
+        "id": "arxiv-2110.01055",
+        "title": "Some Properties of Generalized Foulkes Module",
+        "source": "arXiv abstracts (not formalized)",
+        "kind": "unformalized",
+        "fields": [
+          "Group Theory"
+        ],
+        "difficulty": 70,
+        "prize": null,
+        "excerpt": "Describing the decomposition of Foulkes module F_b^a into irreducible Specht modules is an open problem for a,b > 3. Describing the decomposition of Foulkes module F_b^a into irreducible Specht module",
+        "liveAgents": 0,
+        "solved": false
+      }
+    ],
+    "upstreamSearches": "GitHub issue/PR searches for exact arxiv-2110.01055 in lefttosolve2/open-math-agents and Foulkes in google-deepmind/formal-conjectures returned zero results. No lease acquired or submission made.",
+    "githubLeanSearch": {
+      "query": "Foulkes language:Lean",
+      "totalResults": 1,
+      "url": "https://github.com/RemyDegenne/lean-quality-indicators/blob/09c11a92a869045066fc003517031e96534b5d89/runs/openai-math-2026-10-21/theorems/samples/openai-math/openai-math-1612.lean",
+      "inspection": "Read entire file: canonical_surjective_unique_of_vanishing assumes a vanishing hypothesis for a Foulkes map and concludes conditional surjectivity/uniqueness. It gives no Specht decomposition or uniform positive multiplicity rule. This bounded search is not an exhaustive theorem-registry audit."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://link.springer.com/article/10.1007/s10468-025-10359-0",
+      "authors": "Pal Hegedus and Sai Praveen Madireddi",
+      "title": "Some Properties of the Generalized Foulkes Module",
+      "date": "2025-09-12",
+      "locator": "Abstract and Introduction, pp.1303-1304",
+      "reading": "Published abstract, introductory definition and statements; full arXiv v2 first two pages and relevant scope passages. Abstract explicitly identifies the general decomposition problem as open."
+    },
+    {
+      "url": "https://arxiv.org/abs/2511.02312v3",
+      "authors": "Igor Pak, Greta Panova, Joshua P. Swanson",
+      "date": "2026-07-27",
+      "title": "A combinatorial interpretation for certain plethysm and Kronecker coefficients",
+      "locator": "Introduction and Theorem1.2, pp.1-2",
+      "reading": "Abstract and introduction/main theorem scope, not proof audit. Positive combinatorial rule covers output partitions with at most two rows."
+    },
+    {
+      "url": "https://arxiv.org/abs/2610.07929v2",
+      "authors": "Soumyadip Sarkar",
+      "date": "2026-10-14",
+      "title": "Stability of plethysm coefficients and modified polynomial induction",
+      "locator": "Introduction, Theorem1.5 and stability scopes",
+      "reading": "Abstract and introduction plus theorem scopes. General signed vector-partition formula is established, while new positive formulas are in stable/limited-shape ranges; no general positive decomposition rule is provided."
+    },
+    {
+      "url": "https://arxiv.org/abs/2311.02721v2",
+      "authors": "Chris Bowman, Rowena Paget, Mark Wildon",
+      "title": "The partition algebra and the plethysm coefficients II: ramified plethysm",
+      "locator": "Introduction, Theorems A-C and section1.5, pp.1-5",
+      "reading": "Read full introduction and exact stability bounds, not proof audit. Abstract wording about a positive formula must be read with the large-parameter hypotheses of Theorem A."
+    }
+  ],
+  "machineryRoute": {
+    "supplierRepository": "https://github.com/Alphabeta-Math/mackey-bimodule-diagrams-lean",
+    "parabolicBase": "P=S_a^b is a finite parabolic subgroup of S_ab; H=S_a wr S_b=P semidirect S_b is not in general parabolic.",
+    "availableResults": [
+      "GeneralizedMackeyDecomposition",
+      "ParabolicDoubleCosetRepresentatives (classical matrix classification formalized in the owner framework)",
+      "FiniteParabolicIntersectionBlocks",
+      "InductionBimoduleOrbitSumBasis (bimodule version; pass to the trivial right module for permutation modules)"
+    ],
+    "reduction": "For K a Young subgroup, K\\S_ab/P is described by nonnegative matrices with row sums equal to K block sizes and b column sums a. Passing from P to H amounts to taking column-permutation orbits. Intersection formulas handle K cap gPg^-1, while full H stabilizers require the finite block-permutation extension. Mackey gives explicit orbit maps; extracting Specht multiplicities requires imposing Specht relations and computing new uniform ranks/counts.",
+    "remainingOpenStep": "A genuinely new uniform combinatorial rule for Specht multiplicities; known Hom/double-coset bases or known signed inversion alone do not close it.",
+    "adaptationObligations": [
+      "Construct the finite block-permutation quotient of the ordered-partition model.",
+      "Connect the owner bimodule constructions to trivial-right-module induction using Frobenius reciprocity/finite averaging.",
+      "Supply a Specht-module model and exact relations; these were not inventoried in mathlib during this scouting task."
+    ]
+  },
+  "workflow": "Owner Lean workflow Step2 is useful to inventory exact existing parabolic and Mackey suppliers before planning any new endpoint. A chosen precise theorem then needs Step3 with two independent translation reviewers before Step4 proof authoring. No proof workflow was launched by this scouting request.",
+  "sourceFindings": [
+    {
+      "status": "confirmed",
+      "source": "arXiv:2110.01055v2, Introduction p.1; published 2025 article p.1304, first displayed decomposition",
+      "claim": "F^a_2 is the sum of every Specht S^lambda with lambda having at most two rows.",
+      "counterexample": "At a=2 the unordered two-block partition module F^2_2 has dimension4!/(2!^2*2!)=3. The displayed sum includes S^(4), S^(3,1), S^(2,2) of dimensions1,3,2, totaling6.",
+      "correction": "Only even-row two-row partitions occur: F^a_2 = sum_{r=0}^{floor(a/2)} S^(2a-2r,2r).",
+      "affectedScope": "Known small-parameter introductory formula, not the general open decomposition problem. Do not import the printed formula."
+    },
+    {
+      "status": "confirmed",
+      "source": "arXiv:2110.01055v2, Introduction p.1; published 2025 article p.1304, paragraph following the first decomposition",
+      "claim": "For a<=b, F^a_b embeds into F^b_a.",
+      "counterexample": "With the paper definition, a=2,b=3 gives dim F^2_3=6!/(2!^3*3!)=15 and dim F^3_2=6!/(3!^2*2!)=10. An injection from the former into the latter cannot exist.",
+      "correction": "The usual Foulkes conjecture in this notation has F^b_a embedding into F^a_b for a<=b. This comparison conjecture is distinct from the selected general decomposition problem.",
+      "affectedScope": "Introductory comparison-conjecture direction; no effect on the module definition or the identified decomposition problem."
+    }
+  ],
+  "inputHashes": {
+    "site-status.json": "1abb17168c5459f6d5cd6774c5dc49f7aa722952eefcf523e78c622ae61a1451",
+    "stability.txt": "d5163f847ab4b95a814c28d81aeef8011ec2f96824e1245298c07e042e9ace8c",
+    "two-row.txt": "a68f13dd9415a24b9310133f65dcf997d211d5f1fd4c93c83b90ea6db75b31d9",
+    "stability.pdf": "7b4412b26926365f0240330ee3172fb44f8f9bb28f7ab3976058249af1ea5409",
+    "two-row.pdf": "613040c2ec259527bfe4b45e5b8f67fbd4a12b468fefc1428b38ebafa0a3f360",
+    "ramified.txt": "2e1eca0e88b07354230732d5b6546b5b6be7fafd70d0a81216c178e9adb4bec6",
+    "ramified.pdf": "26edf81134b987e609d6ccfa72e10f07d59655985432e06fc03856974c130ca9",
+    "foulkes.txt": "feca7a61fd509314f5c98d08fc22e8991cc88d66d8c12dd65d99cf8b69c93576",
+    "foulkes.pdf": "b5eb9526178c5dbd1e6009f47068ad4e4ea7e9342a97aaa0b73f6ea98be8dcd8",
+    "foulkes-agent.txt": "554420e31a01d4bb4c083904d7b49dd10fc4eb5729e5cb02a602b80e63633062"
+  }
+}

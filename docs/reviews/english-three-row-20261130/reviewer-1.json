@@ -1,0 +1,148 @@
+{
+  "reviewer": "foulkes_english_review_1",
+  "verdict": "accept",
+  "verdict_scope": "Independent English mathematical proof review of every statement and the complete argument in the repaired three-row-two.tex. Acceptance applies to the stated last-part-two family only. It is not a Lean endpoint review, Step 3 English–Lean acceptance, full solution of the uniform Foulkes decomposition problem, or novelty certification.",
+  "input": {
+    "path": "/home/lazyinspirit/Projects/foulkes-parabolic-lean/english/three-row-two.tex",
+    "sha256": "437502b83ab0999c7b9ac80d5ffcf628af3a7f32c52c09136b92ce41ede1669a",
+    "pdf_sha256": "7b38f2efab0161382f8aced994dd0a639fb5a567d15a95bd2bdae48a2d212b58",
+    "original_tex_sha256": "e06a016c20c6ed3276ba621d9053d395d9acf5ca6fbafb647f09c2b5543842c4",
+    "original_pdf_sha256": "fef4769d364f5a79848167d0786ac8491e5b881760214d7af60e57b8bb9ad6bb",
+    "binding": "Read original entire tex before any other research report. Root subsequently repaired exactly the missing nonleaf d>=2 condition. Independently compared original archive against current tex: only that change. Verified current hashes from disk. Did not consult other reviewer decisions or research reports."
+  },
+  "claim_reviews": [
+    {
+      "claim": "Definition of F_b^a and m_lambda(a,b); a,b>=4 and 2<=r<=floor((ab-2)/2)",
+      "decision": "accept",
+      "argument": "The stabilizer of an unordered partition into b equal a-element blocks is S_a wr S_b, with block-permuting S_b quotient of the ordered base S_a^b. Over C the multiplicity of S^lambda equals the coefficient of s_lambda in h_b[h_a]. The bounds imply lambda_1=ab-r-2>=r>=2=lambda_3, so lambda is a partition of ab. There are no missing parity restrictions. At both endpoints of the range the subsequent coefficient extraction remains valid."
+    },
+    {
+      "claim": "Parabolic double cosets identify the weight coefficients with multisets of b triples",
+      "decision": "accept",
+      "argument": "For alpha=(ab-s-c,s,c), Young's rule and the duality between h_alpha and monomial symmetric functions identify the x^alpha coefficient of h_b[h_a] with the inner product of the two permutation characters. Frobenius reciprocity/Mackey or ordinary orbit counting identifies this with |K\\S_ab/(S_a wr S_b)|. For the ordered base S_a^b, K-double cosets are matrices with those row sums and every column sum a. Right quotient by block-permuting S_b permutes the columns, including repeated columns with no artificial labels. Hence the quotient is precisely a multiset of triples (a-j-k,j,k). This also handles repeated triple types correctly. Negative weight components contribute zero."
+    },
+    {
+      "claim": "Lemma 2, the three third-weight polynomials",
+      "decision": "accept",
+      "argument": "For c=0 choose b second coordinates in [0,a], giving [a+b choose b]_q. For c=1 the unique marked block has j in [0,a-1] and leaves b-1 zero-third-coordinate blocks. For c=2 the exhaustive cases are one block with third coordinate 2, or two blocks with third coordinate 1. The latter are an unordered pair j_1<=j_2 in [0,a-1], whose enumerator is [a+1 choose 2]_q. In particular a repeated j contributes q^(2j), and the repeated and distinct cases are neither omitted nor double counted. Independent complete polynomial checks agree for 4<=a,b<=9."
+    },
+    {
+      "claim": "Lemma 3, Weyl six-term alternation and preservation under three-variable specialization",
+      "decision": "accept",
+      "argument": "Expanding Jacobi–Trudi or the Weyl alternant gives M_2(r)-M_2(r-1)-M_1(r+1)+M_1(r-1)+M_0(r+1)-M_0(r), exactly the six signed permutations lambda+sigma-id. Expanding (1-q)(M_2-(1+q^-1)M_1+q^-1 M_0) gives exactly those six coefficients. Schur functions of length>3 vanish under specialization, while those of length<=3 remain linearly independent; hence the desired Specht multiplicity is preserved."
+    },
+    {
+      "claim": "Lemma 4 Gaussian simplification and Theorem 1 coefficient formula",
+      "decision": "accept",
+      "argument": "Checked the displayed rational calculation independently. With x=q^a, y=q^b, B=P_{b-2,a}, the ratios are (q-xy)(1-xy)/((q-y)(1-y)) and (q-xy)/(q-y). The [a-1]-(1+q^-1)[a] identity and the displayed intermediate bracket are correct. The last numerator simplifies to q^2-y-qx+xy/q=q^2(1-x/q)(1-y/q^2). Cancelling the Gaussian product yields q^2[b-1 choose 2]_q[a+b-2 choose b]_q. The identity in Q(q) is an identity of the resulting polynomials, so no inadmissible numerical division occurs. Weyl coefficient extraction then yields exactly [q^(r-2)](1-q) times that product."
+    },
+    {
+      "claim": "PPS tree definition and expansion",
+      "decision": "accept after the recorded one-line repair",
+      "argument": "The repaired definition now reproduces PPS Definition 3.2: vertex c>=0,d>=1, mu a partition of d; leaves d=1; nonleaves d>=2; ordered child parameters given by the distinct part sizes in ascending order. The child formula, restriction against negative c, and root type agree. Proposition 3.4 gives exactly the stated shifted product of [leaf label+1]_q; Remark 3.3 and the underlying KOH recursion justify finiteness and nonnegative integral shifts. The two types used here are (b-3,2) and (a-2,b), both having first parameter>=1 and second>=1, so Proposition 3.4's hypotheses are satisfied."
+    },
+    {
+      "claim": "Theorem 5 explicit positive KOH-tree-pair count",
+      "decision": "accept",
+      "argument": "The Gaussian degrees are 2(b-3) and b(a-2), summing to D=ab-6. Thus every pair of KOH terms has 2delta+sum(d_i)=D. The partition range gives t=r-2<=floor(D/2). If t-delta<0 the coefficient and count are both zero; otherwise 0<=t-delta<=sum(d_i)/2, which is exactly the range required by PPS Lemma 4.2. Its marks start k_1=0, end k_ell=t-delta, are weakly increasing, and obey precisely the draft's inequalities. Concatenating depth-first leaf orders is a fixed permissible order. All leaf labels are nonnegative, ell>=2, and all sums are finite with the repaired tree definition. Summing positive counts over the tree pairs proves the asserted cardinality. No coefficient or rank oracle is hidden in the object definition."
+    },
+    {
+      "claim": "Corollary 6 elementary a=4 integer-pair rule",
+      "decision": "accept",
+      "argument": "For 0<=y<=x<=c the value j=min(y,c-x) belongs to [0,floor(c/2)]. If j=y the pair lies on the horizontal part of chain j; if j=c-x it lies on its vertical part, with the corner counted once. These disjoint chains have one element per rank from 2j to 2c-2j, proving the claimed q-integer decomposition. The product [L+1]_q[M+1]_q decomposes as sum_{i=0}^{min(L,M)}q^i[L+M-2i+1]_q. With c=b-3 and c=b, every shifted component has center (4b-6)/2. Since r-2<=2b-3, the negative endpoint from multiplication by (1-q) lies strictly after the extraction range. Thus only the starting exponent 2j+2k+i is selected, giving exactly the corollary's inequalities, including boundary cases."
+    },
+    {
+      "claim": "Source correction, example, original-problem limits, novelty and formalization limitations",
+      "decision": "accept",
+      "argument": "The inspected primary DIK preprint really prints the repeated-weight error and its propagated individual formula. At a=b=4 and lambda=(11,3,2), the six terms in the order of the draft's Weyl lemma are (14,9,10,4,5,3), giving 14-9-10+4+5-3=1. The draft uses the equivalent same-sign reordering (14,10,9,5,4,3); its displayed sum is correct. The printed incorrect formula gives 3. The discrepancy polynomial is symmetric in a,b, so this counterexample does not disprove the swap comparison proposition or a corollary derived from it. HM's abstract and introduction identify the general decomposition problem; the family considered here is a restricted partial result. The draft expressly leaves worldwide novelty unconfirmed and claims no completed Lean proof, which is the correct scope. The author's disclosure of personal responsibility is an authorship assertion, not something independently verified by this mathematical review."
+    }
+  ],
+  "source_framework_review": {
+    "decision": "accept with the stated role limits",
+    "reading": "Read Xiao article-revision/mackey-bimodules.tex generalized Mackey theorem passage and finite-parabolic double-coset/tableau passages, and the actual statement of Proofs/ParabolicDoubleCosetRepresentatives.lean. Also inspected TwoBlockDoubleCosetMatrices.lean for context. No builds or upstream rebuilds performed.",
+    "findings": "Xiao's generalized Mackey decomposition and explicit parabolic double-coset representatives support the orbit/intersection-matrix reduction. The source itself credits James and Kerber Theorem 1.3.10 for the matrix classification, matching the draft's statement that it is classical. The new elementary passage from ordered columns to column multisets uses the wreath-product quotient and is explained in the draft. The source framework does not supply the Gaussian simplification, positive tree-pair endpoint, Specht multiplicity formula, or a Lean proof of these new endpoints. The draft does not claim that it does. The generalized Mackey machinery is applicable through its ordinary finite-group special case, even though the final wreath product is not itself the ordered parabolic base."
+  },
+  "repaired_draft_findings": [
+    {
+      "id": "KOH-nonleaf-d-at-least-two",
+      "status": "confirmed, repaired by root and independently rechecked",
+      "original_locator": "Section 3 first paragraph, original tex line 110",
+      "original_issue": "The original draft required leaf d=1 but did not prohibit nonleaf d=1. PPS Definition 3.2(ii) explicitly requires nonleaf b>=2. A finite-tree requirement alone does not make the set of finite trees finite.",
+      "counterexample": "At a=b=4,r=2 choose root partition (2) for type (1,2), producing a leaf label 2, and root partition (4) for type (2,4), producing leaf label 8. D=10, delta=0, t=0 and marks (0,0) are admissible. Under the original wording, any leaf ((1),c,1) could instead be a unary nonleaf whose child has exactly the same ((1),c,1) label. Arbitrarily many such unary vertices preserve all leaf labels, shifts and markings. Thus the original literal count was infinite, although the actual multiplicity m_(12,2,2)(4,4)=1.",
+      "repair": "Root inserted 'At a nonleaf, require $d\\ge2$ and let ...'. Compared current and archived original tex: exactly this mathematical change. It restores the source definition, excludes the counterexample, and makes the positive proof valid."
+    }
+  ],
+  "consulted_literature_findings": [
+    {
+      "id": "DIK-repeated-weight",
+      "status": "confirmed",
+      "source": "Dörfler–Ikenmeyer–Panova, inspected NSF March 18, 2020 preprint gct.pdf",
+      "source_sha256": "e627bb6564c3ebc1571304a5485e50fac96ddfc1a9863609ec18440dbe826e00",
+      "locator": "Proposition 4.5 and the b_i=2 case in its proof, PDF p.10; propagated Proposition 4.8, PDF p.12",
+      "claim": "Repeated third-coordinate-one monomials contribute [n]_q rather than [n]_(q^2).",
+      "evidence": "If the same monomial (n-1-j,j,1) appears twice, its second coordinate is 2j, not j. The correct enumerator is sum_{j=0}^{n-1}q^(2j). Independent multiset enumeration at a=b=4 gives m_(11,3,2)=1, while the printed formula yields 3.",
+      "affected": "Individual third-weight-two generating function in Prop.4.5 and individual multiplicity formula in Prop.4.8.",
+      "correction": "Replace the repeated-pair factor [n]_q by [n]_(q^2), equivalently combine repeated/distinct two-block cases as [n+1 choose 2]_q. The draft's Lemma 2 uses the correct version.",
+      "disposition": "Confirmed source error accurately reported in the draft. This finding is attributed only to inspected preprints, not an inaccessible publisher version.",
+      "swap_limit": "Printed minus correct multiplicity generating polynomial is (1-q)([a]_q-[a]_(q^2))P_(b-2,a) = q (q;q)_(a+b-2)/((1+q)(q;q)_(a-2)(q;q)_(b-2)), symmetric in a,b. It cancels in the swap difference; no refutation of comparison Prop.4.9 or its corollary follows.",
+      "additional_version_reading": "Also checked extracted Prop.4.5 statement in gct-arxiv.pdf and gct-mpg.pdf, both PDF p.9; they print the same wrong factor. Did not fully review their Prop.4.8 passages or all results."
+    },
+    {
+      "id": "HM-two-block-parity-omission",
+      "status": "confirmed, unrelated to draft proof",
+      "source": "Hegedűs–Madireddi arXiv:2110.01055v2, local foulkes.pdf",
+      "source_sha256": "b5eb9526178c5dbd1e6009f47068ad4e4ea7e9342a97aaa0b73f6ea98be8dcd8",
+      "locator": "PDF p.1, introduction, displayed Thrall decomposition for F^a_2",
+      "claim": "The printed sum for F^a_2 ranges over all lambda partitioning 2a with lambda_1+lambda_2=2a, with no even-part condition.",
+      "evidence": "Visually verified the exact PDF display. At a=2, F^2_2 permutes the three unordered pair partitions of four letters and has dimension 3. The printed RHS contains S^(4), S^(3,1), S^(2,2), of dimensions 1,3,2 respectively, hence dimension 6. In particular the 3-dimensional S^(3,1) cannot occur together with the trivial constituent.",
+      "correction": "The two-row constituents are (2a-2j,2j), 0<=j<=floor(a/2), each once; the second part must be even.",
+      "affected": "This background displayed formula only; no draft step uses it.",
+      "disposition": "Record as a consulted-literature parity omission. The draft only cites HM for the open-problem context, which remains accurately cited. Publisher version was not inspected; do not attribute this finding beyond the checked arXiv version."
+    }
+  ],
+  "primary_source_checks": [
+    {
+      "source": "/tmp/lts-next-problem-20261130/two-row.pdf",
+      "sha256": "613040c2ec259527bfe4b45e5b8f67fbd4a12b468fefc1428b38ebafa0a3f360",
+      "read": "Text and rendered original PDF p.6 Definition 3.2, Remark 3.3, Proposition 3.4; p.9 Lemma 4.2 and proof, plus Lemma 4.1 proof around pp.8-9 and marked tree definition/theorem on p.10. Read introductory scope and source metadata. The arXiv stamp is 27 Jul 2026, v3; document date July 28, 2026, so the draft's version date is consistent with the stamp.",
+      "limit": "Did not independently reconstruct the full O'Hara/KOH theorem or audit the entire PPS article. These exact applicable results are used as existing external English mathematical inputs."
+    },
+    {
+      "source": "/tmp/lts-next-problem-20261130/gct.pdf",
+      "read": "Read actual extracted and rendered PDF pp.10 and 12, the relevant Jacobi–Trudi preceding passage, the remainder of Prop.4.5 proof on p.11, and the beginning of comparison Prop.4.9 proof on p.13.",
+      "limit": "Not a full review of DIK; publisher PDF not inspected. The symmetric-error argument independently shows the reported counterexample does not invalidate their swap difference."
+    },
+    {
+      "source": "/tmp/lts-next-problem-20261130/foulkes.pdf",
+      "read": "Actual PDF first two pages, particularly abstract, definition of F^a_b and introduction's problem statement; visually inspected p.1 to verify the independent background error recorded above.",
+      "limit": "Not the full HM paper, and not its publisher version. The broad uniform decomposition problem was not solved or globally status-audited."
+    },
+    {
+      "source": "/tmp/lts-next-problem-20261130/generalized.pdf",
+      "read": "Opened introductory text while locating HM; this is actually Paget–Wildon, not Hegedűs–Madireddi. Did not use it as a proof supplier or as evidence for HM attribution.",
+      "limit": "No full review or source-defect claim about this article."
+    }
+  ],
+  "independent_computations": {
+    "code": "/tmp/foulkes-review1-check.py",
+    "code_sha256": "67669f0f198226d3ee952e306fb7a704072e53967ca9ed73b7778ff483644a41",
+    "output": "/tmp/foulkes-review1-computation.json",
+    "output_sha256": "12d919c8efd7945f2e597ed9880a434765d8e05d2c5d09c7b29a1e53482fcfdd",
+    "execution": "python3 /tmp/foulkes-review1-check.py, exit 0",
+    "coverage": [
+      "Independent multiset coin DP for triples with total third weight<=2: every M_0,M_1,M_2 coefficient and every valid-r Weyl/product equality for 36 parameter pairs 4<=a,b<=9.",
+      "Independent recursive KOH trees (with mandatory nonleaf d>=2), retaining multiplicities of distinct trees sharing leaf lists, and independent mark DP: every valid r for the 9 parameter pairs 4<=a,b<=6.",
+      "Independent integer-pair inequality enumeration versus Gaussian-product successive differences: every 2<=r<=2b-1 for a=4 and 4<=b<=40.",
+      "Independent q-binomial recurrence rather than rational-product division; verifies exact integer coefficients.",
+      "a=b=4,r=3 gives Weyl-lemma-order terms [14,9,10,4,5,3], true multiplicity 1 and printed DIK multiplicity 3."
+    ],
+    "role": "Finite regression/counterexample evidence supplements the English proofs; it is not a proof for all parameters or Lean verification."
+  },
+  "remaining_gaps": [],
+  "limits": [
+    "No Lean theorem for these new endpoints was supplied or checked, and no Lean compilation or axiom check was performed.",
+    "No Step 3 English–Lean endpoint acceptance, active workflow gate passage, publication readiness, or full-open-problem solution is certified.",
+    "Worldwide novelty is unconfirmed; this review performed no exhaustive prior-art search.",
+    "No shared input files were edited by this reviewer, no subagents were spawned, and no remote action was taken. Output and independent check files were written only under /tmp."
+  ]
+}

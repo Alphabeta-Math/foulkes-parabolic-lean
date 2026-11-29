@@ -1,0 +1,824 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-11-30",
+  "task": "Step2-style supplier inventory; no proof authoring or workflow launch",
+  "target": {
+    "module": "F_b^a = Ind_(S_a wr S_b)^(S_ab) 1",
+    "parameters": "a,b>3",
+    "field": "Complex characteristic-zero Specht decomposition",
+    "requiredNovelOutput": "Uniform explicit combinatorial multiplicity rule; finite character algorithms, signed sums, generic existence, or rank formulas do not settle it.",
+    "statusInput": "/home/lazyinspirit/Projects/open-math-agents/.oma/foulkes-open-status-20261130.json"
+  },
+  "summary": {
+    "fullProblemSolved": false,
+    "fullProblemCompletionDate": "No defensible completion date for the open mathematical step. This inventory does not provide a solution or a formal proof of the full problem.",
+    "cachedMathlibSpecht": "No Specht/Young-symmetrizer/Foulkes/plethysm declaration matches in either cached Mathlib source tree. Young diagrams and semistandard tableaux do exist.",
+    "externalSpecht": "Current TauCeti does have the actual Specht module, bases, complex irreducibility/classification, decomposition and wreathTensor; do not infer a worldwide formalization gap from cached mathlib absence.",
+    "nativeMackeyCoverage": "Four requested exact declarations freshly imported and axiom-audited successfully, standard axioms only; no upstream rebuild.",
+    "mainRemainingMathematics": "Uniform positive/combinatorial Foulkes multiplicities remains open per supplied status record; standard representation/group identifications are established mathematics with remaining Lean integration obligations."
+  },
+  "versions": [
+    {
+      "project": "/home/lazyinspirit/Projects/mackey-bimodule-diagrams-lean",
+      "head": "e365e037251b6961dd46aad7dd37066d28745dcf",
+      "lean": "leanprover/lean4:v4.36.0-rc2",
+      "mathlib": "65d730f7150f21fdfa32f3e73a3f549c1f96a0e9"
+    },
+    {
+      "project": "/home/lazyinspirit/Projects/wreath-mixed-hom-lean",
+      "head": "5d13bc95edc86c20039799d8f44d1e36b0f7b02a",
+      "lean": "leanprover/lean4:v4.33.1",
+      "mathlib": "0df444a360eaa60ab8c11dca51a86af692955474"
+    },
+    {
+      "project": "/home/lazyinspirit/Projects/wreath-one-step-presentation-lean",
+      "head": "1f8393e19aa86c8819a00c5a1bbd300524cb9cf9",
+      "lean": "leanprover/lean4:v4.36.0-rc2",
+      "mathlib": "65d730f7150f21fdfa32f3e73a3f549c1f96a0e9"
+    },
+    {
+      "project": "TauCetiProject/TauCeti",
+      "head": "0e3030d8e15199a10dd5132a41def286420eb21b",
+      "lean": "leanprover/lean4:v4.37.0-rc1",
+      "mathlib": "31ce06eaadf4a200c0e1407c5f10953cf606b8f8",
+      "evidence": "Source inspected at exact revision; GitHub combined commit status success, including build context. Not locally compiled or axiom-audited.",
+      "buildUrl": "https://github.com/TauCetiProject/TauCeti/actions/runs/46297366301"
+    }
+  ],
+  "nativeSuppliers": [
+    {
+      "declaration": "GeneralizedMackeyDecomposition",
+      "path": "/home/lazyinspirit/Projects/mackey-bimodule-diagrams-lean/Proofs/GeneralizedMackeyDecomposition.lean",
+      "line": 420,
+      "import": "Proofs.GeneralizedMackeyDecomposition",
+      "hypotheses": "Arbitrary ambient group U, subgroups K,H,G, conjugating embeddings K,H into G, and chosen representatives for the corresponding double cosets.",
+      "conclusion": "Equivariant group-algebra/DFinsupp linear equivalence, diagram inclusion/projection orthogonality and finite-support identity, AND a natural isomorphism (Ind b then Res a) ≅ coproduct_j(Res r_j then Ind l_j). Ind is already defined using mathlib Rep.indFunctor and group-algebra/Rep conversion.",
+      "usableFor": "Any finite wreath subgroup once concretely embedded; no parabolic hypothesis is required.",
+      "missing": "Concrete wreath/block-partition models and summand identification. No need to reprove abstract Mackey or rebuild its upstream proof.",
+      "verification": {
+        "importSucceeded": true,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "probe": "/tmp/foulkes-supplier-probe.lean",
+        "receipt": "/tmp/foulkes-supplier-probe.receipt.json"
+      },
+      "exactSourceDeclarationSignature": "theorem GeneralizedMackeyDecomposition : (\n∀ {U : Type u} [Group U] (K H G : Subgroup U) (α β : U),\n  let Kα := Subgroup.map (MulEquiv.toMonoidHom (MulAut.conj α)) K\n  let Hβ := Subgroup.map (MulEquiv.toMonoidHom (MulAut.conj β)) H\n  ∀ (hK : Kα ≤ G) (hH : Hβ ≤ G),\n    let a := MackeyDiagrams.ConjEmbedding.ofConjugator (H := K) (G := G) α\n      (fun k => hK ⟨(k : U), k.property, rfl⟩)\n    let b := MackeyDiagrams.ConjEmbedding.ofConjugator (H := H) (G := G) β\n      (fun h => hH ⟨(h : U), h.property, rfl⟩)\n    let A := Subgroup.comap (Subgroup.subtype G) Kα\n    let B := Subgroup.comap (Subgroup.subtype G) Hβ\n    let J := DoubleCoset.Quotient (A : Set G) (B : Set G)\n    ∀ (σ : J → G) (_ : ∀ j : J, DoubleCoset.mk A B (σ j) = j),\n      let L := fun j : J =>\n        Kα ⊓ Subgroup.map (MulEquiv.toMonoidHom (MulAut.conj ((σ j : U) * β))) H\n      let l := fun j : J =>\n        MackeyDiagrams.ConjEmbedding.ofConjugator (H := L j) (G := K) α⁻¹\n          (by\n            intro ℓ\n            obtain ⟨k, hk, h⟩ := ℓ.property.1\n            change α * k * α⁻¹ = (ℓ : U) at h\n            change k ∈ K at hk\n            rw [← h]\n            convert hk using 1\n            group)\n      let r := fun j : J =>\n        let s := σ j\n        MackeyDiagrams.ConjEmbedding.ofConjugator (H := L j) (G := H)\n          (β⁻¹ * (s : U)⁻¹)\n          (by\n            intro ℓ\n            obtain ⟨h, hh, e⟩ := ℓ.property.2\n            change (s : U) * β * h * ((s : U) * β)⁻¹ = (ℓ : U) at e\n            change h ∈ H at hh\n            rw [← e]\n            convert hh using 1\n            group)\n      let down := MackeyDiagrams.Word.down a\n      let up := MackeyDiagrams.Word.up b\n      let M := MackeyDiagrams.Word.tensor down up\n      let Mj := fun j : J =>\n        MackeyDiagrams.Word.tensor (MackeyDiagrams.Word.up (l j)) (MackeyDiagrams.Word.down (r j))\n      let W := MackeyDiagrams.Word.basis M\n      let Wj := fun j : J => MackeyDiagrams.Word.basis (Mj j)\n      let V := Finsupp W.carrier Complex\n      let Vj := fun j : J => Finsupp (Wj j).carrier Complex\n      let groupAlgebra := MonoidAlgebra Complex G\n      let coordinates : LinearEquiv (RingHom.id Complex) V groupAlgebra :=\n        LinearEquiv.trans\n          (Finsupp.domLCongr (MackeyDiagrams.Generator.mixedEquiv a b))\n          (MonoidAlgebra.coeffLinearEquiv Complex).symm\n      let groupAlgebraAction := fun (g : K × H) (x : groupAlgebra) =>\n        MonoidAlgebra.of Complex G (MackeyDiagrams.ConjEmbedding.toHom a g.1) * x *\n          MonoidAlgebra.of Complex G ((MackeyDiagrams.ConjEmbedding.toHom b g.2)⁻¹)\n      let Mod := fun S : Subgroup U => ModuleCat.{max u v} (MonoidAlgebra Complex S)\n      let Res := fun {S T : Subgroup U} (f : MackeyDiagrams.ConjEmbedding S T) =>\n        (ModuleCat.restrictScalars\n          (MonoidAlgebra.mapDomainAlgHom Complex Complex\n            (MackeyDiagrams.ConjEmbedding.toHom f)).toRingHom :\n          CategoryTheory.Functor (Mod T) (Mod S))\n      let Ind := fun {S T : Subgroup U} (f : MackeyDiagrams.ConjEmbedding S T) =>\n        (CategoryTheory.Functor.comp\n          (CategoryTheory.Functor.comp\n            (Rep.ofModuleMonoidAlgebra (k := Complex) (G := S))\n            (Rep.indFunctor Complex (MackeyDiagrams.ConjEmbedding.toHom f)))\n          (Rep.toModuleMonoidAlgebra (k := Complex) (G := T)) :\n          CategoryTheory.Functor (Mod S) (Mod T))\n      let summand := fun j : J => CategoryTheory.Functor.comp (Res (r j)) (Ind (l j))\n      (∀ (g : K × H) (x : V),\n        coordinates (MackeyDiagrams.Biset.actLinear Complex W g x) =\n          groupAlgebraAction g (coordinates x)) ∧\n      ∃ (projection : ∀ j : J, MackeyDiagrams.Diagram Complex M (Mj j))\n        (inclusion : ∀ j : J, MackeyDiagrams.Diagram Complex (Mj j) M),\n        let straight : MackeyDiagrams.Diagram Complex M M :=\n          MackeyDiagrams.Diagram.horizontal\n            (MackeyDiagrams.Diagram.id down) (MackeyDiagrams.Diagram.id up)\n        let term := fun (x : V) (j : J) =>\n          MackeyDiagrams.Biset.Hom.toLinearMap\n            (MackeyDiagrams.Diagram.eval\n              (MackeyDiagrams.Diagram.vertical (projection j) (inclusion j))) x\n        (∃ finite : ∀ x : V, Set.Finite (Function.support (term x)),\n          ∀ x : V, MackeyDiagrams.Biset.Hom.toLinearMap (MackeyDiagrams.Diagram.eval straight) x =\n            Finset.sum (Set.Finite.toFinset (finite x)) (term x)) ∧\n        (∀ j : J,\n          MackeyDiagrams.Diagram.eval (MackeyDiagrams.Diagram.vertical (inclusion j) (projection j)) =\n            MackeyDiagrams.Diagram.eval (MackeyDiagrams.Diagram.id (Mj j))) ∧\n        (∀ (i j : J), i ≠ j →\n          MackeyDiagrams.Diagram.eval (MackeyDiagrams.Diagram.vertical (inclusion i) (projection j)) =\n            MackeyDiagrams.Diagram.eval (MackeyDiagrams.Diagram.zero (Mj i) (Mj j))) ∧\n        (∃ e : LinearEquiv (RingHom.id Complex) groupAlgebra (DFinsupp Vj),\n          (∀ (x : V) (j : J),\n            e (coordinates x) j = MackeyDiagrams.Biset.Hom.toLinearMap\n              (MackeyDiagrams.Diagram.eval (projection j)) x) ∧\n          (∀ (g : K × H) (x : groupAlgebra) (j : J),\n            e (groupAlgebraAction g x) j =\n              MackeyDiagrams.Biset.actLinear Complex (Wj j) g (e x j))) ∧\n        Nonempty (CategoryTheory.Iso (CategoryTheory.Functor.comp (Ind b) (Res a))\n          (CategoryTheory.Limits.sigmaObj summand))\n)",
+      "sourceSha256": "044084754209ae3de60b4056dbe9a817bdf369063bb483e8ffaa6e945a2557b2",
+      "compiledArtifact": "/home/lazyinspirit/Projects/mackey-bimodule-diagrams-lean/.lake/build/lib/lean/Proofs/GeneralizedMackeyDecomposition.olean",
+      "compiledArtifactSha256": "e89ba2c42e6e8701595d4ab09d11256231d5c07d1e05e5779f2e88a6c23eb314"
+    },
+    {
+      "declaration": "ParabolicDoubleCosetRepresentatives",
+      "path": "/home/lazyinspirit/Projects/mackey-bimodule-diagrams-lean/Proofs/ParabolicDoubleCosetRepresentatives.lean",
+      "line": 349,
+      "import": "Proofs.ParabolicDoubleCosetRepresentatives",
+      "hypotheses": "X:Finset Nat; nonempty, disjoint, covering finite ordered block systems A:Fin r→Finset X and B:Fin c→Finset X.",
+      "conclusion": "Equivalence K\\Perm X/H with nonnegative r×c matrices of row/column sums equal to block sizes; count entries |A_i intersect σ(B_j)|; chosen order-matching representative for every matrix.",
+      "usableFor": "K Young and P=S_a^b (ordered blocks).",
+      "missing": "H=S_a wr S_b also permutes blocks, so K\\G/H must additionally quotient the matrix classification by column permutations. H is generally not parabolic.",
+      "verification": {
+        "importSucceeded": true,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "probe": "/tmp/foulkes-supplier-probe.lean",
+        "receipt": "/tmp/foulkes-supplier-probe.receipt.json"
+      },
+      "exactSourceDeclarationSignature": "theorem ParabolicDoubleCosetRepresentatives : (∀ (X : Finset Nat) (r c : Nat) (A : Fin r → Finset ↥X) (B : Fin c → Finset ↥X),\n  (∀ i, Finset.Nonempty (A i)) →\n  (∀ j, Finset.Nonempty (B j)) →\n  Pairwise (fun i i' => Disjoint (A i) (A i')) →\n  Pairwise (fun j j' => Disjoint (B j) (B j')) →\n  (∀ x : ↥X, ∃ i, x ∈ A i) →\n  (∀ x : ↥X, ∃ j, x ∈ B j) →\n  let G := Equiv.Perm ↥X\n  let blockSym := fun S : Finset ↥X =>\n    MonoidHom.range (Equiv.Perm.ofSubtype (p := fun x : ↥X => x ∈ S))\n  let K : Subgroup G := iSup (fun i => blockSym (A i))\n  let H : Subgroup G := iSup (fun j => blockSym (B j))\n  let Mat := {R : Fin r → Fin c → Nat //\n    (∀ i, Finset.sum Finset.univ (R i) = Finset.card (A i)) ∧\n    (∀ j, Finset.sum Finset.univ (fun i => R i j) = Finset.card (B j))}\n  let rank := fun (S : Finset ↥X) (x : ↥S) =>\n    ((Finset.orderIsoOfFin S rfl).symm x).val\n  ∃ classify : DoubleCoset.Quotient (K : Set G) (H : Set G) ≃ Mat,\n    (∀ (σ : G) i j, (classify (DoubleCoset.mk K H σ)).val i j =\n      Finset.card (A i ∩ Finset.map (Equiv.toEmbedding σ) (B j))) ∧\n    ∀ R : Mat, ∃ σ : G,\n      DoubleCoset.mk K H σ = classify.symm R ∧\n      ∀ (i : Fin r) (j : Fin c) (x : ↥(A i)) (y : ↥(B j)),\n        σ y.val = x.val ↔\n          ∃ k : Fin (R.val i j),\n            rank (A i) x =\n              Finset.sum (Finset.Iio j) (fun j' => R.val i j') + k.val ∧\n            rank (B j) y =\n              Finset.sum (Finset.Iio i) (fun i' => R.val i' j) + k.val)",
+      "sourceSha256": "906cb335a5d3df0afc28348761c5a336d3b3c2ddc75500df7831780e8fb31a3d",
+      "compiledArtifact": "/home/lazyinspirit/Projects/mackey-bimodule-diagrams-lean/.lake/build/lib/lean/Proofs/ParabolicDoubleCosetRepresentatives.olean",
+      "compiledArtifactSha256": "0e3e233fe26813fe0ceb09f5f83c4b59053324c119bcafb934c399efd7e7d650"
+    },
+    {
+      "declaration": "FiniteParabolicIntersectionBlocks",
+      "path": "/home/lazyinspirit/Projects/mackey-bimodule-diagrams-lean/Proofs/FiniteParabolicIntersectionBlocks.lean",
+      "line": 34,
+      "import": "Proofs.FiniteParabolicIntersectionBlocks",
+      "hypotheses": "Finite block systems A,B covering common X:Finset Nat, each family nonempty/disjoint.",
+      "conclusion": "Inside Perm Nat, (sup_i Sym(A_i)) intersect (sup_j Sym(B_j)) = sup_(i,j) Sym(A_i intersect B_j).",
+      "usableFor": "Base parabolic intersections K intersect gPg^-1 after conjugating blocks.",
+      "missing": "Does not supply block-permutation quotient of K intersect gHg^-1; also convert finite carrier Perm X to finitely supported Perm Nat if applying directly.",
+      "verification": {
+        "importSucceeded": true,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "probe": "/tmp/foulkes-supplier-probe.lean",
+        "receipt": "/tmp/foulkes-supplier-probe.receipt.json"
+      },
+      "exactSourceDeclarationSignature": "theorem FiniteParabolicIntersectionBlocks : (∀ {ι κ : Type*} [Finite ι] [Finite κ] (X : Finset Nat)\n    (A : ι → Finset Nat) (B : κ → Finset Nat),\n  (∀ i, Finset.Nonempty (A i)) →\n  (∀ j, Finset.Nonempty (B j)) →\n  Pairwise (fun i i' => Disjoint (A i) (A i')) →\n  Pairwise (fun j j' => Disjoint (B j) (B j')) →\n  (∀ n : Nat, n ∈ X ↔ ∃ i, n ∈ A i) →\n  (∀ n : Nat, n ∈ X ↔ ∃ j, n ∈ B j) →\n  let blockSym : Finset Nat → Subgroup (Equiv.Perm Nat)",
+      "sourceSha256": "b09c312679e90f6e0acb563d26f7ea984d238d2b6c5028dfea9e1e956965cc2b",
+      "compiledArtifact": "/home/lazyinspirit/Projects/mackey-bimodule-diagrams-lean/.lake/build/lib/lean/Proofs/FiniteParabolicIntersectionBlocks.olean",
+      "compiledArtifactSha256": "36da8d3ebd99309d1544dcedc3ea3a559c1ea1fa7ba944cc0a85210e37a0b222"
+    },
+    {
+      "declaration": "InductionBimoduleOrbitSumBasis",
+      "path": "/home/lazyinspirit/Projects/mackey-bimodule-diagrams-lean/Proofs/InductionBimoduleOrbitSumBasis.lean",
+      "line": 318,
+      "import": "Proofs.InductionBimoduleOrbitSumBasis",
+      "hypotheses": "Two conjugation embeddings a,b:H→G from elements α,β in an arbitrary ambient group.",
+      "conclusion": "Basis of left C[G]-linear, right C[H]-intertwining maps C[G]→C[G], indexed by finite twisted H-conjugacy orbits g↦a(h)g b(h)^-1. Basis acts by right multiplication by orbit sum; singleton orbits correspond to dots.",
+      "usableFor": "Natural transformations/bimodule morphisms and explicit orbit maps.",
+      "missing": "This is not the Hom basis of two permutation modules indexed by ordinary double cosets. Tensoring maps with the trivial right module need not preserve this basis or its linear independence, so do not assert automatic Specht/permutation basis transfer.",
+      "verification": {
+        "importSucceeded": true,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "probe": "/tmp/foulkes-supplier-probe.lean",
+        "receipt": "/tmp/foulkes-supplier-probe.receipt.json"
+      },
+      "exactSourceDeclarationSignature": "theorem InductionBimoduleOrbitSumBasis : (\n∀ {U : Type*} [Group U] (H G : Subgroup U) (α β : U)\n  (hα : ∀ h : H, α * (h : U) * α⁻¹ ∈ G)\n  (hβ : ∀ h : H, β * (h : U) * β⁻¹ ∈ G),\n  let A := MonoidAlgebra Complex H\n  let B := MonoidAlgebra Complex G\n  let a := MackeyDiagrams.ConjEmbedding.ofConjugator α hα\n  let b := MackeyDiagrams.ConjEmbedding.ofConjugator β hβ\n  let φ := MonoidAlgebra.mapDomainAlgHom Complex Complex (MackeyDiagrams.ConjEmbedding.toHom a)\n  let ψ := MonoidAlgebra.mapDomainAlgHom Complex Complex (MackeyDiagrams.ConjEmbedding.toHom b)\n  let orbit := fun g : G =>\n    Set.range (fun h : H =>\n      MackeyDiagrams.ConjEmbedding.toHom a h * g * (MackeyDiagrams.ConjEmbedding.toHom b h)⁻¹)\n  let OrbitIndex := {s : Finset G // ∃ g : G, (s : Set G) = orbit g}\n  let orbitSum := fun i : OrbitIndex =>\n    Finset.sum (Subtype.val i) (fun g => MonoidAlgebra.single g (1 : Complex))\n  let HomSpace : Submodule Complex (LinearMap (RingHom.id Complex) B B)",
+      "sourceSha256": "f9a99845926a7f3eb9de48879e0cb5998a2d7a2126cd8770bc183b49992feab5",
+      "compiledArtifact": "/home/lazyinspirit/Projects/mackey-bimodule-diagrams-lean/.lake/build/lib/lean/Proofs/InductionBimoduleOrbitSumBasis.olean",
+      "compiledArtifactSha256": "18d01e9e83cf3a70787d07958db60bcc7f49181bcd811e3b8a4a7c372148b584"
+    }
+  ],
+  "mathlibInventory": {
+    "root": "/home/lazyinspirit/Projects/wreath-one-step-presentation-lean/.lake/packages/mathlib/",
+    "sourcePinsChecked": [
+      "0df444a360eaa60ab8c11dca51a86af692955474",
+      "65d730f7150f21fdfa32f3e73a3f549c1f96a0e9"
+    ],
+    "cachedCompileProbe": "/tmp/foulkes-mathlib-probe.lean",
+    "cachedCompileProbeExitCode": 0,
+    "groups": [
+      {
+        "module": "Mathlib.RepresentationTheory.Induced",
+        "declarations": [
+          [
+            "Representation.IndV",
+            58
+          ],
+          [
+            "Representation.ind",
+            76
+          ],
+          [
+            "Rep.ind",
+            101
+          ],
+          [
+            "Rep.indFunctor",
+            114
+          ],
+          [
+            "Rep.indResHomEquiv",
+            131
+          ],
+          [
+            "Rep.indResAdjunction",
+            154
+          ]
+        ],
+        "coverage": "Induced module as tensor coinvariants; Frobenius reciprocity (Ind A→B) ≃linear (A→Res B). CommRing scalar ring, arbitrary group homomorphism.",
+        "path": "/home/lazyinspirit/Projects/wreath-one-step-presentation-lean/.lake/packages/mathlib/Mathlib/RepresentationTheory/Induced.lean"
+      },
+      {
+        "module": "Mathlib.RepresentationTheory.FiniteIndex",
+        "declarations": [
+          [
+            "Rep.indCoindIso",
+            178
+          ],
+          [
+            "Rep.indCoindNatIso",
+            189
+          ],
+          [
+            "Rep.resIndAdjunction",
+            198
+          ]
+        ],
+        "coverage": "Finite-index subgroup induction/coinduction isomorphism and reverse Frobenius adjunction. Requires finite index and decidability instance; no characteristic-zero hypothesis.",
+        "path": "/home/lazyinspirit/Projects/wreath-one-step-presentation-lean/.lake/packages/mathlib/Mathlib/RepresentationTheory/FiniteIndex.lean"
+      },
+      {
+        "module": "Mathlib.RepresentationTheory.Invariants",
+        "declarations": [
+          [
+            "GroupAlgebra.average",
+            38
+          ],
+          [
+            "Representation.invariants",
+            73
+          ],
+          [
+            "Representation.invariantsEquivIntertwiningMap",
+            109
+          ],
+          [
+            "Representation.averageMap",
+            126
+          ],
+          [
+            "Representation.isProj_averageMap",
+            141
+          ],
+          [
+            "Representation.linHom.invariantsEquivRepHom",
+            203
+          ],
+          [
+            "Representation.linHom.invariantsEquivFDRepHom",
+            217
+          ],
+          [
+            "Rep.invariantsAdjunction",
+            273
+          ]
+        ],
+        "coverage": "Fixed-vector submodule, Hom=invariants in linHom, averaging projection (finite group with invertible order), and trivial/invariants adjunction.",
+        "path": "/home/lazyinspirit/Projects/wreath-one-step-presentation-lean/.lake/packages/mathlib/Mathlib/RepresentationTheory/Invariants.lean"
+      },
+      {
+        "module": "Mathlib.RepresentationTheory.Character",
+        "declarations": [
+          [
+            "Representation.character",
+            56
+          ],
+          [
+            "Representation.card_inv_mul_sum_char_eq_finrank",
+            114
+          ],
+          [
+            "Representation.card_inv_mul_sum_char_mul_char_eq_finrank",
+            125
+          ],
+          [
+            "Representation.char_orthonormal",
+            144
+          ],
+          [
+            "FDRep.average_char_eq_finrank_invariants",
+            214
+          ],
+          [
+            "FDRep.scalar_product_char_eq_finrank_equivariant",
+            226
+          ],
+          [
+            "FDRep.char_orthonormal",
+            248
+          ]
+        ],
+        "coverage": "Finite-dimensional characters, scalar product=equivariant Hom dimension; irreducible orthogonality over algebraically closed field, invertible group order.",
+        "path": "/home/lazyinspirit/Projects/wreath-one-step-presentation-lean/.lake/packages/mathlib/Mathlib/RepresentationTheory/Character.lean"
+      },
+      {
+        "module": "Mathlib.RepresentationTheory.Maschke",
+        "declarations": [
+          [
+            "MonoidAlgebra.exists_leftInverse_of_injective",
+            142
+          ],
+          [
+            "MonoidAlgebra.Submodule.exists_isCompl",
+            159
+          ]
+        ],
+        "coverage": "Semisimplicity and equivariant complements over field/division ring with finite group order invertible; instances of IsSemisimpleModule and IsSemisimpleRepresentation.",
+        "path": "/home/lazyinspirit/Projects/wreath-one-step-presentation-lean/.lake/packages/mathlib/Mathlib/RepresentationTheory/Maschke.lean"
+      },
+      {
+        "module": "Mathlib.RepresentationTheory.FinGroupCharZero",
+        "declarations": [
+          [
+            "FDRep.simple_iff_end_is_rank_one",
+            89
+          ],
+          [
+            "FDRep.simple_iff_char_is_norm_one",
+            120
+          ]
+        ],
+        "coverage": "Finite-group simple-object tests, injective/projective instances; not symmetric-group Specht classification.",
+        "path": "/home/lazyinspirit/Projects/wreath-one-step-presentation-lean/.lake/packages/mathlib/Mathlib/RepresentationTheory/FinGroupCharZero.lean"
+      },
+      {
+        "module": "Mathlib.RepresentationTheory.Action",
+        "declarations": [
+          [
+            "Representation.linearize",
+            41
+          ],
+          [
+            "Representation.linearizeMap",
+            53
+          ],
+          [
+            "Representation.linearizeOfMulActionIso",
+            249
+          ]
+        ],
+        "coverage": "Linearization of a G-set on free module; usable for unordered equal-block partitions after defining the action.",
+        "path": "/home/lazyinspirit/Projects/wreath-one-step-presentation-lean/.lake/packages/mathlib/Mathlib/RepresentationTheory/Action.lean"
+      }
+    ],
+    "negativeSearch": {
+      "queries": [
+        "specht",
+        "young (symmetrizer|module)",
+        "foulkes",
+        "plethysm"
+      ],
+      "scope": "All *.lean under both cached Mathlib/ trees",
+      "matches": 0,
+      "interpretation": "Bounded local-source absence only. YoungDiagram and SemistandardYoungTableau are combinatorial types, not Specht modules. No bundled wreath tensor representation found in cached RepresentationTheory; PiTensorProduct.map/reindex exist as building blocks."
+    }
+  },
+  "externalInventory": {
+    "repository": "https://github.com/TauCetiProject/TauCeti",
+    "revision": "0e3030d8e15199a10dd5132a41def286420eb21b",
+    "license": "Apache-2.0",
+    "sourceInspectionLimits": "Read exact declarations, relevant module documentation, selected full files and their hypotheses. No independent mathematical proof audit of TauCeti and no local dependency closure compilation/axiom audit. Upstream successful build is recorded separately.",
+    "compatibility": "4.37-rc1 artifacts are not importable into cached4.36-rc2/4.33.1. Adapt exact source or choose a compatible package/toolchain only as separately authorized; no dependency mutation performed.",
+    "suppliers": [
+      {
+        "path": "TauCeti/RepresentationTheory/Symmetric/Specht/Module.lean",
+        "url": "https://github.com/TauCetiProject/TauCeti/blob/0e3030d8e15199a10dd5132a41def286420eb21b/TauCeti/RepresentationTheory/Symmetric/Specht/Module.lean",
+        "localSnapshot": "/tmp/foulkes-tauceti/TauCeti/RepresentationTheory/Symmetric/Specht/Module.lean",
+        "declarations": [
+          "TauCeti.YoungTableau.polytabloid",
+          "TauCeti.spechtSubrepresentation",
+          "TauCeti.spechtModule"
+        ],
+        "coverage": "Specht span of polytabloids and partition-indexed FDRep over a commutative ring; unlike old SpechtIdeal snapshot this is the actual polytabloid model.",
+        "declarationSourceLines": {
+          "TauCeti.YoungTableau.polytabloid": [
+            183
+          ],
+          "TauCeti.spechtSubrepresentation": [
+            319
+          ],
+          "TauCeti.spechtModule": [
+            406
+          ]
+        }
+      },
+      {
+        "path": "TauCeti/RepresentationTheory/Symmetric/Specht/StandardBasis.lean",
+        "url": "https://github.com/TauCetiProject/TauCeti/blob/0e3030d8e15199a10dd5132a41def286420eb21b/TauCeti/RepresentationTheory/Symmetric/Specht/StandardBasis.lean",
+        "localSnapshot": "/tmp/foulkes-tauceti/TauCeti/RepresentationTheory/Symmetric/Specht/StandardBasis.lean",
+        "declarations": [
+          "TauCeti.standardPolytabloidBasis",
+          "TauCeti.spechtModuleStandardBasis",
+          "TauCeti.finrank_spechtModule"
+        ],
+        "coverage": "Standard polytabloid basis and dimension over Q. The first tableau combinatorics namespace closes before these declarations, which are in TauCeti.",
+        "declarationSourceLines": {
+          "TauCeti.standardPolytabloidBasis": [
+            340
+          ],
+          "TauCeti.spechtModuleStandardBasis": [
+            362
+          ],
+          "TauCeti.finrank_spechtModule": [
+            395
+          ]
+        }
+      },
+      {
+        "path": "TauCeti/RepresentationTheory/Symmetric/Specht/Completeness.lean",
+        "url": "https://github.com/TauCetiProject/TauCeti/blob/0e3030d8e15199a10dd5132a41def286420eb21b/TauCeti/RepresentationTheory/Symmetric/Specht/Completeness.lean",
+        "localSnapshot": "/tmp/foulkes-tauceti/TauCeti/RepresentationTheory/Symmetric/Specht/Completeness.lean",
+        "declarations": [
+          "TauCeti.partitionEquivSimpleModuleClasses",
+          "TauCeti.partitionEquivSimpleFDRepClasses",
+          "TauCeti.existsUnique_nonempty_iso_spechtModule"
+        ],
+        "coverage": "Classification of rational simple representations by partitions.",
+        "declarationSourceLines": {
+          "TauCeti.partitionEquivSimpleModuleClasses": [
+            130
+          ],
+          "TauCeti.partitionEquivSimpleFDRepClasses": [
+            210
+          ],
+          "TauCeti.existsUnique_nonempty_iso_spechtModule": [
+            221
+          ]
+        }
+      },
+      {
+        "path": "TauCeti/RepresentationTheory/Symmetric/Specht/AbsoluteIrreducibility.lean",
+        "url": "https://github.com/TauCetiProject/TauCeti/blob/0e3030d8e15199a10dd5132a41def286420eb21b/TauCeti/RepresentationTheory/Symmetric/Specht/AbsoluteIrreducibility.lean",
+        "localSnapshot": "/tmp/foulkes-tauceti/TauCeti/RepresentationTheory/Symmetric/Specht/AbsoluteIrreducibility.lean",
+        "declarations": [
+          "TauCeti.algebraMap_intertwiningMap_spechtModule_bijective",
+          "TauCeti.spechtModuleEndAlgEquiv"
+        ],
+        "coverage": "Endomorphism algebra of rational Specht is Q; this file itself does not yet state the complex classification.",
+        "declarationSourceLines": {
+          "TauCeti.algebraMap_intertwiningMap_spechtModule_bijective": [
+            142
+          ],
+          "TauCeti.spechtModuleEndAlgEquiv": [
+            203
+          ]
+        }
+      },
+      {
+        "path": "TauCeti/RepresentationTheory/Symmetric/Specht/Complex.lean",
+        "url": "https://github.com/TauCetiProject/TauCeti/blob/0e3030d8e15199a10dd5132a41def286420eb21b/TauCeti/RepresentationTheory/Symmetric/Specht/Complex.lean",
+        "localSnapshot": "/tmp/foulkes-tauceti/TauCeti/RepresentationTheory/Symmetric/Specht/Complex.lean",
+        "declarations": [
+          "TauCeti.spechtModuleℂ",
+          "TauCeti.instSimpleSpechtModuleℂ",
+          "TauCeti.partitionEquivSimpleFDRepClassesℂ",
+          "TauCeti.existsUnique_nonempty_iso_spechtModuleℂ"
+        ],
+        "coverage": "Complex Specht modules via base change, simplicity and complete classification.",
+        "declarationSourceLines": {
+          "TauCeti.spechtModuleℂ": [
+            92
+          ],
+          "TauCeti.instSimpleSpechtModuleℂ": [
+            177
+          ],
+          "TauCeti.partitionEquivSimpleFDRepClassesℂ": [
+            236
+          ],
+          "TauCeti.existsUnique_nonempty_iso_spechtModuleℂ": [
+            256
+          ]
+        }
+      },
+      {
+        "path": "TauCeti/RepresentationTheory/Symmetric/Specht/Decomposition.lean",
+        "url": "https://github.com/TauCetiProject/TauCeti/blob/0e3030d8e15199a10dd5132a41def286420eb21b/TauCeti/RepresentationTheory/Symmetric/Specht/Decomposition.lean",
+        "localSnapshot": "/tmp/foulkes-tauceti/TauCeti/RepresentationTheory/Symmetric/Specht/Decomposition.lean",
+        "declarations": [
+          "Representation.youngSymmetrizerEquiv",
+          "Representation.factorial_mul_finrank_range_asAlgebraHom_youngSymmetrizer",
+          "Nat.Partition.spanYoungSymmetrizerEquivSpechtModuleℂ"
+        ],
+        "coverage": "For a finite-dimensional characteristic-zero S_d representation, decomposes it using young-symmetrizer image spaces; identifies ideal factor with complex Specht. Multiplicity remains a range rank, so does not solve the requested uniform positive Foulkes rule.",
+        "declarationSourceLines": {
+          "Representation.youngSymmetrizerEquiv": [
+            260
+          ],
+          "Representation.factorial_mul_finrank_range_asAlgebraHom_youngSymmetrizer": [
+            124
+          ],
+          "Nat.Partition.spanYoungSymmetrizerEquivSpechtModuleℂ": [
+            469
+          ]
+        }
+      },
+      {
+        "path": "TauCeti/RepresentationTheory/Symmetric/PermutationModule/YoungRule.lean",
+        "url": "https://github.com/TauCetiProject/TauCeti/blob/0e3030d8e15199a10dd5132a41def286420eb21b/TauCeti/RepresentationTheory/Symmetric/PermutationModule/YoungRule.lean",
+        "localSnapshot": "/tmp/foulkes-tauceti/TauCeti/RepresentationTheory/Symmetric/PermutationModule/YoungRule.lean",
+        "declarations": [
+          "TauCeti.spechtMultiplicity_eq_kostkaNumber",
+          "TauCeti.char_permutationModule_eq_sum_kostkaNumber_mul_spechtChar"
+        ],
+        "coverage": "Young's rule for induction from Young subgroups. H=S_a wr S_b is not a Young subgroup; applying this to H would be invalid.",
+        "declarationSourceLines": {
+          "TauCeti.spechtMultiplicity_eq_kostkaNumber": [
+            185
+          ],
+          "TauCeti.char_permutationModule_eq_sum_kostkaNumber_mul_spechtChar": [
+            194
+          ]
+        }
+      },
+      {
+        "path": "TauCeti/RepresentationTheory/Symmetric/Specht/SelfDual.lean",
+        "url": "https://github.com/TauCetiProject/TauCeti/blob/0e3030d8e15199a10dd5132a41def286420eb21b/TauCeti/RepresentationTheory/Symmetric/Specht/SelfDual.lean",
+        "localSnapshot": "/tmp/foulkes-tauceti/TauCeti/RepresentationTheory/Symmetric/Specht/SelfDual.lean",
+        "declarations": [
+          "TauCeti.spechtModuleEquivDual",
+          "TauCeti.spechtModuleBaseChangeEquivDual"
+        ],
+        "coverage": "Invariant form and self-duality; retain the dual in the Question15 endpoint to avoid unnecessary convention changes.",
+        "declarationSourceLines": {
+          "TauCeti.spechtModuleEquivDual": [
+            115
+          ],
+          "TauCeti.spechtModuleBaseChangeEquivDual": [
+            132
+          ]
+        }
+      },
+      {
+        "path": "TauCeti/RepresentationTheory/Symmetric/Specht/Kronecker.lean",
+        "url": "https://github.com/TauCetiProject/TauCeti/blob/0e3030d8e15199a10dd5132a41def286420eb21b/TauCeti/RepresentationTheory/Symmetric/Specht/Kronecker.lean",
+        "localSnapshot": "/tmp/foulkes-tauceti/TauCeti/RepresentationTheory/Symmetric/Specht/Kronecker.lean",
+        "declarations": [
+          "TauCeti.kroneckerDoubleTranspose",
+          "TauCeti.kroneckerHomTransposeEquiv"
+        ],
+        "coverage": "Kronecker transpose symmetries, not a general positive Kronecker coefficient rule.",
+        "declarationSourceLines": {
+          "TauCeti.kroneckerDoubleTranspose": [
+            73
+          ],
+          "TauCeti.kroneckerHomTransposeEquiv": [
+            120
+          ]
+        }
+      },
+      {
+        "path": "TauCeti/RepresentationTheory/Tensor/External.lean",
+        "url": "https://github.com/TauCetiProject/TauCeti/blob/0e3030d8e15199a10dd5132a41def286420eb21b/TauCeti/RepresentationTheory/Tensor/External.lean",
+        "localSnapshot": "/tmp/foulkes-tauceti/TauCeti/RepresentationTheory/Tensor/External.lean",
+        "declarations": [
+          "Representation.externalTensor",
+          "Representation.externalTensor_comp_diag",
+          "Representation.Equiv.externalTensor",
+          "Representation.isIrreducible_externalTensor"
+        ],
+        "coverage": "External tensor product and functorial equivariances; simple definitions can be adapted locally if needed.",
+        "declarationSourceLines": {
+          "Representation.externalTensor": [
+            88,
+            142,
+            175
+          ],
+          "Representation.externalTensor_comp_diag": [
+            106
+          ],
+          "Representation.Equiv.externalTensor": [
+            88,
+            142,
+            175
+          ],
+          "Representation.isIrreducible_externalTensor": [
+            366
+          ]
+        }
+      },
+      {
+        "path": "TauCeti/RepresentationTheory/Tensor/Induction/Basic.lean",
+        "url": "https://github.com/TauCetiProject/TauCeti/blob/0e3030d8e15199a10dd5132a41def286420eb21b/TauCeti/RepresentationTheory/Tensor/Induction/Basic.lean",
+        "localSnapshot": "/tmp/foulkes-tauceti/TauCeti/RepresentationTheory/Tensor/Induction/Basic.lean",
+        "declarations": [
+          "Representation.wreathTensor",
+          "Representation.wreathTensor_apply_tprod",
+          "Representation.IntertwiningMap.wreathTensor",
+          "Rep.wreathTensorFunctor",
+          "Subgroup.tensorInducedRepresentation"
+        ],
+        "coverage": "Permutation wreath action on indexed tensor powers; pure tensor maps m_i to ρ(a.left i)(m_(a.right.symm i)). Rep.wreathTensorFunctor is declared using a definition with attributes, so declaration-list extraction must not exclude it.",
+        "declarationSourceLines": {
+          "Representation.wreathTensor": [
+            74
+          ],
+          "Representation.wreathTensor_apply_tprod": [
+            90
+          ],
+          "Representation.IntertwiningMap.wreathTensor": [
+            74
+          ],
+          "Rep.wreathTensorFunctor": [
+            232
+          ],
+          "Subgroup.tensorInducedRepresentation": [
+            265
+          ]
+        }
+      },
+      {
+        "path": "TauCeti/GroupTheory/Perm/WreathProduct/Basic.lean",
+        "url": "https://github.com/TauCetiProject/TauCeti/blob/0e3030d8e15199a10dd5132a41def286420eb21b/TauCeti/GroupTheory/Perm/WreathProduct/Basic.lean",
+        "localSnapshot": "/tmp/foulkes-tauceti/TauCeti/GroupTheory/Perm/WreathProduct/Basic.lean",
+        "declarations": [
+          "TauCeti.PermutationWreathProduct",
+          "TauCeti.WreathProduct",
+          "TauCeti.WreathProduct.imprimitiveToPerm",
+          "TauCeti.WreathProduct.imprimitiveToPerm_injective",
+          "TauCeti.WreathProduct.mem_range_imprimitiveToPerm_iff"
+        ],
+        "coverage": "General permutation wreath product and imprimitive embedding into Perm(ι×Λ), including range membership.",
+        "declarationSourceLines": {
+          "TauCeti.PermutationWreathProduct": [
+            90
+          ],
+          "TauCeti.WreathProduct": [
+            122
+          ],
+          "TauCeti.WreathProduct.imprimitiveToPerm": [
+            464
+          ],
+          "TauCeti.WreathProduct.imprimitiveToPerm_injective": [
+            498
+          ],
+          "TauCeti.WreathProduct.mem_range_imprimitiveToPerm_iff": [
+            506
+          ]
+        }
+      },
+      {
+        "path": "TauCeti/RepresentationTheory/Induction/Permutation.lean",
+        "url": "https://github.com/TauCetiProject/TauCeti/blob/0e3030d8e15199a10dd5132a41def286420eb21b/TauCeti/RepresentationTheory/Induction/Permutation.lean",
+        "localSnapshot": "/tmp/foulkes-tauceti/TauCeti/RepresentationTheory/Induction/Permutation.lean",
+        "declarations": [
+          "TauCeti.indTrivialEquiv",
+          "TauCeti.indTrivialIso",
+          "TauCeti.quotientHomEquivInvariants",
+          "TauCeti.char_ind_trivial"
+        ],
+        "coverage": "Exact bridge from induction of trivial to coset permutation representation; Hom from coset module to Y is H-invariants; character counts fixed cosets.",
+        "declarationSourceLines": {
+          "TauCeti.indTrivialEquiv": [
+            141
+          ],
+          "TauCeti.indTrivialIso": [
+            174
+          ],
+          "TauCeti.quotientHomEquivInvariants": [
+            351
+          ],
+          "TauCeti.char_ind_trivial": [
+            425
+          ]
+        }
+      },
+      {
+        "path": "TauCeti/RepresentationTheory/Induction/Transitivity.lean",
+        "url": "https://github.com/TauCetiProject/TauCeti/blob/0e3030d8e15199a10dd5132a41def286420eb21b/TauCeti/RepresentationTheory/Induction/Transitivity.lean",
+        "localSnapshot": "/tmp/foulkes-tauceti/TauCeti/RepresentationTheory/Induction/Transitivity.lean",
+        "declarations": [
+          "TauCeti.Rep.indFunctorCompIso",
+          "TauCeti.Rep.indFunctorMulEquivIso",
+          "TauCeti.Rep.indFunctorSubgroupOfIso"
+        ],
+        "coverage": "Induction transitivity and transport along group isomorphisms.",
+        "declarationSourceLines": {
+          "TauCeti.Rep.indFunctorCompIso": [
+            204
+          ],
+          "TauCeti.Rep.indFunctorMulEquivIso": [
+            337
+          ],
+          "TauCeti.Rep.indFunctorSubgroupOfIso": [
+            387
+          ]
+        }
+      },
+      {
+        "path": "TauCeti/RepresentationTheory/Induction/Projection.lean",
+        "url": "https://github.com/TauCetiProject/TauCeti/blob/0e3030d8e15199a10dd5132a41def286420eb21b/TauCeti/RepresentationTheory/Induction/Projection.lean",
+        "localSnapshot": "/tmp/foulkes-tauceti/TauCeti/RepresentationTheory/Induction/Projection.lean",
+        "declarations": [
+          "TauCeti.indProjectionEquiv",
+          "TauCeti.indProjection"
+        ],
+        "coverage": "Tensor projection formula Ind(X tensor ResY) iso IndX tensor Y.",
+        "declarationSourceLines": {
+          "TauCeti.indProjectionEquiv": [
+            179
+          ],
+          "TauCeti.indProjection": [
+            206
+          ]
+        }
+      },
+      {
+        "path": "TauCeti/RepresentationTheory/Induction/Mackey/Decomposition.lean",
+        "url": "https://github.com/TauCetiProject/TauCeti/blob/0e3030d8e15199a10dd5132a41def286420eb21b/TauCeti/RepresentationTheory/Induction/Mackey/Decomposition.lean",
+        "localSnapshot": "/tmp/foulkes-tauceti/TauCeti/RepresentationTheory/Induction/Mackey/Decomposition.lean",
+        "declarations": [
+          "Rep.mackeySummand",
+          "Rep.mackeySummand_eq_ind_res_conjRep",
+          "Rep.mackeyDecomposition",
+          "Rep.mackeyDecompositionNatIso"
+        ],
+        "coverage": "Direct mathlib Rep-language Mackey decomposition for arbitrary subgroups; alternative external supplier, no need to replace the existing compiled owner supplier.",
+        "declarationSourceLines": {
+          "Rep.mackeySummand": [
+            86
+          ],
+          "Rep.mackeySummand_eq_ind_res_conjRep": [
+            93
+          ],
+          "Rep.mackeyDecomposition": [
+            390
+          ],
+          "Rep.mackeyDecompositionNatIso": [
+            423
+          ]
+        }
+      }
+    ],
+    "olderLocalSnapshot": {
+      "revision": "a74dfee78f800df63f085a19006f7d502eee365e",
+      "lean": "4.33.0-rc1",
+      "coverage": "SpechtIdeal.lean explicitly disclaims identification with polytabloid Specht; current upstream has since supplied the full theory."
+    },
+    "boundedGithubSearch": {
+      "query": "Specht language:Lean",
+      "totalMatches": 279,
+      "examined": "first100 result metadata; exact source inspection concentrated on reputable upstream TauCeti rather than derivative copies",
+      "otherCandidates": "tristan-f-r/specht; caiusdfolkerts/research; YijunYuan/AdelicBostConjecture; competemath/tengoku. Not audited or imported."
+    },
+    "fileHashes": {
+      "TauCeti/RepresentationTheory/Induction/Permutation.lean": "4237892ecae3d379a9a9ae5eaf43a8909ba0b1ca37c53ccf2490b31eb66990c6",
+      "TauCeti/RepresentationTheory/Induction/Transitivity.lean": "2642031af34645583b9e7b4f8cd992041f3c0525f63bf76db2f756719f5b211f",
+      "TauCeti/RepresentationTheory/Induction/Projection.lean": "6acc792d8e56d8cbf3ee7c151770bc6764a1c3e6445e67b3a9a87cf10f2f2b7d",
+      "TauCeti/RepresentationTheory/Tensor/External.lean": "988a89c9a86d36a7913170eeb666f81281192be6c81c58880d9b056d45ab4e4c",
+      "TauCeti/RepresentationTheory/Symmetric/PermutationModule/YoungRule.lean": "b5ee8b0b32d992fd4299f4fbecf3b4161ed0143689f4e10e264c8c0737c1e503",
+      "TauCeti/RepresentationTheory/Symmetric/YoungSubgroup/Parabolic.lean": "0007c787f7674afd03338a5e7ee14b2e5d52d8a2afe99a151b7bcf00e713dab1",
+      "TauCeti/RepresentationTheory/Symmetric/Specht/SelfDual.lean": "17a8f2260b518f01c506c4a8179a74507b99707dd4bcdc9e25ef90dffbe15ac1",
+      "TauCeti/RepresentationTheory/Symmetric/Specht/Kronecker.lean": "672846823e91b4206df9ae52460a3efa675898816278aee92551f2d36ed0c482",
+      "TauCeti/RepresentationTheory/Symmetric/Specht/StandardBasis.lean": "86ff8769ec23f6cb9d9fa3ba0b42f9e0d5fcea594504f435d59dc60124c75c1b",
+      "TauCeti/RepresentationTheory/Symmetric/Specht/Induced.lean": "60822cc6ccf534fbed85a0251386219574b0f27ad0c02a4dff4f5e7c92d2f2a3",
+      "TauCeti/RepresentationTheory/Symmetric/Specht/AbsoluteIrreducibility.lean": "6dc7308482a92842ee05b8b6b8de6dca05c07d1506699d72def7890dd3373b17",
+      "TauCeti/RepresentationTheory/Symmetric/Specht/Completeness.lean": "caead0f97cc62f97d5a6ce3659f38e11e97966e5dcde3f19ebd1e98b85b84134",
+      "TauCeti/RepresentationTheory/Symmetric/Specht/Module.lean": "a37b7f6ab3a93324cf949aecebf6c5a0034d07ce03fc6e629a90f86512cb88c4",
+      "TauCeti/RepresentationTheory/Symmetric/Specht/Complex.lean": "371f1163cc83297921c4dacc3a1c814f90e5003cefaacb37a3920e2d443e13b1",
+      "TauCeti/RepresentationTheory/Symmetric/Specht/Decomposition.lean": "e3eeac4254652156c809cb1e570e06ff2e2bca6048757ffed6c267337687c794",
+      "TauCeti/RepresentationTheory/Tensor/Induction/Basic.lean": "bc7ba74886ba98e4006dd03174bfb68f234b4622b9107bb8c4420f885a782cde",
+      "TauCeti/RepresentationTheory/Induction/FiniteDimensional/Projection.lean": "2c0f3fb0eba00dcb1729edc9d6dc2eb16a70259920139b274c7d7ed196ed9df0",
+      "TauCeti/RepresentationTheory/Induction/Mackey/Decomposition.lean": "bb925c7007fe5935415504183a307c75cf86ff024c60a2adb1e84f52cc84f8d3",
+      "TauCeti/GroupTheory/Perm/WreathProduct/Basic.lean": "85d05dfbfffefb9f9328f75a883846d81762c953ad2a68ae1186a48d10b02142"
+    }
+  },
+  "missingBridges": [
+    {
+      "endpoint": "Concrete Foulkes permutation module",
+      "kind": "established-mathematics / Lean integration",
+      "statement": "Identify G/H, H=image of S_a wr S_b imprimitive action, equivariantly with unordered partitions of Fin(ab) into b blocks each of size a; linearize to Ind_H^G 1.",
+      "available": "External WreathProduct.imprimitiveToPerm + indTrivialEquiv; mathlib linearize and induction.",
+      "missing": "Concrete equal-block partition type/orbit-stabilizer equivalence and finite-carrier reindexing."
+    },
+    {
+      "endpoint": "Young-subgroup orbit matrices for wreath H",
+      "kind": "established-mathematics / Lean integration",
+      "statement": "K\\G/H ≃ column-S_b orbits of nonnegative matrices with K row sums and b column sums a; full stabilizer is an extension of the cellwise symmetric base by compatible column permutations.",
+      "available": "Native parabolic matrix classification/intersection for P=S_a^b.",
+      "missing": "P normal in H and H/P≃S_b; quotient equivariance; full stabilizer block-permutation extension. Parabolic supplier alone does not prove this."
+    },
+    {
+      "endpoint": "Specht multiplicity as an invariant dimension",
+      "kind": "established-mathematics / Lean integration",
+      "statement": "m_λ = dim Hom_G(S^λ,Ind_H^G1) = dim Hom_H(Res_H S^λ,1); over C this equals dim (Res_H S^λ)^H, equivalently (1/|H|) sum_h χ^λ(h).",
+      "available": "mathlib reverse Frobenius finite-index adjunction and character/invariant machinery; current external Specht complex model and self-duality.",
+      "missing": "Model-specific equivalences, finite-dimensional packaging and dual/invariant orientation; the two Hom orientations should be handled explicitly, not silently identified."
+    },
+    {
+      "endpoint": "Full requested multiplicity rule",
+      "kind": "open mathematical step",
+      "statement": "Uniform explicit positive combinatorial objects counted by m_λ for all a,b>3 and all λ⊢ab.",
+      "available": "Character sums, generic symmetrizer-range decomposition, signed inversion and orbit maps.",
+      "missing": "New uniform positive rank/count identification. None of the inventoried declarations supplies it; absence of local Lean is not the reason this part is open."
+    }
+  ],
+  "question15": {
+    "scope": "Exploratory transversal component only, separate from full Foulkes decomposition. Root-supplied formula; original Question15 PDF proof/status not independently audited here.",
+    "parameters": "a≥2, b≥1, V representation of S_a and W representation of S_b; check whether source convention means finite-dimensional. Current Specht decomposition supplier explicitly requires finite dimension.",
+    "formula": "Let R=Res_(S_(a−1))V. U(V,W) ≅ direct_sum_(μ⊢b) S^μ externalTensor Ind_(S_(a−1) wr S_b)^(S_((a−1)b))(R^tensor b tensor Inf((S^μ)^* tensor W)).",
+    "concreteModel": "Use X=Fin b×Fin a, distinguished transversal T={(i,0)}. Let H=image WreathProduct(Perm(Fin a),Fin b), K=setwise stabilizer of T ≃ S_b×S_((a−1)b). Let L=K∩H at identity double coset. H acts transitively on transversals, so the transversal component is this single double-coset summand.",
+    "minimalEndpoint": "Prove L≃(S_(a−1))^b⋊S_b, with inclusion into K acting diagonally on distinguished b points and on remaining b blocks; identify the corresponding Mackey summand as Ind_L^K of the restricted coefficient representation R^tensor b tensor Inf W.",
+    "existingExactSuppliers": [
+      "GeneralizedMackeyDecomposition (native, verified)",
+      "Representation.wreathTensor (external source/CI evidence)",
+      "TauCeti.WreathProduct.imprimitiveToPerm and mem_range_imprimitiveToPerm_iff (external source/CI evidence)"
+    ],
+    "smallestConcreteProofObligations": [
+      "Construct T and the product-group identification of its setwise stabilizer K.",
+      "Show H∩K consists exactly of wreath coordinates whose every base permutation fixes0; top permutation arbitrary. This uses the pointwise action formula, not a classification of all double cosets.",
+      "Transport the restriction of wreathTensor V along that intersection equivalence to wreathTensor(Res V), retaining inflated W; prove on pure tensors.",
+      "Apply native Mackey at j=DoubleCoset.mk K H 1 and identify the transversal summand. No all-matrix classification or new generic Mackey prerequisite is needed."
+    ],
+    "spechtRefinementMissing": "For Q=S_b and J=S_(a−1) wr S_b with quotient π:J→Q, L is graph(π) in Q×J. Need equivariant identity Ind_graph(π)^(Q×J)E ≅ direct_sum_μ S^μ externalTensor (Inf_π((S^μ)^*) tensor E), then induction from Q×J to Q×S_((a−1)b). This is the diagonal regular/Peter–Weyl splitting with a commuting second action, plus induction transitivity/external-tensor compatibility. General youngSymmetrizerEquiv only proves first-factor equivariance directly; retain and verify the second action.",
+    "additionalAvailableExternal": [
+      "TauCeti.indProjection",
+      "TauCeti.Rep.indFunctorCompIso",
+      "Representation.externalTensor_comp_diag",
+      "Representation.youngSymmetrizerEquiv",
+      "TauCeti.spechtModuleBaseChangeEquivDual"
+    ],
+    "feasibility": "A feasible precise native Lean endpoint is the concrete transversal Mackey/stabilizer statement. The full displayed Specht refinement needs additional exact compatibility lemmas. No proof authored or compilation estimate certified."
+  },
+  "verification": {
+    "nativeProbeExitCode": 0,
+    "mathlibProbeExitCode": 0,
+    "compileLock": "/run/user/1000/leanworkflow-2accf0ced4c8a57e.compile.lock",
+    "wrapper": "/home/lazyinspirit/Projects/workflow-engines/tools/lean-workflow/compile-with-slot.sh",
+    "method": "lake env lean /tmp/probe, imports only, no lake build/cache fetch/lake update",
+    "upstreamRebuilt": false,
+    "dependenciesMutated": false,
+    "remoteWrites": false,
+    "agentsSpawned": false,
+    "nativeProbeReceipt": "/tmp/foulkes-supplier-probe.receipt.json",
+    "mathlibProbeReceipt": "/tmp/foulkes-mathlib-probe.receipt.json"
+  },
+  "literatureFindings": {
+    "newConfirmedErrors": [],
+    "inheritedStatusFindings": "Preserve the two introductory formula/direction errors recorded in the status input. This inventory does not newly audit that article; it does not import either defective formula."
+  }
+}

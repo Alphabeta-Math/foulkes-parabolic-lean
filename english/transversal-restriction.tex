@@ -1,0 +1,126 @@
+\documentclass[11pt]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amssymb,amsthm,hyperref}
+\newcommand{\C}{\mathbb C}
+\newcommand{\Ind}{\operatorname{Ind}}
+\newcommand{\Res}{\operatorname{Res}}
+\newcommand{\Inf}{\operatorname{Inf}}
+\newcommand{\Sym}{\operatorname{Sym}}
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{corollary}[theorem]{Corollary}
+\title{A transversal Mackey component for generalized Foulkes modules}
+\author{Ian Xiao}
+\date{Research draft, \today}
+\hypersetup{pdfauthor={Ian Xiao},pdftitle={A transversal Mackey component for generalized Foulkes modules}}
+\begin{document}
+\maketitle
+\begin{abstract}
+Heged\"us--Madireddi ask in Question~15 of \emph{Some Properties of the Generalized Foulkes Module} for a restriction decomposition with arbitrary inner Specht module. We give an auxiliary structural description of the transversal component at the Young subgroup $S_b\times S_{(a-1)b}$, first for arbitrary finite-dimensional complex inner and outer representations. The proof applies the generalized Mackey and parabolic block-intersection methods formalized in Xiao's string-diagram framework, followed by an explicit graph-induction isomorphism. The resulting expression retains smaller plethysms and Kronecker multiplicities. The uniform Specht-decomposition problem remains open.
+\end{abstract}
+\paragraph{Research status.} This is an English derivation for a subsidiary source question. Prior-art comparison and Lean translation are pending. The formula follows from standard finite-group representation methods; priority is unassessed.
+\paragraph{AI disclosure.} Codex was used for ideation and Lean investigation. The methods use machinery developed by me in \emph{Bimodule String Diagrams and the Generalized Mackey Decomposition}~\cite{Xiao}. I take full responsibility for correctness.
+
+\section{Setting and the source question}
+All representations are finite-dimensional over $\C$, and all tensor-place permutations are ordinary, without additional signs. Fix integers $a\ge2$, $b\ge1$ and set $m=a-1$. Take
+\[
+ X=\{1,\ldots,b\}\times\{0,\ldots,m\},\quad
+ A=\{(i,0):1\le i\le b\},\quad B=X\setminus A.
+\]
+Write $\Delta_i=\{i\}\times\{0,\ldots,m\}$, $G=\Sym(X)$, $H=S_a\wr S_b$ for the stabilizer of this block system, and $K=\Sym(A)\times\Sym(B)$. If $V$ is an $S_a$-module and $W$ an $S_b$-module, let
+\[
+ F(V,W)=\Ind_H^G\bigl(V^{\otimes b}\otimes\Inf W\bigr).
+\]
+The base of $H$ acts on the tensor factors; its top $S_b$ permutes them and acts on $W$. This includes $F_\nu^\lambda$ when $V=S^\lambda$, $W=S^\nu$. The classical module $F_b^a=F(\mathbf1,\mathbf1)$ is the permutation module on unordered $a$-block partitions of $X$.
+
+Let $U(V,W)$ be the submodule of $\Res_K^G F(V,W)$ supported on the cosets whose block system meets $A$ once in every block. These cosets form a single $K$-orbit. The source's full open problem concerns a uniform useful Specht-multiplicity rule for $F_b^a$; Question~15 separately asks for restriction structure~\cite[\S5, Question~15]{HM}. The present statement concerns that restriction structure.
+
+\section{Orbit and stabilizer reductions}
+\begin{lemma}[Block orbit types]
+For $0\le k\le ab$, fix a $k$-point subset $A_k\subset X$. The orbits of $S_{A_k}\times S_{X\setminus A_k}$ on unordered $a$-block partitions are indexed by tuples $(m_0,\ldots,m_a)$ satisfying
+\[
+ m_j\ge0,\qquad \sum_{j=0}^a m_j=b,\qquad \sum_{j=0}^a j m_j=k.
+\]
+Here $m_j$ counts blocks meeting $A_k$ in $j$ points. Their stabilizer is
+\[
+ L_{\mathbf m}=\prod_{j=0}^a (S_j\times S_{a-j})\wr S_{m_j},
+\]
+embedded with the same block permutation on the two sides of each family.
+\end{lemma}
+\begin{proof}
+An element preserving $A_k$ preserves every intersection size. Conversely, match blocks having the same size of intersection, choose a bijection separately on their $A_k$-parts and complement-parts, and take the union of these bijections. This gives the required element of the Young subgroup. A stabilizing permutation can permute only blocks with equal intersection sizes; inside each block it can permute its two parts independently. These are precisely the displayed base groups and their simultaneous top permutations. This proves the orbit classification and the exact stabilizer, including $j=0,a$.
+\end{proof}
+This is the unordered-block version of the parabolic intersection-matrix reduction: first use the ordered base $S_a^b$, then quotient its column labels by $S_b$. Xiao's formalized block and Mackey constructions~\cite{Xiao} supply the underlying methods. The full wreath subgroup also contains these column permutations.
+
+Put $T=S_m\wr S_b\le\Sym(B)$, with quotient $\pi:T\to S_b$. Put $R=\Res_{S_m}^{S_a}V$ (the subgroup fixes $0$) and $E=R^{\otimes b}\otimes\Inf W$ as a $T$-module.
+\begin{lemma}[Transversal graph stabilizer]
+For the reference block system $\{\Delta_i\}$, its stabilizer in $K$ is
+\[
+ \Gamma=\{(\pi(t),t):t\in T\}\le S_b\times\Sym(B).
+\]
+Under $\Gamma\simeq T$, its fiber representation is $E$. Consequently
+$U(V,W)\simeq\Ind_\Gamma^{S_b\times\Sym(B)}E$.
+\end{lemma}
+\begin{proof}
+A permutation carrying $\Delta_i$ to $\Delta_{\sigma(i)}$ must carry $(i,0)$ to $(\sigma(i),0)$ and its other $m$ points to those of the same target block. Thus both sides have the same top permutation $\sigma$, while the $m$-point parts admit arbitrary internal permutations. The inner fiber action restricts to $R$ in each block and retains the ordinary tensor-place action; the outer action is $W$ inflated along $\pi$. The orbit-supported induced-module isomorphism sends $(k\otimes e)$ to $k e$ in the fiber over $kH$. Its balancing relation is exactly the stabilizer action. Applying the Mackey orbit decomposition proves the final assertion.
+\end{proof}
+
+\section{The explicit diagonal-induction step}
+\begin{lemma}[Graph induction]
+Let $Q,T$ be finite groups, $\pi:T\to Q$ a homomorphism and $E$ a complex $T$-module. For $\Gamma_\pi=\{(\pi(t),t):t\in T\}$, one has
+\[
+ \Ind_{\Gamma_\pi}^{Q\times T}E
+ \simeq\C[Q]\otimes E,
+ \qquad (r,t)(z\otimes e)=rz\pi(t)^{-1}\otimes te.
+\]
+If $Q=S_b$, it follows that
+\[
+ \Ind_{\Gamma_\pi}^{Q\times T}E
+ \simeq\bigoplus_{\mu\vdash b}S^\mu\boxtimes
+       \bigl(\Inf (S^\mu)^*\otimes E\bigr).
+\]
+\end{lemma}
+\begin{proof}
+In the group-algebra tensor model, define
+\[
+ (x,t)\otimes e\longmapsto x\pi(t)^{-1}\otimes te.
+\]
+For $s\in T$, replacing $(x\pi(s),ts)\otimes e$ by $(x,t)\otimes se$ leaves this value unchanged because $\pi(ts)=\pi(t)\pi(s)$. The map is therefore balanced. Its inverse is $z\otimes w\mapsto(z,1)\otimes w$; balancing by $(\pi(t),t)$ verifies both inverse identities. Direct substitution verifies the stated $Q\times T$-action. The complex regular bimodule decomposes as
+$\C[Q]\simeq\bigoplus_{\mu\vdash b}S^\mu\otimes(S^\mu)^*$, with left action on the first factor and inverse right action on the second. Restrict this right action along $\pi$ and tensor with $E$. Complete reducibility supplies these choices; no canonical choice of irreducible splitting is asserted.
+\end{proof}
+
+\begin{theorem}[Transversal restriction]
+With the preceding definitions,
+\[
+ U(V,W)\simeq
+ \bigoplus_{\mu\vdash b} S^\mu\boxtimes
+ \Ind_T^{S_{mb}}\bigl(R^{\otimes b}\otimes
+       \Inf((S^\mu)^*\otimes W)\bigr).
+\]
+\end{theorem}
+\begin{proof}
+Apply the graph-induction lemma inside $S_b\times T$, then use induction in stages to $S_b\times S_{mb}$. This induction changes only the second external factor and commutes with finite direct sums. Reordering ordinary tensor factors gives the formula.
+\end{proof}
+\begin{corollary}[Kronecker form]
+For $W=S^\nu$, define
+$F_\eta^R=\Ind_T^{S_{mb}}(R^{\otimes b}\otimes\Inf S^\eta)$.
+Writing $g(\mu,\eta,\nu)$ for the complex Kronecker coefficient gives
+\[
+ U(V,S^\nu)\simeq
+ \bigoplus_{\mu,\eta\vdash b}
+ \bigl(S^\mu\boxtimes F_\eta^R\bigr)^{\oplus g(\mu,\eta,\nu)}.
+\]
+\end{corollary}
+\begin{proof}
+Complex symmetric-group Specht modules are self-dual, and
+$(S^\mu)^*\otimes S^\nu\simeq\bigoplus_\eta(S^\eta)^{\oplus g(\mu,\eta,\nu)}$.
+Substitute this into the theorem and distribute induction. This introduces no unconditional conjugation of a partition.
+\end{proof}
+If $V$ is trivial, $R$ is trivial and this specializes to the source's Theorem~1. In general $R$ may be reducible. The remaining $F_\eta^R$ and Kronecker coefficients are genuine unresolved multiplicity data for the larger decomposition project. Thus this structural recursion leaves the full open problem intact.
+
+\begin{thebibliography}{9}
+\bibitem{HM} P. Heged\"us and S. P. Madireddi, \emph{Some Properties of the Generalized Foulkes Module}, Algebras and Representation Theory 28 (2025), 1303--1314. \href{https://doi.org/10.1007/s10468-025-10359-0}{DOI}; \href{https://arxiv.org/abs/2110.01055v2}{arXiv v2}, Theorem~1 and Question~15. The two introductory source corrections are recorded in the project source ledger.
+\bibitem{Xiao} I. Xiao, \emph{Bimodule String Diagrams and the Generalized Mackey Decomposition}, \href{https://github.com/Alphabeta-Math/mackey-bimodule-diagrams-lean}{paper, Lean library and verification records}. The methods used here are generalized Mackey decomposition, parabolic double cosets and block intersections.
+\bibitem{Brennan} J. P. Brennan, \emph{The restriction of the outer plethysm to a Young subgroup}, Communications in Algebra 21 (1993), 1029--1036, \href{https://doi.org/10.1080/00927879308824606}{DOI}. Full text was inaccessible during the present comparison; its relevance remains a recorded prior-art limit.
+\end{thebibliography}
+\end{document}

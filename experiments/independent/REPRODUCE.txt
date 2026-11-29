@@ -1,0 +1,19 @@
+Requirements: Python 3 standard library only. Verified with Python 3.14.4.
+
+Reproduce the original 25-case summary (427 character-class comparisons):
+python3 /tmp/foulkes-parabolic-scratch/check.py > /tmp/foulkes-parabolic-scratch/check-results-rerun.json
+cmp /tmp/foulkes-parabolic-scratch/check-results.json /tmp/foulkes-parabolic-scratch/check-results-rerun.json
+
+Generate the transparent logging adaptation and reproduce every comparison:
+python3 /tmp/foulkes-parabolic-scratch/make-detailed.py
+python3 /tmp/foulkes-parabolic-scratch/check-detailed.py > /tmp/foulkes-parabolic-scratch/check-results-detailed.json
+
+check.py is the unchanged script that produced the original check-results.json.
+make-detailed.py generates check-detailed.py from that original source, adding
+per-class output without changing subgroup construction, character formulas,
+comparison assertions, or dimension assertions.
+
+These are exact finite character checks of induction from the concrete graph
+stabilizer against the diagonal-induction formula. They do not independently
+compute the ambient S_ab induced representation or prove the orbit classification.
+No Lean compilation or formal proof is claimed.

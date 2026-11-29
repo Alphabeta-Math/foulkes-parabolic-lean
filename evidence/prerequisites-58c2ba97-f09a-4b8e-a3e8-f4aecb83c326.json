@@ -1,0 +1,754 @@
+{
+  "role": "prerequisites",
+  "context": {
+    "input": {
+      "title": "Foulkes modules: parabolic prerequisites and open decomposition research",
+      "request": "Owner authorizes investigating ONE LeftToSolve open problem arxiv-2110.01055: a uniform genuinely positive combinatorial rule for Specht multiplicities of F_b^a=Ind_{S_a wr S_b}^{S_ab}1 for arbitrary a,b>3. This is a longstanding OPEN problem; no complete proof or candidate positive formula is available. This invocation is native PLAN ONLY: Steps1-2 inventory of established original-article results necessary toward that target, not a claim to prove it, not a replacement by known matrix formulas, and not proof authoring. Input articleScope limits to proved results actually needed; exclude open Questions14/15 and the unresolved uniform decomposition from logical suppliers. Keep a clearly explicit research gap in the investigation. Read status/source defect report /home/lazyinspirit/Projects/open-math-agents/.oma/foulkes-open-status-20261130.json and originals in /tmp/lts-next-problem-20261130. The original article has two confirmed introductory errors: F^a_2 printed decomposition misses even-row parity (a=2 gives3-dimensional module versus6-dimensional displayed sum); printed Foulkes embedding direction is reversed under its b blocks of size a convention (a=2,b=3 dimensions15 and10). Preserve exact source and correction, do not use false assertions. Prioritize the actual generalized Foulkes module definition, true proved transversal restriction Theorem1 and necessary constituent/intersection machinery. Existing owner library /home/lazyinspirit/Projects/mackey-bimodule-diagrams-lean and public pinned e365e037251b6961dd46aad7dd37066d28745dcf has GeneralizedMackeyDecomposition, ParabolicDoubleCosetRepresentatives, FiniteParabolicIntersectionBlocks, InductionBimoduleOrbitSumBasis. Inventory exact declared types; original James-Kerber matrix classification is classical, not a new solution. P=S_a^b is parabolic, H=P semidirect S_b generally is not. Check actual mathlib, physicslib and reputable Lean repositories for Specht modules, induction, characters, wreath tensor powers and Frobenius reciprocity, with precise missing bridges and reading limits. Reuse current cached packages only; no upstream rebuild or changes to existing repositories. Up to five intermediate results per main result. No push/publication by this planning worker. Historical owner review policy now two independent GPT6.1 Sol/high endpoint reviewers in future Step3, other native roles GPT6.2 Sol/high. All important English and Lean endpoints must agree; do not formulate a conditional reduction as a proved multiplicity formula. The full open target remains active research even if established prerequisites are later formalized.",
+      "article": "https://arxiv.org/pdf/2110.01055v2",
+      "portal": "https://lefttosolve.com/p/arxiv-2110.01055",
+      "directory": "/home/lazyinspirit/Projects/foulkes-parabolic-lean",
+      "github": "Alphabeta-Math/foulkes-parabolic-lean",
+      "visibility": "public",
+      "lean": "leanprover/lean4:v4.36.0-rc2",
+      "mathlib": "65d730f7150f21fdfa32f3e73a3f549c1f96a0e9",
+      "moduleRoot": "FoulkesParabolic",
+      "deferCloseout": true,
+      "articleScope": {
+        "kind": "prerequisites",
+        "target": "https://lefttosolve.com/p/arxiv-2110.01055"
+      },
+      "defectReport": "https://lefttosolve.com/p/arxiv-2110.01055/prerequisite-omissions-and-potential-defects"
+    },
+    "articleResults": [
+      {
+        "id": "StandardSpechtPolytabloidBasis",
+        "title": "The standard polytabloid basis of a Specht module",
+        "article": {
+          "statement": "The set of standard $\\nu$-polytabloids, $B_{\\nu}$ = $\\{ e_t \\mid t\\in\\operatorname{SYT}(\\nu)\\}$ forms a basis of the Specht module $S^{\\nu}$.",
+          "locator": "Pál Hegedüs and Sai Praveen Madireddi, Some Properties of Generalized Foulkes Module, arXiv:2110.01055v2, §2, p. 3, unnumbered statement immediately before Lemma 5.\n\nSupplies the source basis for Lemmas 5 and 6. Section 2, p. 2, defines SYT(ν) as the set of standard ν-tableaux and recalls tableaux, tabloids and polytabloids. The introduction identifies complex symmetric-group simples by partitions and specifies the trivial and sign cases.\n\nblake-holman/SymmetricGroupRep, 741182c40fc3a561ef44da4a7994dd49c665e5f0, declares Lean and mathlib v4.32.2. Its sources explicitly give polytabloid, spechtModule : YoungDiagramOfSize n → SymmetricGroupRepresentation n, spechtModule_irreducible, existsUnique_iso_spechtModule, existsUnique_iso_spechtOuterTensor, linearIndependent_spechtStandardFamily, spechtModule_finrank_eq_card_standardYoungTableau, spechtModule_kronecker, spechtModule_singleRow, spechtModule_tensor_sign and spechtModule_transpose_iso_spechtSignTwist over ℂ. The independence and dimension statements can be combined to obtain the standard polytabloid basis. The package also includes FDRep.indResHomEquiv and finrank_hom_eq_kostkaNumber. The declaration spechtModule_pieri_vertical in Pieri.lean has the sign of S_2 and VerticalTwoStrip μ. For an arbitrary b, the representation-level Littlewood–Richardson theorem and the identification with vertical b-strips for the column partition are the route to check. A supplied AxiomAudit.lean contains guarded checks. Source inspection did not rerun these checks, the library is outside the pinned cache, and no license file was found in the pinned tree. Treat it as a candidate with unresolved direct reuse. https://github.com/blake-holman/SymmetricGroupRep/tree/741182c40fc3a561ef44da4a7994dd49c665e5f0/SymmetricGroupRep The general representation-level declaration is spechtModule_littlewoodRichardson {a b : ℕ} (μ : YoungDiagramOfSize a) (ν : YoungDiagramOfSize b) in LittlewoodRichardson.lean. It identifies induction of the outer product of these modules with the direct sum of the output Specht modules indexed by the Littlewood–Richardson tableau counts.",
+          "url": "https://arxiv.org/pdf/2110.01055v2#page=3"
+        }
+      },
+      {
+        "id": "YoungSubgroupSimpleOuterProducts",
+        "title": "Simple modules of the product of two symmetric groups",
+        "article": {
+          "statement": "The simple modules of $S_k\\times S_{n-k}$ are the ones $S^\\mu\\times S^\\lambda$ coming from pairs of Specht modules.",
+          "locator": "Pál Hegedüs and Sai Praveen Madireddi, Some Properties of Generalized Foulkes Module, arXiv:2110.01055v2, §1, p. 2, preamble to Theorem 1.\n\nUsed to make the character calculation in Theorem 1 exhaustive. The source has μ⊢k and λ⊢n−k here, and × denotes the exterior tensor product with the two factors acting separately. Candidate declarations in the pinned SymmetricGroupRep source are spechtOuterTensor_irreducible and existsUnique_iso_spechtOuterTensor in ProductClassification.lean. The proof needs the Specht model, exterior tensor product and classification in the pinned environment.\n\nPhyslib (leanprover-community/physlib, Apache-2.0), ef0190f1b59a6504b8e4f7815a24fecbcce7f90c, declares Lean v4.36.0. Read its Lean tree and the source of Representation.prodMap and SlotAction.transform, plus invariance and Reynolds interfaces. The two cited declarations respectively give product actions and complex tensor-coordinate maps indexed by slots. No Specht or wreath-action implementation was found in the scoped read. The source is outside the v4.36.0-rc2 package cache. The similarly named meta-r0ze/physicslib f0891a41163ef1ec0b6051adc77869ed6329d8e9 was checked by tree and the two apparent Character/Frobenius hits, which has no identified supplier for the needed finite symmetric-group prerequisites. https://github.com/leanprover-community/physlib/tree/ef0190f1b59a6504b8e4f7815a24fecbcce7f90c/PhyslibAlpha/Mathematics\n\nmathlib-initiative/EtingofRepresentationTheory, Apache-2.0, 752fe269b3233f08f0795aa4bcdc5b4c84be7a50 uses Lean v4.32.2. Reviewed relevant files under SymmetricGroup, Induction, InductionCoinduction and TensorPower. PartitionCharacterPolynomial.lean has partitionFDRep (n : ℕ) (la : Nat.Partition n) : FDRep ℂ (Equiv.Perm (Fin n)) in the namespace RepresentationTheory.SymmetricGroup.PartitionCharacterPolynomial.SymmetricGroup.PartitionCharacter, with partitionFDRep_simple and character formulas for its partition submodule model. A comparison to the source's labeled polytabloids and the desired basis would be additional. Transitivity.lean has exists_induction_transitivity_intertwiner under subgroup inclusions, and InductionCoinduction/FiniteIndexEquivalences.lean supplies indVEquivCoindV for subgroup finite index. TensorPowerRepresentations.lean has tensorPowerRepresentation for the diagonal action of a monoid on a tensor power over a commutative ring. LinearAlgebra/TensorPower/PermutationTrace.lean extends the trace calculation to factorwise endomorphisms composed with a slot permutation, with a finite-dimensional module over a field. The latter supplies a trace identity, so a separate proof must assemble those maps into a wreath representation. These declarations are source-inspected candidates outside the pinned cache. https://github.com/mathlib-initiative/EtingofRepresentationTheory/tree/752fe269b3233f08f0795aa4bcdc5b4c84be7a50/RepresentationTheory\n\nThe tristan-f-r/specht hit at 5f89e8678d7e5a272ee106b1e7b3d166e7409329 is Specht's matrix unitary-similarity criterion and its reverse direction has a sorry. The bounded Foulkes code search in the owner report found a conditional surjectivity/uniqueness result in lean-quality-indicators. Neither is a supplier for symmetric-group Specht multiplicities. The owner binary wreath mixed-Hom repository gives orbit and balanced-tensor tools in a binary tower. Its inspected declarations do not furnish the arbitrary S_b action on b tensor factors. No repository outside the cached owner project and mathlib was built or imported.",
+          "url": "https://arxiv.org/pdf/2110.01055v2#page=2"
+        }
+      },
+      {
+        "id": "InflatedSpechtPolytabloidBasis",
+        "title": "The basis of the inflated Specht module",
+        "article": {
+          "statement": "Lemma 5. The inflation $\\operatorname{Inf}_{S_b}^{S_a \\wr S_b} S^{\\nu}$ has basis $B_{\\nu,X} = \\{ e_{t_X} \\mid t\\in\\operatorname{SYT}(\\nu)\\}$ in the vector space $V$ of $\\nu$-“polytabloids.”",
+          "locator": "Pál Hegedüs and Sai Praveen Madireddi, Some Properties of Generalized Foulkes Module, arXiv:2110.01055v2, §2, p. 3, Lemma 5.\n\nHere X∈H is fixed and selects the embedded wreath product that permutes its blocks. Definition 4, p. 3, supplies the replacement t_X and its polytabloid, with V based on the substituted tabloids. The quoted Lemma 5 calls V the vector space of ν-“polytabloids.” Construct the relabeling into the subspace of the tabloid space and verify equivariance via the block quotient to S_b. The convention on p. 2 is σX=(X_{σ(1)},…,X_{σ(b)}). With function composition of permutations in Lean this is right reindexing. Check the action direction at the quotient and relabeling. The permutation wreath construction uses the action of S_b on Fin b and the associated semidirect product. Mathlib's RegularWreathProduct uses the underlying group as the index type.",
+          "url": "https://arxiv.org/pdf/2110.01055v2#page=3"
+        }
+      },
+      {
+        "id": "GeneralizedFoulkesPolytabloidModel",
+        "title": "The induced polytabloid model and its orbit-supported basis",
+        "article": {
+          "statement": "Lemma 6. Fix a partition $\\nu\\vdash b$ and a $\\nu$-tableau $t$. Let $V_0=\\langle e_{t_X}\\mid X\\in H\\rangle\\leq V$. Then $V_0$ is $S_n$-invariant and as an $S_n$-module it is isomorphic to the generalized Foulkes module $F_{\\nu}^ a = \\operatorname{Inf}_{S_b}^{S_a \\wr S_b} S^{\\nu} \\uparrow^{S_{n}}$. Further, $B_{\\nu}^a = \\{e_{s_Z} \\mid Z \\in I, s \\in\\operatorname{SYT}(\\nu)\\}$ is a basis of $V_0\\cong F_{\\nu}^a$ such that if $t$ is a $\\nu$-tableau, $X\\in H$ and \n\n$$e_{t_X} = \\sum_{e_{s_Z}\\in B_\\nu^a} c_{s,Z} e_{s_{Z}}$$\n\nthen $c_{s,Z}=0$ unless $X$ is in the $S_b$-orbit of $Z$.",
+          "locator": "Pál Hegedüs and Sai Praveen Madireddi, Some Properties of Generalized Foulkes Module, arXiv:2110.01055v2, §2, pp. 3–4, Lemma 6.\n\nThis is the source model and fiber support used in equations (1)/(5), Lemma 9 and Lemma 10. The p. 2 convention is a,b≥2, n=ab, H=H_b^a the ordered partitions into b blocks of size a, and I=I_b^a a set of representatives for reindexing by S_b. The introduction, p. 1, fixes complex coefficients and gives the following module definitions. The Foulkes module $F_{b}^{a}$ is the permutation module of $S_{n}$ acting on the set of partitions of type $(a^b)$, that is on partitions of $\\{1, 2, \\ldots, n\\}$ into $b$ sets of size $a$ each. The $\\nu$-generalized Foulkes module is the induced module of this inflation to $S_{n}$, in formula, $F_\\nu^a = \\operatorname{Inf}_{S_b}^{S_a \\wr S_b} S^{\\nu} \\uparrow^{S_{n}}$. When $\\nu = (b)$, we recover the original Foulkes module, $F_{(b)}^a=F_b^a$. If, however, $a=1$ then $S_a\\wr S_b=S_{b}$ and $F_\\nu^1=S^\\nu$.\n\nUse Rep.res along the wreath quotient to implement inflation and Rep.ind along the block-stabilizer inclusion. Identify induction of the trivial module with the complex permutation module on the unordered partitions. Induction for a fixed orbit of labeled polytabloids gives the generalized model. Mathlib gives the induction adjunction and the coinvariant comparison. To transport the owner orbit sums to trivial-right-module induction, verify the balanced quotient, actions and normalization on generators.\n\nThe owner declarations were imported from the existing Lean 4.36.0-rc2 cache with mathlib 65d730f7150f21fdfa32f3e73a3f549c1f96a0e9. Their source files match the public pinned revision byte for byte. The four requested declarations use only propext, Classical.choice and Quot.sound. The owner supplied the local library. A public license was not identified in the reviewed README or top-level LICENSE URL. The checked types follow the supplier descriptions.\n\nProofs.InductionBimoduleOrbitSumBasis imports InductionBimoduleOrbitSumBasis. The maps concern the complex group algebras as left regular modules with twisted right actions of the same H under two conjugated embeddings. The finite-orbit-indexed basis evaluates by right multiplication by the sum. A supported dot corresponds to a singleton orbit, and finite H gives diagram realizations. To use an orbit sum after induction of the trivial right input, pass to the balanced tensor or coinvariant quotient and verify the resulting action and normalization. Inferring a basis of permutation-module or Specht Hom spaces from the bimodule type alone would be invalid. https://github.com/Alphabeta-Math/mackey-bimodule-diagrams-lean/blob/e365e037251b6961dd46aad7dd37066d28745dcf/Proofs/InductionBimoduleOrbitSumBasis.lean#L318-L352\n\n@InductionBimoduleOrbitSumBasis : ∀ {U : Type u_1} [inst : Group U] (H G : Subgroup U) (α β : U)\n  (hα : ∀ (h : ↥H), α * ↑h * α⁻¹ ∈ G) (hβ : ∀ (h : ↥H), β * ↑h * β⁻¹ ∈ G),\n  let A := MonoidAlgebra ℂ ↥H;\n  let B := MonoidAlgebra ℂ ↥G;\n  have a := MackeyDiagrams.ConjEmbedding.ofConjugator α hα;\n  have b := MackeyDiagrams.ConjEmbedding.ofConjugator β hβ;\n  have φ := MonoidAlgebra.mapDomainAlgHom ℂ ℂ a.toHom;\n  have ψ := MonoidAlgebra.mapDomainAlgHom ℂ ℂ b.toHom;\n  have orbit := fun g => Set.range fun h => a.toHom h * g * (b.toHom h)⁻¹;\n  let OrbitIndex := { s // ∃ g, ↑s = orbit g };\n  have orbitSum := fun i => ∑ g ∈ ↑i, MonoidAlgebra.single g 1;\n  have HomSpace :=\n    { carrier := {f | (∀ (s x : B), f (s * x) = s * f x) ∧ ∀ (r : A) (x : B), f (x * φ r) = f x * ψ r}, add_mem' := ⋯,\n      zero_mem' := ⋯, smul_mem' := ⋯ };\n  ∃ basis,\n    (∀ (i : OrbitIndex) (x : B), ↑(basis i) x = x * orbitSum i) ∧\n      (∀ (g : ↥G), (∃ d, d.element = g) ↔ orbit g = {g}) ∧\n        (Finite ↥H → ∀ (i : OrbitIndex), ∃ d, ∀ (x : B), d.eval.toLinearMap x.coeff = (↑(basis i) x).coeff)",
+          "url": "https://arxiv.org/pdf/2110.01055v2#page=3"
+        }
+      },
+      {
+        "id": "IntersectionProfileRestrictionDecomposition",
+        "title": "Restriction by block-intersection partition type",
+        "article": {
+          "statement": "Note that $X\\in P_\\lambda$, $\\sigma\\in S_b$ implies $\\sigma X\\in P_\\lambda$, so $I\\cap P_\\lambda$ is a set of representatives of $S_b$-orbits of $H$ that lie in $P_\\lambda$. The set $\\{ e_{t_{X}} \\mid X \\in I\\cap P_{\\lambda},\\, t\\in\\operatorname{SYT}(\\nu)\\}$ is a basis of $V_{\\nu, a}^{\\lambda}$. Indeed, the vector space they generate is $S_k\\times S_{n-k}$-invariant and\n\n$$\\bigcup_{\\lambda\\in\\Omega_k} \\{ e_{t_{X}} \\mid X \\in I\\cap P_{\\lambda},\\, t\\in\\operatorname{SYT}(\\nu)\\}=B_\\nu^a.$$\n\nThe mentioned decomposition is thus\n\n$$F_{\\nu}^a \\downarrow_{S_k \\times S_{n-k} } = \\bigoplus_{\\lambda \\in \\Omega_k} V_{\\nu, a}^{\\lambda}.\\tag{5}$$\n\nFor an integer $0<k<n$ we define $\\Omega_k$ as the set of partitions of $k$ which are subpartitions of $(a^b)$, that is all parts are of size less than or equal to $a$. Then the restriction of the generalized Foulkes module to $S_k\\times S_{n-k}$ has a natural decomposition (see below, Definition 7) indexed by $\\Omega_k$:\n\n$$F_{\\nu}^a \\downarrow_{S_k \\times S_{n-k} } = \\bigoplus_{\\lambda \\in \\Omega_k} V_{\\nu, a}^{\\lambda}\\tag{1}$$",
+          "locator": "Pál Hegedüs and Sai Praveen Madireddi, Some Properties of Generalized Foulkes Module, arXiv:2110.01055v2, §1, p. 1, equation (1) and §2, pp. 4–5, equation (5) after Definition 7.\n\nThe result is announced as (1), p. 1, for 0<k<n, and proved as (5), p. 5, after the range 1<k<ab on p. 4. The selected application has k=b and a,b≥2. The k=1 extension has the unique profile (1). Definition 7, p. 4, defines the generating set P_λ and the submodule V_{ν,a}^λ by taking the partition type of the intersections with {1,…,k}. The parts are the nonzero sizes, sorted. The full condition of being a subpartition of (a^b) also bounds the number of parts by b. Section 5, p. 9, identifies this as the Mackey decomposition.\n\nFor G=S_ab, K=S_k×S_(n−k), P=S_a^b and H=S_a≀S_b, use the classical James–Kerber intersection matrix at K\\G/P, then prove that the quotient to K\\G/H takes column-permutation orbits. The column sums are a and the row sums are k,n−k, so the sorted positive first-row entries determine the orbit. To match the source submodule with its Mackey summand, transport the complex group action and the inflated Specht module on its corresponding orbit. P is parabolic and H contains block permutations as well. The stabilizer argument for H appears in the dependency notes for Lemma 9.\n\nThe owner declarations were imported from the existing Lean 4.36.0-rc2 cache with mathlib 65d730f7150f21fdfa32f3e73a3f549c1f96a0e9. Their source files match the public pinned revision byte for byte. The four requested declarations use only propext, Classical.choice and Quot.sound. The owner supplied the local library. A public license was not identified in the reviewed README or top-level LICENSE URL. The checked types follow the supplier descriptions.\n\nProofs.GeneralizedMackeyDecomposition imports the declaration GeneralizedMackeyDecomposition. For ambient groups and given conjugated subgroup inclusions and double-coset representatives, it gives the equivariant bimodule splitting with explicit projections/inclusions and a natural induction–restriction Mackey isomorphism. It handles H directly once its quotient representatives and intersections are supplied. https://github.com/Alphabeta-Math/mackey-bimodule-diagrams-lean/blob/e365e037251b6961dd46aad7dd37066d28745dcf/Proofs/GeneralizedMackeyDecomposition.lean#L420-L521\n\nProofs.OrdinaryMackeyDecomposition imports OrdinaryMackeyDecomposition, a checked companion for ordinary restriction of induction. Choose the isomorphism for K,H≤G, then identify the index and summands with the source. https://github.com/Alphabeta-Math/mackey-bimodule-diagrams-lean/blob/e365e037251b6961dd46aad7dd37066d28745dcf/Proofs/OrdinaryMackeyDecomposition.lean#L372\n\nProofs.ParabolicDoubleCosetRepresentatives imports ParabolicDoubleCosetRepresentatives. It assumes positive, pairwise-disjoint blocks covering a finite carrier on both sides. It returns the equivalence with prescribed-margin matrices, the intersection-entry formula, and a representative using ranks in the two block partitions. Apply at (K,P). Quotient by columns as a separate finite group argument. https://github.com/Alphabeta-Math/mackey-bimodule-diagrams-lean/blob/e365e037251b6961dd46aad7dd37066d28745dcf/Proofs/ParabolicDoubleCosetRepresentatives.lean#L349-L374\n\n@GeneralizedMackeyDecomposition : ∀ {U : Type u_1} [inst : Group U] (K H G : Subgroup U) (α β : U),\n  let Kα := Subgroup.map (MulEquiv.toMonoidHom (MulAut.conj α)) K;\n  let Hβ := Subgroup.map (MulEquiv.toMonoidHom (MulAut.conj β)) H;\n  ∀ (hK : Kα ≤ G) (hH : Hβ ≤ G),\n    have a := MackeyDiagrams.ConjEmbedding.ofConjugator α ⋯;\n    have b := MackeyDiagrams.ConjEmbedding.ofConjugator β ⋯;\n    have A := Subgroup.comap G.subtype Kα;\n    have B := Subgroup.comap G.subtype Hβ;\n    let J := DoubleCoset.Quotient ↑A ↑B;\n    ∀ (σ : J → ↥G),\n      (∀ (j : J), DoubleCoset.mk A B (σ j) = j) →\n        let L := fun j => Kα ⊓ Subgroup.map (MulEquiv.toMonoidHom (MulAut.conj (↑(σ j) * β))) H;\n        have l := fun j => MackeyDiagrams.ConjEmbedding.ofConjugator α⁻¹ ⋯;\n        have r := fun j =>\n          let s := σ j;\n          MackeyDiagrams.ConjEmbedding.ofConjugator (β⁻¹ * (↑s)⁻¹) ⋯;\n        let down := MackeyDiagrams.Word.down a;\n        let up := MackeyDiagrams.Word.up b;\n        let M := down.tensor up;\n        let Mj := fun j => (MackeyDiagrams.Word.up (l j)).tensor (MackeyDiagrams.Word.down (r j));\n        let W := M.basis;\n        let Wj := fun j => (Mj j).basis;\n        let V := W.carrier →₀ ℂ;\n        let Vj := fun j => (Wj j).carrier →₀ ℂ;\n        let groupAlgebra := MonoidAlgebra ℂ ↥G;\n        have coordinates :=\n          Finsupp.domLCongr (MackeyDiagrams.Generator.mixedEquiv a b) ≪≫ₗ (MonoidAlgebra.coeffLinearEquiv ℂ).symm;\n        have groupAlgebraAction := fun g x =>\n          (MonoidAlgebra.of ℂ ↥G) (a.toHom g.1) * x * (MonoidAlgebra.of ℂ ↥G) (b.toHom g.2)⁻¹;\n        let Mod := fun S => ModuleCat (MonoidAlgebra ℂ ↥S);\n        have Res := fun {S T} f => ModuleCat.restrictScalars (MonoidAlgebra.mapDomainAlgHom ℂ ℂ f.toHom).toRingHom;\n        have Ind := fun {S T} f =>\n          (Rep.ofModuleMonoidAlgebra.comp (Rep.indFunctor ℂ f.toHom)).comp Rep.toModuleMonoidAlgebra;\n        have summand := fun j => (Res (r j)).comp (Ind (l j));\n        (∀ (g : ↥K × ↥H) (x : V),\n            coordinates ((MackeyDiagrams.Biset.actLinear ℂ W g) x) = groupAlgebraAction g (coordinates x)) ∧\n          ∃ projection inclusion,\n            have straight := (MackeyDiagrams.Diagram.id down).horizontal (MackeyDiagrams.Diagram.id up);\n            have term := fun x j => ((projection j).vertical (inclusion j)).eval.toLinearMap x;\n            (∃ (finite : ∀ (x : V), (Function.support (term x)).Finite),\n                ∀ (x : V), straight.eval.toLinearMap x = ⋯.toFinset.sum (term x)) ∧\n              (∀ (j : J), ((inclusion j).vertical (projection j)).eval = (MackeyDiagrams.Diagram.id (Mj j)).eval) ∧\n                (∀ (i j : J),\n                    i ≠ j →\n                      ((inclusion i).vertical (projection j)).eval = (MackeyDiagrams.Diagram.zero (Mj i) (Mj j)).eval) ∧\n                  (∃ e,\n                      (∀ (x : V) (j : J), (e (coordinates x)) j = (projection j).eval.toLinearMap x) ∧\n                        ∀ (g : ↥K × ↥H) (x : groupAlgebra) (j : J),\n                          (e (groupAlgebraAction g x)) j = (MackeyDiagrams.Biset.actLinear ℂ (Wj j) g) ((e x) j)) ∧\n                    Nonempty ((Ind b).comp (Res a) ≅ ∐ summand)\nParabolicDoubleCosetRepresentatives : ∀ (X : Finset ℕ) (r c : ℕ) (A : Fin r → Finset ↥X) (B : Fin c → Finset ↥X),\n  (∀ (i : Fin r), (A i).Nonempty) →\n    (∀ (j : Fin c), (B j).Nonempty) →\n      (Pairwise fun i i' => Disjoint (A i) (A i')) →\n        (Pairwise fun j j' => Disjoint (B j) (B j')) →\n          (∀ (x : ↥X), ∃ i, x ∈ A i) →\n            (∀ (x : ↥X), ∃ j, x ∈ B j) →\n              let G := Equiv.Perm ↥X;\n              have blockSym := fun S => Equiv.Perm.ofSubtype.range;\n              have K := ⨆ i, blockSym (A i);\n              have H := ⨆ j, blockSym (B j);\n              let Mat :=\n                { R // (∀ (i : Fin r), Finset.univ.sum (R i) = (A i).card) ∧ ∀ (j : Fin c), ∑ i, R i j = (B j).card };\n              have rank := fun S x => ↑((S.orderIsoOfFin ⋯).symm x);\n              ∃ classify,\n                (∀ (σ : G) (i : Fin r) (j : Fin c),\n                    ↑(classify (DoubleCoset.mk K H σ)) i j = (A i ∩ Finset.map (Equiv.toEmbedding σ) (B j)).card) ∧\n                  ∀ (R : Mat),\n                    ∃ σ,\n                      DoubleCoset.mk K H σ = classify.symm R ∧\n                        ∀ (i : Fin r) (j : Fin c) (x : ↥(A i)) (y : ↥(B j)),\n                          σ ↑y = ↑x ↔ ∃ k, rank (A i) x = ∑ j' < j, ↑R i j' + ↑k ∧ rank (B j) y = ∑ i' < i, ↑R i' j + ↑k",
+          "url": "https://arxiv.org/pdf/2110.01055v2#page=5"
+        }
+      },
+      {
+        "id": "TwoElementTransversalMatchingBasis",
+        "title": "Matching representatives and basis for the transversal at a = 2",
+        "article": {
+          "statement": "It is clear that the set $\\{T(\\tau) \\mid \\tau \\in \\operatorname{Sym}(\\{b+1, \\ldots, 2b\\})\\}$ is a full set of representatives of the $S_b$ orbits of $H_b^2\\cap P_{(1^b)}^2$. So $\\{e_{t_{T(\\tau)}} \\mid \\tau \\in \\operatorname{Sym}(\\{b+1, \\ldots, 2b\\}),\\, t\\in\\operatorname{SYT}(\\nu)\\}$ is a basis of $U_{\\nu,2}$.",
+          "locator": "Pál Hegedüs and Sai Praveen Madireddi, Some Properties of Generalized Foulkes Module, arXiv:2110.01055v2, §3, p. 5, unnumbered statement following Definition 8.\n\nThe representative T(τ) comes from Definition 8. Its blocks are the pairs {i,τ(b+i)} for 1≤i≤b. Each matching has exactly one such labeling, so the block-orbit representative basis follows from (5). This fixes the basis for the trace in Theorem 1 and the reference action in Lemma 9.",
+          "url": "https://arxiv.org/pdf/2110.01055v2#page=5"
+        }
+      },
+      {
+        "id": "TransversalInflationInduction",
+        "title": "Transversal inflation and induction from the two-element case",
+        "article": {
+          "statement": "Lemma 9. Let $a, b \\in \\mathbb{N}$, $\\nu$ a partition of $b$. Then\n\n$$U_{\\nu, a} \\cong \\operatorname{Inf}_{S_b \\times S_b}^{S_b \\times (S_{a-1} \\wr S_b)} U_{\\nu, 2} \\uparrow^{S_b \\times S_{n-b}}\\tag{6}$$",
+          "locator": "Pál Hegedüs and Sai Praveen Madireddi, Some Properties of Generalized Foulkes Module, arXiv:2110.01055v2, §3, pp. 5–6, Lemma 9, equation (6).\n\nIn the surrounding §3, k=b and a,b≥2 with n=ab over ℂ. Removing one selected letter from each block leaves an ordered (a−1)-block partition of the complement. An element of K∩gHg⁻¹ induces a block permutation that preserves the row-intersection sizes in each column. Conversely choose bijections between equal-sized cells to realize any such column permutation. The kernel is K∩gPg⁻¹, the product of symmetric groups in the intersection cells. On the transversal this yields the diagonal compatibility of the two S_b actions and the residual quotient action in (6). Lemmas 5 and 6 give the inflation and induction arguments. Only the second factor changes in the induction step.\n\nProofs.FiniteParabolicIntersectionBlocks imports FiniteParabolicIntersectionBlocks. For two finite families of nonempty disjoint blocks with the same finite union in ℕ, it equates the meet of the block subgroups in Perm ℕ to the supremum of the intersections' block subgroups. Transport to the supported permutations of the finite carrier and use the formula for the kernel of the full stabilizer. https://github.com/Alphabeta-Math/mackey-bimodule-diagrams-lean/blob/e365e037251b6961dd46aad7dd37066d28745dcf/Proofs/FiniteParabolicIntersectionBlocks.lean#L34-L45\n\n@FiniteParabolicIntersectionBlocks : ∀ {ι : Type u_1} {κ : Type u_2} [Finite ι] [Finite κ] (X : Finset ℕ)\n  (A : ι → Finset ℕ) (B : κ → Finset ℕ),\n  (∀ (i : ι), (A i).Nonempty) →\n    (∀ (j : κ), (B j).Nonempty) →\n      (Pairwise fun i i' => Disjoint (A i) (A i')) →\n        (Pairwise fun j j' => Disjoint (B j) (B j')) →\n          (∀ (n : ℕ), n ∈ X ↔ ∃ i, n ∈ A i) →\n            (∀ (n : ℕ), n ∈ X ↔ ∃ j, n ∈ B j) →\n              have blockSym := fun S => Equiv.Perm.ofSubtype.range;\n              (⨆ i, blockSym (A i)) ⊓ ⨆ j, blockSym (B j) = ⨆ i, ⨆ j, blockSym (A i ∩ B j)",
+          "url": "https://arxiv.org/pdf/2110.01055v2#page=5"
+        }
+      },
+      {
+        "id": "TwoElementTransversalCharacter",
+        "title": "The character of the two-element transversal",
+        "article": {
+          "statement": "Denote by $G_1=\\operatorname{Sym}\\{1,\\ldots,b\\} $ and $G_2=\\operatorname{Sym}{\\{b +1,\\ldots, 2b\\}}$, both isomorphic to $S_b$. Recall that a basis of $U=U_{\\nu, 2}$ is $\\{e_{t_{T(\\tau)}} \\mid \\tau \\in G_2,\\,t\\in\\operatorname{SYT}(\\nu)\\}$.\n\nWe determine the values of the $G_1\\times G_2$-character $\\chi$ of $U$ which then helps us to identify the decomposition of $U$ into irreducible modules. Let $\\chi^{\\nu}$ denote the irreducible character of the Specht module $S^{\\nu}$. We claim that for $(g_1,g_2)\\in G_1\\times G_2$\n\n$$\\chi(g_1,g_2)=\\begin{cases}0,&\\text{if } g_1,g_2\\text{ are of different cycle structure;}\\\\ |C_{S_b}(g_1)|\\chi^\\nu(g_1),&\\text{if } g_1,g_2\\text{ are of the same cycle structure.}\\end{cases}$$",
+          "locator": "Pál Hegedüs and Sai Praveen Madireddi, Some Properties of Generalized Foulkes Module, arXiv:2110.01055v2, §3, p. 6, unnumbered character claim in the proof of Theorem 1.\n\nHere U=U_{ν,2}. Reindex the distinct symmetric groups by shifting the labels b positions. The trace has contributions only from fixed matching indices. The conjugators for a fixed pair are empty for different cycle types and form a centralizer torsor for equal types. Use Mathlib's Equiv.Perm.isConj_iff_cycleType_eq to connect the conjugacy condition with the printed formula. The character identity is the input to the pairings that give (3).",
+          "url": "https://arxiv.org/pdf/2110.01055v2#page=6"
+        }
+      },
+      {
+        "id": "TransversalRestrictionDecomposition",
+        "title": "The generalized Foulkes transversal decomposition",
+        "article": {
+          "statement": "Theorem 1. Let $k=b$ and as above, $U_{\\nu,a}=V_{\\nu,a}^{(1^b)}$. Then\n\n$$U_{\\nu, a} \\cong \\bigoplus_{\\mu,\\lambda\\vdash b} c_{\\mu, \\lambda}^{\\nu} S^{\\mu} \\times F_{\\lambda}^{a-1}.\\tag{2}$$\n\nIn particular, for $a=2$\n\n$$U_{\\nu, 2} \\cong \\bigoplus_{\\mu,\\lambda\\vdash b} c_{\\mu, \\lambda}^{\\nu} S^{\\mu} \\times S^{\\lambda}.\\tag{3}$$",
+          "locator": "Pál Hegedüs and Sai Praveen Madireddi, Some Properties of Generalized Foulkes Module, arXiv:2110.01055v2, §1, p. 2, Theorem 1, equations (2) and (3).\n\nIn the surrounding text n=ab, the coefficients are complex, ν,μ,λ⊢b, and c^ν_{μ,λ} is the multiplicity of S^ν in the internal S_b tensor product S^μ⊗S^λ. The product in the decomposition is exterior. The selected proof uses the matching basis and trace for a=2, the exhaustion by outer-product simples, and the induction after inflation in Lemma 9. For a=2 the identity F^1_λ=S^λ is the introductory convention. Use Schur and Maschke to turn character pairings into multiplicities. In a symmetric group inverse elements are conjugate.\n\nCached mathlib is Apache-2.0. Rep.ind, Rep.res, Rep.indResHomEquiv, Rep.indResAdjunction and Rep.coinvariantsTensorIndIso are in RepresentationTheory/Induced.lean and Rep/Res.lean. The induction–restriction equivalence is Frobenius reciprocity for morphisms. Representation.ofMulAction constructs permutation representations, Representation.tprod builds tensor products after pulling back along the two projections, and Maschke supplies semisimplicity in characteristic zero. FDRep.scalar_product_char_eq_finrank_equivariant and FDRep.char_orthonormal are in Character.lean. Finite group and invertible group order are needed in both results, and the latter also requires an algebraically closed coefficient field and simple representations. Use the inverse argument in the character pairing. Equiv.Perm.isConj_iff_cycleType_eq is in GroupTheory/Perm/Cycle/Type.lean. SemidirectProduct, PiTensorProduct.map and PiTensorProduct.reindex are available. RegularWreathProduct is indexed by the underlying outer group and is therefore a different action from S_b on b positions. The permutation wreath requires the action on Fin b and its embedding as the block stabilizer. Wreath tensor powers would require a representation law combining the factorwise maps and reindexing by the semidirect action. That construction is an optional route, since the module in this source inflates a top Specht module with trivial base. Cached Mathlib Young diagram and semistandard-tableau files were inspected and Lean source searched for Specht, polytabloids and Garnir. A symmetric-group Specht API, standard polytabloid spanning and the general vertical-strip induction theorem were not located there. https://github.com/leanprover-community/mathlib4/tree/65d730f7150f21fdfa32f3e73a3f549c1f96a0e9/Mathlib/RepresentationTheory",
+          "url": "https://arxiv.org/pdf/2110.01055v2#page=2"
+        }
+      },
+      {
+        "id": "OrdinaryFoulkesTransversalDecomposition",
+        "title": "The ordinary Foulkes transversal decomposition",
+        "article": {
+          "statement": "Corollary 2. Let $a,b \\in \\mathbb{N}$. The $(1^b)$-summand of the Foulkes module $F_{(b)}^a$ restricted to $S_b\\times S_{n-b}$ is\n\n$$U_{(b), a} \\cong \\bigoplus_{\\lambda \\vdash b} S^{\\lambda} \\times F_\\lambda^{a-1}$$\n\nIn particular, for $a = 2$\n\n$$U_{(b), 2} \\cong \\bigoplus_{\\lambda \\vdash b} S^{\\lambda} \\times S^{\\lambda}$$",
+          "locator": "Pál Hegedüs and Sai Praveen Madireddi, Some Properties of Generalized Foulkes Module, arXiv:2110.01055v2, §1, p. 2, Corollary 2.\n\nThis is the ordinary-module specialization indexed by the trivial top Specht module. Use Theorem 1 and self-duality of the complex Specht modules to reduce the Kronecker coefficient with output (b) to δ_{μ,λ}. The ambient restriction hypothesis is k=b<n, with a,b≥2 in the source construction. The decomposition concerns the transversal summand.\n\nBoth the complete arXiv v2 article and the Left to Solve target page and agent brief were read. The latter identifies the open general Specht decomposition for a,b>3. The owner specifies a uniform genuinely positive combinatorial rule. Frobenius reciprocity identifies the target multiplicity with the dimension of the H-fixed Specht space. Computing it by a uniformly positive combinatorial rule requires understanding the Specht relations in coordinates. This remains open for the full parameter and shape range. The sign-slice and column-extension results supply some cases. General signed formulas and restricted-shape or stable-range positive rules leave the general gap. Questions 14 and 15 are outside the selected chain. https://lefttosolve.com/p/arxiv-2110.01055\n\nTwo introductory defects, p. 1, are recorded as source annotations. The printed second equality is $$F_2^a = \\bigoplus_{\\substack{\\lambda \\vdash 2a\\\\ \\lambda_1+\\lambda_2=2a }} S^{\\lambda}.$$ The corrected sum is $\\bigoplus_{r=0}^{\\lfloor a/2\\rfloor} S^{(2a-2r,2r)}$, with a zero second part omitted. At a=2 the true dimension is 3, and the displayed summands total 6. The sentence in the following paragraph reads “Foulkes [2] conjectured that if $a \\leq b$ then $F_b^a$ can be embedded in $F_a^b$, for $a=2$ this is an immediate consequence of Thrall's result.” With the paper's convention the conjecture asks for $F_a^b$ to embed in $F_b^a$ for $a\\leq b$. At (a,b)=(2,3) the printed domain and codomain have dimensions 15 and 10 respectively. The public defects page returned HTTP 404. The supplied report foulkes-open-status-20261130.json was read.",
+          "url": "https://arxiv.org/pdf/2110.01055v2#page=2"
+        }
+      },
+      {
+        "id": "SignConstituentsSupportedOnTransversal",
+        "title": "Sign-factor constituents are supported on the transversal",
+        "article": {
+          "statement": "Lemma 10. The multiplicity of $S^{(1^b)} \\times S^{\\mu}$ in $F_{\\nu}^{a}$ is equal to the multiplicity of $S^{(1^b)} \\times S^{\\mu}$ in $U_{\\nu, a}$.",
+          "locator": "Pál Hegedüs and Sai Praveen Madireddi, Some Properties of Generalized Foulkes Module, arXiv:2110.01055v2, §4, p. 7, Lemma 10.\n\nThe proof uses the restriction of F^a_ν to S_b×S_(ab−b), which is implicit in the printed lemma. In any other intersection profile, two marked letters lie in one block. Their transposition fixes the fiber of the chosen nonzero coefficient. The orbit support from Lemma 6 and the decomposition (5) make the coefficient argument valid. Over ℂ a fixed nonzero coefficient cannot also be negated.",
+          "url": "https://arxiv.org/pdf/2110.01055v2#page=7"
+        }
+      },
+      {
+        "id": "RestrictedSignFactorMultiplicity",
+        "title": "The multiplicity of a sign-factor constituent in the restriction",
+        "article": {
+          "statement": "Corollary 11. The multiplicity of $S^{(1^b)} \\times S^{\\mu}$ in $F_\\nu^a \\downarrow_{S_b \\times S_{ab -b}}$ is the same as the multiplicity of $S^\\mu$ in $F_{\\nu^\\perp}^{a-1}$.",
+          "locator": "Pál Hegedüs and Sai Praveen Madireddi, Some Properties of Generalized Foulkes Module, arXiv:2110.01055v2, §4, p. 8, Corollary 11.\n\nCombine Lemma 10 and Theorem 1. Twisting a complex Specht module by sign conjugates its partition. The source uses ν⊥ for the conjugate of ν⊢b. The second factor has μ⊢(a−1)b. When ν=(1^b), the right-hand multiplicity is in the ordinary Foulkes module. This sign slice supplies the restriction side of Corollary 13.",
+          "url": "https://arxiv.org/pdf/2110.01055v2#page=8"
+        }
+      },
+      {
+        "id": "RegularInflationInductionYoungPermutation",
+        "title": "Induction of the inflated regular module gives a Young permutation module",
+        "article": {
+          "statement": "Lemma 12. Let $a, b \\in \\mathbb{N}$. Then\n\n$$\\operatorname{Inf}_{S_b}^{S_a \\wr S_b} M^{(1^b)} \\uparrow^{S_{ab}} \\cong M^{(a^b)}.$$",
+          "locator": "Pál Hegedüs and Sai Praveen Madireddi, Some Properties of Generalized Foulkes Module, arXiv:2110.01055v2, §4, p. 8, Lemma 12.\n\nThe preceding paragraph defines M^μ to be induction of the trivial representation of the Young subgroup S_μ. In particular M^(1^b) is the regular module of S_b. Inflation identifies this with induction of the trivial module from P=S_a^b to H=S_a≀S_b. Induction in stages gives the ordered-block permutation module on G/P, and the tabloid basis gives the source identification. Together with the embedding of each complex Specht module in the regular representation, this supplies equation (9).",
+          "url": "https://arxiv.org/pdf/2110.01055v2#page=8"
+        }
+      },
+      {
+        "id": "GeneralizedFoulkesConstituentRowBound",
+        "title": "The generalized Foulkes embedding and constituent row bound",
+        "article": {
+          "statement": "By the definition of the generalized Foulkes module and by Lemma 12,\n\n$$F_{\\nu}^a =\\operatorname{Inf}_{S_b}^{S_a \\wr S_b} S^{\\nu} \\uparrow^{S_{ab}}\\text{ embeds into }\\operatorname{Inf}_{S_b}^{S_a \\wr S_b} M^{(1^b)} \\uparrow^{S_{ab}}\\cong M^{(a^b)}.\\tag{9}$$\n\nSince for all simple constituents $S^\\lambda$ of $M^{(a^b)}$, $\\lambda$ has at most $b$ parts, this also holds for $F_{\\nu}^a$.",
+          "locator": "Pál Hegedüs and Sai Praveen Madireddi, Some Properties of Generalized Foulkes Module, arXiv:2110.01055v2, §4, p. 8, equation (9) and the first sentence following it in the proof of Corollary 13.\n\nLemma 12 identifies the ordered-block Young permutation module. Young's rule forces each constituent shape to dominate (a^b). At the b-th partial sum this gives at most b parts. This bound applies to the ordinary module and to both twists in the use of Corollary 13. The candidate finrank_hom_eq_kostkaNumber is in the inspected SymmetricGroupRep Kostka.lean, with compatibility and direct reuse still unverified.",
+          "url": "https://arxiv.org/pdf/2110.01055v2#page=8"
+        }
+      },
+      {
+        "id": "VerticalStripInductionWithinRowBound",
+        "title": "The vertical-strip induction constituent within the row bound",
+        "article": {
+          "statement": "By the Littlewood-Richardson Principle, [8, Theorem 16.4], all the constituents of $S^{(1^b)} \\times S^{\\mu} \\uparrow^{S_{(a+1)b}}$ have more than $b$ parts except for $S^{\\mu + (1^b)}$ which occurs with multiplicity $1$.",
+          "locator": "Pál Hegedüs and Sai Praveen Madireddi, Some Properties of Generalized Foulkes Module, arXiv:2110.01055v2, §4, p. 8, unnumbered Littlewood–Richardson specialization in the proof of Corollary 13.\n\nHere μ⊢ab with at most b parts for the stated exception, as used with the row bound in this proof. The vertical-strip Pieri rule adds b boxes in distinct rows. Among shapes of at most b rows the result must add one to each of the first b rows and hence has multiplicity one. With μ already longer than b, this induction has no constituents within the bound. This is the substantial external Littlewood–Richardson step in the source chain.",
+          "url": "https://arxiv.org/pdf/2110.01055v2#page=8"
+        }
+      },
+      {
+        "id": "FoulkesColumnExtensionMultiplicity",
+        "title": "Multiplicity preservation under a full-column extension and top twist",
+        "article": {
+          "statement": "Corollary 13. Let $\\mu^\\prime = \\mu + (1^b)$. The multiplicity of $S^{\\mu^\\prime}$ in $F_{\\nu^{\\perp}}^{a + 1}$ is the same as the multiplicity of $S^{\\mu}$ in $F_{\\nu}^{a}$.",
+          "locator": "Pál Hegedüs and Sai Praveen Madireddi, Some Properties of Generalized Foulkes Module, arXiv:2110.01055v2, §4, p. 8, Corollary 13.\n\nUse Corollary 11, the constituent bound, the vertical-strip specialization and Frobenius reciprocity Rep.indResHomEquiv. The partitions have μ⊢ab and ν⊢b, and (1^b) is added componentwise, including zero parts as needed. To reduce a multiplicity in the ordinary F^{a+1}_(b) at a shape of exactly b rows, remove the first column and take ν=(1^b). This step alternates the ordinary and sign-twisted modules and gives a partial reduction whenever the current shape has a full b-row column. Shapes with fewer than b rows can still have nonzero multiplicities. A uniform positive count for the full open target remains to be found.",
+          "url": "https://arxiv.org/pdf/2110.01055v2#page=8"
+        }
+      }
+    ]
+  },
+  "answer": {
+    "items": [
+      {
+        "id": "StandardSpechtPolytabloidBasis",
+        "title": "The standard polytabloid basis of a Specht module",
+        "kind": "theorem",
+        "main": true,
+        "article": {
+          "statement": "The set of standard $\\nu$-polytabloids, $B_{\\nu}$ = $\\{ e_t \\mid t\\in\\operatorname{SYT}(\\nu)\\}$ forms a basis of the Specht module $S^{\\nu}$.",
+          "locator": "Pál Hegedüs and Sai Praveen Madireddi, Some Properties of Generalized Foulkes Module, arXiv:2110.01055v2, §2, p. 3, unnumbered statement immediately before Lemma 5.\n\nSupplies the source basis for Lemmas 5 and 6. Section 2, p. 2, defines SYT(ν) as the set of standard ν-tableaux and recalls tableaux, tabloids and polytabloids. The introduction identifies complex symmetric-group simples by partitions and specifies the trivial and sign cases.\n\nblake-holman/SymmetricGroupRep, 741182c40fc3a561ef44da4a7994dd49c665e5f0, declares Lean and mathlib v4.32.2. Its sources explicitly give polytabloid, spechtModule : YoungDiagramOfSize n → SymmetricGroupRepresentation n, spechtModule_irreducible, existsUnique_iso_spechtModule, existsUnique_iso_spechtOuterTensor, linearIndependent_spechtStandardFamily, spechtModule_finrank_eq_card_standardYoungTableau, spechtModule_kronecker, spechtModule_singleRow, spechtModule_tensor_sign and spechtModule_transpose_iso_spechtSignTwist over ℂ. The independence and dimension statements can be combined to obtain the standard polytabloid basis. The package also includes FDRep.indResHomEquiv and finrank_hom_eq_kostkaNumber. The declaration spechtModule_pieri_vertical in Pieri.lean has the sign of S_2 and VerticalTwoStrip μ. For an arbitrary b, the representation-level Littlewood–Richardson theorem and the identification with vertical b-strips for the column partition are the route to check. A supplied AxiomAudit.lean contains guarded checks. Source inspection did not rerun these checks, the library is outside the pinned cache, and no license file was found in the pinned tree. Treat it as a candidate with unresolved direct reuse. https://github.com/blake-holman/SymmetricGroupRep/tree/741182c40fc3a561ef44da4a7994dd49c665e5f0/SymmetricGroupRep The general representation-level declaration is spechtModule_littlewoodRichardson {a b : ℕ} (μ : YoungDiagramOfSize a) (ν : YoungDiagramOfSize b) in LittlewoodRichardson.lean. It identifies induction of the outer product of these modules with the direct sum of the output Specht modules indexed by the Littlewood–Richardson tableau counts.",
+          "url": "https://arxiv.org/pdf/2110.01055v2#page=3"
+        },
+        "portal": null,
+        "deps": [],
+        "external": [
+          "MathlibRepOfMulAction"
+        ]
+      },
+      {
+        "id": "YoungSubgroupSimpleOuterProducts",
+        "title": "Simple modules of the product of two symmetric groups",
+        "kind": "theorem",
+        "main": true,
+        "article": {
+          "statement": "The simple modules of $S_k\\times S_{n-k}$ are the ones $S^\\mu\\times S^\\lambda$ coming from pairs of Specht modules.",
+          "locator": "Pál Hegedüs and Sai Praveen Madireddi, Some Properties of Generalized Foulkes Module, arXiv:2110.01055v2, §1, p. 2, preamble to Theorem 1.\n\nUsed to make the character calculation in Theorem 1 exhaustive. The source has μ⊢k and λ⊢n−k here, and × denotes the exterior tensor product with the two factors acting separately. Candidate declarations in the pinned SymmetricGroupRep source are spechtOuterTensor_irreducible and existsUnique_iso_spechtOuterTensor in ProductClassification.lean. The proof needs the Specht model, exterior tensor product and classification in the pinned environment.\n\nPhyslib (leanprover-community/physlib, Apache-2.0), ef0190f1b59a6504b8e4f7815a24fecbcce7f90c, declares Lean v4.36.0. Read its Lean tree and the source of Representation.prodMap and SlotAction.transform, plus invariance and Reynolds interfaces. The two cited declarations respectively give product actions and complex tensor-coordinate maps indexed by slots. No Specht or wreath-action implementation was found in the scoped read. The source is outside the v4.36.0-rc2 package cache. The similarly named meta-r0ze/physicslib f0891a41163ef1ec0b6051adc77869ed6329d8e9 was checked by tree and the two apparent Character/Frobenius hits, which has no identified supplier for the needed finite symmetric-group prerequisites. https://github.com/leanprover-community/physlib/tree/ef0190f1b59a6504b8e4f7815a24fecbcce7f90c/PhyslibAlpha/Mathematics\n\nmathlib-initiative/EtingofRepresentationTheory, Apache-2.0, 752fe269b3233f08f0795aa4bcdc5b4c84be7a50 uses Lean v4.32.2. Reviewed relevant files under SymmetricGroup, Induction, InductionCoinduction and TensorPower. PartitionCharacterPolynomial.lean has partitionFDRep (n : ℕ) (la : Nat.Partition n) : FDRep ℂ (Equiv.Perm (Fin n)) in the namespace RepresentationTheory.SymmetricGroup.PartitionCharacterPolynomial.SymmetricGroup.PartitionCharacter, with partitionFDRep_simple and character formulas for its partition submodule model. A comparison to the source's labeled polytabloids and the desired basis would be additional. Transitivity.lean has exists_induction_transitivity_intertwiner under subgroup inclusions, and InductionCoinduction/FiniteIndexEquivalences.lean supplies indVEquivCoindV for subgroup finite index. TensorPowerRepresentations.lean has tensorPowerRepresentation for the diagonal action of a monoid on a tensor power over a commutative ring. LinearAlgebra/TensorPower/PermutationTrace.lean extends the trace calculation to factorwise endomorphisms composed with a slot permutation, with a finite-dimensional module over a field. The latter supplies a trace identity, so a separate proof must assemble those maps into a wreath representation. These declarations are source-inspected candidates outside the pinned cache. https://github.com/mathlib-initiative/EtingofRepresentationTheory/tree/752fe269b3233f08f0795aa4bcdc5b4c84be7a50/RepresentationTheory\n\nThe tristan-f-r/specht hit at 5f89e8678d7e5a272ee106b1e7b3d166e7409329 is Specht's matrix unitary-similarity criterion and its reverse direction has a sorry. The bounded Foulkes code search in the owner report found a conditional surjectivity/uniqueness result in lean-quality-indicators. Neither is a supplier for symmetric-group Specht multiplicities. The owner binary wreath mixed-Hom repository gives orbit and balanced-tensor tools in a binary tower. Its inspected declarations do not furnish the arbitrary S_b action on b tensor factors. No repository outside the cached owner project and mathlib was built or imported.",
+          "url": "https://arxiv.org/pdf/2110.01055v2#page=2"
+        },
+        "portal": null,
+        "deps": [],
+        "external": [
+          "MathlibRepRes",
+          "MathlibTensorRepresentation",
+          "MathlibMaschkeSemisimplicity",
+          "MathlibSpechtSchurDimensions"
+        ]
+      },
+      {
+        "id": "InflatedSpechtPolytabloidBasis",
+        "title": "The basis of the inflated Specht module",
+        "kind": "theorem",
+        "main": true,
+        "article": {
+          "statement": "Lemma 5. The inflation $\\operatorname{Inf}_{S_b}^{S_a \\wr S_b} S^{\\nu}$ has basis $B_{\\nu,X} = \\{ e_{t_X} \\mid t\\in\\operatorname{SYT}(\\nu)\\}$ in the vector space $V$ of $\\nu$-“polytabloids.”",
+          "locator": "Pál Hegedüs and Sai Praveen Madireddi, Some Properties of Generalized Foulkes Module, arXiv:2110.01055v2, §2, p. 3, Lemma 5.\n\nHere X∈H is fixed and selects the embedded wreath product that permutes its blocks. Definition 4, p. 3, supplies the replacement t_X and its polytabloid, with V based on the substituted tabloids. The quoted Lemma 5 calls V the vector space of ν-“polytabloids.” Construct the relabeling into the subspace of the tabloid space and verify equivariance via the block quotient to S_b. The convention on p. 2 is σX=(X_{σ(1)},…,X_{σ(b)}). With function composition of permutations in Lean this is right reindexing. Check the action direction at the quotient and relabeling. The permutation wreath construction uses the action of S_b on Fin b and the associated semidirect product. Mathlib's RegularWreathProduct uses the underlying group as the index type.",
+          "url": "https://arxiv.org/pdf/2110.01055v2#page=3"
+        },
+        "portal": null,
+        "deps": [
+          "StandardSpechtPolytabloidBasis"
+        ],
+        "external": [
+          "MathlibRepRes",
+          "MathlibSemidirectProjection"
+        ]
+      },
+      {
+        "id": "GeneralizedFoulkesPolytabloidModel",
+        "title": "The induced polytabloid model and its orbit-supported basis",
+        "kind": "theorem",
+        "main": true,
+        "article": {
+          "statement": "Lemma 6. Fix a partition $\\nu\\vdash b$ and a $\\nu$-tableau $t$. Let $V_0=\\langle e_{t_X}\\mid X\\in H\\rangle\\leq V$. Then $V_0$ is $S_n$-invariant and as an $S_n$-module it is isomorphic to the generalized Foulkes module $F_{\\nu}^ a = \\operatorname{Inf}_{S_b}^{S_a \\wr S_b} S^{\\nu} \\uparrow^{S_{n}}$. Further, $B_{\\nu}^a = \\{e_{s_Z} \\mid Z \\in I, s \\in\\operatorname{SYT}(\\nu)\\}$ is a basis of $V_0\\cong F_{\\nu}^a$ such that if $t$ is a $\\nu$-tableau, $X\\in H$ and \n\n$$e_{t_X} = \\sum_{e_{s_Z}\\in B_\\nu^a} c_{s,Z} e_{s_{Z}}$$\n\nthen $c_{s,Z}=0$ unless $X$ is in the $S_b$-orbit of $Z$.",
+          "locator": "Pál Hegedüs and Sai Praveen Madireddi, Some Properties of Generalized Foulkes Module, arXiv:2110.01055v2, §2, pp. 3–4, Lemma 6.\n\nThis is the source model and fiber support used in equations (1)/(5), Lemma 9 and Lemma 10. The p. 2 convention is a,b≥2, n=ab, H=H_b^a the ordered partitions into b blocks of size a, and I=I_b^a a set of representatives for reindexing by S_b. The introduction, p. 1, fixes complex coefficients and gives the following module definitions. The Foulkes module $F_{b}^{a}$ is the permutation module of $S_{n}$ acting on the set of partitions of type $(a^b)$, that is on partitions of $\\{1, 2, \\ldots, n\\}$ into $b$ sets of size $a$ each. The $\\nu$-generalized Foulkes module is the induced module of this inflation to $S_{n}$, in formula, $F_\\nu^a = \\operatorname{Inf}_{S_b}^{S_a \\wr S_b} S^{\\nu} \\uparrow^{S_{n}}$. When $\\nu = (b)$, we recover the original Foulkes module, $F_{(b)}^a=F_b^a$. If, however, $a=1$ then $S_a\\wr S_b=S_{b}$ and $F_\\nu^1=S^\\nu$.\n\nUse Rep.res along the wreath quotient to implement inflation and Rep.ind along the block-stabilizer inclusion. Identify induction of the trivial module with the complex permutation module on the unordered partitions. Induction for a fixed orbit of labeled polytabloids gives the generalized model. Mathlib gives the induction adjunction and the coinvariant comparison. To transport the owner orbit sums to trivial-right-module induction, verify the balanced quotient, actions and normalization on generators.\n\nThe owner declarations were imported from the existing Lean 4.36.0-rc2 cache with mathlib 65d730f7150f21fdfa32f3e73a3f549c1f96a0e9. Their source files match the public pinned revision byte for byte. The four requested declarations use only propext, Classical.choice and Quot.sound. The owner supplied the local library. A public license was not identified in the reviewed README or top-level LICENSE URL. The checked types follow the supplier descriptions.\n\nProofs.InductionBimoduleOrbitSumBasis imports InductionBimoduleOrbitSumBasis. The maps concern the complex group algebras as left regular modules with twisted right actions of the same H under two conjugated embeddings. The finite-orbit-indexed basis evaluates by right multiplication by the sum. A supported dot corresponds to a singleton orbit, and finite H gives diagram realizations. To use an orbit sum after induction of the trivial right input, pass to the balanced tensor or coinvariant quotient and verify the resulting action and normalization. Inferring a basis of permutation-module or Specht Hom spaces from the bimodule type alone would be invalid. https://github.com/Alphabeta-Math/mackey-bimodule-diagrams-lean/blob/e365e037251b6961dd46aad7dd37066d28745dcf/Proofs/InductionBimoduleOrbitSumBasis.lean#L318-L352\n\n@InductionBimoduleOrbitSumBasis : ∀ {U : Type u_1} [inst : Group U] (H G : Subgroup U) (α β : U)\n  (hα : ∀ (h : ↥H), α * ↑h * α⁻¹ ∈ G) (hβ : ∀ (h : ↥H), β * ↑h * β⁻¹ ∈ G),\n  let A := MonoidAlgebra ℂ ↥H;\n  let B := MonoidAlgebra ℂ ↥G;\n  have a := MackeyDiagrams.ConjEmbedding.ofConjugator α hα;\n  have b := MackeyDiagrams.ConjEmbedding.ofConjugator β hβ;\n  have φ := MonoidAlgebra.mapDomainAlgHom ℂ ℂ a.toHom;\n  have ψ := MonoidAlgebra.mapDomainAlgHom ℂ ℂ b.toHom;\n  have orbit := fun g => Set.range fun h => a.toHom h * g * (b.toHom h)⁻¹;\n  let OrbitIndex := { s // ∃ g, ↑s = orbit g };\n  have orbitSum := fun i => ∑ g ∈ ↑i, MonoidAlgebra.single g 1;\n  have HomSpace :=\n    { carrier := {f | (∀ (s x : B), f (s * x) = s * f x) ∧ ∀ (r : A) (x : B), f (x * φ r) = f x * ψ r}, add_mem' := ⋯,\n      zero_mem' := ⋯, smul_mem' := ⋯ };\n  ∃ basis,\n    (∀ (i : OrbitIndex) (x : B), ↑(basis i) x = x * orbitSum i) ∧\n      (∀ (g : ↥G), (∃ d, d.element = g) ↔ orbit g = {g}) ∧\n        (Finite ↥H → ∀ (i : OrbitIndex), ∃ d, ∀ (x : B), d.eval.toLinearMap x.coeff = (↑(basis i) x).coeff)",
+          "url": "https://arxiv.org/pdf/2110.01055v2#page=3"
+        },
+        "portal": null,
+        "deps": [
+          "InflatedSpechtPolytabloidBasis"
+        ],
+        "external": [
+          "MathlibRepInd",
+          "MathlibRepIndResHomEquiv",
+          "MathlibOrbitStabilizer",
+          "MathlibRepOfMulAction"
+        ]
+      },
+      {
+        "id": "IntersectionProfileRestrictionDecomposition",
+        "title": "Restriction by block-intersection partition type",
+        "kind": "theorem",
+        "main": true,
+        "article": {
+          "statement": "Note that $X\\in P_\\lambda$, $\\sigma\\in S_b$ implies $\\sigma X\\in P_\\lambda$, so $I\\cap P_\\lambda$ is a set of representatives of $S_b$-orbits of $H$ that lie in $P_\\lambda$. The set $\\{ e_{t_{X}} \\mid X \\in I\\cap P_{\\lambda},\\, t\\in\\operatorname{SYT}(\\nu)\\}$ is a basis of $V_{\\nu, a}^{\\lambda}$. Indeed, the vector space they generate is $S_k\\times S_{n-k}$-invariant and\n\n$$\\bigcup_{\\lambda\\in\\Omega_k} \\{ e_{t_{X}} \\mid X \\in I\\cap P_{\\lambda},\\, t\\in\\operatorname{SYT}(\\nu)\\}=B_\\nu^a.$$\n\nThe mentioned decomposition is thus\n\n$$F_{\\nu}^a \\downarrow_{S_k \\times S_{n-k} } = \\bigoplus_{\\lambda \\in \\Omega_k} V_{\\nu, a}^{\\lambda}.\\tag{5}$$\n\nFor an integer $0<k<n$ we define $\\Omega_k$ as the set of partitions of $k$ which are subpartitions of $(a^b)$, that is all parts are of size less than or equal to $a$. Then the restriction of the generalized Foulkes module to $S_k\\times S_{n-k}$ has a natural decomposition (see below, Definition 7) indexed by $\\Omega_k$:\n\n$$F_{\\nu}^a \\downarrow_{S_k \\times S_{n-k} } = \\bigoplus_{\\lambda \\in \\Omega_k} V_{\\nu, a}^{\\lambda}\\tag{1}$$",
+          "locator": "Pál Hegedüs and Sai Praveen Madireddi, Some Properties of Generalized Foulkes Module, arXiv:2110.01055v2, §1, p. 1, equation (1) and §2, pp. 4–5, equation (5) after Definition 7.\n\nThe result is announced as (1), p. 1, for 0<k<n, and proved as (5), p. 5, after the range 1<k<ab on p. 4. The selected application has k=b and a,b≥2. The k=1 extension has the unique profile (1). Definition 7, p. 4, defines the generating set P_λ and the submodule V_{ν,a}^λ by taking the partition type of the intersections with {1,…,k}. The parts are the nonzero sizes, sorted. The full condition of being a subpartition of (a^b) also bounds the number of parts by b. Section 5, p. 9, identifies this as the Mackey decomposition.\n\nFor G=S_ab, K=S_k×S_(n−k), P=S_a^b and H=S_a≀S_b, use the classical James–Kerber intersection matrix at K\\G/P, then prove that the quotient to K\\G/H takes column-permutation orbits. The column sums are a and the row sums are k,n−k, so the sorted positive first-row entries determine the orbit. To match the source submodule with its Mackey summand, transport the complex group action and the inflated Specht module on its corresponding orbit. P is parabolic and H contains block permutations as well. The stabilizer argument for H appears in the dependency notes for Lemma 9.\n\nThe owner declarations were imported from the existing Lean 4.36.0-rc2 cache with mathlib 65d730f7150f21fdfa32f3e73a3f549c1f96a0e9. Their source files match the public pinned revision byte for byte. The four requested declarations use only propext, Classical.choice and Quot.sound. The owner supplied the local library. A public license was not identified in the reviewed README or top-level LICENSE URL. The checked types follow the supplier descriptions.\n\nProofs.GeneralizedMackeyDecomposition imports the declaration GeneralizedMackeyDecomposition. For ambient groups and given conjugated subgroup inclusions and double-coset representatives, it gives the equivariant bimodule splitting with explicit projections/inclusions and a natural induction–restriction Mackey isomorphism. It handles H directly once its quotient representatives and intersections are supplied. https://github.com/Alphabeta-Math/mackey-bimodule-diagrams-lean/blob/e365e037251b6961dd46aad7dd37066d28745dcf/Proofs/GeneralizedMackeyDecomposition.lean#L420-L521\n\nProofs.OrdinaryMackeyDecomposition imports OrdinaryMackeyDecomposition, a checked companion for ordinary restriction of induction. Choose the isomorphism for K,H≤G, then identify the index and summands with the source. https://github.com/Alphabeta-Math/mackey-bimodule-diagrams-lean/blob/e365e037251b6961dd46aad7dd37066d28745dcf/Proofs/OrdinaryMackeyDecomposition.lean#L372\n\nProofs.ParabolicDoubleCosetRepresentatives imports ParabolicDoubleCosetRepresentatives. It assumes positive, pairwise-disjoint blocks covering a finite carrier on both sides. It returns the equivalence with prescribed-margin matrices, the intersection-entry formula, and a representative using ranks in the two block partitions. Apply at (K,P). Quotient by columns as a separate finite group argument. https://github.com/Alphabeta-Math/mackey-bimodule-diagrams-lean/blob/e365e037251b6961dd46aad7dd37066d28745dcf/Proofs/ParabolicDoubleCosetRepresentatives.lean#L349-L374\n\n@GeneralizedMackeyDecomposition : ∀ {U : Type u_1} [inst : Group U] (K H G : Subgroup U) (α β : U),\n  let Kα := Subgroup.map (MulEquiv.toMonoidHom (MulAut.conj α)) K;\n  let Hβ := Subgroup.map (MulEquiv.toMonoidHom (MulAut.conj β)) H;\n  ∀ (hK : Kα ≤ G) (hH : Hβ ≤ G),\n    have a := MackeyDiagrams.ConjEmbedding.ofConjugator α ⋯;\n    have b := MackeyDiagrams.ConjEmbedding.ofConjugator β ⋯;\n    have A := Subgroup.comap G.subtype Kα;\n    have B := Subgroup.comap G.subtype Hβ;\n    let J := DoubleCoset.Quotient ↑A ↑B;\n    ∀ (σ : J → ↥G),\n      (∀ (j : J), DoubleCoset.mk A B (σ j) = j) →\n        let L := fun j => Kα ⊓ Subgroup.map (MulEquiv.toMonoidHom (MulAut.conj (↑(σ j) * β))) H;\n        have l := fun j => MackeyDiagrams.ConjEmbedding.ofConjugator α⁻¹ ⋯;\n        have r := fun j =>\n          let s := σ j;\n          MackeyDiagrams.ConjEmbedding.ofConjugator (β⁻¹ * (↑s)⁻¹) ⋯;\n        let down := MackeyDiagrams.Word.down a;\n        let up := MackeyDiagrams.Word.up b;\n        let M := down.tensor up;\n        let Mj := fun j => (MackeyDiagrams.Word.up (l j)).tensor (MackeyDiagrams.Word.down (r j));\n        let W := M.basis;\n        let Wj := fun j => (Mj j).basis;\n        let V := W.carrier →₀ ℂ;\n        let Vj := fun j => (Wj j).carrier →₀ ℂ;\n        let groupAlgebra := MonoidAlgebra ℂ ↥G;\n        have coordinates :=\n          Finsupp.domLCongr (MackeyDiagrams.Generator.mixedEquiv a b) ≪≫ₗ (MonoidAlgebra.coeffLinearEquiv ℂ).symm;\n        have groupAlgebraAction := fun g x =>\n          (MonoidAlgebra.of ℂ ↥G) (a.toHom g.1) * x * (MonoidAlgebra.of ℂ ↥G) (b.toHom g.2)⁻¹;\n        let Mod := fun S => ModuleCat (MonoidAlgebra ℂ ↥S);\n        have Res := fun {S T} f => ModuleCat.restrictScalars (MonoidAlgebra.mapDomainAlgHom ℂ ℂ f.toHom).toRingHom;\n        have Ind := fun {S T} f =>\n          (Rep.ofModuleMonoidAlgebra.comp (Rep.indFunctor ℂ f.toHom)).comp Rep.toModuleMonoidAlgebra;\n        have summand := fun j => (Res (r j)).comp (Ind (l j));\n        (∀ (g : ↥K × ↥H) (x : V),\n            coordinates ((MackeyDiagrams.Biset.actLinear ℂ W g) x) = groupAlgebraAction g (coordinates x)) ∧\n          ∃ projection inclusion,\n            have straight := (MackeyDiagrams.Diagram.id down).horizontal (MackeyDiagrams.Diagram.id up);\n            have term := fun x j => ((projection j).vertical (inclusion j)).eval.toLinearMap x;\n            (∃ (finite : ∀ (x : V), (Function.support (term x)).Finite),\n                ∀ (x : V), straight.eval.toLinearMap x = ⋯.toFinset.sum (term x)) ∧\n              (∀ (j : J), ((inclusion j).vertical (projection j)).eval = (MackeyDiagrams.Diagram.id (Mj j)).eval) ∧\n                (∀ (i j : J),\n                    i ≠ j →\n                      ((inclusion i).vertical (projection j)).eval = (MackeyDiagrams.Diagram.zero (Mj i) (Mj j)).eval) ∧\n                  (∃ e,\n                      (∀ (x : V) (j : J), (e (coordinates x)) j = (projection j).eval.toLinearMap x) ∧\n                        ∀ (g : ↥K × ↥H) (x : groupAlgebra) (j : J),\n                          (e (groupAlgebraAction g x)) j = (MackeyDiagrams.Biset.actLinear ℂ (Wj j) g) ((e x) j)) ∧\n                    Nonempty ((Ind b).comp (Res a) ≅ ∐ summand)\nParabolicDoubleCosetRepresentatives : ∀ (X : Finset ℕ) (r c : ℕ) (A : Fin r → Finset ↥X) (B : Fin c → Finset ↥X),\n  (∀ (i : Fin r), (A i).Nonempty) →\n    (∀ (j : Fin c), (B j).Nonempty) →\n      (Pairwise fun i i' => Disjoint (A i) (A i')) →\n        (Pairwise fun j j' => Disjoint (B j) (B j')) →\n          (∀ (x : ↥X), ∃ i, x ∈ A i) →\n            (∀ (x : ↥X), ∃ j, x ∈ B j) →\n              let G := Equiv.Perm ↥X;\n              have blockSym := fun S => Equiv.Perm.ofSubtype.range;\n              have K := ⨆ i, blockSym (A i);\n              have H := ⨆ j, blockSym (B j);\n              let Mat :=\n                { R // (∀ (i : Fin r), Finset.univ.sum (R i) = (A i).card) ∧ ∀ (j : Fin c), ∑ i, R i j = (B j).card };\n              have rank := fun S x => ↑((S.orderIsoOfFin ⋯).symm x);\n              ∃ classify,\n                (∀ (σ : G) (i : Fin r) (j : Fin c),\n                    ↑(classify (DoubleCoset.mk K H σ)) i j = (A i ∩ Finset.map (Equiv.toEmbedding σ) (B j)).card) ∧\n                  ∀ (R : Mat),\n                    ∃ σ,\n                      DoubleCoset.mk K H σ = classify.symm R ∧\n                        ∀ (i : Fin r) (j : Fin c) (x : ↥(A i)) (y : ↥(B j)),\n                          σ ↑y = ↑x ↔ ∃ k, rank (A i) x = ∑ j' < j, ↑R i j' + ↑k ∧ rank (B j) y = ∑ i' < i, ↑R i' j + ↑k",
+          "url": "https://arxiv.org/pdf/2110.01055v2#page=5"
+        },
+        "portal": null,
+        "deps": [
+          "GeneralizedFoulkesPolytabloidModel"
+        ],
+        "external": [
+          "OwnerParabolicDoubleCosets",
+          "OwnerGeneralizedMackey",
+          "MathlibGroupAlgebraEquivalence",
+          "MathlibRepRes"
+        ]
+      },
+      {
+        "id": "TwoElementTransversalMatchingBasis",
+        "title": "Matching representatives and basis for the transversal at a = 2",
+        "kind": "theorem",
+        "main": true,
+        "article": {
+          "statement": "It is clear that the set $\\{T(\\tau) \\mid \\tau \\in \\operatorname{Sym}(\\{b+1, \\ldots, 2b\\})\\}$ is a full set of representatives of the $S_b$ orbits of $H_b^2\\cap P_{(1^b)}^2$. So $\\{e_{t_{T(\\tau)}} \\mid \\tau \\in \\operatorname{Sym}(\\{b+1, \\ldots, 2b\\}),\\, t\\in\\operatorname{SYT}(\\nu)\\}$ is a basis of $U_{\\nu,2}$.",
+          "locator": "Pál Hegedüs and Sai Praveen Madireddi, Some Properties of Generalized Foulkes Module, arXiv:2110.01055v2, §3, p. 5, unnumbered statement following Definition 8.\n\nThe representative T(τ) comes from Definition 8. Its blocks are the pairs {i,τ(b+i)} for 1≤i≤b. Each matching has exactly one such labeling, so the block-orbit representative basis follows from (5). This fixes the basis for the trace in Theorem 1 and the reference action in Lemma 9.",
+          "url": "https://arxiv.org/pdf/2110.01055v2#page=5"
+        },
+        "portal": null,
+        "deps": [
+          "IntersectionProfileRestrictionDecomposition"
+        ],
+        "external": []
+      },
+      {
+        "id": "TransversalInflationInduction",
+        "title": "Transversal inflation and induction from the two-element case",
+        "kind": "theorem",
+        "main": true,
+        "article": {
+          "statement": "Lemma 9. Let $a, b \\in \\mathbb{N}$, $\\nu$ a partition of $b$. Then\n\n$$U_{\\nu, a} \\cong \\operatorname{Inf}_{S_b \\times S_b}^{S_b \\times (S_{a-1} \\wr S_b)} U_{\\nu, 2} \\uparrow^{S_b \\times S_{n-b}}\\tag{6}$$",
+          "locator": "Pál Hegedüs and Sai Praveen Madireddi, Some Properties of Generalized Foulkes Module, arXiv:2110.01055v2, §3, pp. 5–6, Lemma 9, equation (6).\n\nIn the surrounding §3, k=b and a,b≥2 with n=ab over ℂ. Removing one selected letter from each block leaves an ordered (a−1)-block partition of the complement. An element of K∩gHg⁻¹ induces a block permutation that preserves the row-intersection sizes in each column. Conversely choose bijections between equal-sized cells to realize any such column permutation. The kernel is K∩gPg⁻¹, the product of symmetric groups in the intersection cells. On the transversal this yields the diagonal compatibility of the two S_b actions and the residual quotient action in (6). Lemmas 5 and 6 give the inflation and induction arguments. Only the second factor changes in the induction step.\n\nProofs.FiniteParabolicIntersectionBlocks imports FiniteParabolicIntersectionBlocks. For two finite families of nonempty disjoint blocks with the same finite union in ℕ, it equates the meet of the block subgroups in Perm ℕ to the supremum of the intersections' block subgroups. Transport to the supported permutations of the finite carrier and use the formula for the kernel of the full stabilizer. https://github.com/Alphabeta-Math/mackey-bimodule-diagrams-lean/blob/e365e037251b6961dd46aad7dd37066d28745dcf/Proofs/FiniteParabolicIntersectionBlocks.lean#L34-L45\n\n@FiniteParabolicIntersectionBlocks : ∀ {ι : Type u_1} {κ : Type u_2} [Finite ι] [Finite κ] (X : Finset ℕ)\n  (A : ι → Finset ℕ) (B : κ → Finset ℕ),\n  (∀ (i : ι), (A i).Nonempty) →\n    (∀ (j : κ), (B j).Nonempty) →\n      (Pairwise fun i i' => Disjoint (A i) (A i')) →\n        (Pairwise fun j j' => Disjoint (B j) (B j')) →\n          (∀ (n : ℕ), n ∈ X ↔ ∃ i, n ∈ A i) →\n            (∀ (n : ℕ), n ∈ X ↔ ∃ j, n ∈ B j) →\n              have blockSym := fun S => Equiv.Perm.ofSubtype.range;\n              (⨆ i, blockSym (A i)) ⊓ ⨆ j, blockSym (B j) = ⨆ i, ⨆ j, blockSym (A i ∩ B j)",
+          "url": "https://arxiv.org/pdf/2110.01055v2#page=5"
+        },
+        "portal": null,
+        "deps": [
+          "GeneralizedFoulkesPolytabloidModel",
+          "IntersectionProfileRestrictionDecomposition",
+          "TwoElementTransversalMatchingBasis"
+        ],
+        "external": [
+          "OwnerFiniteIntersectionBlocks",
+          "MathlibRepRes",
+          "MathlibRepInd",
+          "MathlibRepIndResHomEquiv",
+          "MathlibSemidirectProjection"
+        ]
+      },
+      {
+        "id": "TwoElementTransversalCharacter",
+        "title": "The character of the two-element transversal",
+        "kind": "theorem",
+        "main": true,
+        "article": {
+          "statement": "Denote by $G_1=\\operatorname{Sym}\\{1,\\ldots,b\\} $ and $G_2=\\operatorname{Sym}{\\{b +1,\\ldots, 2b\\}}$, both isomorphic to $S_b$. Recall that a basis of $U=U_{\\nu, 2}$ is $\\{e_{t_{T(\\tau)}} \\mid \\tau \\in G_2,\\,t\\in\\operatorname{SYT}(\\nu)\\}$.\n\nWe determine the values of the $G_1\\times G_2$-character $\\chi$ of $U$ which then helps us to identify the decomposition of $U$ into irreducible modules. Let $\\chi^{\\nu}$ denote the irreducible character of the Specht module $S^{\\nu}$. We claim that for $(g_1,g_2)\\in G_1\\times G_2$\n\n$$\\chi(g_1,g_2)=\\begin{cases}0,&\\text{if } g_1,g_2\\text{ are of different cycle structure;}\\\\ |C_{S_b}(g_1)|\\chi^\\nu(g_1),&\\text{if } g_1,g_2\\text{ are of the same cycle structure.}\\end{cases}$$",
+          "locator": "Pál Hegedüs and Sai Praveen Madireddi, Some Properties of Generalized Foulkes Module, arXiv:2110.01055v2, §3, p. 6, unnumbered character claim in the proof of Theorem 1.\n\nHere U=U_{ν,2}. Reindex the distinct symmetric groups by shifting the labels b positions. The trace has contributions only from fixed matching indices. The conjugators for a fixed pair are empty for different cycle types and form a centralizer torsor for equal types. Use Mathlib's Equiv.Perm.isConj_iff_cycleType_eq to connect the conjugacy condition with the printed formula. The character identity is the input to the pairings that give (3).",
+          "url": "https://arxiv.org/pdf/2110.01055v2#page=6"
+        },
+        "portal": null,
+        "deps": [
+          "TwoElementTransversalMatchingBasis",
+          "GeneralizedFoulkesPolytabloidModel"
+        ],
+        "external": [
+          "MathlibTraceInFiniteBasis",
+          "MathlibPermutationCycleConjugacy"
+        ]
+      },
+      {
+        "id": "TransversalRestrictionDecomposition",
+        "title": "The generalized Foulkes transversal decomposition",
+        "kind": "theorem",
+        "main": true,
+        "article": {
+          "statement": "Theorem 1. Let $k=b$ and as above, $U_{\\nu,a}=V_{\\nu,a}^{(1^b)}$. Then\n\n$$U_{\\nu, a} \\cong \\bigoplus_{\\mu,\\lambda\\vdash b} c_{\\mu, \\lambda}^{\\nu} S^{\\mu} \\times F_{\\lambda}^{a-1}.\\tag{2}$$\n\nIn particular, for $a=2$\n\n$$U_{\\nu, 2} \\cong \\bigoplus_{\\mu,\\lambda\\vdash b} c_{\\mu, \\lambda}^{\\nu} S^{\\mu} \\times S^{\\lambda}.\\tag{3}$$",
+          "locator": "Pál Hegedüs and Sai Praveen Madireddi, Some Properties of Generalized Foulkes Module, arXiv:2110.01055v2, §1, p. 2, Theorem 1, equations (2) and (3).\n\nIn the surrounding text n=ab, the coefficients are complex, ν,μ,λ⊢b, and c^ν_{μ,λ} is the multiplicity of S^ν in the internal S_b tensor product S^μ⊗S^λ. The product in the decomposition is exterior. The selected proof uses the matching basis and trace for a=2, the exhaustion by outer-product simples, and the induction after inflation in Lemma 9. For a=2 the identity F^1_λ=S^λ is the introductory convention. Use Schur and Maschke to turn character pairings into multiplicities. In a symmetric group inverse elements are conjugate.\n\nCached mathlib is Apache-2.0. Rep.ind, Rep.res, Rep.indResHomEquiv, Rep.indResAdjunction and Rep.coinvariantsTensorIndIso are in RepresentationTheory/Induced.lean and Rep/Res.lean. The induction–restriction equivalence is Frobenius reciprocity for morphisms. Representation.ofMulAction constructs permutation representations, Representation.tprod builds tensor products after pulling back along the two projections, and Maschke supplies semisimplicity in characteristic zero. FDRep.scalar_product_char_eq_finrank_equivariant and FDRep.char_orthonormal are in Character.lean. Finite group and invertible group order are needed in both results, and the latter also requires an algebraically closed coefficient field and simple representations. Use the inverse argument in the character pairing. Equiv.Perm.isConj_iff_cycleType_eq is in GroupTheory/Perm/Cycle/Type.lean. SemidirectProduct, PiTensorProduct.map and PiTensorProduct.reindex are available. RegularWreathProduct is indexed by the underlying outer group and is therefore a different action from S_b on b positions. The permutation wreath requires the action on Fin b and its embedding as the block stabilizer. Wreath tensor powers would require a representation law combining the factorwise maps and reindexing by the semidirect action. That construction is an optional route, since the module in this source inflates a top Specht module with trivial base. Cached Mathlib Young diagram and semistandard-tableau files were inspected and Lean source searched for Specht, polytabloids and Garnir. A symmetric-group Specht API, standard polytabloid spanning and the general vertical-strip induction theorem were not located there. https://github.com/leanprover-community/mathlib4/tree/65d730f7150f21fdfa32f3e73a3f549c1f96a0e9/Mathlib/RepresentationTheory",
+          "url": "https://arxiv.org/pdf/2110.01055v2#page=2"
+        },
+        "portal": null,
+        "deps": [
+          "YoungSubgroupSimpleOuterProducts",
+          "TransversalInflationInduction",
+          "TwoElementTransversalCharacter"
+        ],
+        "external": [
+          "MathlibTensorRepresentation",
+          "MathlibTensorCharacter",
+          "MathlibCharacterHomDimension",
+          "MathlibCharacterConjugacy",
+          "MathlibPermutationCycleConjugacy",
+          "MathlibPermutationInverseCycleType",
+          "MathlibConjugacyClassIndex",
+          "MathlibSubgroupIndexCardinality",
+          "MathlibMaschkeSemisimplicity",
+          "MathlibRepIndResAdjunction",
+          "MathlibLeftAdjointColimits"
+        ]
+      },
+      {
+        "id": "OrdinaryFoulkesTransversalDecomposition",
+        "title": "The ordinary Foulkes transversal decomposition",
+        "kind": "theorem",
+        "main": true,
+        "article": {
+          "statement": "Corollary 2. Let $a,b \\in \\mathbb{N}$. The $(1^b)$-summand of the Foulkes module $F_{(b)}^a$ restricted to $S_b\\times S_{n-b}$ is\n\n$$U_{(b), a} \\cong \\bigoplus_{\\lambda \\vdash b} S^{\\lambda} \\times F_\\lambda^{a-1}$$\n\nIn particular, for $a = 2$\n\n$$U_{(b), 2} \\cong \\bigoplus_{\\lambda \\vdash b} S^{\\lambda} \\times S^{\\lambda}$$",
+          "locator": "Pál Hegedüs and Sai Praveen Madireddi, Some Properties of Generalized Foulkes Module, arXiv:2110.01055v2, §1, p. 2, Corollary 2.\n\nThis is the ordinary-module specialization indexed by the trivial top Specht module. Use Theorem 1 and self-duality of the complex Specht modules to reduce the Kronecker coefficient with output (b) to δ_{μ,λ}. The ambient restriction hypothesis is k=b<n, with a,b≥2 in the source construction. The decomposition concerns the transversal summand.\n\nBoth the complete arXiv v2 article and the Left to Solve target page and agent brief were read. The latter identifies the open general Specht decomposition for a,b>3. The owner specifies a uniform genuinely positive combinatorial rule. Frobenius reciprocity identifies the target multiplicity with the dimension of the H-fixed Specht space. Computing it by a uniformly positive combinatorial rule requires understanding the Specht relations in coordinates. This remains open for the full parameter and shape range. The sign-slice and column-extension results supply some cases. General signed formulas and restricted-shape or stable-range positive rules leave the general gap. Questions 14 and 15 are outside the selected chain. https://lefttosolve.com/p/arxiv-2110.01055\n\nTwo introductory defects, p. 1, are recorded as source annotations. The printed second equality is $$F_2^a = \\bigoplus_{\\substack{\\lambda \\vdash 2a\\\\ \\lambda_1+\\lambda_2=2a }} S^{\\lambda}.$$ The corrected sum is $\\bigoplus_{r=0}^{\\lfloor a/2\\rfloor} S^{(2a-2r,2r)}$, with a zero second part omitted. At a=2 the true dimension is 3, and the displayed summands total 6. The sentence in the following paragraph reads “Foulkes [2] conjectured that if $a \\leq b$ then $F_b^a$ can be embedded in $F_a^b$, for $a=2$ this is an immediate consequence of Thrall's result.” With the paper's convention the conjecture asks for $F_a^b$ to embed in $F_b^a$ for $a\\leq b$. At (a,b)=(2,3) the printed domain and codomain have dimensions 15 and 10 respectively. The public defects page returned HTTP 404. The supplied report foulkes-open-status-20261130.json was read.",
+          "url": "https://arxiv.org/pdf/2110.01055v2#page=2"
+        },
+        "portal": null,
+        "deps": [
+          "TransversalRestrictionDecomposition"
+        ],
+        "external": [
+          "MathlibCharacterOrthogonality",
+          "MathlibCharacterConjugacy",
+          "MathlibPermutationCycleConjugacy",
+          "MathlibPermutationInverseCycleType",
+          "MathlibTensorCharacter"
+        ]
+      },
+      {
+        "id": "SignConstituentsSupportedOnTransversal",
+        "title": "Sign-factor constituents are supported on the transversal",
+        "kind": "theorem",
+        "main": true,
+        "article": {
+          "statement": "Lemma 10. The multiplicity of $S^{(1^b)} \\times S^{\\mu}$ in $F_{\\nu}^{a}$ is equal to the multiplicity of $S^{(1^b)} \\times S^{\\mu}$ in $U_{\\nu, a}$.",
+          "locator": "Pál Hegedüs and Sai Praveen Madireddi, Some Properties of Generalized Foulkes Module, arXiv:2110.01055v2, §4, p. 7, Lemma 10.\n\nThe proof uses the restriction of F^a_ν to S_b×S_(ab−b), which is implicit in the printed lemma. In any other intersection profile, two marked letters lie in one block. Their transposition fixes the fiber of the chosen nonzero coefficient. The orbit support from Lemma 6 and the decomposition (5) make the coefficient argument valid. Over ℂ a fixed nonzero coefficient cannot also be negated.",
+          "url": "https://arxiv.org/pdf/2110.01055v2#page=7"
+        },
+        "portal": null,
+        "deps": [
+          "GeneralizedFoulkesPolytabloidModel",
+          "IntersectionProfileRestrictionDecomposition"
+        ],
+        "external": []
+      },
+      {
+        "id": "RestrictedSignFactorMultiplicity",
+        "title": "The multiplicity of a sign-factor constituent in the restriction",
+        "kind": "theorem",
+        "main": true,
+        "article": {
+          "statement": "Corollary 11. The multiplicity of $S^{(1^b)} \\times S^{\\mu}$ in $F_\\nu^a \\downarrow_{S_b \\times S_{ab -b}}$ is the same as the multiplicity of $S^\\mu$ in $F_{\\nu^\\perp}^{a-1}$.",
+          "locator": "Pál Hegedüs and Sai Praveen Madireddi, Some Properties of Generalized Foulkes Module, arXiv:2110.01055v2, §4, p. 8, Corollary 11.\n\nCombine Lemma 10 and Theorem 1. Twisting a complex Specht module by sign conjugates its partition. The source uses ν⊥ for the conjugate of ν⊢b. The second factor has μ⊢(a−1)b. When ν=(1^b), the right-hand multiplicity is in the ordinary Foulkes module. This sign slice supplies the restriction side of Corollary 13.",
+          "url": "https://arxiv.org/pdf/2110.01055v2#page=8"
+        },
+        "portal": null,
+        "deps": [
+          "SignConstituentsSupportedOnTransversal",
+          "TransversalRestrictionDecomposition"
+        ],
+        "external": [
+          "MathlibSpechtSchurDimensions"
+        ]
+      },
+      {
+        "id": "RegularInflationInductionYoungPermutation",
+        "title": "Induction of the inflated regular module gives a Young permutation module",
+        "kind": "theorem",
+        "main": true,
+        "article": {
+          "statement": "Lemma 12. Let $a, b \\in \\mathbb{N}$. Then\n\n$$\\operatorname{Inf}_{S_b}^{S_a \\wr S_b} M^{(1^b)} \\uparrow^{S_{ab}} \\cong M^{(a^b)}.$$",
+          "locator": "Pál Hegedüs and Sai Praveen Madireddi, Some Properties of Generalized Foulkes Module, arXiv:2110.01055v2, §4, p. 8, Lemma 12.\n\nThe preceding paragraph defines M^μ to be induction of the trivial representation of the Young subgroup S_μ. In particular M^(1^b) is the regular module of S_b. Inflation identifies this with induction of the trivial module from P=S_a^b to H=S_a≀S_b. Induction in stages gives the ordered-block permutation module on G/P, and the tabloid basis gives the source identification. Together with the embedding of each complex Specht module in the regular representation, this supplies equation (9).",
+          "url": "https://arxiv.org/pdf/2110.01055v2#page=8"
+        },
+        "portal": null,
+        "deps": [],
+        "external": [
+          "MathlibRepInd",
+          "MathlibRepRes",
+          "MathlibSemidirectProjection",
+          "MathlibQuotientOfKernel",
+          "MathlibRepIndResAdjunction",
+          "MathlibComposeAdjunctions",
+          "MathlibUniqueLeftAdjoint",
+          "MathlibRepOfMulAction"
+        ]
+      },
+      {
+        "id": "GeneralizedFoulkesConstituentRowBound",
+        "title": "The generalized Foulkes embedding and constituent row bound",
+        "kind": "theorem",
+        "main": true,
+        "article": {
+          "statement": "By the definition of the generalized Foulkes module and by Lemma 12,\n\n$$F_{\\nu}^a =\\operatorname{Inf}_{S_b}^{S_a \\wr S_b} S^{\\nu} \\uparrow^{S_{ab}}\\text{ embeds into }\\operatorname{Inf}_{S_b}^{S_a \\wr S_b} M^{(1^b)} \\uparrow^{S_{ab}}\\cong M^{(a^b)}.\\tag{9}$$\n\nSince for all simple constituents $S^\\lambda$ of $M^{(a^b)}$, $\\lambda$ has at most $b$ parts, this also holds for $F_{\\nu}^a$.",
+          "locator": "Pál Hegedüs and Sai Praveen Madireddi, Some Properties of Generalized Foulkes Module, arXiv:2110.01055v2, §4, p. 8, equation (9) and the first sentence following it in the proof of Corollary 13.\n\nLemma 12 identifies the ordered-block Young permutation module. Young's rule forces each constituent shape to dominate (a^b). At the b-th partial sum this gives at most b parts. This bound applies to the ordinary module and to both twists in the use of Corollary 13. The candidate finrank_hom_eq_kostkaNumber is in the inspected SymmetricGroupRep Kostka.lean, with compatibility and direct reuse still unverified.",
+          "url": "https://arxiv.org/pdf/2110.01055v2#page=8"
+        },
+        "portal": null,
+        "deps": [
+          "RegularInflationInductionYoungPermutation",
+          "StandardSpechtPolytabloidBasis"
+        ],
+        "external": [
+          "MathlibMaschkeSplitInjection",
+          "MathlibGroupAlgebraEquivalence"
+        ]
+      },
+      {
+        "id": "VerticalStripInductionWithinRowBound",
+        "title": "The vertical-strip induction constituent within the row bound",
+        "kind": "theorem",
+        "main": true,
+        "article": {
+          "statement": "By the Littlewood-Richardson Principle, [8, Theorem 16.4], all the constituents of $S^{(1^b)} \\times S^{\\mu} \\uparrow^{S_{(a+1)b}}$ have more than $b$ parts except for $S^{\\mu + (1^b)}$ which occurs with multiplicity $1$.",
+          "locator": "Pál Hegedüs and Sai Praveen Madireddi, Some Properties of Generalized Foulkes Module, arXiv:2110.01055v2, §4, p. 8, unnumbered Littlewood–Richardson specialization in the proof of Corollary 13.\n\nHere μ⊢ab with at most b parts for the stated exception, as used with the row bound in this proof. The vertical-strip Pieri rule adds b boxes in distinct rows. Among shapes of at most b rows the result must add one to each of the first b rows and hence has multiplicity one. With μ already longer than b, this induction has no constituents within the bound. This is the substantial external Littlewood–Richardson step in the source chain.",
+          "url": "https://arxiv.org/pdf/2110.01055v2#page=8"
+        },
+        "portal": null,
+        "deps": [],
+        "external": [
+          "MathlibRepInd",
+          "MathlibTensorRepresentation"
+        ]
+      },
+      {
+        "id": "FoulkesColumnExtensionMultiplicity",
+        "title": "Multiplicity preservation under a full-column extension and top twist",
+        "kind": "theorem",
+        "main": true,
+        "article": {
+          "statement": "Corollary 13. Let $\\mu^\\prime = \\mu + (1^b)$. The multiplicity of $S^{\\mu^\\prime}$ in $F_{\\nu^{\\perp}}^{a + 1}$ is the same as the multiplicity of $S^{\\mu}$ in $F_{\\nu}^{a}$.",
+          "locator": "Pál Hegedüs and Sai Praveen Madireddi, Some Properties of Generalized Foulkes Module, arXiv:2110.01055v2, §4, p. 8, Corollary 13.\n\nUse Corollary 11, the constituent bound, the vertical-strip specialization and Frobenius reciprocity Rep.indResHomEquiv. The partitions have μ⊢ab and ν⊢b, and (1^b) is added componentwise, including zero parts as needed. To reduce a multiplicity in the ordinary F^{a+1}_(b) at a shape of exactly b rows, remove the first column and take ν=(1^b). This step alternates the ordinary and sign-twisted modules and gives a partial reduction whenever the current shape has a full b-row column. Shapes with fewer than b rows can still have nonzero multiplicities. A uniform positive count for the full open target remains to be found.",
+          "url": "https://arxiv.org/pdf/2110.01055v2#page=8"
+        },
+        "portal": null,
+        "deps": [
+          "RestrictedSignFactorMultiplicity",
+          "GeneralizedFoulkesConstituentRowBound",
+          "VerticalStripInductionWithinRowBound"
+        ],
+        "external": [
+          "MathlibRepIndResHomEquiv",
+          "MathlibMaschkeSemisimplicity",
+          "MathlibSpechtSchurDimensions"
+        ]
+      }
+    ],
+    "external": [
+      {
+        "id": "OwnerGeneralizedMackey",
+        "repository": "https://github.com/Alphabeta-Math/mackey-bimodule-diagrams-lean",
+        "revision": "e365e037251b6961dd46aad7dd37066d28745dcf",
+        "license": "No repository-wide license declared at this revision. Import from the owner-authorized pinned package.",
+        "declaration": "GeneralizedMackeyDecomposition",
+        "url": "https://github.com/Alphabeta-Math/mackey-bimodule-diagrams-lean/blob/e365e037251b6961dd46aad7dd37066d28745dcf/Proofs/GeneralizedMackeyDecomposition.lean#L420-L521",
+        "usage": "Import Proofs.GeneralizedMackeyDecomposition. Over ℂ, for U : Type u with Group U, K H G : Subgroup U and α β : U, supply Kα ≤ G and Hβ ≤ G for the two conjugated subgroups. With A and B their comaps to G, supply σ : DoubleCoset.Quotient ↑A ↑B → G with DoubleCoset.mk A B (σ j) = j for every j. The declaration yields the equivariant group-algebra splitting with diagram projections and inclusions, and a natural isomorphism from induction then restriction to the coproduct of the intersection summand functors on group-algebra module categories. Take α = β = 1 and ambient G the full symmetric group, use the actual wreath H, and evaluate at the inflated Specht input. Transport using Rep.equivalenceModuleMonoidAlgebra and identify the summands with the source profiles on the ordered-partition coordinates. The ambient statement has no finiteness requirement."
+      },
+      {
+        "id": "OwnerParabolicDoubleCosets",
+        "repository": "https://github.com/Alphabeta-Math/mackey-bimodule-diagrams-lean",
+        "revision": "e365e037251b6961dd46aad7dd37066d28745dcf",
+        "license": "No repository-wide license declared at this revision. Import from the owner-authorized pinned package.",
+        "declaration": "ParabolicDoubleCosetRepresentatives",
+        "url": "https://github.com/Alphabeta-Math/mackey-bimodule-diagrams-lean/blob/e365e037251b6961dd46aad7dd37066d28745dcf/Proofs/ParabolicDoubleCosetRepresentatives.lean#L349-L377",
+        "usage": "Import Proofs.ParabolicDoubleCosetRepresentatives. For X : Finset ℕ, r c : ℕ, A : Fin r → Finset ↥X and B : Fin c → Finset ↥X, each family must have nonempty, pairwise disjoint blocks covering ↥X. In G = Equiv.Perm ↥X the two subgroups are the suprema of extended block permutation groups. The result gives an equivalence of their double-coset quotient with natural matrices with the two prescribed cardinality margins, the intersection-cardinality formula for every σ, and for each matrix a representative with the ordered rank-offset cell matching. Use r = 2 and c = b for (K,P), relabel the finite carrier and descend under the top group's column permutations to describe K∖G/H."
+      },
+      {
+        "id": "OwnerFiniteIntersectionBlocks",
+        "repository": "https://github.com/Alphabeta-Math/mackey-bimodule-diagrams-lean",
+        "revision": "e365e037251b6961dd46aad7dd37066d28745dcf",
+        "license": "No repository-wide license declared at this revision. Import from the owner-authorized pinned package.",
+        "declaration": "FiniteParabolicIntersectionBlocks",
+        "url": "https://github.com/Alphabeta-Math/mackey-bimodule-diagrams-lean/blob/e365e037251b6961dd46aad7dd37066d28745dcf/Proofs/FiniteParabolicIntersectionBlocks.lean#L34-L45",
+        "usage": "Import Proofs.FiniteParabolicIntersectionBlocks. Requires finite ι and κ, X : Finset ℕ and nonempty, pairwise disjoint families A : ι → Finset ℕ and B : κ → Finset ℕ, each covering exactly X as a subset of ℕ. With blockSym S the range of the subtype permutation extension in Equiv.Perm ℕ, the meet of the two blockSym suprema equals the supremum of blockSym (A i ∩ B j) over i and j. Transport by extension from the finite support X and restriction back. For K and the transported base P this computes the kernel in Lemma 9. Identifying the common top permutation uses the action on the marked letters and complementary blocks."
+      },
+      {
+        "id": "MathlibRepInd",
+        "repository": "https://github.com/leanprover-community/mathlib4",
+        "revision": "65d730f7150f21fdfa32f3e73a3f549c1f96a0e9",
+        "license": "Apache-2.0",
+        "declaration": "Rep.ind",
+        "url": "https://github.com/leanprover-community/mathlib4/blob/65d730f7150f21fdfa32f3e73a3f549c1f96a0e9/Mathlib/RepresentationTheory/Induced.lean#L93-L101",
+        "usage": "Import Mathlib.RepresentationTheory.Induced. For CommRing k, groups G and H, φ : G →* H and A : Rep k G, gives the induced Rep k H. In this presentation h acts on the first coordinate by right multiplication by h⁻¹. Identify generators labelled by the usual left cosets using inversion of the first coordinate."
+      },
+      {
+        "id": "MathlibRepRes",
+        "repository": "https://github.com/leanprover-community/mathlib4",
+        "revision": "65d730f7150f21fdfa32f3e73a3f549c1f96a0e9",
+        "license": "Apache-2.0",
+        "declaration": "Rep.res",
+        "url": "https://github.com/leanprover-community/mathlib4/blob/65d730f7150f21fdfa32f3e73a3f549c1f96a0e9/Mathlib/RepresentationTheory/Rep/Res.lean#L23-L42",
+        "usage": "Import Mathlib.RepresentationTheory.Rep.Res. For Semiring k, monoids G and H, f : H →* G and M : Rep k G, gives Rep k H by precomposing the action. Supplies inflation along H → S_b and restriction along Young-subgroup inclusions and product projections."
+      },
+      {
+        "id": "MathlibRepOfMulAction",
+        "repository": "https://github.com/leanprover-community/mathlib4",
+        "revision": "65d730f7150f21fdfa32f3e73a3f549c1f96a0e9",
+        "license": "Apache-2.0",
+        "declaration": "Rep.ofMulAction",
+        "url": "https://github.com/leanprover-community/mathlib4/blob/65d730f7150f21fdfa32f3e73a3f549c1f96a0e9/Mathlib/RepresentationTheory/Rep/Basic.lean#L322-L337",
+        "usage": "Import Mathlib.RepresentationTheory.Rep.Basic. For Ring k, Monoid G and a type X with MulAction G X, gives the free k-linear representation on X. Apply to tabloids, ordered and unordered block partitions, and the regular action."
+      },
+      {
+        "id": "MathlibSemidirectProjection",
+        "repository": "https://github.com/leanprover-community/mathlib4",
+        "revision": "65d730f7150f21fdfa32f3e73a3f549c1f96a0e9",
+        "license": "Apache-2.0",
+        "declaration": "SemidirectProduct.rightHom; SemidirectProduct.rightHom_surjective; SemidirectProduct.range_inl_eq_ker_rightHom",
+        "url": "https://github.com/leanprover-community/mathlib4/blob/65d730f7150f21fdfa32f3e73a3f549c1f96a0e9/Mathlib/GroupTheory/SemidirectProduct.lean#L151-L178",
+        "usage": "Import Mathlib.GroupTheory.SemidirectProduct. For groups N and G and φ : G →* MulAut N, supplies the surjective projection N ⋊[φ] G →* G and identifies its kernel with the range of inl. Use N = Fin b → Equiv.Perm (Fin a) with reindexing by Equiv.Perm (Fin b) and transport by the locally identified block-stabilizer embedding."
+      },
+      {
+        "id": "MathlibQuotientOfKernel",
+        "repository": "https://github.com/leanprover-community/mathlib4",
+        "revision": "65d730f7150f21fdfa32f3e73a3f549c1f96a0e9",
+        "license": "Apache-2.0",
+        "declaration": "QuotientGroup.quotientKerEquivOfSurjective",
+        "url": "https://github.com/leanprover-community/mathlib4/blob/65d730f7150f21fdfa32f3e73a3f549c1f96a0e9/Mathlib/GroupTheory/QuotientGroup/Basic.lean#L155-L161",
+        "usage": "Import Mathlib.GroupTheory.QuotientGroup.Basic. Given groups G and H and φ : G →* H with Function.Surjective φ, gives G ⧸ φ.ker ≃* H. Realizes the regular representation of the top group on H/P after the base kernel is identified."
+      },
+      {
+        "id": "MathlibOrbitStabilizer",
+        "repository": "https://github.com/leanprover-community/mathlib4",
+        "revision": "65d730f7150f21fdfa32f3e73a3f549c1f96a0e9",
+        "license": "Apache-2.0",
+        "declaration": "MulAction.ofQuotientStabilizer_smul; MulAction.orbitEquivQuotientStabilizer",
+        "url": "https://github.com/leanprover-community/mathlib4/blob/65d730f7150f21fdfa32f3e73a3f549c1f96a0e9/Mathlib/GroupTheory/GroupAction/Quotient.lean#L145-L173",
+        "usage": "Import Mathlib.GroupTheory.GroupAction.Quotient. For Group G, MulAction G X and x : X, the orbit is equivalent to G ⧸ MulAction.stabilizer G x. The inverse sends the coset of g to g • x and respects the actions. Use transitivity and the block-stabilizer identification to label induced fibers by unordered partitions."
+      },
+      {
+        "id": "MathlibGroupAlgebraEquivalence",
+        "repository": "https://github.com/leanprover-community/mathlib4",
+        "revision": "65d730f7150f21fdfa32f3e73a3f549c1f96a0e9",
+        "license": "Apache-2.0",
+        "declaration": "Rep.equivalenceModuleMonoidAlgebra",
+        "url": "https://github.com/leanprover-community/mathlib4/blob/65d730f7150f21fdfa32f3e73a3f549c1f96a0e9/Mathlib/RepresentationTheory/Rep/Iso.lean#L156-L161",
+        "usage": "Import Mathlib.RepresentationTheory.Rep.Iso. For CommRing k and Monoid G, gives Rep k G ≌ ModuleCat k[G]. Its functor and inverse match the owner Mackey functors. Check their local natural compatibility with restriction before comparing at the inflated input."
+      },
+      {
+        "id": "MathlibRepIndResHomEquiv",
+        "repository": "https://github.com/leanprover-community/mathlib4",
+        "revision": "65d730f7150f21fdfa32f3e73a3f549c1f96a0e9",
+        "license": "Apache-2.0",
+        "declaration": "Rep.indResHomEquiv",
+        "url": "https://github.com/leanprover-community/mathlib4/blob/65d730f7150f21fdfa32f3e73a3f549c1f96a0e9/Mathlib/RepresentationTheory/Induced.lean#L125-L149",
+        "usage": "Import Mathlib.RepresentationTheory.Induced. For CommRing k, groups G and H, φ : G →* H and representations A of G and B of H in compatible universes, gives (Rep.ind φ A ⟶ B) ≃ₗ[k] (A ⟶ Rep.res φ B). Use its generator description for the induced polytabloid model and its exact Hom orientation for Corollary 13."
+      },
+      {
+        "id": "MathlibRepIndResAdjunction",
+        "repository": "https://github.com/leanprover-community/mathlib4",
+        "revision": "65d730f7150f21fdfa32f3e73a3f549c1f96a0e9",
+        "license": "Apache-2.0",
+        "declaration": "Rep.indResAdjunction",
+        "url": "https://github.com/leanprover-community/mathlib4/blob/65d730f7150f21fdfa32f3e73a3f549c1f96a0e9/Mathlib/RepresentationTheory/Induced.lean#L151-L160",
+        "usage": "Import Mathlib.RepresentationTheory.Induced. Under CommRing k and Group G and H, induction along φ : G →* H is left adjoint to restriction. Compose adjunctions along P ≤ H ≤ G and use uniqueness of left adjoints for induction in stages. Apply colimit preservation to the finite biproducts in Theorem 1."
+      },
+      {
+        "id": "MathlibComposeAdjunctions",
+        "repository": "https://github.com/leanprover-community/mathlib4",
+        "revision": "65d730f7150f21fdfa32f3e73a3f549c1f96a0e9",
+        "license": "Apache-2.0",
+        "declaration": "CategoryTheory.Adjunction.comp",
+        "url": "https://github.com/leanprover-community/mathlib4/blob/65d730f7150f21fdfa32f3e73a3f549c1f96a0e9/Mathlib/CategoryTheory/Adjunction/Basic.lean#L550-L565",
+        "usage": "Import Mathlib.CategoryTheory.Adjunction.Basic. For adjunctions F ⊣ G between C and D and H ⊣ I between D and E, gives (F ⋙ H) ⊣ (I ⋙ G). Compare the composite restriction functor with restriction along the composite homomorphism."
+      },
+      {
+        "id": "MathlibUniqueLeftAdjoint",
+        "repository": "https://github.com/leanprover-community/mathlib4",
+        "revision": "65d730f7150f21fdfa32f3e73a3f549c1f96a0e9",
+        "license": "Apache-2.0",
+        "declaration": "CategoryTheory.Adjunction.leftAdjointUniq",
+        "url": "https://github.com/leanprover-community/mathlib4/blob/65d730f7150f21fdfa32f3e73a3f549c1f96a0e9/Mathlib/CategoryTheory/Adjunction/Unique.lean#L31-L39",
+        "usage": "Import Mathlib.CategoryTheory.Adjunction.Unique. For functors F and F' with the same right adjoint G, gives F ≅ F'. Use after identifying the composite restriction with restriction along the composite inclusion."
+      },
+      {
+        "id": "MathlibLeftAdjointColimits",
+        "repository": "https://github.com/leanprover-community/mathlib4",
+        "revision": "65d730f7150f21fdfa32f3e73a3f549c1f96a0e9",
+        "license": "Apache-2.0",
+        "declaration": "CategoryTheory.Adjunction.leftAdjoint_preservesColimits",
+        "url": "https://github.com/leanprover-community/mathlib4/blob/65d730f7150f21fdfa32f3e73a3f549c1f96a0e9/Mathlib/CategoryTheory/Adjunction/Limits.lean#L77-L94",
+        "usage": "Import Mathlib.CategoryTheory.Adjunction.Limits. An adjunction F ⊣ G gives PreservesColimitsOfSize for F. Apply to the finite direct sums of the two-element transversal calculation in Rep ℂ."
+      },
+      {
+        "id": "MathlibTensorRepresentation",
+        "repository": "https://github.com/leanprover-community/mathlib4",
+        "revision": "65d730f7150f21fdfa32f3e73a3f549c1f96a0e9",
+        "license": "Apache-2.0",
+        "declaration": "Representation.tprod",
+        "url": "https://github.com/leanprover-community/mathlib4/blob/65d730f7150f21fdfa32f3e73a3f549c1f96a0e9/Mathlib/RepresentationTheory/Basic.lean#L609-L621",
+        "usage": "Import Mathlib.RepresentationTheory.Basic. For CommSemiring k, Monoid G and representations ρV and ρW on k-modules with additive commutative monoids, produces the tensor action by TensorProduct.map. Obtain the exterior tensor by first pulling back along both group projections."
+      },
+      {
+        "id": "MathlibTensorCharacter",
+        "repository": "https://github.com/leanprover-community/mathlib4",
+        "revision": "65d730f7150f21fdfa32f3e73a3f549c1f96a0e9",
+        "license": "Apache-2.0",
+        "declaration": "FDRep.char_tensor",
+        "url": "https://github.com/leanprover-community/mathlib4/blob/65d730f7150f21fdfa32f3e73a3f549c1f96a0e9/Mathlib/RepresentationTheory/Character.lean#L178-L181",
+        "usage": "Import Mathlib.RepresentationTheory.Character. For a field k, a monoid G and V W : FDRep k G, the tensor character is the pointwise product. Apply on the product group after pullback or on S_b for the Kronecker pairing."
+      },
+      {
+        "id": "MathlibCharacterHomDimension",
+        "repository": "https://github.com/leanprover-community/mathlib4",
+        "revision": "65d730f7150f21fdfa32f3e73a3f549c1f96a0e9",
+        "license": "Apache-2.0",
+        "declaration": "FDRep.scalar_product_char_eq_finrank_equivariant",
+        "url": "https://github.com/leanprover-community/mathlib4/blob/65d730f7150f21fdfa32f3e73a3f549c1f96a0e9/Mathlib/RepresentationTheory/Character.lean#L212-L232",
+        "usage": "Import Mathlib.RepresentationTheory.Character. For Field k, Group G, Fintype G, Invertible (Nat.card G : k) and V W : FDRep k G, the normalized sum of χ_W(g)χ_V(g⁻¹) equals the cast of finrank k (V ⟶ W). Obtain finiteness and invertibility for the groups in the article over ℂ. In conjunction with semisimplicity and Schur's lemma, it computes the constituent multiplicities for Theorem 1."
+      },
+      {
+        "id": "MathlibCharacterOrthogonality",
+        "repository": "https://github.com/leanprover-community/mathlib4",
+        "revision": "65d730f7150f21fdfa32f3e73a3f549c1f96a0e9",
+        "license": "Apache-2.0",
+        "declaration": "FDRep.char_orthonormal",
+        "url": "https://github.com/leanprover-community/mathlib4/blob/65d730f7150f21fdfa32f3e73a3f549c1f96a0e9/Mathlib/RepresentationTheory/Character.lean#L239-L255",
+        "usage": "Import Mathlib.RepresentationTheory.Character. For Field k, Group G, IsAlgClosed k, Fintype G, Invertible (Nat.card G : k), and simple V W : FDRep k G, the normalized sum χ_V(g)χ_W(g⁻¹) is 1 for isomorphic representations and 0 otherwise. Use for the diagonal Kronecker coefficients with trivial output in Corollary 2."
+      },
+      {
+        "id": "MathlibCharacterConjugacy",
+        "repository": "https://github.com/leanprover-community/mathlib4",
+        "revision": "65d730f7150f21fdfa32f3e73a3f549c1f96a0e9",
+        "license": "Apache-2.0",
+        "declaration": "FDRep.char_conj",
+        "url": "https://github.com/leanprover-community/mathlib4/blob/65d730f7150f21fdfa32f3e73a3f549c1f96a0e9/Mathlib/RepresentationTheory/Character.lean#L191-L198",
+        "usage": "Import Mathlib.RepresentationTheory.Character. For a field k, group G, V : FDRep k G and g h : G, χ_V(hgh⁻¹) = χ_V(g). On a finite symmetric group each permutation is conjugate to its inverse, so inverse arguments in the character pairings can be replaced after checking the cycle types."
+      },
+      {
+        "id": "MathlibSpechtSchurDimensions",
+        "repository": "https://github.com/leanprover-community/mathlib4",
+        "revision": "65d730f7150f21fdfa32f3e73a3f549c1f96a0e9",
+        "license": "Apache-2.0",
+        "declaration": "FDRep.finrank_hom_simple_simple",
+        "url": "https://github.com/leanprover-community/mathlib4/blob/65d730f7150f21fdfa32f3e73a3f549c1f96a0e9/Mathlib/RepresentationTheory/FDRep.lean#L149-L158",
+        "usage": "Import Mathlib.RepresentationTheory.FDRep. For an algebraically closed field, monoid G and V W : FDRep k G with Simple V and Simple W, the Hom dimension is the 0-or-1 isomorphism indicator. Apply after establishing simplicity of the locally defined Specht modules and their product modules."
+      },
+      {
+        "id": "MathlibMaschkeSemisimplicity",
+        "repository": "https://github.com/leanprover-community/mathlib4",
+        "revision": "65d730f7150f21fdfa32f3e73a3f549c1f96a0e9",
+        "license": "Apache-2.0",
+        "declaration": "MonoidAlgebra.Submodule.instIsSemisimpleRepresentation",
+        "url": "https://github.com/leanprover-community/mathlib4/blob/65d730f7150f21fdfa32f3e73a3f549c1f96a0e9/Mathlib/RepresentationTheory/Maschke.lean#L173-L182",
+        "usage": "Import Mathlib.RepresentationTheory.Maschke. For Group G, Field k, Finite G, NeZero (Nat.card G : k), AddCommGroup V and Module k V, gives IsSemisimpleRepresentation ρ for ρ : Representation k G V. Use over ℂ and apply finite-dimensionality to obtain finite simple decompositions."
+      },
+      {
+        "id": "MathlibMaschkeSplitInjection",
+        "repository": "https://github.com/leanprover-community/mathlib4",
+        "revision": "65d730f7150f21fdfa32f3e73a3f549c1f96a0e9",
+        "license": "Apache-2.0",
+        "declaration": "MonoidAlgebra.exists_leftInverse_of_injective",
+        "url": "https://github.com/leanprover-community/mathlib4/blob/65d730f7150f21fdfa32f3e73a3f549c1f96a0e9/Mathlib/RepresentationTheory/Maschke.lean#L137-L155",
+        "usage": "Import Mathlib.RepresentationTheory.Maschke. For a finite group over a field with NeZero (Nat.card G : k), and modules V and W over k[G], a k[G]-linear f with ker f = ⊥ admits a k[G]-linear left inverse. Apply to the regular-module embedding in the row-bound proof. Restriction and induction preserve the resulting split injection by functoriality."
+      },
+      {
+        "id": "MathlibPermutationCycleConjugacy",
+        "repository": "https://github.com/leanprover-community/mathlib4",
+        "revision": "65d730f7150f21fdfa32f3e73a3f549c1f96a0e9",
+        "license": "Apache-2.0",
+        "declaration": "Equiv.Perm.isConj_iff_cycleType_eq",
+        "url": "https://github.com/leanprover-community/mathlib4/blob/65d730f7150f21fdfa32f3e73a3f549c1f96a0e9/Mathlib/GroupTheory/Perm/Cycle/Type.lean#L287-L294",
+        "usage": "Import Mathlib.GroupTheory.Perm.Cycle.Type. For a Fintype α with DecidableEq α and σ τ : Equiv.Perm α, conjugacy is equivalent to equality of cycle types. Applies to the shifted matching carrier after identifying both factors with Fin b."
+      },
+      {
+        "id": "MathlibPermutationInverseCycleType",
+        "repository": "https://github.com/leanprover-community/mathlib4",
+        "revision": "65d730f7150f21fdfa32f3e73a3f549c1f96a0e9",
+        "license": "Apache-2.0",
+        "declaration": "Equiv.Perm.cycleType_inv",
+        "url": "https://github.com/leanprover-community/mathlib4/blob/65d730f7150f21fdfa32f3e73a3f549c1f96a0e9/Mathlib/GroupTheory/Perm/Cycle/Type.lean#L126-L132",
+        "usage": "Import Mathlib.GroupTheory.Perm.Cycle.Type. For a Fintype α with DecidableEq α and σ : Equiv.Perm α, the cycle types of σ⁻¹ and σ agree. Combine with permutation conjugacy and character invariance."
+      },
+      {
+        "id": "MathlibTraceInFiniteBasis",
+        "repository": "https://github.com/leanprover-community/mathlib4",
+        "revision": "65d730f7150f21fdfa32f3e73a3f549c1f96a0e9",
+        "license": "Apache-2.0",
+        "declaration": "LinearMap.trace_eq_matrix_trace",
+        "url": "https://github.com/leanprover-community/mathlib4/blob/65d730f7150f21fdfa32f3e73a3f549c1f96a0e9/Mathlib/LinearAlgebra/Trace.lean#L84-L90",
+        "usage": "Import Mathlib.LinearAlgebra.Trace. For CommSemiring R, an additive commutative monoid M with Module R M, a basis of M indexed by a Fintype with DecidableEq, and an endomorphism f, the trace equals the matrix trace in that basis. Use the matching-polytabloid basis and extract the fixed matching contributions."
+      },
+      {
+        "id": "MathlibConjugacyClassIndex",
+        "repository": "https://github.com/leanprover-community/mathlib4",
+        "revision": "65d730f7150f21fdfa32f3e73a3f549c1f96a0e9",
+        "license": "Apache-2.0",
+        "declaration": "Subgroup.index_centralizer_eq_ncard",
+        "url": "https://github.com/leanprover-community/mathlib4/blob/65d730f7150f21fdfa32f3e73a3f549c1f96a0e9/Mathlib/GroupTheory/Index.lean#L961-L967",
+        "usage": "Import Mathlib.GroupTheory.Index. For Group G and g : G, the index of the singleton centralizer is the cardinality of the conjugates of g. In the finite symmetric group use the index-cardinality identity to evaluate the conjugate-pair sum."
+      },
+      {
+        "id": "MathlibSubgroupIndexCardinality",
+        "repository": "https://github.com/leanprover-community/mathlib4",
+        "revision": "65d730f7150f21fdfa32f3e73a3f549c1f96a0e9",
+        "license": "Apache-2.0",
+        "declaration": "Subgroup.index_mul_card",
+        "url": "https://github.com/leanprover-community/mathlib4/blob/65d730f7150f21fdfa32f3e73a3f549c1f96a0e9/Mathlib/GroupTheory/Index.lean#L358-L363",
+        "usage": "Import Mathlib.GroupTheory.Index. For Group G and H : Subgroup G, H.index * Nat.card H = Nat.card G. Apply with finite G to a singleton centralizer using the conjugacy class index."
+      }
+    ],
+    "investigation": "Scope and sources. This is the prerequisite plan for Hegedüs and Madireddi, Some Properties of Generalized Foulkes Module, arXiv:2110.01055v2. The PDF fetched for this check returned HTTP 200 and matched the supplied original byte for byte (SHA-256 b5eb9526178c5dbd1e6009f47068ad4e4ea7e9342a97aaa0b73f6ea98be8dcd8). I read the relevant sections in the supplied text extraction and checked their locators against the inventory. The 16 inventory IDs, titles and full article-source objects are preserved exactly. The Left to Solve page returned HTTP 200 and lists the open general problem and its abstract. Its statement and agent brief supply no separate counterpart for these established endpoints. The request authorizes the open problem as research context. Questions 14 and 15 and the open problem are outside the prerequisite graph. The graph has 16 main theorems, zero portal intermediates, and no additional requested portal theorem. Every main theorem reaches zero intermediate plan items before the next main theorem. The theorem on vertical strips and the theorem on product simples remain independent roots with their own Lean obligations. https://arxiv.org/pdf/2110.01055v2 https://lefttosolve.com/p/arxiv-2110.01055 https://lefttosolve.com/p/arxiv-2110.01055/agent.txt\n\nArticle definition and conventions. The introduction, p. 1, fixes complex coefficients, n = ab and a,b > 1, and defines the generalized module F^a_ν = Ind_H^G Inf_{S_b}^H S^ν for ν ⊢ b. Use the ordered model on Fin b × Fin a, with G transported to the permutations of Fin (ab), H the stabilizer of the unordered block system, and P = S_a^b the kernel of H → S_b. The embedding comes from acting within each block and permuting blocks. P is parabolic. The block permutations in H generally take it outside the parabolic class. Construct the definition locally with Rep.res along the block quotient and Rep.ind along the inclusion. The ordinary case ν = (b) uses the one-row trivial Specht module and the coset action on unordered equal-size block partitions. For a = 1, the article identifies F^1_ν with S^ν; provide this case to state (3) and Corollary 2. Lean's left composition convention requires care with the article's right reindexing of ordered blocks. In the Mathlib induction presentation, the action on the first coordinate is by right multiplication by the group inverse, so use the inverse label to pass to usual left cosets. The article's definition and Definitions 4, 7 and 8 provide local definition data. https://arxiv.org/pdf/2110.01055v2#page=1\n\nSource corrections. The configured public defects URL returned HTTP 404. The expressly supplied local report /home/lazyinspirit/Projects/open-math-agents/.oma/foulkes-open-status-20261130.json was accessible and read, and the printed passages were checked against p. 1 of the original. The two passages are retained here as annotations and supply no dependencies. The printed formula is F^a_2 = ⊕_{λ ⊢ 2a, λ₁ + λ₂ = 2a} S^λ. For a = 2 this sum has dimensions 1 + 3 + 2 = 6, whereas the unordered two-block module has dimension 3. The corrected Thrall formula sums S^(2a−2r,2r) for 0 ≤ r ≤ floor(a/2), omitting a zero second part. The next paragraph prints “Foulkes [2] conjectured that if a ≤ b then F_b^a can be embedded in F_a^b”. With b blocks of size a, the printed direction at (a,b) = (2,3) asks for an injection from dimension 15 to dimension 10. The usual conjecture in this notation asks for F_a^b to embed in F_b^a for a ≤ b. This comparison conjecture is distinct from the decomposition research goal. Equation (1) announces 0 < k < n and the discussion before Definition 7 uses 1 < k < n. For k = 1 the unique profile is (1). Realized profiles have at most b positive parts and each part is at most a. If the printed size-only gloss for Ω_k is used, indices with more than b parts have zero fibers. Lemma 10 is about restriction to S_b × S_(ab−b). The vertical-strip sentence in the proof of Corollary 13 is used on μ with at most b parts. If column addition is interpreted by padding and retaining rows past b, the two sides of Corollary 13 for μ with more than b parts vanish by the same row bound. Preserve these scope details during translation review. https://arxiv.org/pdf/2110.01055v2#page=1 https://arxiv.org/pdf/2110.01055v2#page=8 https://lefttosolve.com/p/arxiv-2110.01055/prerequisite-omissions-and-potential-defects\n\nExisting repository and compatibility. The requested foulkes-parabolic-lean checkout has a stub FoulkesParabolic.lean and no completed endpoint modules. Its manifest and cached mathlib and formal_proofs package heads match Lean v4.36.0-rc2, Mathlib 65d730f7150f21fdfa32f3e73a3f549c1f96a0e9 and the owner Mackey library e365e037251b6961dd46aad7dd37066d28745dcf. I read the actual four owner declarations and ran a small import, type and axiom check against existing .olean files with the pinned compiler. All four report only propext, Classical.choice and Quot.sound. The registered Mathlib declarations were also type-checked against this cache. The Mathlib pin is the community-maintained foundational library and has Apache-2.0 terms. The owner Mackey package is the exact public, reviewed project specifically supplied for reuse and has matching cached Lean artifacts. The GitHub metadata gives no repository license and there is no repository-wide license file at the pin. Reuse is through the owner-authorized package import. The separate vendored Stacks notice does not license the owner declarations. No upstream rebuild, dependency change, proof authoring or publication was performed. https://github.com/leanprover-community/mathlib4/blob/65d730f7150f21fdfa32f3e73a3f549c1f96a0e9/LICENSE https://github.com/Alphabeta-Math/mackey-bimodule-diagrams-lean/tree/e365e037251b6961dd46aad7dd37066d28745dcf\n\nMackey connection. Use the owner matrix declaration at (K,P), where K = S_k × S_(n−k), with finite nonempty partitions on both sides. For the full wreath H, descend through P normal in H and prove that right multiplication by lifts of S_b permutes the columns. With two rows and fixed column sums a, the sorted positive first-row entries determine the orbit. For the owner generalized Mackey theorem, the ambient group and the actual H go directly into the theorem with α = β = 1. Choose representatives for the full K∖G/H and verify the two subgroup inclusions. Evaluate the natural isomorphism on the inflated input, transport across the Rep and group-algebra module equivalence, and identify the resulting summands on induced generators with the source's profile submodules using the equivariant splitting. This comparison must track the representative and twist, as the natural-isomorphism existence alone does not give a statement about the named source basis. In Lemma 9 use the finite intersection theorem on the two finite support partitions transported to ℕ. Its cell groups give K∩gPg⁻¹. For the transversal, the marked row consists of singleton cells and the complementary row consists of b cells of size a−1. The full stabilizer quotient acts by the same block permutation on the marked letters and the complementary blocks. Separating the marked letter in each cell and comparing the induced generators gives the inflation of U_ν,2 to S_b × (S_(a−1) ≀ S_b), followed by induction that changes the second factor. James–Kerber intersection matrices and this Mackey calculation are classical machinery.\n\nFourth inspected owner declaration. Import Proofs.InductionBimoduleOrbitSumBasis for InductionBimoduleOrbitSumBasis. For a group U, H,G : Subgroup U and α,β : U, it assumes αhα⁻¹ ∈ G and βhβ⁻¹ ∈ G for each h : H. Its HomSpace consists of left ℂ[G]-linear maps from the group algebra to itself satisfying the right ℂ[H]-intertwining equation for the two conjugated embeddings. Its basis is indexed by finite sets equal to an orbit of g ↦ a(h)g b(h)⁻¹, with basis maps given by right multiplication by the orbit sum. The dot criterion picks singleton orbits, and Finite H is the additional premise for diagram realizations of every basis map. This declaration was verified by import but is unused in the selected proof graph. Passing to permutation-module Hom spaces would require the trivial-right-module balanced quotient and a normalization comparison. An orbit-sum basis in this statement cannot be used as a Specht multiplicity basis. https://github.com/Alphabeta-Math/mackey-bimodule-diagrams-lean/blob/e365e037251b6961dd46aad7dd37066d28745dcf/Proofs/InductionBimoduleOrbitSumBasis.lean#L318-L352\n\nEndpoint connections. Build StandardSpechtPolytabloidBasis with the standard-tableau count, the usual triangular independence and straightening or an exactly checked equivalent basis theorem. The general source model uses the inflated basis and disjoint tabloid supports to identify the equivariant induced map on each unordered-block fiber. The two-element matching theorem labels those fibers by bijections between the two b-element sets. On these coordinates (g₁,g₂) sends τ to g₂τg₃⁻¹ and acts on the Specht coefficient by g₁, where g₃ is g₁ transported across the two sets. Taking the trace in this finite basis reduces to the fixed matchings. Given one fixed matching, all fixed matchings are parametrized by the centralizer. In Theorem 1, the product classification and Maschke make the finite list of character pairings exhaustive. A local proof of product classification can use the isotypic decomposition under the first group, the action of the commuting second group on the Hom space, evaluation and Schur's lemma. It needs the simple classification for the individual complex symmetric groups. In the character calculation use inverse arguments in Hom pairings and conjugacy to inverse to identify the Kronecker coefficient. Inflation and induction preserve the finite sum, and a local intertwiner identifies induction on the second factor with its tensor product with the unchanged first factor. Corollary 2 uses character orthogonality with the trivial output.\n\nThe sign argument in Lemma 10 uses the transposition of two marked points in a common block, which fixes its whole polytabloid fiber, together with the support decomposition so no other fiber contributes. Corollary 11 then uses the complex Specht sign–transpose identity and Schur to isolate the conjugate label. For Lemma 12 identify the inflated regular action with the coset action on H/P, hence with induction of the trivial input from P. The induced coset identification can be checked on generators by taking the inverse label. Compose the two induction adjunctions for P ≤ H ≤ G and evaluate on the trivial P representation. For equation (9) embed a simple Specht into the regular representation using its matrix coefficients and split the injection by Maschke before applying the induction functor. An endpoint-local proof of the row bound can use the first-column sign action. If a shape has more than b rows, the polytabloid alternates on a choice of b+1 entries from its first column. Each (a^b)-tabloid is fixed by some transposition of those entries by the pigeonhole principle. Comparing each coefficient gives zero on that tabloid over ℂ, so every equivariant map of that Specht into the Young permutation module kills the generating polytabloid. This uses the ordered-block module of Lemma 12. For the vertical-strip endpoint the needed Pieri case is sign on S_b with b arbitrary. After identifying the LR coefficient for content (1^b) with the vertical b-strip indicator, keeping shapes of at most b rows leaves exactly μ+(1^b), with coefficient one. For Corollary 13, apply induction–restriction Frobenius reciprocity with Hom from the induced sign-factor module into F^(a+1)_{ν⊥}. The row bound and the vertical-strip endpoint isolate the unique contributing shape, and Corollary 11 computes the same Hom dimension by restriction.\n\nMathlib search. I searched the pinned sources for Specht modules, polytabloids, Garnir relations, Young's rule, plethysm and Littlewood–Richardson. The relevant combinatorial coverage includes Young diagrams and semistandard tableaux. The source search did not locate a symmetric-group polytabloid Specht API, standard polytabloid basis, complex Specht classification or sign twist, or the arbitrary-b vertical-strip induction theorem. The pinned representation library provides the constructions and lemmas in the ledger for induction, restriction, exterior products via pullbacks, Schur, trace and character comparison. Its RegularWreathProduct is indexed by the underlying top group. The required permutation action has Fin b as the index type. SemidirectProduct supplies the quotient machinery for a local imprimitive action. PiTensorProduct.map and reindex are available for a possible indexed tensor action. The source module only requires inflation of a top Specht module, so a wreath tensor-power representation is unused here. https://github.com/leanprover-community/mathlib4/tree/65d730f7150f21fdfa32f3e73a3f549c1f96a0e9/Mathlib/RepresentationTheory\n\nPhyslib search. The Lean community physics library leanprover-community/physlib, ef0190f1b59a6504b8e4f7815a24fecbcce7f90c, has Apache-2.0, Lean v4.36.0 and Mathlib fc4f59e577feb1a4956671bc04ac18aaaf8cd842. Representation.prodMap takes two monoid actions over a commutative semiring on additive commutative monoid modules and acts on their Cartesian product. SlotAction.transform is a coefficient linear map over ℂ that sums over finite slots and input-label configurations. I checked the product and slot files, the representation invariance and Reynolds interfaces, and the relevant tree paths. These interfaces supply neither the exterior Specht tensor nor the wreath-group and Specht comparison. The similarly named meta-r0ze/physicslib at f0891a41163ef1ec0b6051adc77869ed6329d8e9 uses Apache-2.0, Lean v4.34.1 and Mathlib d13f23b723b8a846827a245b89c10fc7d3f11612. Its candidate Character and Frobenius files implement Jacobi characters and finite-field Frobenius. No supplier was identified in the scoped read of either library. https://github.com/leanprover-community/physlib/blob/ef0190f1b59a6504b8e4f7815a24fecbcce7f90c/PhyslibAlpha/Mathematics/RepresentationProdMap.lean#L40-L50 https://github.com/leanprover-community/physlib/blob/ef0190f1b59a6504b8e4f7815a24fecbcce7f90c/PhyslibAlpha/Mathematics/RepresentationTheory/SlotAction.lean#L54-L89 https://github.com/meta-r0ze/physicslib/tree/f0891a41163ef1ec0b6051adc77869ed6329d8e9/src/classification\n\nEstablished representation-theory repositories. The mathlib-initiative formalization of Etingof's text, 752fe269b3233f08f0795aa4bcdc5b4c84be7a50, is Apache-2.0 and requires Lean and Mathlib v4.32.2. Its partitionFDRep (n : ℕ) (la : Nat.Partition n) lands in FDRep ℂ (Equiv.Perm (Fin n)) and has simplicity and character formulas. Relating its partition-submodule model and labels to the article's polytabloids and basis is an additional step. Its induction transitivity works with subgroup inclusions, its indVEquivCoindV assumes finite index, and its tensorPowerRepresentation is diagonal over a commutative ring. PermutationTrace covers the endomorphism trace after slot permutation and factorwise maps under finite-dimensional field hypotheses. It would require a separate representation law to build a permutation wreath tensor power. These declarations were inspected in source and are outside the pinned cache. https://github.com/mathlib-initiative/EtingofRepresentationTheory/tree/752fe269b3233f08f0795aa4bcdc5b4c84be7a50/RepresentationTheory\n\nTauCeti is an established Mathlib downstream library with public CI. Its Apache-2.0 revision 0e3030d8e15199a10dd5132a41def286420eb21b reports a successful upstream build status. It pins Lean v4.37.0-rc1 and Mathlib 31ce06eaadf4a200c0e1407c5f10953cf606b8f8. The inspected polytabloid model TauCeti.spechtModule, standardPolytabloidBasis in the rational Specht submodule, spechtModuleℂ by base change and existsUnique_nonempty_iso_spechtModuleℂ for simple FDRep ℂ of Equiv.Perm (Fin n) supply precise adaptation routes. Compare the rational basis after scalar extension with the complex polytabloids on the same tabloid labels. The inspected spechtModuleTensorSignIso is over ℚ and needs the corresponding scalar extension for Corollary 11. TauCeti.spechtMultiplicity_eq_kostkaNumber uses the rational Young permutation module, so its row-bound adaptation would also need that comparison. Representation.isIrreducible_externalTensor assumes an algebraically closed field, two irreducible monoid representations and finite dimensionality of the first factor. Representation.wreathTensor uses a commutative semiring, a group, a semimodule and an arbitrary slot type, and gives the factorwise action after inverse reindexing. The imprimitive map acts on ι × Λ and injectivity uses Nonempty Λ and FaithfulSMul D Λ. TauCeti.finrank_intertwiningMap_inducedSpecht_conjugate concerns equality of rational induced Specht multiplicities under simultaneous conjugation of all three partition labels. The inspected Littlewood–Richardson file gives Weyl/GL representation results. Applying them to symmetric-group induction would need a separate representation comparison. TauCeti's general Specht decomposition via ranks of Young symmetrizer images gives generic representation data and no uniform positive Foulkes multiplicity count. The reviewed source and public upstream status support these adaptation candidates. TauCeti.indTrivialEquiv explicitly identifies induction of the trivial representation from a subgroup with its coset representation over a commutative ring. The selected plan uses the cached Mathlib induction model and a local generator comparison for this step. No import or port to the pinned cache was verified. https://github.com/TauCetiProject/TauCeti/actions/runs/46297366301 https://github.com/TauCetiProject/TauCeti/tree/0e3030d8e15199a10dd5132a41def286420eb21b/TauCeti/RepresentationTheory\n\nFocused Specht candidate. The blake-holman/SymmetricGroupRep revision 741182c40fc3a561ef44da4a7994dd49c665e5f0 pins Lean v4.32.2 and Mathlib 905b95818eb32af7874a58b427f50c1711a5e96c. Its complex product classification existsUnique_iso_spechtOuterTensor assumes a simple FDRep ℂ of the product of two finite symmetric groups. The type of finrank_hom_eq_kostkaNumber concerns Hom from a Specht to a Young permutation module of the same total size. Its spechtModule_pieri_vertical is specific to S_2 and VerticalTwoStrip. The more relevant spechtModule_littlewoodRichardson takes diagrams of arbitrary sizes a and b, and identifies induction of their outer Specht tensor from the standard Young subgroup with the direct sum indexed by its LR tableau coefficients. The column-content-to-vertical-strip identification and the pinned model comparison remain to be checked. Its source includes guarded axiom audit commands. The pinned tree supplies no license file, and no build, audit or port was run here. Keep the source-inspected result as evidence of a possible route, outside the ledger. The owner's bounded Foulkes code search located only a conditional canonical-map surjectivity and uniqueness claim assuming vanishing. Its exact statement supplies no decomposition. The matrix unitary-similarity theorem associated with the name Specht is unrelated. https://github.com/blake-holman/SymmetricGroupRep/blob/741182c40fc3a561ef44da4a7994dd49c665e5f0/SymmetricGroupRep/LittlewoodRichardson.lean#L81-L97 https://github.com/blake-holman/SymmetricGroupRep/blob/741182c40fc3a561ef44da4a7994dd49c665e5f0/SymmetricGroupRep/Pieri.lean#L69-L84 https://github.com/RemyDegenne/lean-quality-indicators/blob/09c11a92a869045066fc003517031e96534b5d89/runs/openai-math-2026-10-21/theorems/samples/openai-math/openai-math-1612.lean\n\nRemaining Lean and research gaps. The highest-risk Lean obligations are the exact complex Specht polytabloid basis and classification, the sign–transpose comparison for Corollary 11 and the representation-level vertical-strip Pieri special case for arbitrary b. The verified Mathlib declarations supply infrastructure. The alternative repository coverage is source-inspected and would need checked compatibility and model bridges before use. No extra plan item or conditional substitute has been introduced for these obligations. The open mathematical step is a genuinely positive uniform combinatorial rule for the ordinary Foulkes Specht multiplicities for every a,b>3 and λ ⊢ ab. Frobenius reciprocity and semisimplicity identify a multiplicity with an invariant dimension or an equivalent character calculation. The ordered-parabolic classification, transversal constituent decomposition, sign slice and column extension control parts of that calculation. Known restricted-shape and stable-range positive results, general signed algorithms and rank descriptions leave the uniform gap. This assessment uses the supplied owner status report's bounded literature and code search. Future Step 3 uses the owner's two independent GPT-6.1 Sol/high endpoint reviewers for English and Lean agreement. The planning graph makes no completion claim for the research target. https://lefttosolve.com/p/arxiv-2110.01055"
+  }
+}

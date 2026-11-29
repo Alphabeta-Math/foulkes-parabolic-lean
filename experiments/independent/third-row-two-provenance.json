@@ -1,0 +1,38 @@
+{
+  "artifacts": [
+    {
+      "path": "/tmp/foulkes-parabolic-scratch/third-row-two-check.py",
+      "sha256": "04cf4b406cb34389b7d187079c78f456fbe5b1d8d065161e2d11380052e67424"
+    },
+    {
+      "path": "/tmp/foulkes-parabolic-scratch/third-row-two-results.json",
+      "sha256": "aa06dc6b82c1fd18d3e77e59efcfcda8988251eb5e5f85aa94466939cf960995"
+    },
+    {
+      "path": "/tmp/foulkes-parabolic-scratch/marked-tree-check.py",
+      "sha256": "cda9c63550053e3a9a486bb2cd9700199e22122e060a4b5132b060a9daecb893"
+    },
+    {
+      "path": "/tmp/foulkes-parabolic-scratch/marked-tree-results.json",
+      "sha256": "5a7e8233bc5e728f2ad5354a83ca6113bf4b02b3fee309518c4fc556d8b67666"
+    },
+    {
+      "path": "/tmp/foulkes-parabolic-scratch/gct-p10.png",
+      "sha256": "22481d174be8b88b66cff78d779e6bdbb0e6d1511de5348403e70306c400d86c"
+    },
+    {
+      "path": "/tmp/foulkes-parabolic-scratch/gct-p12.png",
+      "sha256": "890406883ac106b0da49971a173dd38f5441d29a86d7b160026d8e80c671b9be"
+    }
+  ],
+  "source_artifacts": [
+    {
+      "path": "/tmp/lts-next-problem-20261130/gct.pdf",
+      "sha256": "e627bb6564c3ebc1571304a5485e50fac96ddfc1a9863609ec18440dbe826e00"
+    },
+    {
+      "path": "/tmp/lts-next-problem-20261130/two-row.pdf",
+      "sha256": "613040c2ec259527bfe4b45e5b8f67fbd4a12b468fefc1428b38ebafa0a3f360"
+    }
+  ]
+}

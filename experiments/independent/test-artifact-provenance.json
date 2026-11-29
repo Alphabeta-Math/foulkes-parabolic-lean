@@ -1,0 +1,45 @@
+{
+  "python_version": "3.14.4",
+  "dependencies": "Python standard library only",
+  "artifacts": [
+    {
+      "path": "/tmp/foulkes-parabolic-scratch/check.py",
+      "sha256": "bb85071228efc98aa794092dd640ba2836b1adc42cfa8025ac3b054f86876857",
+      "bytes": 2971
+    },
+    {
+      "path": "/tmp/foulkes-parabolic-scratch/check-results.json",
+      "sha256": "85b0ffb6b3c4a7947f7d78a3692d2a800da8632f56615a0d1a5ce18bffbb70c2",
+      "bytes": 3843
+    },
+    {
+      "path": "/tmp/foulkes-parabolic-scratch/check-results-rerun.json",
+      "sha256": "85b0ffb6b3c4a7947f7d78a3692d2a800da8632f56615a0d1a5ce18bffbb70c2",
+      "bytes": 3843
+    },
+    {
+      "path": "/tmp/foulkes-parabolic-scratch/make-detailed.py",
+      "sha256": "30958306b80c33f6aef5f6339c97ca4eddad8d12f102d4c7a1fecd5acd48ca3e",
+      "bytes": 1022
+    },
+    {
+      "path": "/tmp/foulkes-parabolic-scratch/check-detailed.py",
+      "sha256": "e69d2dc96df8c7626eebc6667f413338881a32785c6bb0b5c0e6124fe5d2d830",
+      "bytes": 3377
+    },
+    {
+      "path": "/tmp/foulkes-parabolic-scratch/check-results-detailed.json",
+      "sha256": "b6900578631ba1fd34ee6eac131149e546ea755bd443b360177cd5168d949078",
+      "bytes": 154253
+    },
+    {
+      "path": "/tmp/foulkes-parabolic-scratch/REPRODUCE.txt",
+      "sha256": "7e96bef6dac2e08d8c5f689a3d160a79eede4321fefa0084db1fe9c9f55578b7",
+      "bytes": 1188
+    }
+  ],
+  "original_rerun_byte_identical": true,
+  "detailed_comparisons": 427,
+  "all_detailed_comparisons_passed": true,
+  "generation_note": "The initial detailed-log generator matched a local variable named out and produced an IndentationError. It was corrected to match only the top-level out declaration. The original script/output were unchanged; the corrected detailed script ran successfully."
+}

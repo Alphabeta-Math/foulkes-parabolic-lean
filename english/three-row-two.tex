@@ -1,0 +1,183 @@
+\documentclass[11pt]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amssymb,amsthm,hyperref}
+\setlength{\emergencystretch}{2em}
+\newcommand{\C}{\mathbb C}
+\newcommand{\qb}[2]{\begin{bmatrix}#1\\#2\end{bmatrix}_q}
+\newcommand{\qi}[1]{[#1]_q}
+\newcommand{\Ind}{\operatorname{Ind}}
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{corollary}[theorem]{Corollary}
+\title{Positive counts for three-row Foulkes constituents with last part two}
+\author{Ian Xiao}
+\date{English research draft, \today}
+\hypersetup{pdfauthor={Ian Xiao},pdftitle={Positive counts for three-row Foulkes constituents with last part two}}
+\begin{document}
+\maketitle
+\begin{abstract}
+The general Specht-decomposition problem for Foulkes permutation modules, listed by Heged\"us and Madireddi in \emph{Some Properties of the Generalized Foulkes Module}, remains open. For three-row shapes whose last part is two, we derive a Gaussian-product coefficient formula and a positive count using the marked-tree machinery of Pak, Panova and Swanson. For blocks of size four the answer is an elementary count of integer pairs. Xiao's parabolic double-coset and generalized Mackey methods identify the requisite weight spaces with unordered intersection matrices. Direct enumeration also detects a repeated-weight error in the inspected D\"orfler, Ikenmeyer and Panova preprints. These are results for one family; worldwide novelty and Lean formalization remain under investigation.
+\end{abstract}
+\paragraph{AI disclosure.} Codex was used for ideation and planning the Lean formalization. The proof uses machinery developed by me in \emph{Bimodule String Diagrams and the Generalized Mackey Decomposition}~\cite{Xiao}. I take full responsibility for correctness.
+
+\section{Precise scope and the coefficient formula}
+Let $a,b\ge4$ be integers, $N=ab$, and let $F_b^a$ be the complex permutation module of $S_N$ on unordered partitions into $b$ blocks of size $a$. Thus
+$F_b^a=\Ind_{S_a\wr S_b}^{S_N}\mathbf1$.
+For a partition $\lambda$ of $N$, write $m_\lambda(a,b)$ for the multiplicity of the complex Specht module $S^\lambda$ in $F_b^a$. The general problem of giving a useful uniform positive combinatorial rule for all these multiplicities is the target identified in~\cite{HM}.
+Write $\qi{s}=1+q+\cdots+q^{s-1}$ and
+\[
+ \qb{u}{v}=\prod_{i=1}^{v}\frac{1-q^{u-v+i}}{1-q^i}\quad(0\le v\le u).
+\]
+This Gaussian polynomial enumerates partitions in a $v\times(u-v)$ rectangle by size. Put $P_{b,a}=\qb{a+b}{b}$.
+
+\begin{theorem}\label{thm:product}
+If $2\le r\le\lfloor(N-2)/2\rfloor$ and $\lambda=(N-r-2,r,2)$, then
+\[
+ \boxed{\displaystyle
+ m_\lambda(a,b)=[q^{r-2}](1-q)\qb{b-1}{2}\qb{a+b-2}{b}.}
+\]
+\end{theorem}
+We prove this first, then replace its first difference by an explicit positive count. The argument does not identify all Specht constituents of $F_b^a$.
+
+\section{Parabolic orbits and the low third weights}
+The Frobenius characteristic of $F_b^a$ is $h_b[h_a]$. In three variables, let $M_c(s)$ be the coefficient of $x_1^{N-s-c}x_2^s x_3^c$, with a negative exponent giving zero, and set $M_c(q)=\sum_s M_c(s)q^s$.
+
+These monomial coefficients have a direct orbit description. Fix a partition of the letters into three color classes and let $K$ be its Young subgroup. The multiplicity of its permutation character against $F_b^a$ is the number of double cosets $K\backslash S_N/(S_a\wr S_b)$, by finite-group Mackey theory and Frobenius reciprocity. Start with the ordered parabolic base $P=S_a^b$. Its double cosets are nonnegative intersection matrices with prescribed row and column sums. Passing to $P\rtimes S_b$ forgets column order. Consequently $M_c(s)$ counts multisets of $b$ triples
+\[
+ (a-j-k,j,k),\qquad j,k\ge0,\quad j+k\le a,
+\]
+whose second and third coordinates sum to $s,c$. This is the precise use of the parabolic and Mackey constructions formalized in~\cite{Xiao}; the underlying matrix classification is classical.
+
+\begin{lemma}\label{lem:weights}
+The first three third-weight polynomials are
+\begin{align*}
+ M_0(q)&=P_{b,a},\\
+ M_1(q)&=\qi{a}P_{b-1,a},\\
+ M_2(q)&=\qi{a-1}P_{b-1,a}+\qb{a+1}{2}P_{b-2,a}.
+\end{align*}
+\end{lemma}
+\begin{proof}
+For third weight zero, the second coordinates form a multiset of $b$ integers in $[0,a]$, giving the first Gaussian polynomial. For third weight one, exactly one triple has third coordinate one; its second coordinate ranges from $0$ to $a-1$. The remaining $b-1$ triples have third coordinate zero.
+
+For third weight two, either one triple has third coordinate two, contributing $\qi{a-1}P_{b-1,a}$, or two triples have third coordinate one. Their second coordinates are an unordered pair $0\le j_1\le j_2\le a-1$, whose sum generating function is $\qb{a+1}{2}$. The remaining $b-2$ triples give $P_{b-2,a}$. In particular, a repeated second coordinate contributes $q^{2j}$, not $q^j$.
+\end{proof}
+
+\begin{lemma}[Weyl alternation]\label{lem:weyl}
+Under the hypotheses of Theorem~\ref{thm:product},
+\[
+ m_\lambda(a,b)=[q^r](1-q)
+ \bigl(M_2(q)-(1+q^{-1})M_1(q)+q^{-1}M_0(q)\bigr).
+\]
+\end{lemma}
+\begin{proof}
+In three variables the Schur coefficient is obtained by the Weyl alternant. Its six weight terms are
+\[
+ M_2(r)-M_2(r-1)-M_1(r+1)+M_1(r-1)
+   +M_0(r+1)-M_0(r).
+\]
+They are the shifts $\lambda+(\sigma(1)-1,\sigma(2)-2,\sigma(3)-3)$, with the sign of $\sigma\in S_3$. Grouping these terms gives the displayed expression. Specialization to three variables preserves coefficients of partitions with at most three parts, since their Schur polynomials remain linearly independent and longer partitions specialize to zero.
+\end{proof}
+
+\begin{lemma}[Gaussian simplification]\label{lem:factor}
+For $a,b\ge4$,
+\[
+ M_2-(1+q^{-1})M_1+q^{-1}M_0
+   =q^2\qb{b-1}{2}\qb{a+b-2}{b}.
+\]
+\end{lemma}
+\begin{proof}
+The identity $\qi{a-1}-(1+q^{-1})\qi{a}=-q^{-1}\qi{a+1}$ reduces the left side to
+\[
+ q^{-1}(P_{b,a}-\qi{a+1}P_{b-1,a})
+       +\qb{a+1}{2}P_{b-2,a}.
+\]
+Here is an explicit rational calculation verifying the simplification. Put $x=q^a$, $y=q^b$, $B=P_{b-2,a}$. Then
+\[
+ \frac{P_{b,a}}B=\frac{(q-xy)(1-xy)}{(q-y)(1-y)},
+ \qquad \frac{P_{b-1,a}}B=\frac{q-xy}{q-y}.
+\]
+The bracket
+$(1-xy)/(1-y)-(1-qx)/(1-q)$ equals
+$-(1-x)(q-y)/((1-y)(1-q))$. After collecting terms, the reduced left side divided by $B$ is
+\[
+ \frac{1-x}{(1-q)(1-q^2)(1-y)}
+ \left(-(1-xy/q)(1-q^2)+(1-qx)(1-y)\right).
+\]
+The parenthesis is $q^2(1-x/q)(1-y/q^2)$. Substituting $x=q^a,y=q^b$ and the Gaussian products gives the claimed right side. This calculation takes place in $\mathbb Q(q)$; both resulting expressions are the displayed polynomials. Combining this lemma with Lemma~\ref{lem:weyl} proves Theorem~\ref{thm:product}.
+\end{proof}
+
+\section{A positive rule for all shapes in this family}
+We use the following established KOH-tree expansion~\cite[Definition~3.2, Proposition~3.4]{PPS}. A tree of type $(n,k)$ is a finite rooted tree with ordered children and vertex labels $(\mu,c,d)$, where $c\ge0$, $d\ge1$, $\mu\vdash d$, and the root has $c=n,d=k$. A leaf has $d=1,\mu=(1)$ and leaf label $c$. At a nonleaf, require $d\ge2$ and let $j_1<\cdots<j_t$ be the distinct part sizes in $\mu$. Its ordered children have parameters
+\[
+ c_i=(c+2)j_i-2\sum_{h=1}^{j_i}\mu'_h,
+ \qquad d_i=\#\{\text{parts of }\mu\text{ equal to }j_i\}.
+\]
+Each child chooses its partition of $d_i$ and follows the same rule; negative $c_i$ is disallowed. For the multiset of leaf labels $L(T)$ one has
+\[
+ \qb{n+k}{k}
+ =\sum_T q^{(nk-\sum_{d\in L(T)}d)/2}
+                \prod_{d\in L(T)}\qi{d+1}.
+\]
+The cited expansion includes finiteness, integrality and nonnegativity of these shifts.
+
+For $a,b,r$ as in Theorem~\ref{thm:product}, define $\mathcal C(a,b,r)$ as follows. Choose two KOH trees of types $(b-3,2)$ and $(a-2,b)$. List all their leaves in depth-first order, taking the first tree first, with labels $d_1,\ldots,d_\ell$. Set
+\[
+ D=ab-6,\qquad \delta=\frac{D-\sum_i d_i}{2},\qquad t=r-2.
+\]
+Attach integer marks satisfying
+\[
+ 0=k_1\le k_2\le\cdots\le k_\ell=t-\delta,
+ \qquad
+ k_{i+1}-k_i\le
+ \min\left(\sum_{j\le i}d_j-2k_i,d_{i+1}\right)
+ \quad(i<\ell).
+\]
+There are no admissible marks if the conditions cannot hold. This defines the objects using finite trees and explicit integer inequalities, without a rank or coefficient test.
+
+\begin{theorem}[Positive counting rule]\label{thm:positive}
+For $a,b\ge4$ and $2\le r\le\lfloor(ab-2)/2\rfloor$,
+\[
+ m_{(ab-r-2,r,2)}(a,b)=|\mathcal C(a,b,r)|.
+\]
+\end{theorem}
+\begin{proof}
+Apply the KOH expansion to both Gaussian factors in Theorem~\ref{thm:product}. A pair of trees contributes $q^\delta\prod_i\qi{d_i+1}$. Its center is $D/2$, since $2\delta+\sum_i d_i=D$. If $t-\delta<0$ it contributes zero. Otherwise $t\le D/2$ gives $t-\delta\le(\sum_i d_i)/2$. The product-of-$q$-integers difference identity~\cite[Lemma~4.2]{PPS} says that the coefficient of $q^{t-\delta}$ in $(1-q)\prod_i\qi{d_i+1}$ is exactly the number of the displayed markings. Sum over the tree pairs and apply Theorem~\ref{thm:product}. All sums are finite.
+\end{proof}
+
+\section{An elementary two-integer rule for blocks of size four}
+\begin{corollary}\label{cor:four}
+Let $b\ge4$ and $2\le r\le2b-1$. Then $m_{(4b-r-2,r,2)}(4,b)$ is the number of pairs $(j,k)\in\mathbb Z_{\ge0}^2$ satisfying
+\[
+ 2j\le b-3,\qquad 2k\le b,\qquad
+ 0\le r-2-2j-2k\le\min(2b-6-4j,2b-4k).
+\]
+\end{corollary}
+\begin{proof}
+For $c\ge0$, partitions $(x,y)$ with $0\le y\le x\le c$ split into chains indexed by $0\le j\le\lfloor c/2\rfloor$. The chain starts at $(j,j)$, follows $(x,j)$ to $(c-j,j)$ and then follows $(c-j,y)$ to $(c-j,c-j)$. A pair belongs to chain $j=\min(y,c-x)$, proving disjointness and coverage. Its rank generating function is $q^{2j}\qi{2c-4j+1}$. Thus
+\[
+ \qb{c+2}{2}=\sum_{j=0}^{\lfloor c/2\rfloor}q^{2j}\qi{2c-4j+1}.
+\]
+For $a=4$, the Gaussian product is $\qb{b-1}{2}\qb{b+2}{2}$. Apply the chain formula with $c=b-3$ and $c=b$. The elementary identity
+\[
+ \qi{L+1}\qi{M+1}
+ =\sum_{i=0}^{\min(L,M)}q^i\qi{L+M-2i+1}
+\]
+follows by counting each coefficient on both sides. Each shifted summand from these two chain decompositions has center $(4b-6)/2$. On this first half, multiplication by $(1-q)$ selects its starting exponent. That exponent is $2j+2k+i$, with $0\le i\le\min(2b-6-4j,2b-4k)$. Setting it equal to $r-2$ gives precisely the stated inequalities.
+\end{proof}
+
+\section{Source correction and limits}
+The inspected 2020 NSF copy of~\cite{DIP}, Proposition~4.5 on PDF p.~10, counts a repeated third-weight-one monomial using $\qi{a}$; its second-coordinate contribution is $\sum_{j=0}^{a-1}q^{2j}=[a]_{q^2}$. The propagated individual formula in Proposition~4.8, PDF p.~12, differs accordingly. At $a=b=4$, $\lambda=(11,3,2)$, direct multiset enumeration gives the six Weyl terms $14,10,9,5,4,3$ and hence
+\[
+ m_{(11,3,2)}(4,4)=14-10-9+5+4-3=1,
+\]
+whereas that printed formula gives $3$. The correction in Lemma~\ref{lem:weights} gives $1$. Attribution is to the inspected preprint version; the publisher PDF was inaccessible. The error is symmetric in $a,b$ and cancels in their swap difference, so this computation does not refute their comparison proposition or its corollary.
+
+Finite computations, source reading limits and the prior-art search are retained separately in this repository. The tree expansion and marking lemma are existing results of~\cite{PPS}; no priority claim is made for their use here. A rule for this third-row-two family leaves all other shapes in the original uniform decomposition problem to be addressed. The present draft has no completed Lean proof.
+
+\begin{thebibliography}{9}
+\bibitem{HM} P. Heged\"us and S. P. Madireddi, \emph{Some Properties of the Generalized Foulkes Module}, Algebras and Representation Theory 28 (2025), 1303--1314; \href{https://doi.org/10.1007/s10468-025-10359-0}{DOI}, \href{https://arxiv.org/abs/2110.01055v2}{arXiv v2}.
+\bibitem{Xiao} I. Xiao, \emph{Bimodule String Diagrams and the Generalized Mackey Decomposition}, \href{https://github.com/Alphabeta-Math/mackey-bimodule-diagrams-lean}{paper, Lean sources and verification records}. Generalized Mackey decomposition, parabolic double cosets and intersections are the methods used here.
+\bibitem{DIP} J. D\"orfler, C. Ikenmeyer and G. Panova, \emph{On geometric complexity theory: Multiplicity obstructions are stronger than occurrence obstructions}, 18 March 2020 preprint, \href{https://par.nsf.gov/servlets/purl/10173796}{inspected PDF}, Propositions~4.5 and~4.8.
+\bibitem{PPS} I. Pak, G. Panova and J. P. Swanson, \emph{A combinatorial interpretation for certain plethysm and Kronecker coefficients}, \href{https://arxiv.org/abs/2511.02312v3}{arXiv:2511.02312v3}, 27 July 2026, Definition~3.2, Proposition~3.4 and Lemma~4.2.
+\end{thebibliography}
+\end{document}

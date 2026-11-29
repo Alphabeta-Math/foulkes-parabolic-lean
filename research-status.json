@@ -1,0 +1,43 @@
+{
+  "fullTarget": {
+    "problem": "arxiv-2110.01055",
+    "statement": "Uniform positive combinatorial Specht multiplicities for F_b^a with arbitrary a,b>3 and all partition shapes.",
+    "status": "unresolved",
+    "completeEnglishProof": false,
+    "completeLeanProof": false,
+    "completionDate": "No defensible estimate."
+  },
+  "partialFamily": {
+    "shape": "(ab-r-2,r,2)",
+    "hypotheses": "a,b>=4;2<=r<=floor((ab-2)/2)",
+    "englishFormula": "[q^(r-2)](1-q) Gaussian(b-1,2) Gaussian(a+b-2,b)",
+    "positiveRule": "Pairs of KOH trees with explicit joint marks; a=4 admits an elementary two-integer count.",
+    "englishDraft": "english/three-row-two.tex",
+    "englishPdf": "english/three-row-two.pdf",
+    "englishSha256": "437502b83ab0999c7b9ac80d5ffcf628af3a7f32c52c09136b92ce41ede1669a",
+    "englishReview": "Two independent GPT-6.1 Sol/high accept decisions on the repaired input; see docs/reviews/english-three-row-20261130.",
+    "leanTranslation": "not started",
+    "leanProof": "not established",
+    "novelty": "No matching positive rule located in bounded search; worldwide novelty unconfirmed."
+  },
+  "nativeWorkflow": {
+    "command": "plan",
+    "scope": "Original-article prerequisite planning for the full open target.",
+    "proofAuthoringStarted": false,
+    "newProofs": 0,
+    "planningComplete": true,
+    "articleResults": 16,
+    "plannedItems": 16,
+    "resumeCheck": "Native plan command rechecked saved plan with exit0; translations/proofs remain absent."
+  },
+  "externalSuppliers": {
+    "owner": "Cached four-import probe passed, standard axioms only; see docs/research/owner-import-axiom-receipt.json.",
+    "TauCeti": "Current external Specht/wreath theory candidate uses Lean4.37; not locally compiled/audited; current project pins Lean4.36."
+  },
+  "remainingMathematics": "The family proof handles third-row-two shapes. Other shapes, including a general positive cancellation rule, remain unresolved. The transversal formula retains smaller plethysms and Kronecker coefficients and does not close the gap.",
+  "submission": {
+    "newPR": false,
+    "acceptedProofCreditClaimed": false
+  },
+  "sources": "docs/research/literature-error-ledger.json"
+}

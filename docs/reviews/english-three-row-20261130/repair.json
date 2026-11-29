@@ -1,0 +1,8 @@
+{
+  "finding": "Both independent English reviewers found missing nonleaf requirement d>=2 in the KOH definition. Without it arbitrary unary d=1 extensions overcount infinitely.",
+  "repair": "Explicitly require d>=2 at every nonleaf, matching PPS Definition3.2(ii).",
+  "scope": "Definition repair only; coefficient identity, a4 lattice count and other mathematical statements unchanged.",
+  "originalTexSha256": "e06a016c20c6ed3276ba621d9053d395d9acf5ca6fbafb647f09c2b5543842c4",
+  "repairedTexSha256": "437502b83ab0999c7b9ac80d5ffcf628af3a7f32c52c09136b92ce41ede1669a",
+  "stage": "English review; not a Lean Step3 or proof acceptance."
+}

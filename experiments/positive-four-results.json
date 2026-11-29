@@ -1,0 +1,37 @@
+{
+  "scope": "Positive two-integer rule for a=4 versus corrected Gaussian coefficient; finite checks only.",
+  "checks": 1554,
+  "all_passed": true,
+  "examples": [
+    {
+      "b": 4,
+      "r": 2,
+      "multiplicity": 1
+    },
+    {
+      "b": 4,
+      "r": 3,
+      "multiplicity": 1
+    },
+    {
+      "b": 4,
+      "r": 4,
+      "multiplicity": 2
+    },
+    {
+      "b": 4,
+      "r": 5,
+      "multiplicity": 1
+    },
+    {
+      "b": 4,
+      "r": 6,
+      "multiplicity": 2
+    },
+    {
+      "b": 4,
+      "r": 7,
+      "multiplicity": 0
+    }
+  ]
+}

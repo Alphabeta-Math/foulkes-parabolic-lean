@@ -1,0 +1,6 @@
+Primary checks require only Python3 standard library.
+
+python3 experiments/check_weights.py
+python3 experiments/check_positive_four.py
+
+The first compares direct unordered vector-partition weights and the six Weyl terms with the Gaussian product (64 valid shapes). The second checks the a=4 integer-pair rule for b=4..40 (1554 cases). These are finite tests, not proofs of the infinite statements. Independent scripts and original outputs are retained under experiments/independent/; their provenance manifest records original paths and source hashes. Scripts that use sympy need sympy1.14.0.

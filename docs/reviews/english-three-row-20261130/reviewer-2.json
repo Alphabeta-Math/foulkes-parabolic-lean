@@ -1,0 +1,188 @@
+{
+  "reviewer": "independent English mathematics review 2",
+  "verdict": "accept-repaired-English-draft",
+  "verdict_scope": "All stated mathematical results of the repaired English draft are sound under the stated a,b,r hypotheses. This is an English mathematical review, not a novelty determination, uniform-decomposition solution, or Lean proof acceptance.",
+  "input": {
+    "path": "/home/lazyinspirit/Projects/foulkes-parabolic-lean/english/three-row-two.tex",
+    "sha256": "437502b83ab0999c7b9ac80d5ffcf628af3a7f32c52c09136b92ce41ede1669a",
+    "original_sha256": "e06a016c20c6ed3276ba621d9053d395d9acf5ca6fbafb647f09c2b5543842c4",
+    "original_verdict": "repair required: missing nonleaf d>=2 condition made the positive tree count infinite",
+    "reviewed_change": "Line 110 now says: At a nonleaf, require d>=2 and let ... . Re-read repaired passage and rehashed final input; no other mathematical change was supplied.",
+    "associated_pdf_sha256": "7b38f2efab0161382f8aced994dd0a639fb5a567d15a95bd2bdae48a2d212b58"
+  },
+  "independence": {
+    "started_from": "exact original TeX, then primary PPS and DIK texts/PDF pages",
+    "other_reviewer_reports_read": false,
+    "subagents_used": false,
+    "input_files_modified_by_reviewer": false,
+    "repair_by": "parent reviewer/coordinator, after this reviewer independently reported the precise defect"
+  },
+  "original_defect": {
+    "locator": "original TeX lines 110-121 and Theorem positive, lines 137-145",
+    "status": "confirmed, repaired in reviewed input",
+    "problem": "The original definition required d=1 at leaves but did not prohibit d=1 at nonleaves. For mu=(1), its unique child has c_i=(c+2)-2=c and d_i=1. Arbitrarily many finite unary vertices can therefore be inserted without changing the leaf labels.",
+    "counterexample": "For a=b=4,r=2, take first root (mu,c,d)=((2),1,2) with leaf label 2 and second root ((4),2,4) with leaf label 8. D=10, delta=0, t=0, and marks (0,0) are admissible. Arbitrary unary extensions at either leaf produce infinitely many originally admissible marked tree pairs. The true multiplicity of (12,2,2) is 1.",
+    "repair": "Require d>=2 at every nonleaf, exactly as PPS Definition 3.2(ii)."
+  },
+  "mathematical_checks": [
+    {
+      "claim": "True Foulkes module and Specht multiplicity",
+      "locator": "lines 24-43",
+      "status": "verified",
+      "reasoning": "The stabilizer of an unordered partition into b blocks of size a is S_a wr S_b. The associated permutation representation is Ind 1, with characteristic h_b[h_a]. Over C its Schur coefficients are the Specht multiplicities; this is the actual Foulkes module, with the outer parameter b counting blocks."
+    },
+    {
+      "claim": "Parabolic/double-coset matrix interpretation",
+      "locator": "lines 43-49",
+      "status": "verified",
+      "reasoning": "For row sums alpha=(ab-s-c,s,c), <h_alpha,h_b[h_a]> counts Young-subgroup orbits on the block partitions. With ordered block base S_a^b, double cosets are 3 by b nonnegative matrices with row sums alpha and column sums a; the wreath-product block permutations quotient exactly by column permutation. A matrix multiset is the stated multiset of triples. This remains valid with zero row sums. Classical finite Mackey/Frobenius reasoning supplies the argument independently of the cited Xiao attribution."
+    },
+    {
+      "claim": "Three low-third-weight polynomials",
+      "locator": "lines 51-63",
+      "status": "verified",
+      "reasoning": "Third weight 0 gives a multiset of b values in [0,a]. Third weight 1 has one distinguished third-weight-one block with second coordinate in [0,a-1]. Third weight 2 splits disjointly into a single third-weight-two block or an unordered pair of third-weight-one blocks. The latter pair permits equality and has generating function Gaussian(a+1,2), including q^(2j) for repeated j. Thus all three displayed polynomials follow without a multiplicity factor for equal blocks."
+    },
+    {
+      "claim": "Weyl alternation",
+      "locator": "lines 65-79",
+      "status": "verified",
+      "reasoning": "Multiply the three-variable character by (1-x2/x1)(1-x3/x1)(1-x3/x2). Coefficient extraction at the dominant lambda gives M2(r)-M2(r-1)-M1(r+1)+M1(r-1)+M0(r+1)-M0(r). Longer Schur polynomials specialize to zero and the remaining Schur polynomials remain independent. The r bounds make lambda a partition, including equal first and second parts at the endpoint."
+    },
+    {
+      "claim": "Rational Gaussian factorization and product theorem",
+      "locator": "lines 81-107 and 33-39",
+      "status": "verified",
+      "reasoning": "Both displayed ratios to B=Gaussian(a+b-2,b-2) follow by cancelling consecutive Gaussian factors. The bracket difference has numerator -(1-x)(q-y). The subsequent parenthesis expands to q^2-qx-y+xy/q=q^2(1-x/q)(1-y/q^2). Substituting x=q^a,y=q^b yields q^2 Gaussian(b-1,2) Gaussian(a+b-2,b). All denominator operations are valid in Q(q), with cancellation yielding the polynomial identity; no specialization at q=1 is used. Multiplication by (1-q) and extraction at q^r gives the stated coefficient at q^(r-2)."
+    },
+    {
+      "claim": "Precisely defined repaired KOH trees and finite expansion",
+      "locator": "lines 110-121",
+      "status": "verified after repair",
+      "reasoning": "The repaired definition now matches PPS Definition 3.2, including nonleaf d>=2. The collection is finite: a child has d_i<=d; equality requires mu=(1^d), in which case c_i=c-2d+2<c. Otherwise d_i<d. Thus (d,c) decreases lexicographically along every path, with finite branching. The local shift is 2 sum_h binomial(mu\u2032_h,2): indeed cd-sum_j(c_j d_j)=4 sum_h binomial(mu\u2032_h,2), where mu\u2032 is the conjugate partition. Iteration telescopes to (nk-sum leaf labels)/2, a nonnegative integer. The tree expansion is exactly PPS Proposition 3.4. The two root types have n=b-3>=1,k=2 and n=a-2>=2,k=b, meeting its hypotheses. Zero child c is allowed and harmless."
+    },
+    {
+      "claim": "General marked-tree positive count",
+      "locator": "lines 123-145",
+      "status": "verified after repair",
+      "reasoning": "The root degrees sum to 2(b-3)+b(a-2)=ab-6=D. Every tree-pair term is q^delta times a product of q-integers with 2delta+sum d_i=D. With t=r-2, the r range is precisely 0<=t<=floor(D/2). If h=t-delta<0 the coefficient vanishes. Otherwise 0<=h<=sum d_i/2, the exact range of PPS Lemma 4.2. Concatenating depth-first leaf orders is a fixed order as required by that lemma; its inequalities coincide verbatim with the marks. Each tree pair has at least two leaves, and zero labels and h=0 are allowed. Finitely many trees and bounded integer marks yield a finite count."
+    },
+    {
+      "claim": "Elementary a=4 lattice-pair rule",
+      "locator": "lines 147-166",
+      "status": "verified",
+      "reasoning": "For c>=0 the proposed chains cover the two-row rectangle: j=min(y,c-x) is unique; points on either arm have that j. Chain ranks run once from 2j to 2c-2j, giving q^(2j)[2c-4j+1]. The q-integer product identity is the elementary two-factor symmetric-chain decomposition, with start i and length L+M-2i. After both rectangle-chain decompositions every shifted chain has common center (4b-6)/2. For t=r-2<=2b-3, the ending negative term from (1-q) lies strictly above the center, so only chain starts count. Eliminating i=t-2j-2k yields exactly the stated inequalities, including b=4 and r=2,2b-1."
+    },
+    {
+      "claim": "Preprint numerical counterexample and swap cancellation",
+      "locator": "lines 168-173",
+      "status": "verified",
+      "reasoning": "Direct multiset DP gives Weyl-lemma-order terms [14,9,10,4,5,3], while the source determinant order is [14,10,9,5,4,3]. Both produce 1. Direct evaluation of the simplified printed DIK Proposition 4.8 at a=b=4,k=3 gives 3. The discrepancy comes from ([a]_q-[a]_(q^2)) Gaussian(a+b-2,b-2). Writing F_m=product_(i=1)^m(1-q^i), this weight-error polynomial equals q F_(a+b-2)/((1-q^2) F_(a-2) F_(b-2)), symmetric in a,b. After Weyl first difference the error remains symmetric, so it cancels in the swap difference. This does not refute Proposition 4.9 or its corollary."
+    }
+  ],
+  "finite_computations": {
+    "script": "/tmp/foulkes-review-2-checks.py",
+    "script_sha256": "7a1bab95b6332e7ed5d00ff74f0363ae431e698110ffd3fe2c5fc58a8d866a1a",
+    "output": "/tmp/foulkes-review-2-checks.out",
+    "output_sha256": "992eec1677a3111e38bfa7425130be33e56c46b3e91acf6a0620db4a04309485",
+    "execution": "python3 /tmp/foulkes-review-2-checks.py; exit code 0",
+    "tests": [
+      "Complete M0,M1,M2 arrays by multiset DP, factorization, and every admissible r for a=4..8,b=4..9: 30 parameter pairs, 522 shapes.",
+      "All admissible r for elementary a=4 lattice count at b=4..100.",
+      "Error-polynomial swap symmetry on all 36 pairs a,b=4..9.",
+      "Full repaired KOH expansion for all 49 types n=0..6,k=1..7, retaining duplicate leaf lists as distinct trees.",
+      "Repaired marked-tree count for every admissible r with a,b=4..7: 208 shapes.",
+      "Simplified printed DIK Proposition 4.8 evaluated directly at a=b=4,k=3 using its rational denominator as formal series: 3."
+    ],
+    "role": "Independent corroboration; the general proofs above, not these finite tests, justify the universal statements."
+  },
+  "sources_read": [
+    {
+      "path": "/tmp/lts-next-problem-20261130/two-row.pdf",
+      "sha256": "613040c2ec259527bfe4b45e5b8f67fbd4a12b468fefc1428b38ebafa0a3f360",
+      "locations": "Definition 3.2, Remark 3.3, Proposition 3.4 on PDF p.6; Lemma 4.2 and proof on PDF p.9; text also includes KOH identity p.5 and marked trees p.10.",
+      "reading": "Primary PDF text extracted with PyMuPDF for pp.6 and 9, plus supplied text for surrounding statements; not a whole-paper audit."
+    },
+    {
+      "path": "/tmp/lts-next-problem-20261130/two-row.txt",
+      "sha256": "a68f13dd9415a24b9310133f65dcf997d211d5f1fd4c93c83b90ea6db75b31d9"
+    },
+    {
+      "path": "/tmp/lts-next-problem-20261130/gct.pdf",
+      "sha256": "e627bb6564c3ebc1571304a5485e50fac96ddfc1a9863609ec18440dbe826e00",
+      "locations": "Proposition 4.5 and repeated-monomial proof PDF p.10; continuation p.11; Proposition 4.8 and 4.9 PDF p.12.",
+      "reading": "Primary PDF text extracted using PyMuPDF for pp.10,11,12, with actual rendered PDF p.10 visually inspected; supplied text for surrounding discussion. Publisher version not accessed."
+    },
+    {
+      "path": "/tmp/lts-next-problem-20261130/gct.txt",
+      "sha256": "8149c3759b042fb2dfbeef44c605fc562aadf139305af4e57bb39079acae69c4"
+    }
+  ],
+  "consulted_literature_errors": [
+    {
+      "source": "DIK, inspected 18 March 2020 NSF preprint",
+      "locator": "Proposition 4.5, PDF p.10, first term of c_(L,k,2), and paragraph beginning In the first case",
+      "status": "confirmed",
+      "claim": "The repeated third-weight-one monomial contribution uses [n]_q Gaussian(n+d-2,n).",
+      "evidence": "If the monomial is repeated twice its second exponent is 2r, so the factor is sum_(r=0)^(n-1) q^(2r)=[n]_(q^2), not [n]_q. A concrete resulting counterexample is n=d=4,lambda=(11,3,2), true multiplicity 1 versus propagated printed multiplicity 3.",
+      "correction": "Replace [n]_q by [n]_(q^2) in that repeated case; combine with the distinct-pair contribution q Gaussian(n,2) to get Gaussian(n+1,2).",
+      "affected": "Proposition 4.5 weight-two formula and individual multiplicity Proposition 4.8. Swap difference unaffected because correction is symmetric.",
+      "disposition": "Accurately corrected and version-qualified in the reviewed draft."
+    },
+    {
+      "source": "same DIK preprint",
+      "locator": "Proposition 4.8, PDF p.12",
+      "status": "confirmed propagated error",
+      "claim": "Displayed formula for a_lambda(d[n]).",
+      "evidence": "Direct evaluation of the displayed rational expression at n=d=4,k=3 gives 3, contrary to independently enumerated six-term value 1.",
+      "correction": "Use corrected weight formula, or the Gaussian-product coefficient formula of reviewed Theorem 1.",
+      "disposition": "Draft attribution is appropriately limited to inspected version."
+    },
+    {
+      "source": "same DIK preprint",
+      "locator": "Proposition 4.5 proof, PDF p.10",
+      "status": "confirmed minor typographical slips",
+      "claim": "The prose says second part in nu is 1 although it immediately treats nu_3=1; the repeated case prints alpha^i=(n-1-r,1), omitting its middle coordinate r.",
+      "evidence": "The paragraph explicitly imposes nu_3=1; alpha^i is a three-variable monomial exponent, so the repeated-case exponent is (n-1-r,r,1). Both slips are visible in rendered PDF p.10.",
+      "correction": "third part; alpha^i=(n-1-r,r,1).",
+      "disposition": "Context resolves these typographical slips; distinct from the substantive repeated-weight error."
+    },
+    {
+      "source": "same DIK preprint",
+      "locator": "Proposition 4.5 proof continuation, PDF p.11, sentence Summing over all possible",
+      "status": "confirmed minor typographical slip",
+      "claim": "Prose uses 0<r1<r2<=n-1.",
+      "evidence": "The immediately preceding setup and immediately following displayed sum both correctly use 0<=r1<r2<=n-1; distinct pairs with r1=0 must be included.",
+      "correction": "Replace prose 0<r1 by 0<=r1.",
+      "disposition": "Displayed formula is already correct at this step; does not cause the principal error."
+    }
+  ],
+  "dismissed_or_resolved_concerns": [
+    {
+      "concern": "Six numerical terms differ in ordering from earlier Weyl lemma",
+      "disposition": "dismissed: source determinant order permutes the two negative and two positive terms; signs and final result agree."
+    },
+    {
+      "concern": "Zero child labels in KOH recursion",
+      "disposition": "dismissed: source permits c=0, [c+1]=1, and the recursive construction remains finite."
+    },
+    {
+      "concern": "Equal first two parts at maximal r",
+      "disposition": "dismissed: Weyl alternant uses lambda+rho, which stays strictly dominant; no distinct-part hypothesis is needed."
+    }
+  ],
+  "remaining_mathematical_defects": [],
+  "limits": [
+    "No other reviewer reports or exploration reports were read.",
+    "The exact Xiao repository, its formal declarations, and HM paper were not inspected; the mathematical matrix argument was verified independently as classical finite-group orbit theory. The historical attributions and open-problem bibliographic framing were not independently audited.",
+    "No worldwide priority or novelty determination was attempted.",
+    "This family does not give a full uniform decomposition for arbitrary Specht shapes.",
+    "No Lean statements, translations, compiler results, axiom audits or completed proofs were checked.",
+    "No publisher DIK version was accessed and no claim is made about whether its errors persist there.",
+    "No whole-paper correctness audit of PPS or DIK was performed."
+  ],
+  "next_phase": {
+    "accepted_english_endpoint": "For a,b>=4 and 2<=r<=floor((ab-2)/2), the true Foulkes Specht multiplicity for (ab-r-2,r,2) equals both the Gaussian first difference and the precisely repaired finite marked-tree count; a=4 also equals the stated integer-pair count.",
+    "concrete_action": "If proceeding to formalization, translate these exact definitions including nonleaf d>=2, distinguish the classical orbit/Weyl/Gaussian inputs from imported PPS results, and separately review Lean endpoints and compiled proofs. This report supplies no Lean acceptance."
+  }
+}

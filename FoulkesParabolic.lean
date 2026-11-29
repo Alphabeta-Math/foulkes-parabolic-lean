@@ -1,0 +1,1 @@
+-- Research project: no claimed Foulkes decomposition theorem yet.

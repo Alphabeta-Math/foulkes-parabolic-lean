@@ -1,0 +1,9 @@
+.lake/
+.lean-workflow.lock
+*.aux
+*.log
+*.out
+*.pyc
+__pycache__/
+# Original-source page images remain local reading evidence.
+experiments/independent/gct-*.png

@@ -1,0 +1,4624 @@
+{
+  "scope": {
+    "A": "The full uniform positive combinatorial Specht multiplicity rule for F_b^a remains open. No solution, date, or new general multiplicity conclusion is claimed.",
+    "B": "Complete English derivation of a distinguished-component analogue in arXiv:2110.01055v2 Question 15, for arbitrary inner and outer complex representations. Novelty is unassessed; this follows from standard Mackey theory and diagonal induction."
+  },
+  "hypotheses": "a>=2, b>=1, n=ab, finite-dimensional complex representations V of S_a and W of S_b. H=S_a wr S_b acts on V^{tensor b} by the ordinary tensor-place permutation extension, tensored with inflated W; no super signs. Define F(V,W)=Ind_H^{S_n}(V^{tensor b} tensor Inf W).",
+  "statement": {
+    "transversal": "Let A be b distinguished points, B its complement, K=S_A x S_B. Let U(V,W) be the Mackey summand supported on unordered a-block partitions in which every block meets A once. Put m=a-1, R=Res_{S_m}^{S_a}V, T=S_m wr S_b <= S_B. Then U(V,W) is isomorphic to direct_sum_{mu partition b} S^mu external_tensor Ind_T^{S_B}(R^{tensor b} tensor Inf((S^mu)^* tensor W)).",
+    "specht_outer": "For W=S^nu, define F_eta^R=Ind_{S_m wr S_b}^{S_mb}(R^{tensor b} tensor Inf S^eta). Since symmetric-group complex Specht modules are self-dual, U(V,S^nu) is isomorphic to direct_sum_{mu,eta partition b} g(mu,eta,nu) S^mu external_tensor F_eta^R. No conjugation of mu or eta occurs in this formula.",
+    "arbitrary_k": "For 0<=k<=ab let M_k be the tuples (m_0,...,m_a) of nonnegative integers with sum m_j=b and sum j*m_j=k. Set K_k=S_k x S_(ab-k), Q_m=product_j S_(m_j), and L_m=product_j ((S_j x S_(a-j)) wr S_(m_j)), embedded in K_k by the simultaneous permutation of equal-size blocks on the two sides. Then Res_{K_k} F(V,W) is the direct sum over m in M_k of Ind_{L_m}^{K_k}[(external_tensor_j (Res_{S_j x S_(a-j)} V)^{tensor m_j}) tensor Inf(Res_{Q_m}^{S_b} W)]. Tensor-place actions on each repeated block family are included. S_0 is trivial; no ambiguity arises at j=0,a because the other side retains its block permutation action."
+  },
+  "complete_english_proof": [
+    "Choose a reference a-block system Delta_i={x_i} union C_i, with x_i in A and |C_i|=a-1. H is its full setwise stabilizer. Restriction of the induced representation to K decomposes by K-orbits on S_n/H, because the induced representation is the direct sum of the fiber spaces above cosets and K preserves each orbit sum. The fiber over this reference block system is V^{tensor b} tensor W. Two block systems belong to the same K-orbit precisely when the multiset of |Delta_i intersect A| agrees: necessity follows from preservation of A; sufficiency follows by matching blocks with the same intersection size and choosing bijections separately on A and B. This proves the indexing asserted in the arbitrary-k formula.",
+    "For multiplicities m_j, an element of H also belongs to K_k precisely when it permutes blocks only within families with the same j and restricts in each block to an element of S_j x S_(a-j). Therefore the intersection subgroup is exactly L_m above, including its simultaneous top permutation action. The fiber representation restricts to the displayed tensor-place module, with the outer W restricted along Q_m into S_b. The orbit-to-induced identification sends [k tensor e] to k.e in the fiber above kH. Its balancing relation is exactly the stabilizer action. It is a bijection on a basis of coset fibers and intertwines K_k. This proves the arbitrary-k formula without an unproved rank assertion.",
+    "For the transversal orbit k=b and m_1=b, every h in H intersect K sends x_i to x_{sigma(i)} and C_i to C_{sigma(i)}, for the same sigma in S_b. After fixing identifications C_i with {1,...,m}, H intersect K is L={ (pi(t),t) : t in T }, where T=S_m wr S_b and pi:T->S_b is its block quotient. The fiber restricts to E tensor Inf W, E=R^{tensor b}, with the ordinary place-permutation extension. Thus U=Ind_L^{S_b x S_mb}(E tensor Inf W).",
+    "Prove the diagonal-induction identity first inside S_b x T. Let Q=S_b. Complete reducibility gives Ind_L^{Q x T}(E tensor Inf W)=direct_sum_X X external_tensor M_X, where X runs over irreducible Q-modules. For every irreducible T-module Y, Frobenius reciprocity gives Hom_{Q x T}(X external_tensor Y,Ind_L(E tensor Inf W)) = Hom_T(Inf X tensor Y,E tensor Inf W). The ordinary tensor-Hom adjunction identifies the latter with Hom_T(Y,E tensor Inf(X^* tensor W)). Therefore M_X=E tensor Inf(X^* tensor W), since equality of all irreducible multiplicities determines a complex finite-group representation. This argument neither assumes E irreducible nor inserts a sign.",
+    "Induction in stages from Q x T to Q x S_mb acts only on the second external factor. Apply the preceding identity, then distribute finite direct sums to obtain the transversal formula. For W=S^nu, self-duality of complex Specht modules and the decomposition S^mu tensor S^nu=direct_sum_eta g(mu,nu,eta) S^eta give the stated Kronecker form; the symmetry of the character product inner product gives g(mu,nu,eta)=g(mu,eta,nu). This completes the proof."
+  ],
+  "expansion_into_irreducible_inner_data": {
+    "description": "When V=S^lambda, branching gives R=direct_sum_{alpha removable-box partition of lambda} S^alpha, with each corner once. Thus the reducible R in the result can be removed using standard wreath distributivity.",
+    "formula": "For any eta partition b, F_eta^R = direct_sum over (b_alpha) with sum b_alpha=b, and eta_alpha partition b_alpha, of c_{(eta_alpha)}^eta times Ind_{product_alpha S_(m*b_alpha)}^{S_(mb)}(external_tensor_alpha F_{eta_alpha}^{alpha}). Here c is the iterated Littlewood-Richardson coefficient from Res_{product S_(b_alpha)}^{S_b}S^eta; empty factors are omitted.",
+    "argument": "Expand (direct_sum_alpha S^alpha)^{tensor b}. The wreath group permutes color words, whose orbits are their multiplicity vectors b_alpha. A representative color word has stabilizer product_alpha(S_m wr S_(b_alpha)). Restrict S^eta to the corresponding product top subgroup, use the ordinary LR restriction rule, and induce in stages. The remaining induction from product S_(m*b_alpha) to S_mb is ordinary Young-subgroup induction.",
+    "limit": "This is a structural recursion in smaller inner degree, not a positive uniform solution for final S_ab Specht multiplicities. General plethysm and Kronecker multiplicities remain present."
+  },
+  "checks": {
+    "tests": [
+      {
+        "a": 2,
+        "b": 2,
+        "V": "trivial",
+        "W": "trivial",
+        "class_pairs": 4,
+        "dimension": 2,
+        "passed": true
+      },
+      {
+        "a": 2,
+        "b": 2,
+        "V": "trivial",
+        "W": "sign",
+        "class_pairs": 4,
+        "dimension": 2,
+        "passed": true
+      },
+      {
+        "a": 2,
+        "b": 2,
+        "V": "sign",
+        "W": "trivial",
+        "class_pairs": 4,
+        "dimension": 2,
+        "passed": true
+      },
+      {
+        "a": 2,
+        "b": 2,
+        "V": "sign",
+        "W": "sign",
+        "class_pairs": 4,
+        "dimension": 2,
+        "passed": true
+      },
+      {
+        "a": 2,
+        "b": 3,
+        "V": "trivial",
+        "W": "trivial",
+        "class_pairs": 9,
+        "dimension": 6,
+        "passed": true
+      },
+      {
+        "a": 2,
+        "b": 3,
+        "V": "trivial",
+        "W": "sign",
+        "class_pairs": 9,
+        "dimension": 6,
+        "passed": true
+      },
+      {
+        "a": 2,
+        "b": 3,
+        "V": "trivial",
+        "W": "standard",
+        "class_pairs": 9,
+        "dimension": 12,
+        "passed": true
+      },
+      {
+        "a": 2,
+        "b": 3,
+        "V": "sign",
+        "W": "trivial",
+        "class_pairs": 9,
+        "dimension": 6,
+        "passed": true
+      },
+      {
+        "a": 2,
+        "b": 3,
+        "V": "sign",
+        "W": "sign",
+        "class_pairs": 9,
+        "dimension": 6,
+        "passed": true
+      },
+      {
+        "a": 2,
+        "b": 3,
+        "V": "sign",
+        "W": "standard",
+        "class_pairs": 9,
+        "dimension": 12,
+        "passed": true
+      },
+      {
+        "a": 3,
+        "b": 2,
+        "V": "trivial",
+        "W": "trivial",
+        "class_pairs": 10,
+        "dimension": 6,
+        "passed": true
+      },
+      {
+        "a": 3,
+        "b": 2,
+        "V": "trivial",
+        "W": "sign",
+        "class_pairs": 10,
+        "dimension": 6,
+        "passed": true
+      },
+      {
+        "a": 3,
+        "b": 2,
+        "V": "sign",
+        "W": "trivial",
+        "class_pairs": 10,
+        "dimension": 6,
+        "passed": true
+      },
+      {
+        "a": 3,
+        "b": 2,
+        "V": "sign",
+        "W": "sign",
+        "class_pairs": 10,
+        "dimension": 6,
+        "passed": true
+      },
+      {
+        "a": 3,
+        "b": 2,
+        "V": "standard",
+        "W": "trivial",
+        "class_pairs": 10,
+        "dimension": 24,
+        "passed": true
+      },
+      {
+        "a": 3,
+        "b": 2,
+        "V": "standard",
+        "W": "sign",
+        "class_pairs": 10,
+        "dimension": 24,
+        "passed": true
+      },
+      {
+        "a": 3,
+        "b": 3,
+        "V": "trivial",
+        "W": "trivial",
+        "class_pairs": 33,
+        "dimension": 90,
+        "passed": true
+      },
+      {
+        "a": 3,
+        "b": 3,
+        "V": "trivial",
+        "W": "sign",
+        "class_pairs": 33,
+        "dimension": 90,
+        "passed": true
+      },
+      {
+        "a": 3,
+        "b": 3,
+        "V": "trivial",
+        "W": "standard",
+        "class_pairs": 33,
+        "dimension": 180,
+        "passed": true
+      },
+      {
+        "a": 3,
+        "b": 3,
+        "V": "sign",
+        "W": "trivial",
+        "class_pairs": 33,
+        "dimension": 90,
+        "passed": true
+      },
+      {
+        "a": 3,
+        "b": 3,
+        "V": "sign",
+        "W": "sign",
+        "class_pairs": 33,
+        "dimension": 90,
+        "passed": true
+      },
+      {
+        "a": 3,
+        "b": 3,
+        "V": "sign",
+        "W": "standard",
+        "class_pairs": 33,
+        "dimension": 180,
+        "passed": true
+      },
+      {
+        "a": 3,
+        "b": 3,
+        "V": "standard",
+        "W": "trivial",
+        "class_pairs": 33,
+        "dimension": 720,
+        "passed": true
+      },
+      {
+        "a": 3,
+        "b": 3,
+        "V": "standard",
+        "W": "sign",
+        "class_pairs": 33,
+        "dimension": 720,
+        "passed": true
+      },
+      {
+        "a": 3,
+        "b": 3,
+        "V": "standard",
+        "W": "standard",
+        "class_pairs": 33,
+        "dimension": 1440,
+        "passed": true
+      }
+    ],
+    "total_character_class_checks": 427
+  },
+  "check_method": "Exact rational character comparison on all conjugacy-class pairs of S_b x S_((a-1)b), a=2,3 and b=2,3. Inner V=trivial,sign and additionally the standard S_3 module. Outer W=all irreducibles of S_b. The script builds the concrete wreath subgroup, graph stabilizer, and directly induces its character; it compares with the diagonal decomposition formula. There are 25 representation cases and 427 class-pair equalities; all passed. This checks the diagonal-induction implementation and dimensions, not an independent computational proof of the orbit classification. No Lean build or axiom audit was performed.",
+  "sanity_checks": [
+    "dim U=((a-1)b)!/((a-1)!)^b * (dim V)^b * dim W. The formula gives this because sum_mu (dim S^mu)^2=b!.",
+    "a=2: R is a dim(V)-dimensional trivial S_1 module; for either irreducible inner V of S_2, dim(V)=1, so R is trivial and the result becomes precisely the article Theorem 1 formula for both inner trivial and inner sign.",
+    "For inner V=sgn_(S_a), let m=a-1. The wreath extension R^{tensor b} equals Res_T(sgn_(S_mb)) tensor Inf(sgn_(S_b)^m). Hence F_eta^R=sgn_(S_mb) tensor F_{eta tensor sgn^m}^{trivial}. In particular there is no top sign twist for a=3 (m even). For a=2 the two signs cancel, yielding the previous check. This explains why inserting an unconditional conjugation in the Kronecker formula would be wrong.",
+    "For a=b=3, V=standard of S_3 and W=standard of S_3, R=trivial direct_sum sign of S_2, and dim U=6!/(2!)^3 *2^3*2=1440; all 33 class-pair character comparisons passed."
+  ],
+  "owner_library_connections": [
+    {
+      "supplier": "Proofs/GeneralizedMackeyDecomposition.lean:420, GeneralizedMackeyDecomposition",
+      "use": "General representation-valued Mackey splitting is the direct logical supplier for the orbit decomposition. Its actual pure-tensor balancing uses g^-1 in the IndV implementation; the English coset map should be connected through its existing pure convention rather than guessed from diagram orientation."
+    },
+    {
+      "supplier": "Proofs/ParabolicDoubleCosetRepresentatives.lean:349, ParabolicDoubleCosetRepresentatives",
+      "use": "Classifies ordered parabolic double cosets by intersection matrices. For K_k with two rows, quotienting columns by S_b identifies matrices by the multiset of their first-row entries, exactly m_j. This quotient extension must be explicitly proved; H itself is not parabolic."
+    },
+    {
+      "supplier": "Proofs/FiniteParabolicIntersectionBlocks.lean:34, FiniteParabolicIntersectionBlocks",
+      "use": "Provides the base-group intersection as product of symmetric groups on cell intersections. The extra simultaneous top S_(m_j) extension is an additional group identification, not contained in this supplier."
+    },
+    {
+      "supplier": "Proofs/InductionBimoduleOrbitSumBasis.lean:318, InductionBimoduleOrbitSumBasis",
+      "use": "Optional diagrammatic realization of maps; not necessary for the English proof or diagonal decomposition. Does not by itself supply Specht modules, Kronecker decomposition, or a positive multiplicity rule."
+    }
+  ],
+  "exact_formalization_obligations": [
+    "A concrete finite wreath subgroup of S_ab and its block-quotient map, with ordinary tensor-place representation extension.",
+    "Finite column-permutation quotient of the existing ordered parabolic intersection matrices, including the exact graph-intersection subgroup for the transversal.",
+    "Connect the representation-valued Mackey supplier to the identified double coset and subgroup embeddings; keep existing IndV inversion conventions.",
+    "Prove the finite-group diagonal-induction lemma for arbitrary E and W. It can be formalized first without Specht labels using irreducible representations, or via an explicit regular-bimodule decomposition.",
+    "For the Specht-labelled statement, supply a semisimple complex Specht classification/self-duality theorem, tensor-Hom adjunction, and the definition of Kronecker multiplicities. No inventory of these exact mathlib suppliers was performed.",
+    "If expanding reducible R, supply ordinary Specht branching, LR restriction, and wreath distributivity. These are optional for the arbitrary-representation endpoint and not hidden requirements of its proof."
+  ],
+  "source_reading": [
+    {
+      "source": "/tmp/lts-next-problem-20261130/foulkes.txt, arXiv:2110.01055v2",
+      "coverage": "Read introduction, Theorem 1, Section 3 from Definition 8 through its proof, Section 4, Section 5 Question 15. Did not audit every earlier tableau definition/proof or all cited papers."
+    },
+    {
+      "source": "Owner-library proof files listed above",
+      "coverage": "Read relevant opening constructions and main theorem locations, not a fresh build or complete proof audit."
+    },
+    {
+      "source": "Web search: The plethysm at hook and near-hook shapes, Langley--Remmel; Wildon scrapbook search result",
+      "coverage": "Search evidence only; no full-text theorem verification. This immediately prevents claiming the separately derived near-hook vanishing family as novel."
+    }
+  ],
+  "source_defects": [
+    {
+      "status": "confirmed by text and elementary dimension arithmetic",
+      "source": "arXiv:2110.01055v2 Introduction p.1, displayed formula for F_2^a",
+      "claim": "Every two-row partition of 2a occurs.",
+      "counterexample": "a=2: module dimension 3, printed sum dimensions 1+3+2=6.",
+      "correction": "Only (2a-2r,2r), 0<=r<=floor(a/2), occur.",
+      "affected": "Introductory known-case formula; not the definition or Question 15."
+    },
+    {
+      "status": "confirmed by text and elementary dimension arithmetic",
+      "source": "arXiv:2110.01055v2 Introduction p.1, sentence after displayed decompositions",
+      "claim": "For a<=b, F_b^a embeds in F_a^b.",
+      "counterexample": "a=2,b=3: source dimension 15, target dimension 10.",
+      "correction": "The conventional conjectural embedding direction in this notation is F_a^b into F_b^a.",
+      "affected": "Introductory Foulkes comparison direction, distinct from the full decomposition question."
+    },
+    {
+      "status": "confirmed against supplied original PDF and independent exact monomial enumeration",
+      "source": "Dorfler-Ikenmeyer-Panova, supplied NSF PDF dated18March2020, Proposition4.5 and proof p10, Proposition4.8 and proof p12; URL https://par.nsf.gov/servlets/purl/10173796",
+      "exact_claim": "In c_(L,k,2), Proposition4.5 uses Gaussian(n,1)_q*Gaussian(n+d-2,n)_q for the repeated z-weight-1 monomial case. Proposition4.8 consequently uses q(1-q^n)(1-q^2+q-q^n)/(1-q^2) multiplying Gaussian(n+d-2,n).",
+      "reason": "If a chosen monomial has z exponent1 and y exponentj and is repeated twice, its y exponent is2j. The repeated-choice generating function is [n]_(q^2), not [n]_q. Together with the distinct-pair term q*Gaussian(n,2), this equals Gaussian(n+1,2).",
+      "counterexample": "Take n=d=4 and lambda=(11,3,2), satisfying all stated shape conditions. Directly enumerate all multisets of4 degree4 monomials in x,y,z. The six Jacobi-Trudi weight multiplicities are14,10,9,5,4,3, giving14-10-9+5+4-3=1. Printed Proposition4.8 gives3. Its erroneous z-weight2 coefficients here are17 at (11,3,2) and10 at (12,2,2).",
+      "correction": "Replace [n]_q in that first Proposition4.5 term by [n]_(q^2). In Proposition4.8 replace1-q^2+q-q^n by1-q^(n+1). The corrected result factors as [q^(k-2)](1-q)*Gaussian(d-1,2)*Gaussian(n+d-2,d).",
+      "affected_scope": "The individual-weight formula and individual third-row2 plethysm formula in Propositions4.5/4.8. This does not refute Proposition4.9 or Corollary4.10: the printed-minus-correct individual error is [q^(k-1)](1-q)*Gaussian(d,2)*Gaussian(n+d-2,d), whose product is the symmetric q-multinomial [n+d-2]!_q/([2]!_q[n-2]!_q[d-2]!_q), so it cancels under swapping n,d.",
+      "version_limit": "Finding applies to the supplied NSF PDF with recorded hash. No claim that all subsequent versions or publisher versions retain the error.",
+      "reproduction": "python3 /tmp/foulkes-parabolic-scratch/third-row-two-check.py",
+      "visual_evidence": [
+        "/tmp/foulkes-parabolic-scratch/gct-p10.png",
+        "/tmp/foulkes-parabolic-scratch/gct-p12.png"
+      ]
+    }
+  ],
+  "other_exploration": {
+    "near_hook_result": "By oriented-subset stabilizers, all hook multiplicities except (ab) vanish; among partitions (ab-r-1,2,1^(r-1)), only (ab-2,2) occurs, once. Derived using invariants of exterior powers and the point stabilizer. This is likely covered by classical hook/near-hook plethysm literature; not offered as new.",
+    "remaining_open_step": "No uniform positive combinatorial extraction of the full Specht decomposition from the orbit summands was found. The auxiliary formula retains smaller plethysms and Kronecker coefficients; it does not close that gap."
+  },
+  "reproducible_test_artifacts": {
+    "manifest_path": "/tmp/foulkes-parabolic-scratch/test-artifact-provenance.json",
+    "python_version": "3.14.4",
+    "dependencies": "Python standard library only",
+    "artifacts": [
+      {
+        "path": "/tmp/foulkes-parabolic-scratch/check.py",
+        "sha256": "bb85071228efc98aa794092dd640ba2836b1adc42cfa8025ac3b054f86876857",
+        "bytes": 2971
+      },
+      {
+        "path": "/tmp/foulkes-parabolic-scratch/check-results.json",
+        "sha256": "85b0ffb6b3c4a7947f7d78a3692d2a800da8632f56615a0d1a5ce18bffbb70c2",
+        "bytes": 3843
+      },
+      {
+        "path": "/tmp/foulkes-parabolic-scratch/check-results-rerun.json",
+        "sha256": "85b0ffb6b3c4a7947f7d78a3692d2a800da8632f56615a0d1a5ce18bffbb70c2",
+        "bytes": 3843
+      },
+      {
+        "path": "/tmp/foulkes-parabolic-scratch/make-detailed.py",
+        "sha256": "30958306b80c33f6aef5f6339c97ca4eddad8d12f102d4c7a1fecd5acd48ca3e",
+        "bytes": 1022
+      },
+      {
+        "path": "/tmp/foulkes-parabolic-scratch/check-detailed.py",
+        "sha256": "e69d2dc96df8c7626eebc6667f413338881a32785c6bb0b5c0e6124fe5d2d830",
+        "bytes": 3377
+      },
+      {
+        "path": "/tmp/foulkes-parabolic-scratch/check-results-detailed.json",
+        "sha256": "b6900578631ba1fd34ee6eac131149e546ea755bd443b360177cd5168d949078",
+        "bytes": 154253
+      },
+      {
+        "path": "/tmp/foulkes-parabolic-scratch/REPRODUCE.txt",
+        "sha256": "7e96bef6dac2e08d8c5f689a3d160a79eede4321fefa0084db1fe9c9f55578b7",
+        "bytes": 1188
+      }
+    ],
+    "original_rerun_byte_identical": true,
+    "detailed_comparisons": 427,
+    "all_detailed_comparisons_passed": true,
+    "generation_note": "The initial detailed-log generator matched a local variable named out and produced an IndentationError. It was corrected to match only the top-level out declaration. The original script/output were unchanged; the corrected detailed script ran successfully."
+  },
+  "theorem_1_specialization": {
+    "exact_parameters": "Set V=the trivial S_a module, W=S^nu, k=b and select m_1=b, with every other m_j=0. Then R=trivial S_(a-1), T=S_(a-1) wr S_b, and F_eta^R is precisely the original F_eta^(a-1).",
+    "intermediate_form": "The full-k formula itself gives U=Ind_graph(pi)^(S_b x S_((a-1)b)) Inf(S^nu), with trivial tensor-base fiber. Applying the separately stated standard diagonal-induction identity gives the displayed Theorem 1 formula.",
+    "coefficient_match": "Our g(mu,eta,nu)=dim Hom(S^nu,S^mu tensor S^eta) is exactly the article c^nu_(mu,lambda) after renaming eta=lambda. Self-duality means no partition conjugation appears.",
+    "a_2_boundary": "When a=2, S_(a-1) wr S_b=S_b and the inner module is trivial, hence F_eta^R=S^eta. This gives the article equation (3).",
+    "assessment": "The full-k formula plus diagonal induction specializes exactly to the existing Theorem 1. The formula alone identifies its induced graph summand; the diagonal lemma is the extra standard step that exposes the Kronecker decomposition."
+  },
+  "standard_vs_new_conclusions": {
+    "standard_mathematics": "The full-k statement is ordinary finite-group Mackey restriction with the wreath/Young intersection explicitly identified. The transversal coefficient formula is Mackey plus the standard diagonal-induction decomposition and tensor-Hom adjunction. The reducible-inner expansion uses standard branching, LR restriction, and induction in stages.",
+    "published_status_limit": "No claim is made that the exact arbitrary-V displayed identity was previously published, or that it is globally new. The original source presents the trivial-inner specialization as Theorem 1 and asks Question 15 for more general inner Specht modules. The supplied formula is a proved structural extension of that specialization, requiring a literature comparison before any novelty statement.",
+    "multiplicity_limit": "No new numerical Specht multiplicity is obtained here. Coefficients g are Kronecker coefficients; the second factors retain generalized Foulkes/plethysm coefficients. The main full positive multiplicity problem is unchanged.",
+    "question_15_scope": "This provides a formal Mackey analogue of equation (1) and an explicit transversal summand in the requested style. It does not establish a full Specht decomposition of that summand or of F(V,W)."
+  },
+  "third_row_two_cancellation": {
+    "status": "Complete English derivation of the Gaussian product and a positive marked-KOH-tree-pair count for this family. Independently computed here. Worldwide novelty unassessed; KOH and marking machinery are published results. This does not solve the full uniform Foulkes decomposition problem.",
+    "parameters": "a,b>3, N=ab, 2<=r<=floor((N-2)/2), lambda=(N-r-2,r,2). All Gaussian binomials and q-integers use their usual polynomial conventions.",
+    "verified_weight_series": {
+      "P": "P_(b,a)=Gaussian(a+b,b).",
+      "M1": "[a]_q*P_(b-1,a).",
+      "M2": "[a-1]_q*P_(b-1,a)+Gaussian(a+1,2)*P_(b-2,a).",
+      "argument": "In Sym^b(Sym^a C^3), use ordinary monomial multisets. A z-weight-1 multiset has exactly one chosen degree-a monomial with z exponent1, whose y exponent ranges0..a-1; remaining monomials have z exponent0. For z-weight2 either choose one z^2 monomial (y exponent0..a-2), or choose a size2 multiset from the a z^1 monomials. The latter generating series is Gaussian(a+1,2), including repeated choices with y exponent2j. These give exactly M1 and M2."
+    },
+    "jacobi_trudi": {
+      "six_terms": "m_lambda=[q^r]M2-[q^(r+1)]M1-[q^(r-1)]M2+[q^(r+1)]P+[q^(r-1)]M1-[q^r]P.",
+      "G": "Thus m_lambda=[q^r](1-q)G, with G=M2-(1+q^-1)M1+q^-1 P=q^-1(P-[a+1]_q*P_(b-1,a))+Gaussian(a+1,2)*P_(b-2,a). The Laurent negative term cancels.",
+      "factorization": "G=q^2*Gaussian(b-1,2)*Gaussian(a+b-2,b). Hence m_lambda=[q^(r-2)](1-q)*Gaussian(b-1,2)*Gaussian(a+b-2,b)."
+    },
+    "factorization_proof": [
+      "Divide G by P_(b-2,a). Gaussian ratios give P_(b-1,a)/P_(b-2,a)=(1-q^(a+b-1))/(1-q^(b-1)) and P_(b,a)/P_(b-1,a)=(1-q^(a+b))/(1-q^b).",
+      "Subtract [a+1]_q: (1-q^(a+b))/(1-q^b)-(1-q^(a+1))/(1-q) = -q(1-q^(b-1))(1-q^a)/((1-q)(1-q^b)).",
+      "Consequently G/P_(b-2,a)=(1-q^a)/(1-q)*[(1-q^(a+1))/(1-q^2)-(1-q^(a+b-1))/(1-q^b)].",
+      "The numerator of the bracket is q^2-q^b-q^(a+1)+q^(a+b-1)=q^2(1-q^(b-2))(1-q^(a-1)). Therefore G=q^2 P_(b-2,a)*(1-q^a)(1-q^(a-1))(1-q^(b-2))/((1-q)(1-q^2)(1-q^b)).",
+      "Cancel Gaussian factorials: the last expression is q^2*Gaussian(a+b-2,b)*Gaussian(b-1,2). This is an identity of rational functions and, because the final expression is a polynomial, proves the polynomial identity."
+    ],
+    "positive_objects": {
+      "name": "Pairs of KOH trees with joint fusion marks",
+      "tree_definition": "Use exactly PPS Definition3.2: a KOH tree of type(n,k) is rooted and has ordered children. A vertex is labelled(mu,n,k), mu partition k. For k=1 it is a leaf with mu=(1), recorded by label n>=0. For k>=2, for each distinct row length j of mu, in increasing j order, it has one child of type(n_j,m_j(mu)), where n_j=(n+2)j-2*sum_i min(j,mu_i). Only nonnegative n_j are allowed. Continue until leaves. The partition choice at every internal node is part of the object, even if two trees have identical leaf data.",
+      "pair_and_shift": "Choose a first KOH tree of type(b-3,2) and a second KOH tree of type(a-2,b). Concatenate their DFS left-to-right leaf labels d1,...,dL. Set D=ab-6 and delta=(D-sum d_i)/2. KOH ensures delta is a nonnegative integer.",
+      "marks": "Give the concatenated leaves integer marks k1,...,kL such that 0=k1<=...<=kL=r-2-delta and, for every i<L, 0<=k_(i+1)-k_i<=min(sum_(j<=i)d_j-2*k_i,d_(i+1)). A negative endpoint means there are no objects.",
+      "conclusion": "The number of these tree pairs with marks is exactly the multiplicity of S^(ab-r-2,r,2) in F_b^a. Object admissibility uses only integer partitions, tree labels, and the displayed inequalities; it does not compute a plethysm coefficient, rank, or signed sum."
+    },
+    "positive_count_proof": [
+      "PPS Proposition3.4, obtained by iterating its Theorem3.1 KOH identity, gives Gaussian(n+k,k)=sum_T q^((nk-sum leaf labels)/2)*product_leaf[d+1]_q. Apply it independently at (n,k)=(b-3,2) and (a-2,b). The product Gaussian has degree D=2(b-3)+b(a-2)=ab-6. Every tree pair contributes q^delta*product_i[d_i+1]_q with 2delta+sum d_i=D.",
+      "Put t=r-2. The partition range gives t<=D/2. In each tree-pair summand, if t<delta its coefficient difference is zero. Otherwise t-delta<=(sum d_i)/2. PPS Lemma4.2 then says [q^(t-delta)](1-q)*product_i[d_i+1]_q is precisely the number of marks obeying the displayed inequalities.",
+      "Summing these nonnegative counts over tree pairs gives [q^t](1-q)*Gaussian(b-1,2)*Gaussian(a+b-2,b), which equals the Specht multiplicity by the verified Jacobi-Trudi and factorization calculation. No unimodality assertion alone is being substituted for the object count."
+    ],
+    "proof_dependencies": [
+      "Frobenius characteristic/Schur-Weyl identification ch F_b^a=h_b[h_a]",
+      "ordinary monomial basis of Sym^b(Sym^a C^3)",
+      "Jacobi-Trudi determinant and Hall inner product",
+      "Gaussian partition generating function and elementary factorial ratios",
+      "PPS Theorem3.1/Definition3.2/Proposition3.4 KOH expansion",
+      "PPS Lemma4.2 product-q-integer successive-difference count"
+    ],
+    "example": {
+      "a": 4,
+      "b": 4,
+      "counts": [
+        {
+          "r": 2,
+          "marked_tree_pairs": 1,
+          "coefficient_difference": 1
+        },
+        {
+          "r": 3,
+          "marked_tree_pairs": 1,
+          "coefficient_difference": 1
+        },
+        {
+          "r": 4,
+          "marked_tree_pairs": 2,
+          "coefficient_difference": 2
+        },
+        {
+          "r": 5,
+          "marked_tree_pairs": 1,
+          "coefficient_difference": 1
+        },
+        {
+          "r": 6,
+          "marked_tree_pairs": 2,
+          "coefficient_difference": 2
+        },
+        {
+          "r": 7,
+          "marked_tree_pairs": 0,
+          "coefficient_difference": 0
+        }
+      ],
+      "tree_pair_leaf_data": [
+        {
+          "first_tree_shift": 0,
+          "first_tree_leaves": [
+            2
+          ],
+          "second_tree_shift": 0,
+          "second_tree_leaves": [
+            8
+          ],
+          "tree_pair_multiplicity": 1,
+          "fusion_mark_counts": {
+            "0": 1,
+            "1": 1,
+            "2": 1
+          }
+        },
+        {
+          "first_tree_shift": 0,
+          "first_tree_leaves": [
+            2
+          ],
+          "second_tree_shift": 2,
+          "second_tree_leaves": [
+            0,
+            4
+          ],
+          "tree_pair_multiplicity": 1,
+          "fusion_mark_counts": {
+            "0": 1,
+            "1": 1,
+            "2": 1
+          }
+        },
+        {
+          "first_tree_shift": 0,
+          "first_tree_leaves": [
+            2
+          ],
+          "second_tree_shift": 4,
+          "second_tree_leaves": [
+            0
+          ],
+          "tree_pair_multiplicity": 1,
+          "fusion_mark_counts": {
+            "0": 1
+          }
+        }
+      ]
+    },
+    "computations": {
+      "polynomial_and_weight_checks": {
+        "factorization_cases": 121,
+        "weight_checks": [
+          {
+            "a": 2,
+            "b": 4,
+            "partition": [
+              4,
+              2,
+              2
+            ],
+            "direct_jacobi_trudi": 1,
+            "factored_formula": 1,
+            "printed_DIK_4_8": 0,
+            "terms": [
+              {
+                "weight": [
+                  4,
+                  2,
+                  2
+                ],
+                "sign": 1,
+                "weight_multiplicity": 6
+              },
+              {
+                "weight": [
+                  4,
+                  3,
+                  1
+                ],
+                "sign": -1,
+                "weight_multiplicity": 4
+              },
+              {
+                "weight": [
+                  5,
+                  1,
+                  2
+                ],
+                "sign": -1,
+                "weight_multiplicity": 3
+              },
+              {
+                "weight": [
+                  5,
+                  3,
+                  0
+                ],
+                "sign": 1,
+                "weight_multiplicity": 2
+              },
+              {
+                "weight": [
+                  6,
+                  1,
+                  1
+                ],
+                "sign": 1,
+                "weight_multiplicity": 2
+              },
+              {
+                "weight": [
+                  6,
+                  2,
+                  0
+                ],
+                "sign": -1,
+                "weight_multiplicity": 2
+              }
+            ]
+          },
+          {
+            "a": 2,
+            "b": 4,
+            "partition": [
+              3,
+              3,
+              2
+            ],
+            "direct_jacobi_trudi": 0,
+            "factored_formula": 0,
+            "printed_DIK_4_8": 1,
+            "terms": [
+              {
+                "weight": [
+                  3,
+                  3,
+                  2
+                ],
+                "sign": 1,
+                "weight_multiplicity": 6
+              },
+              {
+                "weight": [
+                  3,
+                  4,
+                  1
+                ],
+                "sign": -1,
+                "weight_multiplicity": 4
+              },
+              {
+                "weight": [
+                  4,
+                  2,
+                  2
+                ],
+                "sign": -1,
+                "weight_multiplicity": 6
+              },
+              {
+                "weight": [
+                  4,
+                  4,
+                  0
+                ],
+                "sign": 1,
+                "weight_multiplicity": 3
+              },
+              {
+                "weight": [
+                  5,
+                  2,
+                  1
+                ],
+                "sign": 1,
+                "weight_multiplicity": 3
+              },
+              {
+                "weight": [
+                  5,
+                  3,
+                  0
+                ],
+                "sign": -1,
+                "weight_multiplicity": 2
+              }
+            ]
+          },
+          {
+            "a": 3,
+            "b": 3,
+            "partition": [
+              5,
+              2,
+              2
+            ],
+            "direct_jacobi_trudi": 1,
+            "factored_formula": 1,
+            "printed_DIK_4_8": 1,
+            "terms": [
+              {
+                "weight": [
+                  5,
+                  2,
+                  2
+                ],
+                "sign": 1,
+                "weight_multiplicity": 7
+              },
+              {
+                "weight": [
+                  5,
+                  3,
+                  1
+                ],
+                "sign": -1,
+                "weight_multiplicity": 5
+              },
+              {
+                "weight": [
+                  6,
+                  1,
+                  2
+                ],
+                "sign": -1,
+                "weight_multiplicity": 4
+              },
+              {
+                "weight": [
+                  6,
+                  3,
+                  0
+                ],
+                "sign": 1,
+                "weight_multiplicity": 3
+              },
+              {
+                "weight": [
+                  7,
+                  1,
+                  1
+                ],
+                "sign": 1,
+                "weight_multiplicity": 2
+              },
+              {
+                "weight": [
+                  7,
+                  2,
+                  0
+                ],
+                "sign": -1,
+                "weight_multiplicity": 2
+              }
+            ]
+          },
+          {
+            "a": 3,
+            "b": 3,
+            "partition": [
+              4,
+              3,
+              2
+            ],
+            "direct_jacobi_trudi": 0,
+            "factored_formula": 0,
+            "printed_DIK_4_8": 0,
+            "terms": [
+              {
+                "weight": [
+                  4,
+                  3,
+                  2
+                ],
+                "sign": 1,
+                "weight_multiplicity": 9
+              },
+              {
+                "weight": [
+                  4,
+                  4,
+                  1
+                ],
+                "sign": -1,
+                "weight_multiplicity": 6
+              },
+              {
+                "weight": [
+                  5,
+                  2,
+                  2
+                ],
+                "sign": -1,
+                "weight_multiplicity": 7
+              },
+              {
+                "weight": [
+                  5,
+                  4,
+                  0
+                ],
+                "sign": 1,
+                "weight_multiplicity": 3
+              },
+              {
+                "weight": [
+                  6,
+                  2,
+                  1
+                ],
+                "sign": 1,
+                "weight_multiplicity": 4
+              },
+              {
+                "weight": [
+                  6,
+                  3,
+                  0
+                ],
+                "sign": -1,
+                "weight_multiplicity": 3
+              }
+            ]
+          },
+          {
+            "a": 3,
+            "b": 4,
+            "partition": [
+              8,
+              2,
+              2
+            ],
+            "direct_jacobi_trudi": 1,
+            "factored_formula": 1,
+            "printed_DIK_4_8": 1,
+            "terms": [
+              {
+                "weight": [
+                  8,
+                  2,
+                  2
+                ],
+                "sign": 1,
+                "weight_multiplicity": 8
+              },
+              {
+                "weight": [
+                  8,
+                  3,
+                  1
+                ],
+                "sign": -1,
+                "weight_multiplicity": 6
+              },
+              {
+                "weight": [
+                  9,
+                  1,
+                  2
+                ],
+                "sign": -1,
+                "weight_multiplicity": 4
+              },
+              {
+                "weight": [
+                  9,
+                  3,
+                  0
+                ],
+                "sign": 1,
+                "weight_multiplicity": 3
+              },
+              {
+                "weight": [
+                  10,
+                  1,
+                  1
+                ],
+                "sign": 1,
+                "weight_multiplicity": 2
+              },
+              {
+                "weight": [
+                  10,
+                  2,
+                  0
+                ],
+                "sign": -1,
+                "weight_multiplicity": 2
+              }
+            ]
+          },
+          {
+            "a": 3,
+            "b": 4,
+            "partition": [
+              7,
+              3,
+              2
+            ],
+            "direct_jacobi_trudi": 1,
+            "factored_formula": 1,
+            "printed_DIK_4_8": 2,
+            "terms": [
+              {
+                "weight": [
+                  7,
+                  3,
+                  2
+                ],
+                "sign": 1,
+                "weight_multiplicity": 12
+              },
+              {
+                "weight": [
+                  7,
+                  4,
+                  1
+                ],
+                "sign": -1,
+                "weight_multiplicity": 8
+              },
+              {
+                "weight": [
+                  8,
+                  2,
+                  2
+                ],
+                "sign": -1,
+                "weight_multiplicity": 8
+              },
+              {
+                "weight": [
+                  8,
+                  4,
+                  0
+                ],
+                "sign": 1,
+                "weight_multiplicity": 4
+              },
+              {
+                "weight": [
+                  9,
+                  2,
+                  1
+                ],
+                "sign": 1,
+                "weight_multiplicity": 4
+              },
+              {
+                "weight": [
+                  9,
+                  3,
+                  0
+                ],
+                "sign": -1,
+                "weight_multiplicity": 3
+              }
+            ]
+          },
+          {
+            "a": 3,
+            "b": 4,
+            "partition": [
+              6,
+              4,
+              2
+            ],
+            "direct_jacobi_trudi": 1,
+            "factored_formula": 1,
+            "printed_DIK_4_8": 0,
+            "terms": [
+              {
+                "weight": [
+                  6,
+                  4,
+                  2
+                ],
+                "sign": 1,
+                "weight_multiplicity": 16
+              },
+              {
+                "weight": [
+                  6,
+                  5,
+                  1
+                ],
+                "sign": -1,
+                "weight_multiplicity": 9
+              },
+              {
+                "weight": [
+                  7,
+                  3,
+                  2
+                ],
+                "sign": -1,
+                "weight_multiplicity": 12
+              },
+              {
+                "weight": [
+                  7,
+                  5,
+                  0
+                ],
+                "sign": 1,
+                "weight_multiplicity": 4
+              },
+              {
+                "weight": [
+                  8,
+                  3,
+                  1
+                ],
+                "sign": 1,
+                "weight_multiplicity": 6
+              },
+              {
+                "weight": [
+                  8,
+                  4,
+                  0
+                ],
+                "sign": -1,
+                "weight_multiplicity": 4
+              }
+            ]
+          },
+          {
+            "a": 3,
+            "b": 4,
+            "partition": [
+              5,
+              5,
+              2
+            ],
+            "direct_jacobi_trudi": 0,
+            "factored_formula": 0,
+            "printed_DIK_4_8": 0,
+            "terms": [
+              {
+                "weight": [
+                  5,
+                  5,
+                  2
+                ],
+                "sign": 1,
+                "weight_multiplicity": 16
+              },
+              {
+                "weight": [
+                  5,
+                  6,
+                  1
+                ],
+                "sign": -1,
+                "weight_multiplicity": 9
+              },
+              {
+                "weight": [
+                  6,
+                  4,
+                  2
+                ],
+                "sign": -1,
+                "weight_multiplicity": 16
+              },
+              {
+                "weight": [
+                  6,
+                  6,
+                  0
+                ],
+                "sign": 1,
+                "weight_multiplicity": 5
+              },
+              {
+                "weight": [
+                  7,
+                  4,
+                  1
+                ],
+                "sign": 1,
+                "weight_multiplicity": 8
+              },
+              {
+                "weight": [
+                  7,
+                  5,
+                  0
+                ],
+                "sign": -1,
+                "weight_multiplicity": 4
+              }
+            ]
+          },
+          {
+            "a": 4,
+            "b": 3,
+            "partition": [
+              8,
+              2,
+              2
+            ],
+            "direct_jacobi_trudi": 1,
+            "factored_formula": 1,
+            "printed_DIK_4_8": 1,
+            "terms": [
+              {
+                "weight": [
+                  8,
+                  2,
+                  2
+                ],
+                "sign": 1,
+                "weight_multiplicity": 8
+              },
+              {
+                "weight": [
+                  8,
+                  3,
+                  1
+                ],
+                "sign": -1,
+                "weight_multiplicity": 6
+              },
+              {
+                "weight": [
+                  9,
+                  1,
+                  2
+                ],
+                "sign": -1,
+                "weight_multiplicity": 4
+              },
+              {
+                "weight": [
+                  9,
+                  3,
+                  0
+                ],
+                "sign": 1,
+                "weight_multiplicity": 3
+              },
+              {
+                "weight": [
+                  10,
+                  1,
+                  1
+                ],
+                "sign": 1,
+                "weight_multiplicity": 2
+              },
+              {
+                "weight": [
+                  10,
+                  2,
+                  0
+                ],
+                "sign": -1,
+                "weight_multiplicity": 2
+              }
+            ]
+          },
+          {
+            "a": 4,
+            "b": 3,
+            "partition": [
+              7,
+              3,
+              2
+            ],
+            "direct_jacobi_trudi": 0,
+            "factored_formula": 0,
+            "printed_DIK_4_8": 1,
+            "terms": [
+              {
+                "weight": [
+                  7,
+                  3,
+                  2
+                ],
+                "sign": 1,
+                "weight_multiplicity": 11
+              },
+              {
+                "weight": [
+                  7,
+                  4,
+                  1
+                ],
+                "sign": -1,
+                "weight_multiplicity": 8
+              },
+              {
+                "weight": [
+                  8,
+                  2,
+                  2
+                ],
+                "sign": -1,
+                "weight_multiplicity": 8
+              },
+              {
+                "weight": [
+                  8,
+                  4,
+                  0
+                ],
+                "sign": 1,
+                "weight_multiplicity": 4
+              },
+              {
+                "weight": [
+                  9,
+                  2,
+                  1
+                ],
+                "sign": 1,
+                "weight_multiplicity": 4
+              },
+              {
+                "weight": [
+                  9,
+                  3,
+                  0
+                ],
+                "sign": -1,
+                "weight_multiplicity": 3
+              }
+            ]
+          },
+          {
+            "a": 4,
+            "b": 3,
+            "partition": [
+              6,
+              4,
+              2
+            ],
+            "direct_jacobi_trudi": 1,
+            "factored_formula": 1,
+            "printed_DIK_4_8": 0,
+            "terms": [
+              {
+                "weight": [
+                  6,
+                  4,
+                  2
+                ],
+                "sign": 1,
+                "weight_multiplicity": 15
+              },
+              {
+                "weight": [
+                  6,
+                  5,
+                  1
+                ],
+                "sign": -1,
+                "weight_multiplicity": 9
+              },
+              {
+                "weight": [
+                  7,
+                  3,
+                  2
+                ],
+                "sign": -1,
+                "weight_multiplicity": 11
+              },
+              {
+                "weight": [
+                  7,
+                  5,
+                  0
+                ],
+                "sign": 1,
+                "weight_multiplicity": 4
+              },
+              {
+                "weight": [
+                  8,
+                  3,
+                  1
+                ],
+                "sign": 1,
+                "weight_multiplicity": 6
+              },
+              {
+                "weight": [
+                  8,
+                  4,
+                  0
+                ],
+                "sign": -1,
+                "weight_multiplicity": 4
+              }
+            ]
+          },
+          {
+            "a": 4,
+            "b": 3,
+            "partition": [
+              5,
+              5,
+              2
+            ],
+            "direct_jacobi_trudi": 0,
+            "factored_formula": 0,
+            "printed_DIK_4_8": 0,
+            "terms": [
+              {
+                "weight": [
+                  5,
+                  5,
+                  2
+                ],
+                "sign": 1,
+                "weight_multiplicity": 15
+              },
+              {
+                "weight": [
+                  5,
+                  6,
+                  1
+                ],
+                "sign": -1,
+                "weight_multiplicity": 9
+              },
+              {
+                "weight": [
+                  6,
+                  4,
+                  2
+                ],
+                "sign": -1,
+                "weight_multiplicity": 15
+              },
+              {
+                "weight": [
+                  6,
+                  6,
+                  0
+                ],
+                "sign": 1,
+                "weight_multiplicity": 5
+              },
+              {
+                "weight": [
+                  7,
+                  4,
+                  1
+                ],
+                "sign": 1,
+                "weight_multiplicity": 8
+              },
+              {
+                "weight": [
+                  7,
+                  5,
+                  0
+                ],
+                "sign": -1,
+                "weight_multiplicity": 4
+              }
+            ]
+          },
+          {
+            "a": 4,
+            "b": 4,
+            "partition": [
+              12,
+              2,
+              2
+            ],
+            "direct_jacobi_trudi": 1,
+            "factored_formula": 1,
+            "printed_DIK_4_8": 1,
+            "terms": [
+              {
+                "weight": [
+                  12,
+                  2,
+                  2
+                ],
+                "sign": 1,
+                "weight_multiplicity": 9
+              },
+              {
+                "weight": [
+                  12,
+                  3,
+                  1
+                ],
+                "sign": -1,
+                "weight_multiplicity": 7
+              },
+              {
+                "weight": [
+                  13,
+                  1,
+                  2
+                ],
+                "sign": -1,
+                "weight_multiplicity": 4
+              },
+              {
+                "weight": [
+                  13,
+                  3,
+                  0
+                ],
+                "sign": 1,
+                "weight_multiplicity": 3
+              },
+              {
+                "weight": [
+                  14,
+                  1,
+                  1
+                ],
+                "sign": 1,
+                "weight_multiplicity": 2
+              },
+              {
+                "weight": [
+                  14,
+                  2,
+                  0
+                ],
+                "sign": -1,
+                "weight_multiplicity": 2
+              }
+            ]
+          },
+          {
+            "a": 4,
+            "b": 4,
+            "partition": [
+              11,
+              3,
+              2
+            ],
+            "direct_jacobi_trudi": 1,
+            "factored_formula": 1,
+            "printed_DIK_4_8": 3,
+            "terms": [
+              {
+                "weight": [
+                  11,
+                  3,
+                  2
+                ],
+                "sign": 1,
+                "weight_multiplicity": 14
+              },
+              {
+                "weight": [
+                  11,
+                  4,
+                  1
+                ],
+                "sign": -1,
+                "weight_multiplicity": 10
+              },
+              {
+                "weight": [
+                  12,
+                  2,
+                  2
+                ],
+                "sign": -1,
+                "weight_multiplicity": 9
+              },
+              {
+                "weight": [
+                  12,
+                  4,
+                  0
+                ],
+                "sign": 1,
+                "weight_multiplicity": 5
+              },
+              {
+                "weight": [
+                  13,
+                  2,
+                  1
+                ],
+                "sign": 1,
+                "weight_multiplicity": 4
+              },
+              {
+                "weight": [
+                  13,
+                  3,
+                  0
+                ],
+                "sign": -1,
+                "weight_multiplicity": 3
+              }
+            ]
+          },
+          {
+            "a": 4,
+            "b": 4,
+            "partition": [
+              10,
+              4,
+              2
+            ],
+            "direct_jacobi_trudi": 2,
+            "factored_formula": 2,
+            "printed_DIK_4_8": 1,
+            "terms": [
+              {
+                "weight": [
+                  10,
+                  4,
+                  2
+                ],
+                "sign": 1,
+                "weight_multiplicity": 22
+              },
+              {
+                "weight": [
+                  10,
+                  5,
+                  1
+                ],
+                "sign": -1,
+                "weight_multiplicity": 13
+              },
+              {
+                "weight": [
+                  11,
+                  3,
+                  2
+                ],
+                "sign": -1,
+                "weight_multiplicity": 14
+              },
+              {
+                "weight": [
+                  11,
+                  5,
+                  0
+                ],
+                "sign": 1,
+                "weight_multiplicity": 5
+              },
+              {
+                "weight": [
+                  12,
+                  3,
+                  1
+                ],
+                "sign": 1,
+                "weight_multiplicity": 7
+              },
+              {
+                "weight": [
+                  12,
+                  4,
+                  0
+                ],
+                "sign": -1,
+                "weight_multiplicity": 5
+              }
+            ]
+          },
+          {
+            "a": 4,
+            "b": 4,
+            "partition": [
+              9,
+              5,
+              2
+            ],
+            "direct_jacobi_trudi": 1,
+            "factored_formula": 1,
+            "printed_DIK_4_8": 3,
+            "terms": [
+              {
+                "weight": [
+                  9,
+                  5,
+                  2
+                ],
+                "sign": 1,
+                "weight_multiplicity": 27
+              },
+              {
+                "weight": [
+                  9,
+                  6,
+                  1
+                ],
+                "sign": -1,
+                "weight_multiplicity": 16
+              },
+              {
+                "weight": [
+                  10,
+                  4,
+                  2
+                ],
+                "sign": -1,
+                "weight_multiplicity": 22
+              },
+              {
+                "weight": [
+                  10,
+                  6,
+                  0
+                ],
+                "sign": 1,
+                "weight_multiplicity": 7
+              },
+              {
+                "weight": [
+                  11,
+                  4,
+                  1
+                ],
+                "sign": 1,
+                "weight_multiplicity": 10
+              },
+              {
+                "weight": [
+                  11,
+                  5,
+                  0
+                ],
+                "sign": -1,
+                "weight_multiplicity": 5
+              }
+            ]
+          },
+          {
+            "a": 4,
+            "b": 4,
+            "partition": [
+              8,
+              6,
+              2
+            ],
+            "direct_jacobi_trudi": 2,
+            "factored_formula": 2,
+            "printed_DIK_4_8": -1,
+            "terms": [
+              {
+                "weight": [
+                  8,
+                  6,
+                  2
+                ],
+                "sign": 1,
+                "weight_multiplicity": 33
+              },
+              {
+                "weight": [
+                  8,
+                  7,
+                  1
+                ],
+                "sign": -1,
+                "weight_multiplicity": 17
+              },
+              {
+                "weight": [
+                  9,
+                  5,
+                  2
+                ],
+                "sign": -1,
+                "weight_multiplicity": 27
+              },
+              {
+                "weight": [
+                  9,
+                  7,
+                  0
+                ],
+                "sign": 1,
+                "weight_multiplicity": 7
+              },
+              {
+                "weight": [
+                  10,
+                  5,
+                  1
+                ],
+                "sign": 1,
+                "weight_multiplicity": 13
+              },
+              {
+                "weight": [
+                  10,
+                  6,
+                  0
+                ],
+                "sign": -1,
+                "weight_multiplicity": 7
+              }
+            ]
+          },
+          {
+            "a": 4,
+            "b": 4,
+            "partition": [
+              7,
+              7,
+              2
+            ],
+            "direct_jacobi_trudi": 0,
+            "factored_formula": 0,
+            "printed_DIK_4_8": 1,
+            "terms": [
+              {
+                "weight": [
+                  7,
+                  7,
+                  2
+                ],
+                "sign": 1,
+                "weight_multiplicity": 33
+              },
+              {
+                "weight": [
+                  7,
+                  8,
+                  1
+                ],
+                "sign": -1,
+                "weight_multiplicity": 17
+              },
+              {
+                "weight": [
+                  8,
+                  6,
+                  2
+                ],
+                "sign": -1,
+                "weight_multiplicity": 33
+              },
+              {
+                "weight": [
+                  8,
+                  8,
+                  0
+                ],
+                "sign": 1,
+                "weight_multiplicity": 8
+              },
+              {
+                "weight": [
+                  9,
+                  6,
+                  1
+                ],
+                "sign": 1,
+                "weight_multiplicity": 16
+              },
+              {
+                "weight": [
+                  9,
+                  7,
+                  0
+                ],
+                "sign": -1,
+                "weight_multiplicity": 7
+              }
+            ]
+          },
+          {
+            "a": 4,
+            "b": 5,
+            "partition": [
+              16,
+              2,
+              2
+            ],
+            "direct_jacobi_trudi": 1,
+            "factored_formula": 1,
+            "printed_DIK_4_8": 1,
+            "terms": [
+              {
+                "weight": [
+                  16,
+                  2,
+                  2
+                ],
+                "sign": 1,
+                "weight_multiplicity": 9
+              },
+              {
+                "weight": [
+                  16,
+                  3,
+                  1
+                ],
+                "sign": -1,
+                "weight_multiplicity": 7
+              },
+              {
+                "weight": [
+                  17,
+                  1,
+                  2
+                ],
+                "sign": -1,
+                "weight_multiplicity": 4
+              },
+              {
+                "weight": [
+                  17,
+                  3,
+                  0
+                ],
+                "sign": 1,
+                "weight_multiplicity": 3
+              },
+              {
+                "weight": [
+                  18,
+                  1,
+                  1
+                ],
+                "sign": 1,
+                "weight_multiplicity": 2
+              },
+              {
+                "weight": [
+                  18,
+                  2,
+                  0
+                ],
+                "sign": -1,
+                "weight_multiplicity": 2
+              }
+            ]
+          },
+          {
+            "a": 4,
+            "b": 5,
+            "partition": [
+              15,
+              3,
+              2
+            ],
+            "direct_jacobi_trudi": 1,
+            "factored_formula": 1,
+            "printed_DIK_4_8": 3,
+            "terms": [
+              {
+                "weight": [
+                  15,
+                  3,
+                  2
+                ],
+                "sign": 1,
+                "weight_multiplicity": 15
+              },
+              {
+                "weight": [
+                  15,
+                  4,
+                  1
+                ],
+                "sign": -1,
+                "weight_multiplicity": 11
+              },
+              {
+                "weight": [
+                  16,
+                  2,
+                  2
+                ],
+                "sign": -1,
+                "weight_multiplicity": 9
+              },
+              {
+                "weight": [
+                  16,
+                  4,
+                  0
+                ],
+                "sign": 1,
+                "weight_multiplicity": 5
+              },
+              {
+                "weight": [
+                  17,
+                  2,
+                  1
+                ],
+                "sign": 1,
+                "weight_multiplicity": 4
+              },
+              {
+                "weight": [
+                  17,
+                  3,
+                  0
+                ],
+                "sign": -1,
+                "weight_multiplicity": 3
+              }
+            ]
+          },
+          {
+            "a": 4,
+            "b": 5,
+            "partition": [
+              14,
+              4,
+              2
+            ],
+            "direct_jacobi_trudi": 3,
+            "factored_formula": 3,
+            "printed_DIK_4_8": 3,
+            "terms": [
+              {
+                "weight": [
+                  14,
+                  4,
+                  2
+                ],
+                "sign": 1,
+                "weight_multiplicity": 25
+              },
+              {
+                "weight": [
+                  14,
+                  5,
+                  1
+                ],
+                "sign": -1,
+                "weight_multiplicity": 15
+              },
+              {
+                "weight": [
+                  15,
+                  3,
+                  2
+                ],
+                "sign": -1,
+                "weight_multiplicity": 15
+              },
+              {
+                "weight": [
+                  15,
+                  5,
+                  0
+                ],
+                "sign": 1,
+                "weight_multiplicity": 6
+              },
+              {
+                "weight": [
+                  16,
+                  3,
+                  1
+                ],
+                "sign": 1,
+                "weight_multiplicity": 7
+              },
+              {
+                "weight": [
+                  16,
+                  4,
+                  0
+                ],
+                "sign": -1,
+                "weight_multiplicity": 5
+              }
+            ]
+          },
+          {
+            "a": 4,
+            "b": 5,
+            "partition": [
+              13,
+              5,
+              2
+            ],
+            "direct_jacobi_trudi": 2,
+            "factored_formula": 2,
+            "printed_DIK_4_8": 4,
+            "terms": [
+              {
+                "weight": [
+                  13,
+                  5,
+                  2
+                ],
+                "sign": 1,
+                "weight_multiplicity": 34
+              },
+              {
+                "weight": [
+                  13,
+                  6,
+                  1
+                ],
+                "sign": -1,
+                "weight_multiplicity": 20
+              },
+              {
+                "weight": [
+                  14,
+                  4,
+                  2
+                ],
+                "sign": -1,
+                "weight_multiplicity": 25
+              },
+              {
+                "weight": [
+                  14,
+                  6,
+                  0
+                ],
+                "sign": 1,
+                "weight_multiplicity": 8
+              },
+              {
+                "weight": [
+                  15,
+                  4,
+                  1
+                ],
+                "sign": 1,
+                "weight_multiplicity": 11
+              },
+              {
+                "weight": [
+                  15,
+                  5,
+                  0
+                ],
+                "sign": -1,
+                "weight_multiplicity": 6
+              }
+            ]
+          },
+          {
+            "a": 4,
+            "b": 5,
+            "partition": [
+              12,
+              6,
+              2
+            ],
+            "direct_jacobi_trudi": 4,
+            "factored_formula": 4,
+            "printed_DIK_4_8": 3,
+            "terms": [
+              {
+                "weight": [
+                  12,
+                  6,
+                  2
+                ],
+                "sign": 1,
+                "weight_multiplicity": 46
+              },
+              {
+                "weight": [
+                  12,
+                  7,
+                  1
+                ],
+                "sign": -1,
+                "weight_multiplicity": 24
+              },
+              {
+                "weight": [
+                  13,
+                  5,
+                  2
+                ],
+                "sign": -1,
+                "weight_multiplicity": 34
+              },
+              {
+                "weight": [
+                  13,
+                  7,
+                  0
+                ],
+                "sign": 1,
+                "weight_multiplicity": 9
+              },
+              {
+                "weight": [
+                  14,
+                  5,
+                  1
+                ],
+                "sign": 1,
+                "weight_multiplicity": 15
+              },
+              {
+                "weight": [
+                  14,
+                  6,
+                  0
+                ],
+                "sign": -1,
+                "weight_multiplicity": 8
+              }
+            ]
+          },
+          {
+            "a": 4,
+            "b": 5,
+            "partition": [
+              11,
+              7,
+              2
+            ],
+            "direct_jacobi_trudi": 2,
+            "factored_formula": 2,
+            "printed_DIK_4_8": 3,
+            "terms": [
+              {
+                "weight": [
+                  11,
+                  7,
+                  2
+                ],
+                "sign": 1,
+                "weight_multiplicity": 53
+              },
+              {
+                "weight": [
+                  11,
+                  8,
+                  1
+                ],
+                "sign": -1,
+                "weight_multiplicity": 27
+              },
+              {
+                "weight": [
+                  12,
+                  6,
+                  2
+                ],
+                "sign": -1,
+                "weight_multiplicity": 46
+              },
+              {
+                "weight": [
+                  12,
+                  8,
+                  0
+                ],
+                "sign": 1,
+                "weight_multiplicity": 11
+              },
+              {
+                "weight": [
+                  13,
+                  6,
+                  1
+                ],
+                "sign": 1,
+                "weight_multiplicity": 20
+              },
+              {
+                "weight": [
+                  13,
+                  7,
+                  0
+                ],
+                "sign": -1,
+                "weight_multiplicity": 9
+              }
+            ]
+          },
+          {
+            "a": 4,
+            "b": 5,
+            "partition": [
+              10,
+              8,
+              2
+            ],
+            "direct_jacobi_trudi": 3,
+            "factored_formula": 3,
+            "printed_DIK_4_8": 0,
+            "terms": [
+              {
+                "weight": [
+                  10,
+                  8,
+                  2
+                ],
+                "sign": 1,
+                "weight_multiplicity": 61
+              },
+              {
+                "weight": [
+                  10,
+                  9,
+                  1
+                ],
+                "sign": -1,
+                "weight_multiplicity": 29
+              },
+              {
+                "weight": [
+                  11,
+                  7,
+                  2
+                ],
+                "sign": -1,
+                "weight_multiplicity": 53
+              },
+              {
+                "weight": [
+                  11,
+                  9,
+                  0
+                ],
+                "sign": 1,
+                "weight_multiplicity": 11
+              },
+              {
+                "weight": [
+                  12,
+                  7,
+                  1
+                ],
+                "sign": 1,
+                "weight_multiplicity": 24
+              },
+              {
+                "weight": [
+                  12,
+                  8,
+                  0
+                ],
+                "sign": -1,
+                "weight_multiplicity": 11
+              }
+            ]
+          },
+          {
+            "a": 4,
+            "b": 5,
+            "partition": [
+              9,
+              9,
+              2
+            ],
+            "direct_jacobi_trudi": 0,
+            "factored_formula": 0,
+            "printed_DIK_4_8": 0,
+            "terms": [
+              {
+                "weight": [
+                  9,
+                  9,
+                  2
+                ],
+                "sign": 1,
+                "weight_multiplicity": 62
+              },
+              {
+                "weight": [
+                  9,
+                  10,
+                  1
+                ],
+                "sign": -1,
+                "weight_multiplicity": 29
+              },
+              {
+                "weight": [
+                  10,
+                  8,
+                  2
+                ],
+                "sign": -1,
+                "weight_multiplicity": 61
+              },
+              {
+                "weight": [
+                  10,
+                  10,
+                  0
+                ],
+                "sign": 1,
+                "weight_multiplicity": 12
+              },
+              {
+                "weight": [
+                  11,
+                  8,
+                  1
+                ],
+                "sign": 1,
+                "weight_multiplicity": 27
+              },
+              {
+                "weight": [
+                  11,
+                  9,
+                  0
+                ],
+                "sign": -1,
+                "weight_multiplicity": 11
+              }
+            ]
+          },
+          {
+            "a": 5,
+            "b": 4,
+            "partition": [
+              16,
+              2,
+              2
+            ],
+            "direct_jacobi_trudi": 1,
+            "factored_formula": 1,
+            "printed_DIK_4_8": 1,
+            "terms": [
+              {
+                "weight": [
+                  16,
+                  2,
+                  2
+                ],
+                "sign": 1,
+                "weight_multiplicity": 9
+              },
+              {
+                "weight": [
+                  16,
+                  3,
+                  1
+                ],
+                "sign": -1,
+                "weight_multiplicity": 7
+              },
+              {
+                "weight": [
+                  17,
+                  1,
+                  2
+                ],
+                "sign": -1,
+                "weight_multiplicity": 4
+              },
+              {
+                "weight": [
+                  17,
+                  3,
+                  0
+                ],
+                "sign": 1,
+                "weight_multiplicity": 3
+              },
+              {
+                "weight": [
+                  18,
+                  1,
+                  1
+                ],
+                "sign": 1,
+                "weight_multiplicity": 2
+              },
+              {
+                "weight": [
+                  18,
+                  2,
+                  0
+                ],
+                "sign": -1,
+                "weight_multiplicity": 2
+              }
+            ]
+          },
+          {
+            "a": 5,
+            "b": 4,
+            "partition": [
+              15,
+              3,
+              2
+            ],
+            "direct_jacobi_trudi": 1,
+            "factored_formula": 1,
+            "printed_DIK_4_8": 3,
+            "terms": [
+              {
+                "weight": [
+                  15,
+                  3,
+                  2
+                ],
+                "sign": 1,
+                "weight_multiplicity": 15
+              },
+              {
+                "weight": [
+                  15,
+                  4,
+                  1
+                ],
+                "sign": -1,
+                "weight_multiplicity": 11
+              },
+              {
+                "weight": [
+                  16,
+                  2,
+                  2
+                ],
+                "sign": -1,
+                "weight_multiplicity": 9
+              },
+              {
+                "weight": [
+                  16,
+                  4,
+                  0
+                ],
+                "sign": 1,
+                "weight_multiplicity": 5
+              },
+              {
+                "weight": [
+                  17,
+                  2,
+                  1
+                ],
+                "sign": 1,
+                "weight_multiplicity": 4
+              },
+              {
+                "weight": [
+                  17,
+                  3,
+                  0
+                ],
+                "sign": -1,
+                "weight_multiplicity": 3
+              }
+            ]
+          },
+          {
+            "a": 5,
+            "b": 4,
+            "partition": [
+              14,
+              4,
+              2
+            ],
+            "direct_jacobi_trudi": 2,
+            "factored_formula": 2,
+            "printed_DIK_4_8": 2,
+            "terms": [
+              {
+                "weight": [
+                  14,
+                  4,
+                  2
+                ],
+                "sign": 1,
+                "weight_multiplicity": 24
+              },
+              {
+                "weight": [
+                  14,
+                  5,
+                  1
+                ],
+                "sign": -1,
+                "weight_multiplicity": 15
+              },
+              {
+                "weight": [
+                  15,
+                  3,
+                  2
+                ],
+                "sign": -1,
+                "weight_multiplicity": 15
+              },
+              {
+                "weight": [
+                  15,
+                  5,
+                  0
+                ],
+                "sign": 1,
+                "weight_multiplicity": 6
+              },
+              {
+                "weight": [
+                  16,
+                  3,
+                  1
+                ],
+                "sign": 1,
+                "weight_multiplicity": 7
+              },
+              {
+                "weight": [
+                  16,
+                  4,
+                  0
+                ],
+                "sign": -1,
+                "weight_multiplicity": 5
+              }
+            ]
+          },
+          {
+            "a": 5,
+            "b": 4,
+            "partition": [
+              13,
+              5,
+              2
+            ],
+            "direct_jacobi_trudi": 2,
+            "factored_formula": 2,
+            "printed_DIK_4_8": 4,
+            "terms": [
+              {
+                "weight": [
+                  13,
+                  5,
+                  2
+                ],
+                "sign": 1,
+                "weight_multiplicity": 33
+              },
+              {
+                "weight": [
+                  13,
+                  6,
+                  1
+                ],
+                "sign": -1,
+                "weight_multiplicity": 20
+              },
+              {
+                "weight": [
+                  14,
+                  4,
+                  2
+                ],
+                "sign": -1,
+                "weight_multiplicity": 24
+              },
+              {
+                "weight": [
+                  14,
+                  6,
+                  0
+                ],
+                "sign": 1,
+                "weight_multiplicity": 8
+              },
+              {
+                "weight": [
+                  15,
+                  4,
+                  1
+                ],
+                "sign": 1,
+                "weight_multiplicity": 11
+              },
+              {
+                "weight": [
+                  15,
+                  5,
+                  0
+                ],
+                "sign": -1,
+                "weight_multiplicity": 6
+              }
+            ]
+          },
+          {
+            "a": 5,
+            "b": 4,
+            "partition": [
+              12,
+              6,
+              2
+            ],
+            "direct_jacobi_trudi": 3,
+            "factored_formula": 3,
+            "printed_DIK_4_8": 2,
+            "terms": [
+              {
+                "weight": [
+                  12,
+                  6,
+                  2
+                ],
+                "sign": 1,
+                "weight_multiplicity": 44
+              },
+              {
+                "weight": [
+                  12,
+                  7,
+                  1
+                ],
+                "sign": -1,
+                "weight_multiplicity": 24
+              },
+              {
+                "weight": [
+                  13,
+                  5,
+                  2
+                ],
+                "sign": -1,
+                "weight_multiplicity": 33
+              },
+              {
+                "weight": [
+                  13,
+                  7,
+                  0
+                ],
+                "sign": 1,
+                "weight_multiplicity": 9
+              },
+              {
+                "weight": [
+                  14,
+                  5,
+                  1
+                ],
+                "sign": 1,
+                "weight_multiplicity": 15
+              },
+              {
+                "weight": [
+                  14,
+                  6,
+                  0
+                ],
+                "sign": -1,
+                "weight_multiplicity": 8
+              }
+            ]
+          },
+          {
+            "a": 5,
+            "b": 4,
+            "partition": [
+              11,
+              7,
+              2
+            ],
+            "direct_jacobi_trudi": 2,
+            "factored_formula": 2,
+            "printed_DIK_4_8": 3,
+            "terms": [
+              {
+                "weight": [
+                  11,
+                  7,
+                  2
+                ],
+                "sign": 1,
+                "weight_multiplicity": 51
+              },
+              {
+                "weight": [
+                  11,
+                  8,
+                  1
+                ],
+                "sign": -1,
+                "weight_multiplicity": 27
+              },
+              {
+                "weight": [
+                  12,
+                  6,
+                  2
+                ],
+                "sign": -1,
+                "weight_multiplicity": 44
+              },
+              {
+                "weight": [
+                  12,
+                  8,
+                  0
+                ],
+                "sign": 1,
+                "weight_multiplicity": 11
+              },
+              {
+                "weight": [
+                  13,
+                  6,
+                  1
+                ],
+                "sign": 1,
+                "weight_multiplicity": 20
+              },
+              {
+                "weight": [
+                  13,
+                  7,
+                  0
+                ],
+                "sign": -1,
+                "weight_multiplicity": 9
+              }
+            ]
+          },
+          {
+            "a": 5,
+            "b": 4,
+            "partition": [
+              10,
+              8,
+              2
+            ],
+            "direct_jacobi_trudi": 2,
+            "factored_formula": 2,
+            "printed_DIK_4_8": -1,
+            "terms": [
+              {
+                "weight": [
+                  10,
+                  8,
+                  2
+                ],
+                "sign": 1,
+                "weight_multiplicity": 58
+              },
+              {
+                "weight": [
+                  10,
+                  9,
+                  1
+                ],
+                "sign": -1,
+                "weight_multiplicity": 29
+              },
+              {
+                "weight": [
+                  11,
+                  7,
+                  2
+                ],
+                "sign": -1,
+                "weight_multiplicity": 51
+              },
+              {
+                "weight": [
+                  11,
+                  9,
+                  0
+                ],
+                "sign": 1,
+                "weight_multiplicity": 11
+              },
+              {
+                "weight": [
+                  12,
+                  7,
+                  1
+                ],
+                "sign": 1,
+                "weight_multiplicity": 24
+              },
+              {
+                "weight": [
+                  12,
+                  8,
+                  0
+                ],
+                "sign": -1,
+                "weight_multiplicity": 11
+              }
+            ]
+          },
+          {
+            "a": 5,
+            "b": 4,
+            "partition": [
+              9,
+              9,
+              2
+            ],
+            "direct_jacobi_trudi": 0,
+            "factored_formula": 0,
+            "printed_DIK_4_8": 0,
+            "terms": [
+              {
+                "weight": [
+                  9,
+                  9,
+                  2
+                ],
+                "sign": 1,
+                "weight_multiplicity": 59
+              },
+              {
+                "weight": [
+                  9,
+                  10,
+                  1
+                ],
+                "sign": -1,
+                "weight_multiplicity": 29
+              },
+              {
+                "weight": [
+                  10,
+                  8,
+                  2
+                ],
+                "sign": -1,
+                "weight_multiplicity": 58
+              },
+              {
+                "weight": [
+                  10,
+                  10,
+                  0
+                ],
+                "sign": 1,
+                "weight_multiplicity": 12
+              },
+              {
+                "weight": [
+                  11,
+                  8,
+                  1
+                ],
+                "sign": 1,
+                "weight_multiplicity": 27
+              },
+              {
+                "weight": [
+                  11,
+                  9,
+                  0
+                ],
+                "sign": -1,
+                "weight_multiplicity": 11
+              }
+            ]
+          }
+        ],
+        "printed_formula_counterexamples": [
+          {
+            "a": 2,
+            "b": 4,
+            "partition": [
+              4,
+              2,
+              2
+            ],
+            "direct_jacobi_trudi": 1,
+            "factored_formula": 1,
+            "printed_DIK_4_8": 0,
+            "terms": [
+              {
+                "weight": [
+                  4,
+                  2,
+                  2
+                ],
+                "sign": 1,
+                "weight_multiplicity": 6
+              },
+              {
+                "weight": [
+                  4,
+                  3,
+                  1
+                ],
+                "sign": -1,
+                "weight_multiplicity": 4
+              },
+              {
+                "weight": [
+                  5,
+                  1,
+                  2
+                ],
+                "sign": -1,
+                "weight_multiplicity": 3
+              },
+              {
+                "weight": [
+                  5,
+                  3,
+                  0
+                ],
+                "sign": 1,
+                "weight_multiplicity": 2
+              },
+              {
+                "weight": [
+                  6,
+                  1,
+                  1
+                ],
+                "sign": 1,
+                "weight_multiplicity": 2
+              },
+              {
+                "weight": [
+                  6,
+                  2,
+                  0
+                ],
+                "sign": -1,
+                "weight_multiplicity": 2
+              }
+            ]
+          },
+          {
+            "a": 2,
+            "b": 4,
+            "partition": [
+              3,
+              3,
+              2
+            ],
+            "direct_jacobi_trudi": 0,
+            "factored_formula": 0,
+            "printed_DIK_4_8": 1,
+            "terms": [
+              {
+                "weight": [
+                  3,
+                  3,
+                  2
+                ],
+                "sign": 1,
+                "weight_multiplicity": 6
+              },
+              {
+                "weight": [
+                  3,
+                  4,
+                  1
+                ],
+                "sign": -1,
+                "weight_multiplicity": 4
+              },
+              {
+                "weight": [
+                  4,
+                  2,
+                  2
+                ],
+                "sign": -1,
+                "weight_multiplicity": 6
+              },
+              {
+                "weight": [
+                  4,
+                  4,
+                  0
+                ],
+                "sign": 1,
+                "weight_multiplicity": 3
+              },
+              {
+                "weight": [
+                  5,
+                  2,
+                  1
+                ],
+                "sign": 1,
+                "weight_multiplicity": 3
+              },
+              {
+                "weight": [
+                  5,
+                  3,
+                  0
+                ],
+                "sign": -1,
+                "weight_multiplicity": 2
+              }
+            ]
+          },
+          {
+            "a": 3,
+            "b": 4,
+            "partition": [
+              7,
+              3,
+              2
+            ],
+            "direct_jacobi_trudi": 1,
+            "factored_formula": 1,
+            "printed_DIK_4_8": 2,
+            "terms": [
+              {
+                "weight": [
+                  7,
+                  3,
+                  2
+                ],
+                "sign": 1,
+                "weight_multiplicity": 12
+              },
+              {
+                "weight": [
+                  7,
+                  4,
+                  1
+                ],
+                "sign": -1,
+                "weight_multiplicity": 8
+              },
+              {
+                "weight": [
+                  8,
+                  2,
+                  2
+                ],
+                "sign": -1,
+                "weight_multiplicity": 8
+              },
+              {
+                "weight": [
+                  8,
+                  4,
+                  0
+                ],
+                "sign": 1,
+                "weight_multiplicity": 4
+              },
+              {
+                "weight": [
+                  9,
+                  2,
+                  1
+                ],
+                "sign": 1,
+                "weight_multiplicity": 4
+              },
+              {
+                "weight": [
+                  9,
+                  3,
+                  0
+                ],
+                "sign": -1,
+                "weight_multiplicity": 3
+              }
+            ]
+          },
+          {
+            "a": 3,
+            "b": 4,
+            "partition": [
+              6,
+              4,
+              2
+            ],
+            "direct_jacobi_trudi": 1,
+            "factored_formula": 1,
+            "printed_DIK_4_8": 0,
+            "terms": [
+              {
+                "weight": [
+                  6,
+                  4,
+                  2
+                ],
+                "sign": 1,
+                "weight_multiplicity": 16
+              },
+              {
+                "weight": [
+                  6,
+                  5,
+                  1
+                ],
+                "sign": -1,
+                "weight_multiplicity": 9
+              },
+              {
+                "weight": [
+                  7,
+                  3,
+                  2
+                ],
+                "sign": -1,
+                "weight_multiplicity": 12
+              },
+              {
+                "weight": [
+                  7,
+                  5,
+                  0
+                ],
+                "sign": 1,
+                "weight_multiplicity": 4
+              },
+              {
+                "weight": [
+                  8,
+                  3,
+                  1
+                ],
+                "sign": 1,
+                "weight_multiplicity": 6
+              },
+              {
+                "weight": [
+                  8,
+                  4,
+                  0
+                ],
+                "sign": -1,
+                "weight_multiplicity": 4
+              }
+            ]
+          },
+          {
+            "a": 4,
+            "b": 3,
+            "partition": [
+              7,
+              3,
+              2
+            ],
+            "direct_jacobi_trudi": 0,
+            "factored_formula": 0,
+            "printed_DIK_4_8": 1,
+            "terms": [
+              {
+                "weight": [
+                  7,
+                  3,
+                  2
+                ],
+                "sign": 1,
+                "weight_multiplicity": 11
+              },
+              {
+                "weight": [
+                  7,
+                  4,
+                  1
+                ],
+                "sign": -1,
+                "weight_multiplicity": 8
+              },
+              {
+                "weight": [
+                  8,
+                  2,
+                  2
+                ],
+                "sign": -1,
+                "weight_multiplicity": 8
+              },
+              {
+                "weight": [
+                  8,
+                  4,
+                  0
+                ],
+                "sign": 1,
+                "weight_multiplicity": 4
+              },
+              {
+                "weight": [
+                  9,
+                  2,
+                  1
+                ],
+                "sign": 1,
+                "weight_multiplicity": 4
+              },
+              {
+                "weight": [
+                  9,
+                  3,
+                  0
+                ],
+                "sign": -1,
+                "weight_multiplicity": 3
+              }
+            ]
+          },
+          {
+            "a": 4,
+            "b": 3,
+            "partition": [
+              6,
+              4,
+              2
+            ],
+            "direct_jacobi_trudi": 1,
+            "factored_formula": 1,
+            "printed_DIK_4_8": 0,
+            "terms": [
+              {
+                "weight": [
+                  6,
+                  4,
+                  2
+                ],
+                "sign": 1,
+                "weight_multiplicity": 15
+              },
+              {
+                "weight": [
+                  6,
+                  5,
+                  1
+                ],
+                "sign": -1,
+                "weight_multiplicity": 9
+              },
+              {
+                "weight": [
+                  7,
+                  3,
+                  2
+                ],
+                "sign": -1,
+                "weight_multiplicity": 11
+              },
+              {
+                "weight": [
+                  7,
+                  5,
+                  0
+                ],
+                "sign": 1,
+                "weight_multiplicity": 4
+              },
+              {
+                "weight": [
+                  8,
+                  3,
+                  1
+                ],
+                "sign": 1,
+                "weight_multiplicity": 6
+              },
+              {
+                "weight": [
+                  8,
+                  4,
+                  0
+                ],
+                "sign": -1,
+                "weight_multiplicity": 4
+              }
+            ]
+          },
+          {
+            "a": 4,
+            "b": 4,
+            "partition": [
+              11,
+              3,
+              2
+            ],
+            "direct_jacobi_trudi": 1,
+            "factored_formula": 1,
+            "printed_DIK_4_8": 3,
+            "terms": [
+              {
+                "weight": [
+                  11,
+                  3,
+                  2
+                ],
+                "sign": 1,
+                "weight_multiplicity": 14
+              },
+              {
+                "weight": [
+                  11,
+                  4,
+                  1
+                ],
+                "sign": -1,
+                "weight_multiplicity": 10
+              },
+              {
+                "weight": [
+                  12,
+                  2,
+                  2
+                ],
+                "sign": -1,
+                "weight_multiplicity": 9
+              },
+              {
+                "weight": [
+                  12,
+                  4,
+                  0
+                ],
+                "sign": 1,
+                "weight_multiplicity": 5
+              },
+              {
+                "weight": [
+                  13,
+                  2,
+                  1
+                ],
+                "sign": 1,
+                "weight_multiplicity": 4
+              },
+              {
+                "weight": [
+                  13,
+                  3,
+                  0
+                ],
+                "sign": -1,
+                "weight_multiplicity": 3
+              }
+            ]
+          },
+          {
+            "a": 4,
+            "b": 4,
+            "partition": [
+              10,
+              4,
+              2
+            ],
+            "direct_jacobi_trudi": 2,
+            "factored_formula": 2,
+            "printed_DIK_4_8": 1,
+            "terms": [
+              {
+                "weight": [
+                  10,
+                  4,
+                  2
+                ],
+                "sign": 1,
+                "weight_multiplicity": 22
+              },
+              {
+                "weight": [
+                  10,
+                  5,
+                  1
+                ],
+                "sign": -1,
+                "weight_multiplicity": 13
+              },
+              {
+                "weight": [
+                  11,
+                  3,
+                  2
+                ],
+                "sign": -1,
+                "weight_multiplicity": 14
+              },
+              {
+                "weight": [
+                  11,
+                  5,
+                  0
+                ],
+                "sign": 1,
+                "weight_multiplicity": 5
+              },
+              {
+                "weight": [
+                  12,
+                  3,
+                  1
+                ],
+                "sign": 1,
+                "weight_multiplicity": 7
+              },
+              {
+                "weight": [
+                  12,
+                  4,
+                  0
+                ],
+                "sign": -1,
+                "weight_multiplicity": 5
+              }
+            ]
+          },
+          {
+            "a": 4,
+            "b": 4,
+            "partition": [
+              9,
+              5,
+              2
+            ],
+            "direct_jacobi_trudi": 1,
+            "factored_formula": 1,
+            "printed_DIK_4_8": 3,
+            "terms": [
+              {
+                "weight": [
+                  9,
+                  5,
+                  2
+                ],
+                "sign": 1,
+                "weight_multiplicity": 27
+              },
+              {
+                "weight": [
+                  9,
+                  6,
+                  1
+                ],
+                "sign": -1,
+                "weight_multiplicity": 16
+              },
+              {
+                "weight": [
+                  10,
+                  4,
+                  2
+                ],
+                "sign": -1,
+                "weight_multiplicity": 22
+              },
+              {
+                "weight": [
+                  10,
+                  6,
+                  0
+                ],
+                "sign": 1,
+                "weight_multiplicity": 7
+              },
+              {
+                "weight": [
+                  11,
+                  4,
+                  1
+                ],
+                "sign": 1,
+                "weight_multiplicity": 10
+              },
+              {
+                "weight": [
+                  11,
+                  5,
+                  0
+                ],
+                "sign": -1,
+                "weight_multiplicity": 5
+              }
+            ]
+          },
+          {
+            "a": 4,
+            "b": 4,
+            "partition": [
+              8,
+              6,
+              2
+            ],
+            "direct_jacobi_trudi": 2,
+            "factored_formula": 2,
+            "printed_DIK_4_8": -1,
+            "terms": [
+              {
+                "weight": [
+                  8,
+                  6,
+                  2
+                ],
+                "sign": 1,
+                "weight_multiplicity": 33
+              },
+              {
+                "weight": [
+                  8,
+                  7,
+                  1
+                ],
+                "sign": -1,
+                "weight_multiplicity": 17
+              },
+              {
+                "weight": [
+                  9,
+                  5,
+                  2
+                ],
+                "sign": -1,
+                "weight_multiplicity": 27
+              },
+              {
+                "weight": [
+                  9,
+                  7,
+                  0
+                ],
+                "sign": 1,
+                "weight_multiplicity": 7
+              },
+              {
+                "weight": [
+                  10,
+                  5,
+                  1
+                ],
+                "sign": 1,
+                "weight_multiplicity": 13
+              },
+              {
+                "weight": [
+                  10,
+                  6,
+                  0
+                ],
+                "sign": -1,
+                "weight_multiplicity": 7
+              }
+            ]
+          },
+          {
+            "a": 4,
+            "b": 4,
+            "partition": [
+              7,
+              7,
+              2
+            ],
+            "direct_jacobi_trudi": 0,
+            "factored_formula": 0,
+            "printed_DIK_4_8": 1,
+            "terms": [
+              {
+                "weight": [
+                  7,
+                  7,
+                  2
+                ],
+                "sign": 1,
+                "weight_multiplicity": 33
+              },
+              {
+                "weight": [
+                  7,
+                  8,
+                  1
+                ],
+                "sign": -1,
+                "weight_multiplicity": 17
+              },
+              {
+                "weight": [
+                  8,
+                  6,
+                  2
+                ],
+                "sign": -1,
+                "weight_multiplicity": 33
+              },
+              {
+                "weight": [
+                  8,
+                  8,
+                  0
+                ],
+                "sign": 1,
+                "weight_multiplicity": 8
+              },
+              {
+                "weight": [
+                  9,
+                  6,
+                  1
+                ],
+                "sign": 1,
+                "weight_multiplicity": 16
+              },
+              {
+                "weight": [
+                  9,
+                  7,
+                  0
+                ],
+                "sign": -1,
+                "weight_multiplicity": 7
+              }
+            ]
+          },
+          {
+            "a": 4,
+            "b": 5,
+            "partition": [
+              15,
+              3,
+              2
+            ],
+            "direct_jacobi_trudi": 1,
+            "factored_formula": 1,
+            "printed_DIK_4_8": 3,
+            "terms": [
+              {
+                "weight": [
+                  15,
+                  3,
+                  2
+                ],
+                "sign": 1,
+                "weight_multiplicity": 15
+              },
+              {
+                "weight": [
+                  15,
+                  4,
+                  1
+                ],
+                "sign": -1,
+                "weight_multiplicity": 11
+              },
+              {
+                "weight": [
+                  16,
+                  2,
+                  2
+                ],
+                "sign": -1,
+                "weight_multiplicity": 9
+              },
+              {
+                "weight": [
+                  16,
+                  4,
+                  0
+                ],
+                "sign": 1,
+                "weight_multiplicity": 5
+              },
+              {
+                "weight": [
+                  17,
+                  2,
+                  1
+                ],
+                "sign": 1,
+                "weight_multiplicity": 4
+              },
+              {
+                "weight": [
+                  17,
+                  3,
+                  0
+                ],
+                "sign": -1,
+                "weight_multiplicity": 3
+              }
+            ]
+          },
+          {
+            "a": 4,
+            "b": 5,
+            "partition": [
+              13,
+              5,
+              2
+            ],
+            "direct_jacobi_trudi": 2,
+            "factored_formula": 2,
+            "printed_DIK_4_8": 4,
+            "terms": [
+              {
+                "weight": [
+                  13,
+                  5,
+                  2
+                ],
+                "sign": 1,
+                "weight_multiplicity": 34
+              },
+              {
+                "weight": [
+                  13,
+                  6,
+                  1
+                ],
+                "sign": -1,
+                "weight_multiplicity": 20
+              },
+              {
+                "weight": [
+                  14,
+                  4,
+                  2
+                ],
+                "sign": -1,
+                "weight_multiplicity": 25
+              },
+              {
+                "weight": [
+                  14,
+                  6,
+                  0
+                ],
+                "sign": 1,
+                "weight_multiplicity": 8
+              },
+              {
+                "weight": [
+                  15,
+                  4,
+                  1
+                ],
+                "sign": 1,
+                "weight_multiplicity": 11
+              },
+              {
+                "weight": [
+                  15,
+                  5,
+                  0
+                ],
+                "sign": -1,
+                "weight_multiplicity": 6
+              }
+            ]
+          },
+          {
+            "a": 4,
+            "b": 5,
+            "partition": [
+              12,
+              6,
+              2
+            ],
+            "direct_jacobi_trudi": 4,
+            "factored_formula": 4,
+            "printed_DIK_4_8": 3,
+            "terms": [
+              {
+                "weight": [
+                  12,
+                  6,
+                  2
+                ],
+                "sign": 1,
+                "weight_multiplicity": 46
+              },
+              {
+                "weight": [
+                  12,
+                  7,
+                  1
+                ],
+                "sign": -1,
+                "weight_multiplicity": 24
+              },
+              {
+                "weight": [
+                  13,
+                  5,
+                  2
+                ],
+                "sign": -1,
+                "weight_multiplicity": 34
+              },
+              {
+                "weight": [
+                  13,
+                  7,
+                  0
+                ],
+                "sign": 1,
+                "weight_multiplicity": 9
+              },
+              {
+                "weight": [
+                  14,
+                  5,
+                  1
+                ],
+                "sign": 1,
+                "weight_multiplicity": 15
+              },
+              {
+                "weight": [
+                  14,
+                  6,
+                  0
+                ],
+                "sign": -1,
+                "weight_multiplicity": 8
+              }
+            ]
+          },
+          {
+            "a": 4,
+            "b": 5,
+            "partition": [
+              11,
+              7,
+              2
+            ],
+            "direct_jacobi_trudi": 2,
+            "factored_formula": 2,
+            "printed_DIK_4_8": 3,
+            "terms": [
+              {
+                "weight": [
+                  11,
+                  7,
+                  2
+                ],
+                "sign": 1,
+                "weight_multiplicity": 53
+              },
+              {
+                "weight": [
+                  11,
+                  8,
+                  1
+                ],
+                "sign": -1,
+                "weight_multiplicity": 27
+              },
+              {
+                "weight": [
+                  12,
+                  6,
+                  2
+                ],
+                "sign": -1,
+                "weight_multiplicity": 46
+              },
+              {
+                "weight": [
+                  12,
+                  8,
+                  0
+                ],
+                "sign": 1,
+                "weight_multiplicity": 11
+              },
+              {
+                "weight": [
+                  13,
+                  6,
+                  1
+                ],
+                "sign": 1,
+                "weight_multiplicity": 20
+              },
+              {
+                "weight": [
+                  13,
+                  7,
+                  0
+                ],
+                "sign": -1,
+                "weight_multiplicity": 9
+              }
+            ]
+          },
+          {
+            "a": 4,
+            "b": 5,
+            "partition": [
+              10,
+              8,
+              2
+            ],
+            "direct_jacobi_trudi": 3,
+            "factored_formula": 3,
+            "printed_DIK_4_8": 0,
+            "terms": [
+              {
+                "weight": [
+                  10,
+                  8,
+                  2
+                ],
+                "sign": 1,
+                "weight_multiplicity": 61
+              },
+              {
+                "weight": [
+                  10,
+                  9,
+                  1
+                ],
+                "sign": -1,
+                "weight_multiplicity": 29
+              },
+              {
+                "weight": [
+                  11,
+                  7,
+                  2
+                ],
+                "sign": -1,
+                "weight_multiplicity": 53
+              },
+              {
+                "weight": [
+                  11,
+                  9,
+                  0
+                ],
+                "sign": 1,
+                "weight_multiplicity": 11
+              },
+              {
+                "weight": [
+                  12,
+                  7,
+                  1
+                ],
+                "sign": 1,
+                "weight_multiplicity": 24
+              },
+              {
+                "weight": [
+                  12,
+                  8,
+                  0
+                ],
+                "sign": -1,
+                "weight_multiplicity": 11
+              }
+            ]
+          },
+          {
+            "a": 5,
+            "b": 4,
+            "partition": [
+              15,
+              3,
+              2
+            ],
+            "direct_jacobi_trudi": 1,
+            "factored_formula": 1,
+            "printed_DIK_4_8": 3,
+            "terms": [
+              {
+                "weight": [
+                  15,
+                  3,
+                  2
+                ],
+                "sign": 1,
+                "weight_multiplicity": 15
+              },
+              {
+                "weight": [
+                  15,
+                  4,
+                  1
+                ],
+                "sign": -1,
+                "weight_multiplicity": 11
+              },
+              {
+                "weight": [
+                  16,
+                  2,
+                  2
+                ],
+                "sign": -1,
+                "weight_multiplicity": 9
+              },
+              {
+                "weight": [
+                  16,
+                  4,
+                  0
+                ],
+                "sign": 1,
+                "weight_multiplicity": 5
+              },
+              {
+                "weight": [
+                  17,
+                  2,
+                  1
+                ],
+                "sign": 1,
+                "weight_multiplicity": 4
+              },
+              {
+                "weight": [
+                  17,
+                  3,
+                  0
+                ],
+                "sign": -1,
+                "weight_multiplicity": 3
+              }
+            ]
+          },
+          {
+            "a": 5,
+            "b": 4,
+            "partition": [
+              13,
+              5,
+              2
+            ],
+            "direct_jacobi_trudi": 2,
+            "factored_formula": 2,
+            "printed_DIK_4_8": 4,
+            "terms": [
+              {
+                "weight": [
+                  13,
+                  5,
+                  2
+                ],
+                "sign": 1,
+                "weight_multiplicity": 33
+              },
+              {
+                "weight": [
+                  13,
+                  6,
+                  1
+                ],
+                "sign": -1,
+                "weight_multiplicity": 20
+              },
+              {
+                "weight": [
+                  14,
+                  4,
+                  2
+                ],
+                "sign": -1,
+                "weight_multiplicity": 24
+              },
+              {
+                "weight": [
+                  14,
+                  6,
+                  0
+                ],
+                "sign": 1,
+                "weight_multiplicity": 8
+              },
+              {
+                "weight": [
+                  15,
+                  4,
+                  1
+                ],
+                "sign": 1,
+                "weight_multiplicity": 11
+              },
+              {
+                "weight": [
+                  15,
+                  5,
+                  0
+                ],
+                "sign": -1,
+                "weight_multiplicity": 6
+              }
+            ]
+          },
+          {
+            "a": 5,
+            "b": 4,
+            "partition": [
+              12,
+              6,
+              2
+            ],
+            "direct_jacobi_trudi": 3,
+            "factored_formula": 3,
+            "printed_DIK_4_8": 2,
+            "terms": [
+              {
+                "weight": [
+                  12,
+                  6,
+                  2
+                ],
+                "sign": 1,
+                "weight_multiplicity": 44
+              },
+              {
+                "weight": [
+                  12,
+                  7,
+                  1
+                ],
+                "sign": -1,
+                "weight_multiplicity": 24
+              },
+              {
+                "weight": [
+                  13,
+                  5,
+                  2
+                ],
+                "sign": -1,
+                "weight_multiplicity": 33
+              },
+              {
+                "weight": [
+                  13,
+                  7,
+                  0
+                ],
+                "sign": 1,
+                "weight_multiplicity": 9
+              },
+              {
+                "weight": [
+                  14,
+                  5,
+                  1
+                ],
+                "sign": 1,
+                "weight_multiplicity": 15
+              },
+              {
+                "weight": [
+                  14,
+                  6,
+                  0
+                ],
+                "sign": -1,
+                "weight_multiplicity": 8
+              }
+            ]
+          },
+          {
+            "a": 5,
+            "b": 4,
+            "partition": [
+              11,
+              7,
+              2
+            ],
+            "direct_jacobi_trudi": 2,
+            "factored_formula": 2,
+            "printed_DIK_4_8": 3,
+            "terms": [
+              {
+                "weight": [
+                  11,
+                  7,
+                  2
+                ],
+                "sign": 1,
+                "weight_multiplicity": 51
+              },
+              {
+                "weight": [
+                  11,
+                  8,
+                  1
+                ],
+                "sign": -1,
+                "weight_multiplicity": 27
+              },
+              {
+                "weight": [
+                  12,
+                  6,
+                  2
+                ],
+                "sign": -1,
+                "weight_multiplicity": 44
+              },
+              {
+                "weight": [
+                  12,
+                  8,
+                  0
+                ],
+                "sign": 1,
+                "weight_multiplicity": 11
+              },
+              {
+                "weight": [
+                  13,
+                  6,
+                  1
+                ],
+                "sign": 1,
+                "weight_multiplicity": 20
+              },
+              {
+                "weight": [
+                  13,
+                  7,
+                  0
+                ],
+                "sign": -1,
+                "weight_multiplicity": 9
+              }
+            ]
+          },
+          {
+            "a": 5,
+            "b": 4,
+            "partition": [
+              10,
+              8,
+              2
+            ],
+            "direct_jacobi_trudi": 2,
+            "factored_formula": 2,
+            "printed_DIK_4_8": -1,
+            "terms": [
+              {
+                "weight": [
+                  10,
+                  8,
+                  2
+                ],
+                "sign": 1,
+                "weight_multiplicity": 58
+              },
+              {
+                "weight": [
+                  10,
+                  9,
+                  1
+                ],
+                "sign": -1,
+                "weight_multiplicity": 29
+              },
+              {
+                "weight": [
+                  11,
+                  7,
+                  2
+                ],
+                "sign": -1,
+                "weight_multiplicity": 51
+              },
+              {
+                "weight": [
+                  11,
+                  9,
+                  0
+                ],
+                "sign": 1,
+                "weight_multiplicity": 11
+              },
+              {
+                "weight": [
+                  12,
+                  7,
+                  1
+                ],
+                "sign": 1,
+                "weight_multiplicity": 24
+              },
+              {
+                "weight": [
+                  12,
+                  8,
+                  0
+                ],
+                "sign": -1,
+                "weight_multiplicity": 11
+              }
+            ]
+          }
+        ],
+        "total_weight_checks": 34,
+        "all_factorization_and_direct_weight_checks_passed": true
+      },
+      "marked_tree_checks": {
+        "cases": [
+          {
+            "a": 4,
+            "b": 4,
+            "valid_r_checks": 6,
+            "passed": true,
+            "first_tree_count": 1,
+            "second_tree_count": 3
+          },
+          {
+            "a": 4,
+            "b": 5,
+            "valid_r_checks": 8,
+            "passed": true,
+            "first_tree_count": 2,
+            "second_tree_count": 3
+          },
+          {
+            "a": 4,
+            "b": 6,
+            "valid_r_checks": 10,
+            "passed": true,
+            "first_tree_count": 2,
+            "second_tree_count": 4
+          },
+          {
+            "a": 4,
+            "b": 7,
+            "valid_r_checks": 12,
+            "passed": true,
+            "first_tree_count": 3,
+            "second_tree_count": 4
+          },
+          {
+            "a": 4,
+            "b": 8,
+            "valid_r_checks": 14,
+            "passed": true,
+            "first_tree_count": 3,
+            "second_tree_count": 5
+          },
+          {
+            "a": 5,
+            "b": 4,
+            "valid_r_checks": 8,
+            "passed": true,
+            "first_tree_count": 1,
+            "second_tree_count": 4
+          },
+          {
+            "a": 5,
+            "b": 5,
+            "valid_r_checks": 10,
+            "passed": true,
+            "first_tree_count": 2,
+            "second_tree_count": 3
+          },
+          {
+            "a": 5,
+            "b": 6,
+            "valid_r_checks": 13,
+            "passed": true,
+            "first_tree_count": 2,
+            "second_tree_count": 5
+          },
+          {
+            "a": 5,
+            "b": 7,
+            "valid_r_checks": 15,
+            "passed": true,
+            "first_tree_count": 3,
+            "second_tree_count": 4
+          },
+          {
+            "a": 5,
+            "b": 8,
+            "valid_r_checks": 18,
+            "passed": true,
+            "first_tree_count": 3,
+            "second_tree_count": 7
+          },
+          {
+            "a": 6,
+            "b": 4,
+            "valid_r_checks": 10,
+            "passed": true,
+            "first_tree_count": 1,
+            "second_tree_count": 6
+          },
+          {
+            "a": 6,
+            "b": 5,
+            "valid_r_checks": 13,
+            "passed": true,
+            "first_tree_count": 2,
+            "second_tree_count": 6
+          },
+          {
+            "a": 6,
+            "b": 6,
+            "valid_r_checks": 16,
+            "passed": true,
+            "first_tree_count": 2,
+            "second_tree_count": 10
+          },
+          {
+            "a": 6,
+            "b": 7,
+            "valid_r_checks": 19,
+            "passed": true,
+            "first_tree_count": 3,
+            "second_tree_count": 10
+          },
+          {
+            "a": 6,
+            "b": 8,
+            "valid_r_checks": 22,
+            "passed": true,
+            "first_tree_count": 3,
+            "second_tree_count": 15
+          },
+          {
+            "a": 7,
+            "b": 4,
+            "valid_r_checks": 12,
+            "passed": true,
+            "first_tree_count": 1,
+            "second_tree_count": 7
+          },
+          {
+            "a": 7,
+            "b": 5,
+            "valid_r_checks": 15,
+            "passed": true,
+            "first_tree_count": 2,
+            "second_tree_count": 7
+          },
+          {
+            "a": 7,
+            "b": 6,
+            "valid_r_checks": 19,
+            "passed": true,
+            "first_tree_count": 2,
+            "second_tree_count": 12
+          },
+          {
+            "a": 7,
+            "b": 7,
+            "valid_r_checks": 22,
+            "passed": true,
+            "first_tree_count": 3,
+            "second_tree_count": 12
+          },
+          {
+            "a": 7,
+            "b": 8,
+            "valid_r_checks": 26,
+            "passed": true,
+            "first_tree_count": 3,
+            "second_tree_count": 19
+          },
+          {
+            "a": 8,
+            "b": 4,
+            "valid_r_checks": 14,
+            "passed": true,
+            "first_tree_count": 1,
+            "second_tree_count": 10
+          },
+          {
+            "a": 8,
+            "b": 5,
+            "valid_r_checks": 18,
+            "passed": true,
+            "first_tree_count": 2,
+            "second_tree_count": 10
+          },
+          {
+            "a": 8,
+            "b": 6,
+            "valid_r_checks": 22,
+            "passed": true,
+            "first_tree_count": 2,
+            "second_tree_count": 20
+          },
+          {
+            "a": 8,
+            "b": 7,
+            "valid_r_checks": 26,
+            "passed": true,
+            "first_tree_count": 3,
+            "second_tree_count": 20
+          },
+          {
+            "a": 8,
+            "b": 8,
+            "valid_r_checks": 30,
+            "passed": true,
+            "first_tree_count": 3,
+            "second_tree_count": 35
+          }
+        ],
+        "total_r_checks": 398,
+        "example": {
+          "a": 4,
+          "b": 4,
+          "counts": [
+            {
+              "r": 2,
+              "marked_tree_pairs": 1,
+              "coefficient_difference": 1
+            },
+            {
+              "r": 3,
+              "marked_tree_pairs": 1,
+              "coefficient_difference": 1
+            },
+            {
+              "r": 4,
+              "marked_tree_pairs": 2,
+              "coefficient_difference": 2
+            },
+            {
+              "r": 5,
+              "marked_tree_pairs": 1,
+              "coefficient_difference": 1
+            },
+            {
+              "r": 6,
+              "marked_tree_pairs": 2,
+              "coefficient_difference": 2
+            },
+            {
+              "r": 7,
+              "marked_tree_pairs": 0,
+              "coefficient_difference": 0
+            }
+          ],
+          "tree_pair_leaf_data": [
+            {
+              "first_tree_shift": 0,
+              "first_tree_leaves": [
+                2
+              ],
+              "second_tree_shift": 0,
+              "second_tree_leaves": [
+                8
+              ],
+              "tree_pair_multiplicity": 1,
+              "fusion_mark_counts": {
+                "0": 1,
+                "1": 1,
+                "2": 1
+              }
+            },
+            {
+              "first_tree_shift": 0,
+              "first_tree_leaves": [
+                2
+              ],
+              "second_tree_shift": 2,
+              "second_tree_leaves": [
+                0,
+                4
+              ],
+              "tree_pair_multiplicity": 1,
+              "fusion_mark_counts": {
+                "0": 1,
+                "1": 1,
+                "2": 1
+              }
+            },
+            {
+              "first_tree_shift": 0,
+              "first_tree_leaves": [
+                2
+              ],
+              "second_tree_shift": 4,
+              "second_tree_leaves": [
+                0
+              ],
+              "tree_pair_multiplicity": 1,
+              "fusion_mark_counts": {
+                "0": 1
+              }
+            }
+          ]
+        },
+        "all_passed": true
+      }
+    },
+    "source_reading": [
+      {
+        "source": "Dorfler-Ikenmeyer-Panova, On geometric complexity theory: Multiplicity obstructions are stronger than occurrence obstructions, supplied NSF PDF dated18March2020",
+        "url": "https://par.nsf.gov/servlets/purl/10173796",
+        "coverage": "Read exact Proposition4.5 and its repeated-monomial case on printed p10, Proposition4.8 and proof p12, Proposition4.9 and Corollary4.10 pp12-13. Inspected original PDF p10 and p12 visually. No audit of the full paper or other versions."
+      },
+      {
+        "source": "Pak-Panova-Swanson, arXiv:2511.02312v3, supplied two-row.pdf/txt",
+        "coverage": "Read Theorem3.1, Definition3.2, Proposition3.4, Lemmas4.1-4.2 and their proofs, Definition4.4/Theorem4.5; printed pp5-10 in this PDF. The positive object formula uses exactly these published tree and product-marking constructions."
+      }
+    ],
+    "novelty_limit": "The factorization is a local elementary calculation. The positive family follows by applying the published PPS machinery to its Gaussian product. The supplied DIK individual-coefficient formula is defective as documented below, but a source error does not establish worldwide novelty of the corrected identity or its positive interpretation. No exhaustive prior-art search was conducted for the exact product formula.",
+    "full_problem_limit": "Only output partitions with third row exactly2 and no further rows are treated. Arbitrary output partitions retain the full open positive-combinatorial-rule gap.",
+    "unproved_conjectures": "None needed for the stated English argument. Novelty, source-version status, and independent proof review remain unresolved editorial/status questions, not mathematical inputs.",
+    "reproducibility": {
+      "manifest": "/tmp/foulkes-parabolic-scratch/third-row-two-provenance.json",
+      "commands": [
+        "python3 /tmp/foulkes-parabolic-scratch/third-row-two-check.py > /tmp/foulkes-parabolic-scratch/third-row-two-results.json",
+        "python3 /tmp/foulkes-parabolic-scratch/marked-tree-check.py > /tmp/foulkes-parabolic-scratch/marked-tree-results.json"
+      ],
+      "artifacts": [
+        {
+          "path": "/tmp/foulkes-parabolic-scratch/third-row-two-check.py",
+          "sha256": "04cf4b406cb34389b7d187079c78f456fbe5b1d8d065161e2d11380052e67424"
+        },
+        {
+          "path": "/tmp/foulkes-parabolic-scratch/third-row-two-results.json",
+          "sha256": "aa06dc6b82c1fd18d3e77e59efcfcda8988251eb5e5f85aa94466939cf960995"
+        },
+        {
+          "path": "/tmp/foulkes-parabolic-scratch/marked-tree-check.py",
+          "sha256": "cda9c63550053e3a9a486bb2cd9700199e22122e060a4b5132b060a9daecb893"
+        },
+        {
+          "path": "/tmp/foulkes-parabolic-scratch/marked-tree-results.json",
+          "sha256": "5a7e8233bc5e728f2ad5354a83ca6113bf4b02b3fee309518c4fc556d8b67666"
+        },
+        {
+          "path": "/tmp/foulkes-parabolic-scratch/gct-p10.png",
+          "sha256": "22481d174be8b88b66cff78d779e6bdbb0e6d1511de5348403e70306c400d86c"
+        },
+        {
+          "path": "/tmp/foulkes-parabolic-scratch/gct-p12.png",
+          "sha256": "890406883ac106b0da49971a173dd38f5441d29a86d7b160026d8e80c671b9be"
+        }
+      ],
+      "source_artifacts": [
+        {
+          "path": "/tmp/lts-next-problem-20261130/gct.pdf",
+          "sha256": "e627bb6564c3ebc1571304a5485e50fac96ddfc1a9863609ec18440dbe826e00"
+        },
+        {
+          "path": "/tmp/lts-next-problem-20261130/two-row.pdf",
+          "sha256": "613040c2ec259527bfe4b45e5b8f67fbd4a12b468fefc1428b38ebafa0a3f360"
+        }
+      ]
+    }
+  }
+}

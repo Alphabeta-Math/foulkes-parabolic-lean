@@ -1,0 +1,230 @@
+{
+  "tests": [
+    {
+      "a": 2,
+      "b": 2,
+      "V": "trivial",
+      "W": "trivial",
+      "class_pairs": 4,
+      "dimension": 2,
+      "passed": true
+    },
+    {
+      "a": 2,
+      "b": 2,
+      "V": "trivial",
+      "W": "sign",
+      "class_pairs": 4,
+      "dimension": 2,
+      "passed": true
+    },
+    {
+      "a": 2,
+      "b": 2,
+      "V": "sign",
+      "W": "trivial",
+      "class_pairs": 4,
+      "dimension": 2,
+      "passed": true
+    },
+    {
+      "a": 2,
+      "b": 2,
+      "V": "sign",
+      "W": "sign",
+      "class_pairs": 4,
+      "dimension": 2,
+      "passed": true
+    },
+    {
+      "a": 2,
+      "b": 3,
+      "V": "trivial",
+      "W": "trivial",
+      "class_pairs": 9,
+      "dimension": 6,
+      "passed": true
+    },
+    {
+      "a": 2,
+      "b": 3,
+      "V": "trivial",
+      "W": "sign",
+      "class_pairs": 9,
+      "dimension": 6,
+      "passed": true
+    },
+    {
+      "a": 2,
+      "b": 3,
+      "V": "trivial",
+      "W": "standard",
+      "class_pairs": 9,
+      "dimension": 12,
+      "passed": true
+    },
+    {
+      "a": 2,
+      "b": 3,
+      "V": "sign",
+      "W": "trivial",
+      "class_pairs": 9,
+      "dimension": 6,
+      "passed": true
+    },
+    {
+      "a": 2,
+      "b": 3,
+      "V": "sign",
+      "W": "sign",
+      "class_pairs": 9,
+      "dimension": 6,
+      "passed": true
+    },
+    {
+      "a": 2,
+      "b": 3,
+      "V": "sign",
+      "W": "standard",
+      "class_pairs": 9,
+      "dimension": 12,
+      "passed": true
+    },
+    {
+      "a": 3,
+      "b": 2,
+      "V": "trivial",
+      "W": "trivial",
+      "class_pairs": 10,
+      "dimension": 6,
+      "passed": true
+    },
+    {
+      "a": 3,
+      "b": 2,
+      "V": "trivial",
+      "W": "sign",
+      "class_pairs": 10,
+      "dimension": 6,
+      "passed": true
+    },
+    {
+      "a": 3,
+      "b": 2,
+      "V": "sign",
+      "W": "trivial",
+      "class_pairs": 10,
+      "dimension": 6,
+      "passed": true
+    },
+    {
+      "a": 3,
+      "b": 2,
+      "V": "sign",
+      "W": "sign",
+      "class_pairs": 10,
+      "dimension": 6,
+      "passed": true
+    },
+    {
+      "a": 3,
+      "b": 2,
+      "V": "standard",
+      "W": "trivial",
+      "class_pairs": 10,
+      "dimension": 24,
+      "passed": true
+    },
+    {
+      "a": 3,
+      "b": 2,
+      "V": "standard",
+      "W": "sign",
+      "class_pairs": 10,
+      "dimension": 24,
+      "passed": true
+    },
+    {
+      "a": 3,
+      "b": 3,
+      "V": "trivial",
+      "W": "trivial",
+      "class_pairs": 33,
+      "dimension": 90,
+      "passed": true
+    },
+    {
+      "a": 3,
+      "b": 3,
+      "V": "trivial",
+      "W": "sign",
+      "class_pairs": 33,
+      "dimension": 90,
+      "passed": true
+    },
+    {
+      "a": 3,
+      "b": 3,
+      "V": "trivial",
+      "W": "standard",
+      "class_pairs": 33,
+      "dimension": 180,
+      "passed": true
+    },
+    {
+      "a": 3,
+      "b": 3,
+      "V": "sign",
+      "W": "trivial",
+      "class_pairs": 33,
+      "dimension": 90,
+      "passed": true
+    },
+    {
+      "a": 3,
+      "b": 3,
+      "V": "sign",
+      "W": "sign",
+      "class_pairs": 33,
+      "dimension": 90,
+      "passed": true
+    },
+    {
+      "a": 3,
+      "b": 3,
+      "V": "sign",
+      "W": "standard",
+      "class_pairs": 33,
+      "dimension": 180,
+      "passed": true
+    },
+    {
+      "a": 3,
+      "b": 3,
+      "V": "standard",
+      "W": "trivial",
+      "class_pairs": 33,
+      "dimension": 720,
+      "passed": true
+    },
+    {
+      "a": 3,
+      "b": 3,
+      "V": "standard",
+      "W": "sign",
+      "class_pairs": 33,
+      "dimension": 720,
+      "passed": true
+    },
+    {
+      "a": 3,
+      "b": 3,
+      "V": "standard",
+      "W": "standard",
+      "class_pairs": 33,
+      "dimension": 1440,
+      "passed": true
+    }
+  ],
+  "total_character_class_checks": 427
+}

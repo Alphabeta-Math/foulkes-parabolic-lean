@@ -1,0 +1,23 @@
+{
+  "date": "2026-11-30",
+  "kind": "actual_cached_declaration_check",
+  "cwd": "/home/lazyinspirit/Projects/wreath-one-step-presentation-lean",
+  "command": "bash /home/lazyinspirit/Projects/workflow-engines/tools/lean-workflow/compile-with-slot.sh /run/user/1000/leanworkflow-2accf0ced4c8a57e.compile.lock lake env lean /tmp/foulkes-mathlib-probe.lean",
+  "exitCode": 0,
+  "probeSha256": "1986a7eaa7e9c3cc5f4048c3944ef444b7fc4fd4a929b428dc19111e65590e7d",
+  "checkedDeclarations": [
+    "Representation.ind",
+    "Rep.indResHomEquiv",
+    "Rep.indResAdjunction",
+    "Rep.indCoindIso",
+    "Rep.resIndAdjunction",
+    "Representation.invariantsEquivIntertwiningMap",
+    "Representation.averageMap",
+    "Representation.card_inv_mul_sum_char_mul_char_eq_finrank",
+    "FDRep.scalar_product_char_eq_finrank_equivariant",
+    "FDRep.char_orthonormal",
+    "Rep.invariantsAdjunction",
+    "Representation.linearize"
+  ],
+  "capture": "Actual successful exec_command/write_stdin tool result in this task. Exact type output is in task tool history; this receipt records declaration names and successful exit."
+}

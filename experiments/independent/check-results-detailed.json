@@ -1,0 +1,8674 @@
+{
+  "tests": [
+    {
+      "a": 2,
+      "b": 2,
+      "V": "trivial",
+      "W": "trivial",
+      "class_pairs": 4,
+      "dimension": 2,
+      "passed": true
+    },
+    {
+      "a": 2,
+      "b": 2,
+      "V": "trivial",
+      "W": "sign",
+      "class_pairs": 4,
+      "dimension": 2,
+      "passed": true
+    },
+    {
+      "a": 2,
+      "b": 2,
+      "V": "sign",
+      "W": "trivial",
+      "class_pairs": 4,
+      "dimension": 2,
+      "passed": true
+    },
+    {
+      "a": 2,
+      "b": 2,
+      "V": "sign",
+      "W": "sign",
+      "class_pairs": 4,
+      "dimension": 2,
+      "passed": true
+    },
+    {
+      "a": 2,
+      "b": 3,
+      "V": "trivial",
+      "W": "trivial",
+      "class_pairs": 9,
+      "dimension": 6,
+      "passed": true
+    },
+    {
+      "a": 2,
+      "b": 3,
+      "V": "trivial",
+      "W": "sign",
+      "class_pairs": 9,
+      "dimension": 6,
+      "passed": true
+    },
+    {
+      "a": 2,
+      "b": 3,
+      "V": "trivial",
+      "W": "standard",
+      "class_pairs": 9,
+      "dimension": 12,
+      "passed": true
+    },
+    {
+      "a": 2,
+      "b": 3,
+      "V": "sign",
+      "W": "trivial",
+      "class_pairs": 9,
+      "dimension": 6,
+      "passed": true
+    },
+    {
+      "a": 2,
+      "b": 3,
+      "V": "sign",
+      "W": "sign",
+      "class_pairs": 9,
+      "dimension": 6,
+      "passed": true
+    },
+    {
+      "a": 2,
+      "b": 3,
+      "V": "sign",
+      "W": "standard",
+      "class_pairs": 9,
+      "dimension": 12,
+      "passed": true
+    },
+    {
+      "a": 3,
+      "b": 2,
+      "V": "trivial",
+      "W": "trivial",
+      "class_pairs": 10,
+      "dimension": 6,
+      "passed": true
+    },
+    {
+      "a": 3,
+      "b": 2,
+      "V": "trivial",
+      "W": "sign",
+      "class_pairs": 10,
+      "dimension": 6,
+      "passed": true
+    },
+    {
+      "a": 3,
+      "b": 2,
+      "V": "sign",
+      "W": "trivial",
+      "class_pairs": 10,
+      "dimension": 6,
+      "passed": true
+    },
+    {
+      "a": 3,
+      "b": 2,
+      "V": "sign",
+      "W": "sign",
+      "class_pairs": 10,
+      "dimension": 6,
+      "passed": true
+    },
+    {
+      "a": 3,
+      "b": 2,
+      "V": "standard",
+      "W": "trivial",
+      "class_pairs": 10,
+      "dimension": 24,
+      "passed": true
+    },
+    {
+      "a": 3,
+      "b": 2,
+      "V": "standard",
+      "W": "sign",
+      "class_pairs": 10,
+      "dimension": 24,
+      "passed": true
+    },
+    {
+      "a": 3,
+      "b": 3,
+      "V": "trivial",
+      "W": "trivial",
+      "class_pairs": 33,
+      "dimension": 90,
+      "passed": true
+    },
+    {
+      "a": 3,
+      "b": 3,
+      "V": "trivial",
+      "W": "sign",
+      "class_pairs": 33,
+      "dimension": 90,
+      "passed": true
+    },
+    {
+      "a": 3,
+      "b": 3,
+      "V": "trivial",
+      "W": "standard",
+      "class_pairs": 33,
+      "dimension": 180,
+      "passed": true
+    },
+    {
+      "a": 3,
+      "b": 3,
+      "V": "sign",
+      "W": "trivial",
+      "class_pairs": 33,
+      "dimension": 90,
+      "passed": true
+    },
+    {
+      "a": 3,
+      "b": 3,
+      "V": "sign",
+      "W": "sign",
+      "class_pairs": 33,
+      "dimension": 90,
+      "passed": true
+    },
+    {
+      "a": 3,
+      "b": 3,
+      "V": "sign",
+      "W": "standard",
+      "class_pairs": 33,
+      "dimension": 180,
+      "passed": true
+    },
+    {
+      "a": 3,
+      "b": 3,
+      "V": "standard",
+      "W": "trivial",
+      "class_pairs": 33,
+      "dimension": 720,
+      "passed": true
+    },
+    {
+      "a": 3,
+      "b": 3,
+      "V": "standard",
+      "W": "sign",
+      "class_pairs": 33,
+      "dimension": 720,
+      "passed": true
+    },
+    {
+      "a": 3,
+      "b": 3,
+      "V": "standard",
+      "W": "standard",
+      "class_pairs": 33,
+      "dimension": 1440,
+      "passed": true
+    }
+  ],
+  "total_character_class_checks": 427,
+  "comparisons": [
+    {
+      "a": 2,
+      "b": 2,
+      "V": "trivial",
+      "W": "trivial",
+      "first_cycle_type": [
+        1,
+        1
+      ],
+      "second_cycle_type": [
+        1,
+        1
+      ],
+      "direct_numerator": 2,
+      "direct_denominator": 1,
+      "formula_numerator": 2,
+      "formula_denominator": 1,
+      "passed": true
+    },
+    {
+      "a": 2,
+      "b": 2,
+      "V": "trivial",
+      "W": "trivial",
+      "first_cycle_type": [
+        1,
+        1
+      ],
+      "second_cycle_type": [
+        2
+      ],
+      "direct_numerator": 0,
+      "direct_denominator": 1,
+      "formula_numerator": 0,
+      "formula_denominator": 1,
+      "passed": true
+    },
+    {
+      "a": 2,
+      "b": 2,
+      "V": "trivial",
+      "W": "trivial",
+      "first_cycle_type": [
+        2
+      ],
+      "second_cycle_type": [
+        1,
+        1
+      ],
+      "direct_numerator": 0,
+      "direct_denominator": 1,
+      "formula_numerator": 0,
+      "formula_denominator": 1,
+      "passed": true
+    },
+    {
+      "a": 2,
+      "b": 2,
+      "V": "trivial",
+      "W": "trivial",
+      "first_cycle_type": [
+        2
+      ],
+      "second_cycle_type": [
+        2
+      ],
+      "direct_numerator": 2,
+      "direct_denominator": 1,
+      "formula_numerator": 2,
+      "formula_denominator": 1,
+      "passed": true
+    },
+    {
+      "a": 2,
+      "b": 2,
+      "V": "trivial",
+      "W": "sign",
+      "first_cycle_type": [
+        1,
+        1
+      ],
+      "second_cycle_type": [
+        1,
+        1
+      ],
+      "direct_numerator": 2,
+      "direct_denominator": 1,
+      "formula_numerator": 2,
+      "formula_denominator": 1,
+      "passed": true
+    },
+    {
+      "a": 2,
+      "b": 2,
+      "V": "trivial",
+      "W": "sign",
+      "first_cycle_type": [
+        1,
+        1
+      ],
+      "second_cycle_type": [
+        2
+      ],
+      "direct_numerator": 0,
+      "direct_denominator": 1,
+      "formula_numerator": 0,
+      "formula_denominator": 1,
+      "passed": true
+    },
+    {
+      "a": 2,
+      "b": 2,
+      "V": "trivial",
+      "W": "sign",
+      "first_cycle_type": [
+        2
+      ],
+      "second_cycle_type": [
+        1,
+        1
+      ],
+      "direct_numerator": 0,
+      "direct_denominator": 1,
+      "formula_numerator": 0,
+      "formula_denominator": 1,
+      "passed": true
+    },
+    {
+      "a": 2,
+      "b": 2,
+      "V": "trivial",
+      "W": "sign",
+      "first_cycle_type": [
+        2
+      ],
+      "second_cycle_type": [
+        2
+      ],
+      "direct_numerator": -2,
+      "direct_denominator": 1,
+      "formula_numerator": -2,
+      "formula_denominator": 1,
+      "passed": true
+    },
+    {
+      "a": 2,
+      "b": 2,
+      "V": "sign",
+      "W": "trivial",
+      "first_cycle_type": [
+        1,
+        1
+      ],
+      "second_cycle_type": [
+        1,
+        1
+      ],
+      "direct_numerator": 2,
+      "direct_denominator": 1,
+      "formula_numerator": 2,
+      "formula_denominator": 1,
+      "passed": true
+    },
+    {
+      "a": 2,
+      "b": 2,
+      "V": "sign",
+      "W": "trivial",
+      "first_cycle_type": [
+        1,
+        1
+      ],
+      "second_cycle_type": [
+        2
+      ],
+      "direct_numerator": 0,
+      "direct_denominator": 1,
+      "formula_numerator": 0,
+      "formula_denominator": 1,
+      "passed": true
+    },
+    {
+      "a": 2,
+      "b": 2,
+      "V": "sign",
+      "W": "trivial",
+      "first_cycle_type": [
+        2
+      ],
+      "second_cycle_type": [
+        1,
+        1
+      ],
+      "direct_numerator": 0,
+      "direct_denominator": 1,
+      "formula_numerator": 0,
+      "formula_denominator": 1,
+      "passed": true
+    },
+    {
+      "a": 2,
+      "b": 2,
+      "V": "sign",
+      "W": "trivial",
+      "first_cycle_type": [
+        2
+      ],
+      "second_cycle_type": [
+        2
+      ],
+      "direct_numerator": 2,
+      "direct_denominator": 1,
+      "formula_numerator": 2,
+      "formula_denominator": 1,
+      "passed": true
+    },
+    {
+      "a": 2,
+      "b": 2,
+      "V": "sign",
+      "W": "sign",
+      "first_cycle_type": [
+        1,
+        1
+      ],
+      "second_cycle_type": [
+        1,
+        1
+      ],
+      "direct_numerator": 2,
+      "direct_denominator": 1,
+      "formula_numerator": 2,
+      "formula_denominator": 1,
+      "passed": true
+    },
+    {
+      "a": 2,
+      "b": 2,
+      "V": "sign",
+      "W": "sign",
+      "first_cycle_type": [
+        1,
+        1
+      ],
+      "second_cycle_type": [
+        2
+      ],
+      "direct_numerator": 0,
+      "direct_denominator": 1,
+      "formula_numerator": 0,
+      "formula_denominator": 1,
+      "passed": true
+    },
+    {
+      "a": 2,
+      "b": 2,
+      "V": "sign",
+      "W": "sign",
+      "first_cycle_type": [
+        2
+      ],
+      "second_cycle_type": [
+        1,
+        1
+      ],
+      "direct_numerator": 0,
+      "direct_denominator": 1,
+      "formula_numerator": 0,
+      "formula_denominator": 1,
+      "passed": true
+    },
+    {
+      "a": 2,
+      "b": 2,
+      "V": "sign",
+      "W": "sign",
+      "first_cycle_type": [
+        2
+      ],
+      "second_cycle_type": [
+        2
+      ],
+      "direct_numerator": -2,
+      "direct_denominator": 1,
+      "formula_numerator": -2,
+      "formula_denominator": 1,
+      "passed": true
+    },
+    {
+      "a": 2,
+      "b": 3,
+      "V": "trivial",
+      "W": "trivial",
+      "first_cycle_type": [
+        1,
+        1,
+        1
+      ],
+      "second_cycle_type": [
+        1,
+        1,
+        1
+      ],
+      "direct_numerator": 6,
+      "direct_denominator": 1,
+      "formula_numerator": 6,
+      "formula_denominator": 1,
+      "passed": true
+    },
+    {
+      "a": 2,
+      "b": 3,
+      "V": "trivial",
+      "W": "trivial",
+      "first_cycle_type": [
+        1,
+        1,
+        1
+      ],
+      "second_cycle_type": [
+        2,
+        1
+      ],
+      "direct_numerator": 0,
+      "direct_denominator": 1,
+      "formula_numerator": 0,
+      "formula_denominator": 1,
+      "passed": true
+    },
+    {
+      "a": 2,
+      "b": 3,
+      "V": "trivial",
+      "W": "trivial",
+      "first_cycle_type": [
+        1,
+        1,
+        1
+      ],
+      "second_cycle_type": [
+        3
+      ],
+      "direct_numerator": 0,
+      "direct_denominator": 1,
+      "formula_numerator": 0,
+      "formula_denominator": 1,
+      "passed": true
+    },
+    {
+      "a": 2,
+      "b": 3,
+      "V": "trivial",
+      "W": "trivial",
+      "first_cycle_type": [
+        2,
+        1
+      ],
+      "second_cycle_type": [
+        1,
+        1,
+        1
+      ],
+      "direct_numerator": 0,
+      "direct_denominator": 1,
+      "formula_numerator": 0,
+      "formula_denominator": 1,
+      "passed": true
+    },
+    {
+      "a": 2,
+      "b": 3,
+      "V": "trivial",
+      "W": "trivial",
+      "first_cycle_type": [
+        2,
+        1
+      ],
+      "second_cycle_type": [
+        2,
+        1
+      ],
+      "direct_numerator": 2,
+      "direct_denominator": 1,
+      "formula_numerator": 2,
+      "formula_denominator": 1,
+      "passed": true
+    },
+    {
+      "a": 2,
+      "b": 3,
+      "V": "trivial",
+      "W": "trivial",
+      "first_cycle_type": [
+        2,
+        1
+      ],
+      "second_cycle_type": [
+        3
+      ],
+      "direct_numerator": 0,
+      "direct_denominator": 1,
+      "formula_numerator": 0,
+      "formula_denominator": 1,
+      "passed": true
+    },
+    {
+      "a": 2,
+      "b": 3,
+      "V": "trivial",
+      "W": "trivial",
+      "first_cycle_type": [
+        3
+      ],
+      "second_cycle_type": [
+        1,
+        1,
+        1
+      ],
+      "direct_numerator": 0,
+      "direct_denominator": 1,
+      "formula_numerator": 0,
+      "formula_denominator": 1,
+      "passed": true
+    },
+    {
+      "a": 2,
+      "b": 3,
+      "V": "trivial",
+      "W": "trivial",
+      "first_cycle_type": [
+        3
+      ],
+      "second_cycle_type": [
+        2,
+        1
+      ],
+      "direct_numerator": 0,
+      "direct_denominator": 1,
+      "formula_numerator": 0,
+      "formula_denominator": 1,
+      "passed": true
+    },
+    {
+      "a": 2,
+      "b": 3,
+      "V": "trivial",
+      "W": "trivial",
+      "first_cycle_type": [
+        3
+      ],
+      "second_cycle_type": [
+        3
+      ],
+      "direct_numerator": 3,
+      "direct_denominator": 1,
+      "formula_numerator": 3,
+      "formula_denominator": 1,
+      "passed": true
+    },
+    {
+      "a": 2,
+      "b": 3,
+      "V": "trivial",
+      "W": "sign",
+      "first_cycle_type": [
+        1,
+        1,
+        1
+      ],
+      "second_cycle_type": [
+        1,
+        1,
+        1
+      ],
+      "direct_numerator": 6,
+      "direct_denominator": 1,
+      "formula_numerator": 6,
+      "formula_denominator": 1,
+      "passed": true
+    },
+    {
+      "a": 2,
+      "b": 3,
+      "V": "trivial",
+      "W": "sign",
+      "first_cycle_type": [
+        1,
+        1,
+        1
+      ],
+      "second_cycle_type": [
+        2,
+        1
+      ],
+      "direct_numerator": 0,
+      "direct_denominator": 1,
+      "formula_numerator": 0,
+      "formula_denominator": 1,
+      "passed": true
+    },
+    {
+      "a": 2,
+      "b": 3,
+      "V": "trivial",
+      "W": "sign",
+      "first_cycle_type": [
+        1,
+        1,
+        1
+      ],
+      "second_cycle_type": [
+        3
+      ],
+      "direct_numerator": 0,
+      "direct_denominator": 1,
+      "formula_numerator": 0,
+      "formula_denominator": 1,
+      "passed": true
+    },
+    {
+      "a": 2,
+      "b": 3,
+      "V": "trivial",
+      "W": "sign",
+      "first_cycle_type": [
+        2,
+        1
+      ],
+      "second_cycle_type": [
+        1,
+        1,
+        1
+      ],
+      "direct_numerator": 0,
+      "direct_denominator": 1,
+      "formula_numerator": 0,
+      "formula_denominator": 1,
+      "passed": true
+    },
+    {
+      "a": 2,
+      "b": 3,
+      "V": "trivial",
+      "W": "sign",
+      "first_cycle_type": [
+        2,
+        1
+      ],
+      "second_cycle_type": [
+        2,
+        1
+      ],
+      "direct_numerator": -2,
+      "direct_denominator": 1,
+      "formula_numerator": -2,
+      "formula_denominator": 1,
+      "passed": true
+    },
+    {
+      "a": 2,
+      "b": 3,
+      "V": "trivial",
+      "W": "sign",
+      "first_cycle_type": [
+        2,
+        1
+      ],
+      "second_cycle_type": [
+        3
+      ],
+      "direct_numerator": 0,
+      "direct_denominator": 1,
+      "formula_numerator": 0,
+      "formula_denominator": 1,
+      "passed": true
+    },
+    {
+      "a": 2,
+      "b": 3,
+      "V": "trivial",
+      "W": "sign",
+      "first_cycle_type": [
+        3
+      ],
+      "second_cycle_type": [
+        1,
+        1,
+        1
+      ],
+      "direct_numerator": 0,
+      "direct_denominator": 1,
+      "formula_numerator": 0,
+      "formula_denominator": 1,
+      "passed": true
+    },
+    {
+      "a": 2,
+      "b": 3,
+      "V": "trivial",
+      "W": "sign",
+      "first_cycle_type": [
+        3
+      ],
+      "second_cycle_type": [
+        2,
+        1
+      ],
+      "direct_numerator": 0,
+      "direct_denominator": 1,
+      "formula_numerator": 0,
+      "formula_denominator": 1,
+      "passed": true
+    },
+    {
+      "a": 2,
+      "b": 3,
+      "V": "trivial",
+      "W": "sign",
+      "first_cycle_type": [
+        3
+      ],
+      "second_cycle_type": [
+        3
+      ],
+      "direct_numerator": 3,
+      "direct_denominator": 1,
+      "formula_numerator": 3,
+      "formula_denominator": 1,
+      "passed": true
+    },
+    {
+      "a": 2,
+      "b": 3,
+      "V": "trivial",
+      "W": "standard",
+      "first_cycle_type": [
+        1,
+        1,
+        1
+      ],
+      "second_cycle_type": [
+        1,
+        1,
+        1
+      ],
+      "direct_numerator": 12,
+      "direct_denominator": 1,
+      "formula_numerator": 12,
+      "formula_denominator": 1,
+      "passed": true
+    },
+    {
+      "a": 2,
+      "b": 3,
+      "V": "trivial",
+      "W": "standard",
+      "first_cycle_type": [
+        1,
+        1,
+        1
+      ],
+      "second_cycle_type": [
+        2,
+        1
+      ],
+      "direct_numerator": 0,
+      "direct_denominator": 1,
+      "formula_numerator": 0,
+      "formula_denominator": 1,
+      "passed": true
+    },
+    {
+      "a": 2,
+      "b": 3,
+      "V": "trivial",
+      "W": "standard",
+      "first_cycle_type": [
+        1,
+        1,
+        1
+      ],
+      "second_cycle_type": [
+        3
+      ],
+      "direct_numerator": 0,
+      "direct_denominator": 1,
+      "formula_numerator": 0,
+      "formula_denominator": 1,
+      "passed": true
+    },
+    {
+      "a": 2,
+      "b": 3,
+      "V": "trivial",
+      "W": "standard",
+      "first_cycle_type": [
+        2,
+        1
+      ],
+      "second_cycle_type": [
+        1,
+        1,
+        1
+      ],
+      "direct_numerator": 0,
+      "direct_denominator": 1,
+      "formula_numerator": 0,
+      "formula_denominator": 1,
+      "passed": true
+    },
+    {
+      "a": 2,
+      "b": 3,
+      "V": "trivial",
+      "W": "standard",
+      "first_cycle_type": [
+        2,
+        1
+      ],
+      "second_cycle_type": [
+        2,
+        1
+      ],
+      "direct_numerator": 0,
+      "direct_denominator": 1,
+      "formula_numerator": 0,
+      "formula_denominator": 1,
+      "passed": true
+    },
+    {
+      "a": 2,
+      "b": 3,
+      "V": "trivial",
+      "W": "standard",
+      "first_cycle_type": [
+        2,
+        1
+      ],
+      "second_cycle_type": [
+        3
+      ],
+      "direct_numerator": 0,
+      "direct_denominator": 1,
+      "formula_numerator": 0,
+      "formula_denominator": 1,
+      "passed": true
+    },
+    {
+      "a": 2,
+      "b": 3,
+      "V": "trivial",
+      "W": "standard",
+      "first_cycle_type": [
+        3
+      ],
+      "second_cycle_type": [
+        1,
+        1,
+        1
+      ],
+      "direct_numerator": 0,
+      "direct_denominator": 1,
+      "formula_numerator": 0,
+      "formula_denominator": 1,
+      "passed": true
+    },
+    {
+      "a": 2,
+      "b": 3,
+      "V": "trivial",
+      "W": "standard",
+      "first_cycle_type": [
+        3
+      ],
+      "second_cycle_type": [
+        2,
+        1
+      ],
+      "direct_numerator": 0,
+      "direct_denominator": 1,
+      "formula_numerator": 0,
+      "formula_denominator": 1,
+      "passed": true
+    },
+    {
+      "a": 2,
+      "b": 3,
+      "V": "trivial",
+      "W": "standard",
+      "first_cycle_type": [
+        3
+      ],
+      "second_cycle_type": [
+        3
+      ],
+      "direct_numerator": -3,
+      "direct_denominator": 1,
+      "formula_numerator": -3,
+      "formula_denominator": 1,
+      "passed": true
+    },
+    {
+      "a": 2,
+      "b": 3,
+      "V": "sign",
+      "W": "trivial",
+      "first_cycle_type": [
+        1,
+        1,
+        1
+      ],
+      "second_cycle_type": [
+        1,
+        1,
+        1
+      ],
+      "direct_numerator": 6,
+      "direct_denominator": 1,
+      "formula_numerator": 6,
+      "formula_denominator": 1,
+      "passed": true
+    },
+    {
+      "a": 2,
+      "b": 3,
+      "V": "sign",
+      "W": "trivial",
+      "first_cycle_type": [
+        1,
+        1,
+        1
+      ],
+      "second_cycle_type": [
+        2,
+        1
+      ],
+      "direct_numerator": 0,
+      "direct_denominator": 1,
+      "formula_numerator": 0,
+      "formula_denominator": 1,
+      "passed": true
+    },
+    {
+      "a": 2,
+      "b": 3,
+      "V": "sign",
+      "W": "trivial",
+      "first_cycle_type": [
+        1,
+        1,
+        1
+      ],
+      "second_cycle_type": [
+        3
+      ],
+      "direct_numerator": 0,
+      "direct_denominator": 1,
+      "formula_numerator": 0,
+      "formula_denominator": 1,
+      "passed": true
+    },
+    {
+      "a": 2,
+      "b": 3,
+      "V": "sign",
+      "W": "trivial",
+      "first_cycle_type": [
+        2,
+        1
+      ],
+      "second_cycle_type": [
+        1,
+        1,
+        1
+      ],
+      "direct_numerator": 0,
+      "direct_denominator": 1,
+      "formula_numerator": 0,
+      "formula_denominator": 1,
+      "passed": true
+    },
+    {
+      "a": 2,
+      "b": 3,
+      "V": "sign",
+      "W": "trivial",
+      "first_cycle_type": [
+        2,
+        1
+      ],
+      "second_cycle_type": [
+        2,
+        1
+      ],
+      "direct_numerator": 2,
+      "direct_denominator": 1,
+      "formula_numerator": 2,
+      "formula_denominator": 1,
+      "passed": true
+    },
+    {
+      "a": 2,
+      "b": 3,
+      "V": "sign",
+      "W": "trivial",
+      "first_cycle_type": [
+        2,
+        1
+      ],
+      "second_cycle_type": [
+        3
+      ],
+      "direct_numerator": 0,
+      "direct_denominator": 1,
+      "formula_numerator": 0,
+      "formula_denominator": 1,
+      "passed": true
+    },
+    {
+      "a": 2,
+      "b": 3,
+      "V": "sign",
+      "W": "trivial",
+      "first_cycle_type": [
+        3
+      ],
+      "second_cycle_type": [
+        1,
+        1,
+        1
+      ],
+      "direct_numerator": 0,
+      "direct_denominator": 1,
+      "formula_numerator": 0,
+      "formula_denominator": 1,
+      "passed": true
+    },
+    {
+      "a": 2,
+      "b": 3,
+      "V": "sign",
+      "W": "trivial",
+      "first_cycle_type": [
+        3
+      ],
+      "second_cycle_type": [
+        2,
+        1
+      ],
+      "direct_numerator": 0,
+      "direct_denominator": 1,
+      "formula_numerator": 0,
+      "formula_denominator": 1,
+      "passed": true
+    },
+    {
+      "a": 2,
+      "b": 3,
+      "V": "sign",
+      "W": "trivial",
+      "first_cycle_type": [
+        3
+      ],
+      "second_cycle_type": [
+        3
+      ],
+      "direct_numerator": 3,
+      "direct_denominator": 1,
+      "formula_numerator": 3,
+      "formula_denominator": 1,
+      "passed": true
+    },
+    {
+      "a": 2,
+      "b": 3,
+      "V": "sign",
+      "W": "sign",
+      "first_cycle_type": [
+        1,
+        1,
+        1
+      ],
+      "second_cycle_type": [
+        1,
+        1,
+        1
+      ],
+      "direct_numerator": 6,
+      "direct_denominator": 1,
+      "formula_numerator": 6,
+      "formula_denominator": 1,
+      "passed": true
+    },
+    {
+      "a": 2,
+      "b": 3,
+      "V": "sign",
+      "W": "sign",
+      "first_cycle_type": [
+        1,
+        1,
+        1
+      ],
+      "second_cycle_type": [
+        2,
+        1
+      ],
+      "direct_numerator": 0,
+      "direct_denominator": 1,
+      "formula_numerator": 0,
+      "formula_denominator": 1,
+      "passed": true
+    },
+    {
+      "a": 2,
+      "b": 3,
+      "V": "sign",
+      "W": "sign",
+      "first_cycle_type": [
+        1,
+        1,
+        1
+      ],
+      "second_cycle_type": [
+        3
+      ],
+      "direct_numerator": 0,
+      "direct_denominator": 1,
+      "formula_numerator": 0,
+      "formula_denominator": 1,
+      "passed": true
+    },
+    {
+      "a": 2,
+      "b": 3,
+      "V": "sign",
+      "W": "sign",
+      "first_cycle_type": [
+        2,
+        1
+      ],
+      "second_cycle_type": [
+        1,
+        1,
+        1
+      ],
+      "direct_numerator": 0,
+      "direct_denominator": 1,
+      "formula_numerator": 0,
+      "formula_denominator": 1,
+      "passed": true
+    },
+    {
+      "a": 2,
+      "b": 3,
+      "V": "sign",
+      "W": "sign",
+      "first_cycle_type": [
+        2,
+        1
+      ],
+      "second_cycle_type": [
+        2,
+        1
+      ],
+      "direct_numerator": -2,
+      "direct_denominator": 1,
+      "formula_numerator": -2,
+      "formula_denominator": 1,
+      "passed": true
+    },
+    {
+      "a": 2,
+      "b": 3,
+      "V": "sign",
+      "W": "sign",
+      "first_cycle_type": [
+        2,
+        1
+      ],
+      "second_cycle_type": [
+        3
+      ],
+      "direct_numerator": 0,
+      "direct_denominator": 1,
+      "formula_numerator": 0,
+      "formula_denominator": 1,
+      "passed": true
+    },
+    {
+      "a": 2,
+      "b": 3,
+      "V": "sign",
+      "W": "sign",
+      "first_cycle_type": [
+        3
+      ],
+      "second_cycle_type": [
+        1,
+        1,
+        1
+      ],
+      "direct_numerator": 0,
+      "direct_denominator": 1,
+      "formula_numerator": 0,
+      "formula_denominator": 1,
+      "passed": true
+    },
+    {
+      "a": 2,
+      "b": 3,
+      "V": "sign",
+      "W": "sign",
+      "first_cycle_type": [
+        3
+      ],
+      "second_cycle_type": [
+        2,
+        1
+      ],
+      "direct_numerator": 0,
+      "direct_denominator": 1,
+      "formula_numerator": 0,
+      "formula_denominator": 1,
+      "passed": true
+    },
+    {
+      "a": 2,
+      "b": 3,
+      "V": "sign",
+      "W": "sign",
+      "first_cycle_type": [
+        3
+      ],
+      "second_cycle_type": [
+        3
+      ],
+      "direct_numerator": 3,
+      "direct_denominator": 1,
+      "formula_numerator": 3,
+      "formula_denominator": 1,
+      "passed": true
+    },
+    {
+      "a": 2,
+      "b": 3,
+      "V": "sign",
+      "W": "standard",
+      "first_cycle_type": [
+        1,
+        1,
+        1
+      ],
+      "second_cycle_type": [
+        1,
+        1,
+        1
+      ],
+      "direct_numerator": 12,
+      "direct_denominator": 1,
+      "formula_numerator": 12,
+      "formula_denominator": 1,
+      "passed": true
+    },
+    {
+      "a": 2,
+      "b": 3,
+      "V": "sign",
+      "W": "standard",
+      "first_cycle_type": [
+        1,
+        1,
+        1
+      ],
+      "second_cycle_type": [
+        2,
+        1
+      ],
+      "direct_numerator": 0,
+      "direct_denominator": 1,
+      "formula_numerator": 0,
+      "formula_denominator": 1,
+      "passed": true
+    },
+    {
+      "a": 2,
+      "b": 3,
+      "V": "sign",
+      "W": "standard",
+      "first_cycle_type": [
+        1,
+        1,
+        1
+      ],
+      "second_cycle_type": [
+        3
+      ],
+      "direct_numerator": 0,
+      "direct_denominator": 1,
+      "formula_numerator": 0,
+      "formula_denominator": 1,
+      "passed": true
+    },
+    {
+      "a": 2,
+      "b": 3,
+      "V": "sign",
+      "W": "standard",
+      "first_cycle_type": [
+        2,
+        1
+      ],
+      "second_cycle_type": [
+        1,
+        1,
+        1
+      ],
+      "direct_numerator": 0,
+      "direct_denominator": 1,
+      "formula_numerator": 0,
+      "formula_denominator": 1,
+      "passed": true
+    },
+    {
+      "a": 2,
+      "b": 3,
+      "V": "sign",
+      "W": "standard",
+      "first_cycle_type": [
+        2,
+        1
+      ],
+      "second_cycle_type": [
+        2,
+        1
+      ],
+      "direct_numerator": 0,
+      "direct_denominator": 1,
+      "formula_numerator": 0,
+      "formula_denominator": 1,
+      "passed": true
+    },
+    {
+      "a": 2,
+      "b": 3,
+      "V": "sign",
+      "W": "standard",
+      "first_cycle_type": [
+        2,
+        1
+      ],
+      "second_cycle_type": [
+        3
+      ],
+      "direct_numerator": 0,
+      "direct_denominator": 1,
+      "formula_numerator": 0,
+      "formula_denominator": 1,
+      "passed": true
+    },
+    {
+      "a": 2,
+      "b": 3,
+      "V": "sign",
+      "W": "standard",
+      "first_cycle_type": [
+        3
+      ],
+      "second_cycle_type": [
+        1,
+        1,
+        1
+      ],
+      "direct_numerator": 0,
+      "direct_denominator": 1,
+      "formula_numerator": 0,
+      "formula_denominator": 1,
+      "passed": true
+    },
+    {
+      "a": 2,
+      "b": 3,
+      "V": "sign",
+      "W": "standard",
+      "first_cycle_type": [
+        3
+      ],
+      "second_cycle_type": [
+        2,
+        1
+      ],
+      "direct_numerator": 0,
+      "direct_denominator": 1,
+      "formula_numerator": 0,
+      "formula_denominator": 1,
+      "passed": true
+    },
+    {
+      "a": 2,
+      "b": 3,
+      "V": "sign",
+      "W": "standard",
+      "first_cycle_type": [
+        3
+      ],
+      "second_cycle_type": [
+        3
+      ],
+      "direct_numerator": -3,
+      "direct_denominator": 1,
+      "formula_numerator": -3,
+      "formula_denominator": 1,
+      "passed": true
+    },
+    {
+      "a": 3,
+      "b": 2,
+      "V": "trivial",
+      "W": "trivial",
+      "first_cycle_type": [
+        1,
+        1
+      ],
+      "second_cycle_type": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "direct_numerator": 6,
+      "direct_denominator": 1,
+      "formula_numerator": 6,
+      "formula_denominator": 1,
+      "passed": true
+    },
+    {
+      "a": 3,
+      "b": 2,
+      "V": "trivial",
+      "W": "trivial",
+      "first_cycle_type": [
+        1,
+        1
+      ],
+      "second_cycle_type": [
+        2,
+        1,
+        1
+      ],
+      "direct_numerator": 2,
+      "direct_denominator": 1,
+      "formula_numerator": 2,
+      "formula_denominator": 1,
+      "passed": true
+    },
+    {
+      "a": 3,
+      "b": 2,
+      "V": "trivial",
+      "W": "trivial",
+      "first_cycle_type": [
+        1,
+        1
+      ],
+      "second_cycle_type": [
+        3,
+        1
+      ],
+      "direct_numerator": 0,
+      "direct_denominator": 1,
+      "formula_numerator": 0,
+      "formula_denominator": 1,
+      "passed": true
+    },
+    {
+      "a": 3,
+      "b": 2,
+      "V": "trivial",
+      "W": "trivial",
+      "first_cycle_type": [
+        1,
+        1
+      ],
+      "second_cycle_type": [
+        2,
+        2
+      ],
+      "direct_numerator": 2,
+      "direct_denominator": 1,
+      "formula_numerator": 2,
+      "formula_denominator": 1,
+      "passed": true
+    },
+    {
+      "a": 3,
+      "b": 2,
+      "V": "trivial",
+      "W": "trivial",
+      "first_cycle_type": [
+        1,
+        1
+      ],
+      "second_cycle_type": [
+        4
+      ],
+      "direct_numerator": 0,
+      "direct_denominator": 1,
+      "formula_numerator": 0,
+      "formula_denominator": 1,
+      "passed": true
+    },
+    {
+      "a": 3,
+      "b": 2,
+      "V": "trivial",
+      "W": "trivial",
+      "first_cycle_type": [
+        2
+      ],
+      "second_cycle_type": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "direct_numerator": 0,
+      "direct_denominator": 1,
+      "formula_numerator": 0,
+      "formula_denominator": 1,
+      "passed": true
+    },
+    {
+      "a": 3,
+      "b": 2,
+      "V": "trivial",
+      "W": "trivial",
+      "first_cycle_type": [
+        2
+      ],
+      "second_cycle_type": [
+        2,
+        1,
+        1
+      ],
+      "direct_numerator": 0,
+      "direct_denominator": 1,
+      "formula_numerator": 0,
+      "formula_denominator": 1,
+      "passed": true
+    },
+    {
+      "a": 3,
+      "b": 2,
+      "V": "trivial",
+      "W": "trivial",
+      "first_cycle_type": [
+        2
+      ],
+      "second_cycle_type": [
+        3,
+        1
+      ],
+      "direct_numerator": 0,
+      "direct_denominator": 1,
+      "formula_numerator": 0,
+      "formula_denominator": 1,
+      "passed": true
+    },
+    {
+      "a": 3,
+      "b": 2,
+      "V": "trivial",
+      "W": "trivial",
+      "first_cycle_type": [
+        2
+      ],
+      "second_cycle_type": [
+        2,
+        2
+      ],
+      "direct_numerator": 4,
+      "direct_denominator": 1,
+      "formula_numerator": 4,
+      "formula_denominator": 1,
+      "passed": true
+    },
+    {
+      "a": 3,
+      "b": 2,
+      "V": "trivial",
+      "W": "trivial",
+      "first_cycle_type": [
+        2
+      ],
+      "second_cycle_type": [
+        4
+      ],
+      "direct_numerator": 2,
+      "direct_denominator": 1,
+      "formula_numerator": 2,
+      "formula_denominator": 1,
+      "passed": true
+    },
+    {
+      "a": 3,
+      "b": 2,
+      "V": "trivial",
+      "W": "sign",
+      "first_cycle_type": [
+        1,
+        1
+      ],
+      "second_cycle_type": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "direct_numerator": 6,
+      "direct_denominator": 1,
+      "formula_numerator": 6,
+      "formula_denominator": 1,
+      "passed": true
+    },
+    {
+      "a": 3,
+      "b": 2,
+      "V": "trivial",
+      "W": "sign",
+      "first_cycle_type": [
+        1,
+        1
+      ],
+      "second_cycle_type": [
+        2,
+        1,
+        1
+      ],
+      "direct_numerator": 2,
+      "direct_denominator": 1,
+      "formula_numerator": 2,
+      "formula_denominator": 1,
+      "passed": true
+    },
+    {
+      "a": 3,
+      "b": 2,
+      "V": "trivial",
+      "W": "sign",
+      "first_cycle_type": [
+        1,
+        1
+      ],
+      "second_cycle_type": [
+        3,
+        1
+      ],
+      "direct_numerator": 0,
+      "direct_denominator": 1,
+      "formula_numerator": 0,
+      "formula_denominator": 1,
+      "passed": true
+    },
+    {
+      "a": 3,
+      "b": 2,
+      "V": "trivial",
+      "W": "sign",
+      "first_cycle_type": [
+        1,
+        1
+      ],
+      "second_cycle_type": [
+        2,
+        2
+      ],
+      "direct_numerator": 2,
+      "direct_denominator": 1,
+      "formula_numerator": 2,
+      "formula_denominator": 1,
+      "passed": true
+    },
+    {
+      "a": 3,
+      "b": 2,
+      "V": "trivial",
+      "W": "sign",
+      "first_cycle_type": [
+        1,
+        1
+      ],
+      "second_cycle_type": [
+        4
+      ],
+      "direct_numerator": 0,
+      "direct_denominator": 1,
+      "formula_numerator": 0,
+      "formula_denominator": 1,
+      "passed": true
+    },
+    {
+      "a": 3,
+      "b": 2,
+      "V": "trivial",
+      "W": "sign",
+      "first_cycle_type": [
+        2
+      ],
+      "second_cycle_type": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "direct_numerator": 0,
+      "direct_denominator": 1,
+      "formula_numerator": 0,
+      "formula_denominator": 1,
+      "passed": true
+    },
+    {
+      "a": 3,
+      "b": 2,
+      "V": "trivial",
+      "W": "sign",
+      "first_cycle_type": [
+        2
+      ],
+      "second_cycle_type": [
+        2,
+        1,
+        1
+      ],
+      "direct_numerator": 0,
+      "direct_denominator": 1,
+      "formula_numerator": 0,
+      "formula_denominator": 1,
+      "passed": true
+    },
+    {
+      "a": 3,
+      "b": 2,
+      "V": "trivial",
+      "W": "sign",
+      "first_cycle_type": [
+        2
+      ],
+      "second_cycle_type": [
+        3,
+        1
+      ],
+      "direct_numerator": 0,
+      "direct_denominator": 1,
+      "formula_numerator": 0,
+      "formula_denominator": 1,
+      "passed": true
+    },
+    {
+      "a": 3,
+      "b": 2,
+      "V": "trivial",
+      "W": "sign",
+      "first_cycle_type": [
+        2
+      ],
+      "second_cycle_type": [
+        2,
+        2
+      ],
+      "direct_numerator": -4,
+      "direct_denominator": 1,
+      "formula_numerator": -4,
+      "formula_denominator": 1,
+      "passed": true
+    },
+    {
+      "a": 3,
+      "b": 2,
+      "V": "trivial",
+      "W": "sign",
+      "first_cycle_type": [
+        2
+      ],
+      "second_cycle_type": [
+        4
+      ],
+      "direct_numerator": -2,
+      "direct_denominator": 1,
+      "formula_numerator": -2,
+      "formula_denominator": 1,
+      "passed": true
+    },
+    {
+      "a": 3,
+      "b": 2,
+      "V": "sign",
+      "W": "trivial",
+      "first_cycle_type": [
+        1,
+        1
+      ],
+      "second_cycle_type": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "direct_numerator": 6,
+      "direct_denominator": 1,
+      "formula_numerator": 6,
+      "formula_denominator": 1,
+      "passed": true
+    },
+    {
+      "a": 3,
+      "b": 2,
+      "V": "sign",
+      "W": "trivial",
+      "first_cycle_type": [
+        1,
+        1
+      ],
+      "second_cycle_type": [
+        2,
+        1,
+        1
+      ],
+      "direct_numerator": -2,
+      "direct_denominator": 1,
+      "formula_numerator": -2,
+      "formula_denominator": 1,
+      "passed": true
+    },
+    {
+      "a": 3,
+      "b": 2,
+      "V": "sign",
+      "W": "trivial",
+      "first_cycle_type": [
+        1,
+        1
+      ],
+      "second_cycle_type": [
+        3,
+        1
+      ],
+      "direct_numerator": 0,
+      "direct_denominator": 1,
+      "formula_numerator": 0,
+      "formula_denominator": 1,
+      "passed": true
+    },
+    {
+      "a": 3,
+      "b": 2,
+      "V": "sign",
+      "W": "trivial",
+      "first_cycle_type": [
+        1,
+        1
+      ],
+      "second_cycle_type": [
+        2,
+        2
+      ],
+      "direct_numerator": 2,
+      "direct_denominator": 1,
+      "formula_numerator": 2,
+      "formula_denominator": 1,
+      "passed": true
+    },
+    {
+      "a": 3,
+      "b": 2,
+      "V": "sign",
+      "W": "trivial",
+      "first_cycle_type": [
+        1,
+        1
+      ],
+      "second_cycle_type": [
+        4
+      ],
+      "direct_numerator": 0,
+      "direct_denominator": 1,
+      "formula_numerator": 0,
+      "formula_denominator": 1,
+      "passed": true
+    },
+    {
+      "a": 3,
+      "b": 2,
+      "V": "sign",
+      "W": "trivial",
+      "first_cycle_type": [
+        2
+      ],
+      "second_cycle_type": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "direct_numerator": 0,
+      "direct_denominator": 1,
+      "formula_numerator": 0,
+      "formula_denominator": 1,
+      "passed": true
+    },
+    {
+      "a": 3,
+      "b": 2,
+      "V": "sign",
+      "W": "trivial",
+      "first_cycle_type": [
+        2
+      ],
+      "second_cycle_type": [
+        2,
+        1,
+        1
+      ],
+      "direct_numerator": 0,
+      "direct_denominator": 1,
+      "formula_numerator": 0,
+      "formula_denominator": 1,
+      "passed": true
+    },
+    {
+      "a": 3,
+      "b": 2,
+      "V": "sign",
+      "W": "trivial",
+      "first_cycle_type": [
+        2
+      ],
+      "second_cycle_type": [
+        3,
+        1
+      ],
+      "direct_numerator": 0,
+      "direct_denominator": 1,
+      "formula_numerator": 0,
+      "formula_denominator": 1,
+      "passed": true
+    },
+    {
+      "a": 3,
+      "b": 2,
+      "V": "sign",
+      "W": "trivial",
+      "first_cycle_type": [
+        2
+      ],
+      "second_cycle_type": [
+        2,
+        2
+      ],
+      "direct_numerator": 4,
+      "direct_denominator": 1,
+      "formula_numerator": 4,
+      "formula_denominator": 1,
+      "passed": true
+    },
+    {
+      "a": 3,
+      "b": 2,
+      "V": "sign",
+      "W": "trivial",
+      "first_cycle_type": [
+        2
+      ],
+      "second_cycle_type": [
+        4
+      ],
+      "direct_numerator": -2,
+      "direct_denominator": 1,
+      "formula_numerator": -2,
+      "formula_denominator": 1,
+      "passed": true
+    },
+    {
+      "a": 3,
+      "b": 2,
+      "V": "sign",
+      "W": "sign",
+      "first_cycle_type": [
+        1,
+        1
+      ],
+      "second_cycle_type": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "direct_numerator": 6,
+      "direct_denominator": 1,
+      "formula_numerator": 6,
+      "formula_denominator": 1,
+      "passed": true
+    },
+    {
+      "a": 3,
+      "b": 2,
+      "V": "sign",
+      "W": "sign",
+      "first_cycle_type": [
+        1,
+        1
+      ],
+      "second_cycle_type": [
+        2,
+        1,
+        1
+      ],
+      "direct_numerator": -2,
+      "direct_denominator": 1,
+      "formula_numerator": -2,
+      "formula_denominator": 1,
+      "passed": true
+    },
+    {
+      "a": 3,
+      "b": 2,
+      "V": "sign",
+      "W": "sign",
+      "first_cycle_type": [
+        1,
+        1
+      ],
+      "second_cycle_type": [
+        3,
+        1
+      ],
+      "direct_numerator": 0,
+      "direct_denominator": 1,
+      "formula_numerator": 0,
+      "formula_denominator": 1,
+      "passed": true
+    },
+    {
+      "a": 3,
+      "b": 2,
+      "V": "sign",
+      "W": "sign",
+      "first_cycle_type": [
+        1,
+        1
+      ],
+      "second_cycle_type": [
+        2,
+        2
+      ],
+      "direct_numerator": 2,
+      "direct_denominator": 1,
+      "formula_numerator": 2,
+      "formula_denominator": 1,
+      "passed": true
+    },
+    {
+      "a": 3,
+      "b": 2,
+      "V": "sign",
+      "W": "sign",
+      "first_cycle_type": [
+        1,
+        1
+      ],
+      "second_cycle_type": [
+        4
+      ],
+      "direct_numerator": 0,
+      "direct_denominator": 1,
+      "formula_numerator": 0,
+      "formula_denominator": 1,
+      "passed": true
+    },
+    {
+      "a": 3,
+      "b": 2,
+      "V": "sign",
+      "W": "sign",
+      "first_cycle_type": [
+        2
+      ],
+      "second_cycle_type": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "direct_numerator": 0,
+      "direct_denominator": 1,
+      "formula_numerator": 0,
+      "formula_denominator": 1,
+      "passed": true
+    },
+    {
+      "a": 3,
+      "b": 2,
+      "V": "sign",
+      "W": "sign",
+      "first_cycle_type": [
+        2
+      ],
+      "second_cycle_type": [
+        2,
+        1,
+        1
+      ],
+      "direct_numerator": 0,
+      "direct_denominator": 1,
+      "formula_numerator": 0,
+      "formula_denominator": 1,
+      "passed": true
+    },
+    {
+      "a": 3,
+      "b": 2,
+      "V": "sign",
+      "W": "sign",
+      "first_cycle_type": [
+        2
+      ],
+      "second_cycle_type": [
+        3,
+        1
+      ],
+      "direct_numerator": 0,
+      "direct_denominator": 1,
+      "formula_numerator": 0,
+      "formula_denominator": 1,
+      "passed": true
+    },
+    {
+      "a": 3,
+      "b": 2,
+      "V": "sign",
+      "W": "sign",
+      "first_cycle_type": [
+        2
+      ],
+      "second_cycle_type": [
+        2,
+        2
+      ],
+      "direct_numerator": -4,
+      "direct_denominator": 1,
+      "formula_numerator": -4,
+      "formula_denominator": 1,
+      "passed": true
+    },
+    {
+      "a": 3,
+      "b": 2,
+      "V": "sign",
+      "W": "sign",
+      "first_cycle_type": [
+        2
+      ],
+      "second_cycle_type": [
+        4
+      ],
+      "direct_numerator": 2,
+      "direct_denominator": 1,
+      "formula_numerator": 2,
+      "formula_denominator": 1,
+      "passed": true
+    },
+    {
+      "a": 3,
+      "b": 2,
+      "V": "standard",
+      "W": "trivial",
+      "first_cycle_type": [
+        1,
+        1
+      ],
+      "second_cycle_type": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "direct_numerator": 24,
+      "direct_denominator": 1,
+      "formula_numerator": 24,
+      "formula_denominator": 1,
+      "passed": true
+    },
+    {
+      "a": 3,
+      "b": 2,
+      "V": "standard",
+      "W": "trivial",
+      "first_cycle_type": [
+        1,
+        1
+      ],
+      "second_cycle_type": [
+        2,
+        1,
+        1
+      ],
+      "direct_numerator": 0,
+      "direct_denominator": 1,
+      "formula_numerator": 0,
+      "formula_denominator": 1,
+      "passed": true
+    },
+    {
+      "a": 3,
+      "b": 2,
+      "V": "standard",
+      "W": "trivial",
+      "first_cycle_type": [
+        1,
+        1
+      ],
+      "second_cycle_type": [
+        3,
+        1
+      ],
+      "direct_numerator": 0,
+      "direct_denominator": 1,
+      "formula_numerator": 0,
+      "formula_denominator": 1,
+      "passed": true
+    },
+    {
+      "a": 3,
+      "b": 2,
+      "V": "standard",
+      "W": "trivial",
+      "first_cycle_type": [
+        1,
+        1
+      ],
+      "second_cycle_type": [
+        2,
+        2
+      ],
+      "direct_numerator": 0,
+      "direct_denominator": 1,
+      "formula_numerator": 0,
+      "formula_denominator": 1,
+      "passed": true
+    },
+    {
+      "a": 3,
+      "b": 2,
+      "V": "standard",
+      "W": "trivial",
+      "first_cycle_type": [
+        1,
+        1
+      ],
+      "second_cycle_type": [
+        4
+      ],
+      "direct_numerator": 0,
+      "direct_denominator": 1,
+      "formula_numerator": 0,
+      "formula_denominator": 1,
+      "passed": true
+    },
+    {
+      "a": 3,
+      "b": 2,
+      "V": "standard",
+      "W": "trivial",
+      "first_cycle_type": [
+        2
+      ],
+      "second_cycle_type": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "direct_numerator": 0,
+      "direct_denominator": 1,
+      "formula_numerator": 0,
+      "formula_denominator": 1,
+      "passed": true
+    },
+    {
+      "a": 3,
+      "b": 2,
+      "V": "standard",
+      "W": "trivial",
+      "first_cycle_type": [
+        2
+      ],
+      "second_cycle_type": [
+        2,
+        1,
+        1
+      ],
+      "direct_numerator": 0,
+      "direct_denominator": 1,
+      "formula_numerator": 0,
+      "formula_denominator": 1,
+      "passed": true
+    },
+    {
+      "a": 3,
+      "b": 2,
+      "V": "standard",
+      "W": "trivial",
+      "first_cycle_type": [
+        2
+      ],
+      "second_cycle_type": [
+        3,
+        1
+      ],
+      "direct_numerator": 0,
+      "direct_denominator": 1,
+      "formula_numerator": 0,
+      "formula_denominator": 1,
+      "passed": true
+    },
+    {
+      "a": 3,
+      "b": 2,
+      "V": "standard",
+      "W": "trivial",
+      "first_cycle_type": [
+        2
+      ],
+      "second_cycle_type": [
+        2,
+        2
+      ],
+      "direct_numerator": 8,
+      "direct_denominator": 1,
+      "formula_numerator": 8,
+      "formula_denominator": 1,
+      "passed": true
+    },
+    {
+      "a": 3,
+      "b": 2,
+      "V": "standard",
+      "W": "trivial",
+      "first_cycle_type": [
+        2
+      ],
+      "second_cycle_type": [
+        4
+      ],
+      "direct_numerator": 0,
+      "direct_denominator": 1,
+      "formula_numerator": 0,
+      "formula_denominator": 1,
+      "passed": true
+    },
+    {
+      "a": 3,
+      "b": 2,
+      "V": "standard",
+      "W": "sign",
+      "first_cycle_type": [
+        1,
+        1
+      ],
+      "second_cycle_type": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "direct_numerator": 24,
+      "direct_denominator": 1,
+      "formula_numerator": 24,
+      "formula_denominator": 1,
+      "passed": true
+    },
+    {
+      "a": 3,
+      "b": 2,
+      "V": "standard",
+      "W": "sign",
+      "first_cycle_type": [
+        1,
+        1
+      ],
+      "second_cycle_type": [
+        2,
+        1,
+        1
+      ],
+      "direct_numerator": 0,
+      "direct_denominator": 1,
+      "formula_numerator": 0,
+      "formula_denominator": 1,
+      "passed": true
+    },
+    {
+      "a": 3,
+      "b": 2,
+      "V": "standard",
+      "W": "sign",
+      "first_cycle_type": [
+        1,
+        1
+      ],
+      "second_cycle_type": [
+        3,
+        1
+      ],
+      "direct_numerator": 0,
+      "direct_denominator": 1,
+      "formula_numerator": 0,
+      "formula_denominator": 1,
+      "passed": true
+    },
+    {
+      "a": 3,
+      "b": 2,
+      "V": "standard",
+      "W": "sign",
+      "first_cycle_type": [
+        1,
+        1
+      ],
+      "second_cycle_type": [
+        2,
+        2
+      ],
+      "direct_numerator": 0,
+      "direct_denominator": 1,
+      "formula_numerator": 0,
+      "formula_denominator": 1,
+      "passed": true
+    },
+    {
+      "a": 3,
+      "b": 2,
+      "V": "standard",
+      "W": "sign",
+      "first_cycle_type": [
+        1,
+        1
+      ],
+      "second_cycle_type": [
+        4
+      ],
+      "direct_numerator": 0,
+      "direct_denominator": 1,
+      "formula_numerator": 0,
+      "formula_denominator": 1,
+      "passed": true
+    },
+    {
+      "a": 3,
+      "b": 2,
+      "V": "standard",
+      "W": "sign",
+      "first_cycle_type": [
+        2
+      ],
+      "second_cycle_type": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "direct_numerator": 0,
+      "direct_denominator": 1,
+      "formula_numerator": 0,
+      "formula_denominator": 1,
+      "passed": true
+    },
+    {
+      "a": 3,
+      "b": 2,
+      "V": "standard",
+      "W": "sign",
+      "first_cycle_type": [
+        2
+      ],
+      "second_cycle_type": [
+        2,
+        1,
+        1
+      ],
+      "direct_numerator": 0,
+      "direct_denominator": 1,
+      "formula_numerator": 0,
+      "formula_denominator": 1,
+      "passed": true
+    },
+    {
+      "a": 3,
+      "b": 2,
+      "V": "standard",
+      "W": "sign",
+      "first_cycle_type": [
+        2
+      ],
+      "second_cycle_type": [
+        3,
+        1
+      ],
+      "direct_numerator": 0,
+      "direct_denominator": 1,
+      "formula_numerator": 0,
+      "formula_denominator": 1,
+      "passed": true
+    },
+    {
+      "a": 3,
+      "b": 2,
+      "V": "standard",
+      "W": "sign",
+      "first_cycle_type": [
+        2
+      ],
+      "second_cycle_type": [
+        2,
+        2
+      ],
+      "direct_numerator": -8,
+      "direct_denominator": 1,
+      "formula_numerator": -8,
+      "formula_denominator": 1,
+      "passed": true
+    },
+    {
+      "a": 3,
+      "b": 2,
+      "V": "standard",
+      "W": "sign",
+      "first_cycle_type": [
+        2
+      ],
+      "second_cycle_type": [
+        4
+      ],
+      "direct_numerator": 0,
+      "direct_denominator": 1,
+      "formula_numerator": 0,
+      "formula_denominator": 1,
+      "passed": true
+    },
+    {
+      "a": 3,
+      "b": 3,
+      "V": "trivial",
+      "W": "trivial",
+      "first_cycle_type": [
+        1,
+        1,
+        1
+      ],
+      "second_cycle_type": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "direct_numerator": 90,
+      "direct_denominator": 1,
+      "formula_numerator": 90,
+      "formula_denominator": 1,
+      "passed": true
+    },
+    {
+      "a": 3,
+      "b": 3,
+      "V": "trivial",
+      "W": "trivial",
+      "first_cycle_type": [
+        1,
+        1,
+        1
+      ],
+      "second_cycle_type": [
+        2,
+        1,
+        1,
+        1,
+        1
+      ],
+      "direct_numerator": 18,
+      "direct_denominator": 1,
+      "formula_numerator": 18,
+      "formula_denominator": 1,
+      "passed": true
+    },
+    {
+      "a": 3,
+      "b": 3,
+      "V": "trivial",
+      "W": "trivial",
+      "first_cycle_type": [
+        1,
+        1,
+        1
+      ],
+      "second_cycle_type": [
+        3,
+        1,
+        1,
+        1
+      ],
+      "direct_numerator": 0,
+      "direct_denominator": 1,
+      "formula_numerator": 0,
+      "formula_denominator": 1,
+      "passed": true
+    },
+    {
+      "a": 3,
+      "b": 3,
+      "V": "trivial",
+      "W": "trivial",
+      "first_cycle_type": [
+        1,
+        1,
+        1
+      ],
+      "second_cycle_type": [
+        2,
+        2,
+        1,
+        1
+      ],
+      "direct_numerator": 6,
+      "direct_denominator": 1,
+      "formula_numerator": 6,
+      "formula_denominator": 1,
+      "passed": true
+    },
+    {
+      "a": 3,
+      "b": 3,
+      "V": "trivial",
+      "W": "trivial",
+      "first_cycle_type": [
+        1,
+        1,
+        1
+      ],
+      "second_cycle_type": [
+        4,
+        1,
+        1
+      ],
+      "direct_numerator": 0,
+      "direct_denominator": 1,
+      "formula_numerator": 0,
+      "formula_denominator": 1,
+      "passed": true
+    },
+    {
+      "a": 3,
+      "b": 3,
+      "V": "trivial",
+      "W": "trivial",
+      "first_cycle_type": [
+        1,
+        1,
+        1
+      ],
+      "second_cycle_type": [
+        3,
+        2,
+        1
+      ],
+      "direct_numerator": 0,
+      "direct_denominator": 1,
+      "formula_numerator": 0,
+      "formula_denominator": 1,
+      "passed": true
+    },
+    {
+      "a": 3,
+      "b": 3,
+      "V": "trivial",
+      "W": "trivial",
+      "first_cycle_type": [
+        1,
+        1,
+        1
+      ],
+      "second_cycle_type": [
+        5,
+        1
+      ],
+      "direct_numerator": 0,
+      "direct_denominator": 1,
+      "formula_numerator": 0,
+      "formula_denominator": 1,
+      "passed": true
+    },
+    {
+      "a": 3,
+      "b": 3,
+      "V": "trivial",
+      "W": "trivial",
+      "first_cycle_type": [
+        1,
+        1,
+        1
+      ],
+      "second_cycle_type": [
+        2,
+        2,
+        2
+      ],
+      "direct_numerator": 6,
+      "direct_denominator": 1,
+      "formula_numerator": 6,
+      "formula_denominator": 1,
+      "passed": true
+    },
+    {
+      "a": 3,
+      "b": 3,
+      "V": "trivial",
+      "W": "trivial",
+      "first_cycle_type": [
+        1,
+        1,
+        1
+      ],
+      "second_cycle_type": [
+        4,
+        2
+      ],
+      "direct_numerator": 0,
+      "direct_denominator": 1,
+      "formula_numerator": 0,
+      "formula_denominator": 1,
+      "passed": true
+    },
+    {
+      "a": 3,
+      "b": 3,
+      "V": "trivial",
+      "W": "trivial",
+      "first_cycle_type": [
+        1,
+        1,
+        1
+      ],
+      "second_cycle_type": [
+        3,
+        3
+      ],
+      "direct_numerator": 0,
+      "direct_denominator": 1,
+      "formula_numerator": 0,
+      "formula_denominator": 1,
+      "passed": true
+    },
+    {
+      "a": 3,
+      "b": 3,
+      "V": "trivial",
+      "W": "trivial",
+      "first_cycle_type": [
+        1,
+        1,
+        1
+      ],
+      "second_cycle_type": [
+        6
+      ],
+      "direct_numerator": 0,
+      "direct_denominator": 1,
+      "formula_numerator": 0,
+      "formula_denominator": 1,
+      "passed": true
+    },
+    {
+      "a": 3,
+      "b": 3,
+      "V": "trivial",
+      "W": "trivial",
+      "first_cycle_type": [
+        2,
+        1
+      ],
+      "second_cycle_type": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "direct_numerator": 0,
+      "direct_denominator": 1,
+      "formula_numerator": 0,
+      "formula_denominator": 1,
+      "passed": true
+    },
+    {
+      "a": 3,
+      "b": 3,
+      "V": "trivial",
+      "W": "trivial",
+      "first_cycle_type": [
+        2,
+        1
+      ],
+      "second_cycle_type": [
+        2,
+        1,
+        1,
+        1,
+        1
+      ],
+      "direct_numerator": 0,
+      "direct_denominator": 1,
+      "formula_numerator": 0,
+      "formula_denominator": 1,
+      "passed": true
+    },
+    {
+      "a": 3,
+      "b": 3,
+      "V": "trivial",
+      "W": "trivial",
+      "first_cycle_type": [
+        2,
+        1
+      ],
+      "second_cycle_type": [
+        3,
+        1,
+        1,
+        1
+      ],
+      "direct_numerator": 0,
+      "direct_denominator": 1,
+      "formula_numerator": 0,
+      "formula_denominator": 1,
+      "passed": true
+    },
+    {
+      "a": 3,
+      "b": 3,
+      "V": "trivial",
+      "W": "trivial",
+      "first_cycle_type": [
+        2,
+        1
+      ],
+      "second_cycle_type": [
+        2,
+        2,
+        1,
+        1
+      ],
+      "direct_numerator": 4,
+      "direct_denominator": 1,
+      "formula_numerator": 4,
+      "formula_denominator": 1,
+      "passed": true
+    },
+    {
+      "a": 3,
+      "b": 3,
+      "V": "trivial",
+      "W": "trivial",
+      "first_cycle_type": [
+        2,
+        1
+      ],
+      "second_cycle_type": [
+        4,
+        1,
+        1
+      ],
+      "direct_numerator": 2,
+      "direct_denominator": 1,
+      "formula_numerator": 2,
+      "formula_denominator": 1,
+      "passed": true
+    },
+    {
+      "a": 3,
+      "b": 3,
+      "V": "trivial",
+      "W": "trivial",
+      "first_cycle_type": [
+        2,
+        1
+      ],
+      "second_cycle_type": [
+        3,
+        2,
+        1
+      ],
+      "direct_numerator": 0,
+      "direct_denominator": 1,
+      "formula_numerator": 0,
+      "formula_denominator": 1,
+      "passed": true
+    },
+    {
+      "a": 3,
+      "b": 3,
+      "V": "trivial",
+      "W": "trivial",
+      "first_cycle_type": [
+        2,
+        1
+      ],
+      "second_cycle_type": [
+        5,
+        1
+      ],
+      "direct_numerator": 0,
+      "direct_denominator": 1,
+      "formula_numerator": 0,
+      "formula_denominator": 1,
+      "passed": true
+    },
+    {
+      "a": 3,
+      "b": 3,
+      "V": "trivial",
+      "W": "trivial",
+      "first_cycle_type": [
+        2,
+        1
+      ],
+      "second_cycle_type": [
+        2,
+        2,
+        2
+      ],
+      "direct_numerator": 12,
+      "direct_denominator": 1,
+      "formula_numerator": 12,
+      "formula_denominator": 1,
+      "passed": true
+    },
+    {
+      "a": 3,
+      "b": 3,
+      "V": "trivial",
+      "W": "trivial",
+      "first_cycle_type": [
+        2,
+        1
+      ],
+      "second_cycle_type": [
+        4,
+        2
+      ],
+      "direct_numerator": 2,
+      "direct_denominator": 1,
+      "formula_numerator": 2,
+      "formula_denominator": 1,
+      "passed": true
+    },
+    {
+      "a": 3,
+      "b": 3,
+      "V": "trivial",
+      "W": "trivial",
+      "first_cycle_type": [
+        2,
+        1
+      ],
+      "second_cycle_type": [
+        3,
+        3
+      ],
+      "direct_numerator": 0,
+      "direct_denominator": 1,
+      "formula_numerator": 0,
+      "formula_denominator": 1,
+      "passed": true
+    },
+    {
+      "a": 3,
+      "b": 3,
+      "V": "trivial",
+      "W": "trivial",
+      "first_cycle_type": [
+        2,
+        1
+      ],
+      "second_cycle_type": [
+        6
+      ],
+      "direct_numerator": 0,
+      "direct_denominator": 1,
+      "formula_numerator": 0,
+      "formula_denominator": 1,
+      "passed": true
+    },
+    {
+      "a": 3,
+      "b": 3,
+      "V": "trivial",
+      "W": "trivial",
+      "first_cycle_type": [
+        3
+      ],
+      "second_cycle_type": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "direct_numerator": 0,
+      "direct_denominator": 1,
+      "formula_numerator": 0,
+      "formula_denominator": 1,
+      "passed": true
+    },
+    {
+      "a": 3,
+      "b": 3,
+      "V": "trivial",
+      "W": "trivial",
+      "first_cycle_type": [
+        3
+      ],
+      "second_cycle_type": [
+        2,
+        1,
+        1,
+        1,
+        1
+      ],
+      "direct_numerator": 0,
+      "direct_denominator": 1,
+      "formula_numerator": 0,
+      "formula_denominator": 1,
+      "passed": true
+    },
+    {
+      "a": 3,
+      "b": 3,
+      "V": "trivial",
+      "W": "trivial",
+      "first_cycle_type": [
+        3
+      ],
+      "second_cycle_type": [
+        3,
+        1,
+        1,
+        1
+      ],
+      "direct_numerator": 0,
+      "direct_denominator": 1,
+      "formula_numerator": 0,
+      "formula_denominator": 1,
+      "passed": true
+    },
+    {
+      "a": 3,
+      "b": 3,
+      "V": "trivial",
+      "W": "trivial",
+      "first_cycle_type": [
+        3
+      ],
+      "second_cycle_type": [
+        2,
+        2,
+        1,
+        1
+      ],
+      "direct_numerator": 0,
+      "direct_denominator": 1,
+      "formula_numerator": 0,
+      "formula_denominator": 1,
+      "passed": true
+    },
+    {
+      "a": 3,
+      "b": 3,
+      "V": "trivial",
+      "W": "trivial",
+      "first_cycle_type": [
+        3
+      ],
+      "second_cycle_type": [
+        4,
+        1,
+        1
+      ],
+      "direct_numerator": 0,
+      "direct_denominator": 1,
+      "formula_numerator": 0,
+      "formula_denominator": 1,
+      "passed": true
+    },
+    {
+      "a": 3,
+      "b": 3,
+      "V": "trivial",
+      "W": "trivial",
+      "first_cycle_type": [
+        3
+      ],
+      "second_cycle_type": [
+        3,
+        2,
+        1
+      ],
+      "direct_numerator": 0,
+      "direct_denominator": 1,
+      "formula_numerator": 0,
+      "formula_denominator": 1,
+      "passed": true
+    },
+    {
+      "a": 3,
+      "b": 3,
+      "V": "trivial",
+      "W": "trivial",
+      "first_cycle_type": [
+        3
+      ],
+      "second_cycle_type": [
+        5,
+        1
+      ],
+      "direct_numerator": 0,
+      "direct_denominator": 1,
+      "formula_numerator": 0,
+      "formula_denominator": 1,
+      "passed": true
+    },
+    {
+      "a": 3,
+      "b": 3,
+      "V": "trivial",
+      "W": "trivial",
+      "first_cycle_type": [
+        3
+      ],
+      "second_cycle_type": [
+        2,
+        2,
+        2
+      ],
+      "direct_numerator": 0,
+      "direct_denominator": 1,
+      "formula_numerator": 0,
+      "formula_denominator": 1,
+      "passed": true
+    },
+    {
+      "a": 3,
+      "b": 3,
+      "V": "trivial",
+      "W": "trivial",
+      "first_cycle_type": [
+        3
+      ],
+      "second_cycle_type": [
+        4,
+        2
+      ],
+      "direct_numerator": 0,
+      "direct_denominator": 1,
+      "formula_numerator": 0,
+      "formula_denominator": 1,
+      "passed": true
+    },
+    {
+      "a": 3,
+      "b": 3,
+      "V": "trivial",
+      "W": "trivial",
+      "first_cycle_type": [
+        3
+      ],
+      "second_cycle_type": [
+        3,
+        3
+      ],
+      "direct_numerator": 9,
+      "direct_denominator": 1,
+      "formula_numerator": 9,
+      "formula_denominator": 1,
+      "passed": true
+    },
+    {
+      "a": 3,
+      "b": 3,
+      "V": "trivial",
+      "W": "trivial",
+      "first_cycle_type": [
+        3
+      ],
+      "second_cycle_type": [
+        6
+      ],
+      "direct_numerator": 3,
+      "direct_denominator": 1,
+      "formula_numerator": 3,
+      "formula_denominator": 1,
+      "passed": true
+    },
+    {
+      "a": 3,
+      "b": 3,
+      "V": "trivial",
+      "W": "sign",
+      "first_cycle_type": [
+        1,
+        1,
+        1
+      ],
+      "second_cycle_type": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "direct_numerator": 90,
+      "direct_denominator": 1,
+      "formula_numerator": 90,
+      "formula_denominator": 1,
+      "passed": true
+    },
+    {
+      "a": 3,
+      "b": 3,
+      "V": "trivial",
+      "W": "sign",
+      "first_cycle_type": [
+        1,
+        1,
+        1
+      ],
+      "second_cycle_type": [
+        2,
+        1,
+        1,
+        1,
+        1
+      ],
+      "direct_numerator": 18,
+      "direct_denominator": 1,
+      "formula_numerator": 18,
+      "formula_denominator": 1,
+      "passed": true
+    },
+    {
+      "a": 3,
+      "b": 3,
+      "V": "trivial",
+      "W": "sign",
+      "first_cycle_type": [
+        1,
+        1,
+        1
+      ],
+      "second_cycle_type": [
+        3,
+        1,
+        1,
+        1
+      ],
+      "direct_numerator": 0,
+      "direct_denominator": 1,
+      "formula_numerator": 0,
+      "formula_denominator": 1,
+      "passed": true
+    },
+    {
+      "a": 3,
+      "b": 3,
+      "V": "trivial",
+      "W": "sign",
+      "first_cycle_type": [
+        1,
+        1,
+        1
+      ],
+      "second_cycle_type": [
+        2,
+        2,
+        1,
+        1
+      ],
+      "direct_numerator": 6,
+      "direct_denominator": 1,
+      "formula_numerator": 6,
+      "formula_denominator": 1,
+      "passed": true
+    },
+    {
+      "a": 3,
+      "b": 3,
+      "V": "trivial",
+      "W": "sign",
+      "first_cycle_type": [
+        1,
+        1,
+        1
+      ],
+      "second_cycle_type": [
+        4,
+        1,
+        1
+      ],
+      "direct_numerator": 0,
+      "direct_denominator": 1,
+      "formula_numerator": 0,
+      "formula_denominator": 1,
+      "passed": true
+    },
+    {
+      "a": 3,
+      "b": 3,
+      "V": "trivial",
+      "W": "sign",
+      "first_cycle_type": [
+        1,
+        1,
+        1
+      ],
+      "second_cycle_type": [
+        3,
+        2,
+        1
+      ],
+      "direct_numerator": 0,
+      "direct_denominator": 1,
+      "formula_numerator": 0,
+      "formula_denominator": 1,
+      "passed": true
+    },
+    {
+      "a": 3,
+      "b": 3,
+      "V": "trivial",
+      "W": "sign",
+      "first_cycle_type": [
+        1,
+        1,
+        1
+      ],
+      "second_cycle_type": [
+        5,
+        1
+      ],
+      "direct_numerator": 0,
+      "direct_denominator": 1,
+      "formula_numerator": 0,
+      "formula_denominator": 1,
+      "passed": true
+    },
+    {
+      "a": 3,
+      "b": 3,
+      "V": "trivial",
+      "W": "sign",
+      "first_cycle_type": [
+        1,
+        1,
+        1
+      ],
+      "second_cycle_type": [
+        2,
+        2,
+        2
+      ],
+      "direct_numerator": 6,
+      "direct_denominator": 1,
+      "formula_numerator": 6,
+      "formula_denominator": 1,
+      "passed": true
+    },
+    {
+      "a": 3,
+      "b": 3,
+      "V": "trivial",
+      "W": "sign",
+      "first_cycle_type": [
+        1,
+        1,
+        1
+      ],
+      "second_cycle_type": [
+        4,
+        2
+      ],
+      "direct_numerator": 0,
+      "direct_denominator": 1,
+      "formula_numerator": 0,
+      "formula_denominator": 1,
+      "passed": true
+    },
+    {
+      "a": 3,
+      "b": 3,
+      "V": "trivial",
+      "W": "sign",
+      "first_cycle_type": [
+        1,
+        1,
+        1
+      ],
+      "second_cycle_type": [
+        3,
+        3
+      ],
+      "direct_numerator": 0,
+      "direct_denominator": 1,
+      "formula_numerator": 0,
+      "formula_denominator": 1,
+      "passed": true
+    },
+    {
+      "a": 3,
+      "b": 3,
+      "V": "trivial",
+      "W": "sign",
+      "first_cycle_type": [
+        1,
+        1,
+        1
+      ],
+      "second_cycle_type": [
+        6
+      ],
+      "direct_numerator": 0,
+      "direct_denominator": 1,
+      "formula_numerator": 0,
+      "formula_denominator": 1,
+      "passed": true
+    },
+    {
+      "a": 3,
+      "b": 3,
+      "V": "trivial",
+      "W": "sign",
+      "first_cycle_type": [
+        2,
+        1
+      ],
+      "second_cycle_type": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "direct_numerator": 0,
+      "direct_denominator": 1,
+      "formula_numerator": 0,
+      "formula_denominator": 1,
+      "passed": true
+    },
+    {
+      "a": 3,
+      "b": 3,
+      "V": "trivial",
+      "W": "sign",
+      "first_cycle_type": [
+        2,
+        1
+      ],
+      "second_cycle_type": [
+        2,
+        1,
+        1,
+        1,
+        1
+      ],
+      "direct_numerator": 0,
+      "direct_denominator": 1,
+      "formula_numerator": 0,
+      "formula_denominator": 1,
+      "passed": true
+    },
+    {
+      "a": 3,
+      "b": 3,
+      "V": "trivial",
+      "W": "sign",
+      "first_cycle_type": [
+        2,
+        1
+      ],
+      "second_cycle_type": [
+        3,
+        1,
+        1,
+        1
+      ],
+      "direct_numerator": 0,
+      "direct_denominator": 1,
+      "formula_numerator": 0,
+      "formula_denominator": 1,
+      "passed": true
+    },
+    {
+      "a": 3,
+      "b": 3,
+      "V": "trivial",
+      "W": "sign",
+      "first_cycle_type": [
+        2,
+        1
+      ],
+      "second_cycle_type": [
+        2,
+        2,
+        1,
+        1
+      ],
+      "direct_numerator": -4,
+      "direct_denominator": 1,
+      "formula_numerator": -4,
+      "formula_denominator": 1,
+      "passed": true
+    },
+    {
+      "a": 3,
+      "b": 3,
+      "V": "trivial",
+      "W": "sign",
+      "first_cycle_type": [
+        2,
+        1
+      ],
+      "second_cycle_type": [
+        4,
+        1,
+        1
+      ],
+      "direct_numerator": -2,
+      "direct_denominator": 1,
+      "formula_numerator": -2,
+      "formula_denominator": 1,
+      "passed": true
+    },
+    {
+      "a": 3,
+      "b": 3,
+      "V": "trivial",
+      "W": "sign",
+      "first_cycle_type": [
+        2,
+        1
+      ],
+      "second_cycle_type": [
+        3,
+        2,
+        1
+      ],
+      "direct_numerator": 0,
+      "direct_denominator": 1,
+      "formula_numerator": 0,
+      "formula_denominator": 1,
+      "passed": true
+    },
+    {
+      "a": 3,
+      "b": 3,
+      "V": "trivial",
+      "W": "sign",
+      "first_cycle_type": [
+        2,
+        1
+      ],
+      "second_cycle_type": [
+        5,
+        1
+      ],
+      "direct_numerator": 0,
+      "direct_denominator": 1,
+      "formula_numerator": 0,
+      "formula_denominator": 1,
+      "passed": true
+    },
+    {
+      "a": 3,
+      "b": 3,
+      "V": "trivial",
+      "W": "sign",
+      "first_cycle_type": [
+        2,
+        1
+      ],
+      "second_cycle_type": [
+        2,
+        2,
+        2
+      ],
+      "direct_numerator": -12,
+      "direct_denominator": 1,
+      "formula_numerator": -12,
+      "formula_denominator": 1,
+      "passed": true
+    },
+    {
+      "a": 3,
+      "b": 3,
+      "V": "trivial",
+      "W": "sign",
+      "first_cycle_type": [
+        2,
+        1
+      ],
+      "second_cycle_type": [
+        4,
+        2
+      ],
+      "direct_numerator": -2,
+      "direct_denominator": 1,
+      "formula_numerator": -2,
+      "formula_denominator": 1,
+      "passed": true
+    },
+    {
+      "a": 3,
+      "b": 3,
+      "V": "trivial",
+      "W": "sign",
+      "first_cycle_type": [
+        2,
+        1
+      ],
+      "second_cycle_type": [
+        3,
+        3
+      ],
+      "direct_numerator": 0,
+      "direct_denominator": 1,
+      "formula_numerator": 0,
+      "formula_denominator": 1,
+      "passed": true
+    },
+    {
+      "a": 3,
+      "b": 3,
+      "V": "trivial",
+      "W": "sign",
+      "first_cycle_type": [
+        2,
+        1
+      ],
+      "second_cycle_type": [
+        6
+      ],
+      "direct_numerator": 0,
+      "direct_denominator": 1,
+      "formula_numerator": 0,
+      "formula_denominator": 1,
+      "passed": true
+    },
+    {
+      "a": 3,
+      "b": 3,
+      "V": "trivial",
+      "W": "sign",
+      "first_cycle_type": [
+        3
+      ],
+      "second_cycle_type": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "direct_numerator": 0,
+      "direct_denominator": 1,
+      "formula_numerator": 0,
+      "formula_denominator": 1,
+      "passed": true
+    },
+    {
+      "a": 3,
+      "b": 3,
+      "V": "trivial",
+      "W": "sign",
+      "first_cycle_type": [
+        3
+      ],
+      "second_cycle_type": [
+        2,
+        1,
+        1,
+        1,
+        1
+      ],
+      "direct_numerator": 0,
+      "direct_denominator": 1,
+      "formula_numerator": 0,
+      "formula_denominator": 1,
+      "passed": true
+    },
+    {
+      "a": 3,
+      "b": 3,
+      "V": "trivial",
+      "W": "sign",
+      "first_cycle_type": [
+        3
+      ],
+      "second_cycle_type": [
+        3,
+        1,
+        1,
+        1
+      ],
+      "direct_numerator": 0,
+      "direct_denominator": 1,
+      "formula_numerator": 0,
+      "formula_denominator": 1,
+      "passed": true
+    },
+    {
+      "a": 3,
+      "b": 3,
+      "V": "trivial",
+      "W": "sign",
+      "first_cycle_type": [
+        3
+      ],
+      "second_cycle_type": [
+        2,
+        2,
+        1,
+        1
+      ],
+      "direct_numerator": 0,
+      "direct_denominator": 1,
+      "formula_numerator": 0,
+      "formula_denominator": 1,
+      "passed": true
+    },
+    {
+      "a": 3,
+      "b": 3,
+      "V": "trivial",
+      "W": "sign",
+      "first_cycle_type": [
+        3
+      ],
+      "second_cycle_type": [
+        4,
+        1,
+        1
+      ],
+      "direct_numerator": 0,
+      "direct_denominator": 1,
+      "formula_numerator": 0,
+      "formula_denominator": 1,
+      "passed": true
+    },
+    {
+      "a": 3,
+      "b": 3,
+      "V": "trivial",
+      "W": "sign",
+      "first_cycle_type": [
+        3
+      ],
+      "second_cycle_type": [
+        3,
+        2,
+        1
+      ],
+      "direct_numerator": 0,
+      "direct_denominator": 1,
+      "formula_numerator": 0,
+      "formula_denominator": 1,
+      "passed": true
+    },
+    {
+      "a": 3,
+      "b": 3,
+      "V": "trivial",
+      "W": "sign",
+      "first_cycle_type": [
+        3
+      ],
+      "second_cycle_type": [
+        5,
+        1
+      ],
+      "direct_numerator": 0,
+      "direct_denominator": 1,
+      "formula_numerator": 0,
+      "formula_denominator": 1,
+      "passed": true
+    },
+    {
+      "a": 3,
+      "b": 3,
+      "V": "trivial",
+      "W": "sign",
+      "first_cycle_type": [
+        3
+      ],
+      "second_cycle_type": [
+        2,
+        2,
+        2
+      ],
+      "direct_numerator": 0,
+      "direct_denominator": 1,
+      "formula_numerator": 0,
+      "formula_denominator": 1,
+      "passed": true
+    },
+    {
+      "a": 3,
+      "b": 3,
+      "V": "trivial",
+      "W": "sign",
+      "first_cycle_type": [
+        3
+      ],
+      "second_cycle_type": [
+        4,
+        2
+      ],
+      "direct_numerator": 0,
+      "direct_denominator": 1,
+      "formula_numerator": 0,
+      "formula_denominator": 1,
+      "passed": true
+    },
+    {
+      "a": 3,
+      "b": 3,
+      "V": "trivial",
+      "W": "sign",
+      "first_cycle_type": [
+        3
+      ],
+      "second_cycle_type": [
+        3,
+        3
+      ],
+      "direct_numerator": 9,
+      "direct_denominator": 1,
+      "formula_numerator": 9,
+      "formula_denominator": 1,
+      "passed": true
+    },
+    {
+      "a": 3,
+      "b": 3,
+      "V": "trivial",
+      "W": "sign",
+      "first_cycle_type": [
+        3
+      ],
+      "second_cycle_type": [
+        6
+      ],
+      "direct_numerator": 3,
+      "direct_denominator": 1,
+      "formula_numerator": 3,
+      "formula_denominator": 1,
+      "passed": true
+    },
+    {
+      "a": 3,
+      "b": 3,
+      "V": "trivial",
+      "W": "standard",
+      "first_cycle_type": [
+        1,
+        1,
+        1
+      ],
+      "second_cycle_type": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "direct_numerator": 180,
+      "direct_denominator": 1,
+      "formula_numerator": 180,
+      "formula_denominator": 1,
+      "passed": true
+    },
+    {
+      "a": 3,
+      "b": 3,
+      "V": "trivial",
+      "W": "standard",
+      "first_cycle_type": [
+        1,
+        1,
+        1
+      ],
+      "second_cycle_type": [
+        2,
+        1,
+        1,
+        1,
+        1
+      ],
+      "direct_numerator": 36,
+      "direct_denominator": 1,
+      "formula_numerator": 36,
+      "formula_denominator": 1,
+      "passed": true
+    },
+    {
+      "a": 3,
+      "b": 3,
+      "V": "trivial",
+      "W": "standard",
+      "first_cycle_type": [
+        1,
+        1,
+        1
+      ],
+      "second_cycle_type": [
+        3,
+        1,
+        1,
+        1
+      ],
+      "direct_numerator": 0,
+      "direct_denominator": 1,
+      "formula_numerator": 0,
+      "formula_denominator": 1,
+      "passed": true
+    },
+    {
+      "a": 3,
+      "b": 3,
+      "V": "trivial",
+      "W": "standard",
+      "first_cycle_type": [
+        1,
+        1,
+        1
+      ],
+      "second_cycle_type": [
+        2,
+        2,
+        1,
+        1
+      ],
+      "direct_numerator": 12,
+      "direct_denominator": 1,
+      "formula_numerator": 12,
+      "formula_denominator": 1,
+      "passed": true
+    },
+    {
+      "a": 3,
+      "b": 3,
+      "V": "trivial",
+      "W": "standard",
+      "first_cycle_type": [
+        1,
+        1,
+        1
+      ],
+      "second_cycle_type": [
+        4,
+        1,
+        1
+      ],
+      "direct_numerator": 0,
+      "direct_denominator": 1,
+      "formula_numerator": 0,
+      "formula_denominator": 1,
+      "passed": true
+    },
+    {
+      "a": 3,
+      "b": 3,
+      "V": "trivial",
+      "W": "standard",
+      "first_cycle_type": [
+        1,
+        1,
+        1
+      ],
+      "second_cycle_type": [
+        3,
+        2,
+        1
+      ],
+      "direct_numerator": 0,
+      "direct_denominator": 1,
+      "formula_numerator": 0,
+      "formula_denominator": 1,
+      "passed": true
+    },
+    {
+      "a": 3,
+      "b": 3,
+      "V": "trivial",
+      "W": "standard",
+      "first_cycle_type": [
+        1,
+        1,
+        1
+      ],
+      "second_cycle_type": [
+        5,
+        1
+      ],
+      "direct_numerator": 0,
+      "direct_denominator": 1,
+      "formula_numerator": 0,
+      "formula_denominator": 1,
+      "passed": true
+    },
+    {
+      "a": 3,
+      "b": 3,
+      "V": "trivial",
+      "W": "standard",
+      "first_cycle_type": [
+        1,
+        1,
+        1
+      ],
+      "second_cycle_type": [
+        2,
+        2,
+        2
+      ],
+      "direct_numerator": 12,
+      "direct_denominator": 1,
+      "formula_numerator": 12,
+      "formula_denominator": 1,
+      "passed": true
+    },
+    {
+      "a": 3,
+      "b": 3,
+      "V": "trivial",
+      "W": "standard",
+      "first_cycle_type": [
+        1,
+        1,
+        1
+      ],
+      "second_cycle_type": [
+        4,
+        2
+      ],
+      "direct_numerator": 0,
+      "direct_denominator": 1,
+      "formula_numerator": 0,
+      "formula_denominator": 1,
+      "passed": true
+    },
+    {
+      "a": 3,
+      "b": 3,
+      "V": "trivial",
+      "W": "standard",
+      "first_cycle_type": [
+        1,
+        1,
+        1
+      ],
+      "second_cycle_type": [
+        3,
+        3
+      ],
+      "direct_numerator": 0,
+      "direct_denominator": 1,
+      "formula_numerator": 0,
+      "formula_denominator": 1,
+      "passed": true
+    },
+    {
+      "a": 3,
+      "b": 3,
+      "V": "trivial",
+      "W": "standard",
+      "first_cycle_type": [
+        1,
+        1,
+        1
+      ],
+      "second_cycle_type": [
+        6
+      ],
+      "direct_numerator": 0,
+      "direct_denominator": 1,
+      "formula_numerator": 0,
+      "formula_denominator": 1,
+      "passed": true
+    },
+    {
+      "a": 3,
+      "b": 3,
+      "V": "trivial",
+      "W": "standard",
+      "first_cycle_type": [
+        2,
+        1
+      ],
+      "second_cycle_type": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "direct_numerator": 0,
+      "direct_denominator": 1,
+      "formula_numerator": 0,
+      "formula_denominator": 1,
+      "passed": true
+    },
+    {
+      "a": 3,
+      "b": 3,
+      "V": "trivial",
+      "W": "standard",
+      "first_cycle_type": [
+        2,
+        1
+      ],
+      "second_cycle_type": [
+        2,
+        1,
+        1,
+        1,
+        1
+      ],
+      "direct_numerator": 0,
+      "direct_denominator": 1,
+      "formula_numerator": 0,
+      "formula_denominator": 1,
+      "passed": true
+    },
+    {
+      "a": 3,
+      "b": 3,
+      "V": "trivial",
+      "W": "standard",
+      "first_cycle_type": [
+        2,
+        1
+      ],
+      "second_cycle_type": [
+        3,
+        1,
+        1,
+        1
+      ],
+      "direct_numerator": 0,
+      "direct_denominator": 1,
+      "formula_numerator": 0,
+      "formula_denominator": 1,
+      "passed": true
+    },
+    {
+      "a": 3,
+      "b": 3,
+      "V": "trivial",
+      "W": "standard",
+      "first_cycle_type": [
+        2,
+        1
+      ],
+      "second_cycle_type": [
+        2,
+        2,
+        1,
+        1
+      ],
+      "direct_numerator": 0,
+      "direct_denominator": 1,
+      "formula_numerator": 0,
+      "formula_denominator": 1,
+      "passed": true
+    },
+    {
+      "a": 3,
+      "b": 3,
+      "V": "trivial",
+      "W": "standard",
+      "first_cycle_type": [
+        2,
+        1
+      ],
+      "second_cycle_type": [
+        4,
+        1,
+        1
+      ],
+      "direct_numerator": 0,
+      "direct_denominator": 1,
+      "formula_numerator": 0,
+      "formula_denominator": 1,
+      "passed": true
+    },
+    {
+      "a": 3,
+      "b": 3,
+      "V": "trivial",
+      "W": "standard",
+      "first_cycle_type": [
+        2,
+        1
+      ],
+      "second_cycle_type": [
+        3,
+        2,
+        1
+      ],
+      "direct_numerator": 0,
+      "direct_denominator": 1,
+      "formula_numerator": 0,
+      "formula_denominator": 1,
+      "passed": true
+    },
+    {
+      "a": 3,
+      "b": 3,
+      "V": "trivial",
+      "W": "standard",
+      "first_cycle_type": [
+        2,
+        1
+      ],
+      "second_cycle_type": [
+        5,
+        1
+      ],
+      "direct_numerator": 0,
+      "direct_denominator": 1,
+      "formula_numerator": 0,
+      "formula_denominator": 1,
+      "passed": true
+    },
+    {
+      "a": 3,
+      "b": 3,
+      "V": "trivial",
+      "W": "standard",
+      "first_cycle_type": [
+        2,
+        1
+      ],
+      "second_cycle_type": [
+        2,
+        2,
+        2
+      ],
+      "direct_numerator": 0,
+      "direct_denominator": 1,
+      "formula_numerator": 0,
+      "formula_denominator": 1,
+      "passed": true
+    },
+    {
+      "a": 3,
+      "b": 3,
+      "V": "trivial",
+      "W": "standard",
+      "first_cycle_type": [
+        2,
+        1
+      ],
+      "second_cycle_type": [
+        4,
+        2
+      ],
+      "direct_numerator": 0,
+      "direct_denominator": 1,
+      "formula_numerator": 0,
+      "formula_denominator": 1,
+      "passed": true
+    },
+    {
+      "a": 3,
+      "b": 3,
+      "V": "trivial",
+      "W": "standard",
+      "first_cycle_type": [
+        2,
+        1
+      ],
+      "second_cycle_type": [
+        3,
+        3
+      ],
+      "direct_numerator": 0,
+      "direct_denominator": 1,
+      "formula_numerator": 0,
+      "formula_denominator": 1,
+      "passed": true
+    },
+    {
+      "a": 3,
+      "b": 3,
+      "V": "trivial",
+      "W": "standard",
+      "first_cycle_type": [
+        2,
+        1
+      ],
+      "second_cycle_type": [
+        6
+      ],
+      "direct_numerator": 0,
+      "direct_denominator": 1,
+      "formula_numerator": 0,
+      "formula_denominator": 1,
+      "passed": true
+    },
+    {
+      "a": 3,
+      "b": 3,
+      "V": "trivial",
+      "W": "standard",
+      "first_cycle_type": [
+        3
+      ],
+      "second_cycle_type": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "direct_numerator": 0,
+      "direct_denominator": 1,
+      "formula_numerator": 0,
+      "formula_denominator": 1,
+      "passed": true
+    },
+    {
+      "a": 3,
+      "b": 3,
+      "V": "trivial",
+      "W": "standard",
+      "first_cycle_type": [
+        3
+      ],
+      "second_cycle_type": [
+        2,
+        1,
+        1,
+        1,
+        1
+      ],
+      "direct_numerator": 0,
+      "direct_denominator": 1,
+      "formula_numerator": 0,
+      "formula_denominator": 1,
+      "passed": true
+    },
+    {
+      "a": 3,
+      "b": 3,
+      "V": "trivial",
+      "W": "standard",
+      "first_cycle_type": [
+        3
+      ],
+      "second_cycle_type": [
+        3,
+        1,
+        1,
+        1
+      ],
+      "direct_numerator": 0,
+      "direct_denominator": 1,
+      "formula_numerator": 0,
+      "formula_denominator": 1,
+      "passed": true
+    },
+    {
+      "a": 3,
+      "b": 3,
+      "V": "trivial",
+      "W": "standard",
+      "first_cycle_type": [
+        3
+      ],
+      "second_cycle_type": [
+        2,
+        2,
+        1,
+        1
+      ],
+      "direct_numerator": 0,
+      "direct_denominator": 1,
+      "formula_numerator": 0,
+      "formula_denominator": 1,
+      "passed": true
+    },
+    {
+      "a": 3,
+      "b": 3,
+      "V": "trivial",
+      "W": "standard",
+      "first_cycle_type": [
+        3
+      ],
+      "second_cycle_type": [
+        4,
+        1,
+        1
+      ],
+      "direct_numerator": 0,
+      "direct_denominator": 1,
+      "formula_numerator": 0,
+      "formula_denominator": 1,
+      "passed": true
+    },
+    {
+      "a": 3,
+      "b": 3,
+      "V": "trivial",
+      "W": "standard",
+      "first_cycle_type": [
+        3
+      ],
+      "second_cycle_type": [
+        3,
+        2,
+        1
+      ],
+      "direct_numerator": 0,
+      "direct_denominator": 1,
+      "formula_numerator": 0,
+      "formula_denominator": 1,
+      "passed": true
+    },
+    {
+      "a": 3,
+      "b": 3,
+      "V": "trivial",
+      "W": "standard",
+      "first_cycle_type": [
+        3
+      ],
+      "second_cycle_type": [
+        5,
+        1
+      ],
+      "direct_numerator": 0,
+      "direct_denominator": 1,
+      "formula_numerator": 0,
+      "formula_denominator": 1,
+      "passed": true
+    },
+    {
+      "a": 3,
+      "b": 3,
+      "V": "trivial",
+      "W": "standard",
+      "first_cycle_type": [
+        3
+      ],
+      "second_cycle_type": [
+        2,
+        2,
+        2
+      ],
+      "direct_numerator": 0,
+      "direct_denominator": 1,
+      "formula_numerator": 0,
+      "formula_denominator": 1,
+      "passed": true
+    },
+    {
+      "a": 3,
+      "b": 3,
+      "V": "trivial",
+      "W": "standard",
+      "first_cycle_type": [
+        3
+      ],
+      "second_cycle_type": [
+        4,
+        2
+      ],
+      "direct_numerator": 0,
+      "direct_denominator": 1,
+      "formula_numerator": 0,
+      "formula_denominator": 1,
+      "passed": true
+    },
+    {
+      "a": 3,
+      "b": 3,
+      "V": "trivial",
+      "W": "standard",
+      "first_cycle_type": [
+        3
+      ],
+      "second_cycle_type": [
+        3,
+        3
+      ],
+      "direct_numerator": -9,
+      "direct_denominator": 1,
+      "formula_numerator": -9,
+      "formula_denominator": 1,
+      "passed": true
+    },
+    {
+      "a": 3,
+      "b": 3,
+      "V": "trivial",
+      "W": "standard",
+      "first_cycle_type": [
+        3
+      ],
+      "second_cycle_type": [
+        6
+      ],
+      "direct_numerator": -3,
+      "direct_denominator": 1,
+      "formula_numerator": -3,
+      "formula_denominator": 1,
+      "passed": true
+    },
+    {
+      "a": 3,
+      "b": 3,
+      "V": "sign",
+      "W": "trivial",
+      "first_cycle_type": [
+        1,
+        1,
+        1
+      ],
+      "second_cycle_type": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "direct_numerator": 90,
+      "direct_denominator": 1,
+      "formula_numerator": 90,
+      "formula_denominator": 1,
+      "passed": true
+    },
+    {
+      "a": 3,
+      "b": 3,
+      "V": "sign",
+      "W": "trivial",
+      "first_cycle_type": [
+        1,
+        1,
+        1
+      ],
+      "second_cycle_type": [
+        2,
+        1,
+        1,
+        1,
+        1
+      ],
+      "direct_numerator": -18,
+      "direct_denominator": 1,
+      "formula_numerator": -18,
+      "formula_denominator": 1,
+      "passed": true
+    },
+    {
+      "a": 3,
+      "b": 3,
+      "V": "sign",
+      "W": "trivial",
+      "first_cycle_type": [
+        1,
+        1,
+        1
+      ],
+      "second_cycle_type": [
+        3,
+        1,
+        1,
+        1
+      ],
+      "direct_numerator": 0,
+      "direct_denominator": 1,
+      "formula_numerator": 0,
+      "formula_denominator": 1,
+      "passed": true
+    },
+    {
+      "a": 3,
+      "b": 3,
+      "V": "sign",
+      "W": "trivial",
+      "first_cycle_type": [
+        1,
+        1,
+        1
+      ],
+      "second_cycle_type": [
+        2,
+        2,
+        1,
+        1
+      ],
+      "direct_numerator": 6,
+      "direct_denominator": 1,
+      "formula_numerator": 6,
+      "formula_denominator": 1,
+      "passed": true
+    },
+    {
+      "a": 3,
+      "b": 3,
+      "V": "sign",
+      "W": "trivial",
+      "first_cycle_type": [
+        1,
+        1,
+        1
+      ],
+      "second_cycle_type": [
+        4,
+        1,
+        1
+      ],
+      "direct_numerator": 0,
+      "direct_denominator": 1,
+      "formula_numerator": 0,
+      "formula_denominator": 1,
+      "passed": true
+    },
+    {
+      "a": 3,
+      "b": 3,
+      "V": "sign",
+      "W": "trivial",
+      "first_cycle_type": [
+        1,
+        1,
+        1
+      ],
+      "second_cycle_type": [
+        3,
+        2,
+        1
+      ],
+      "direct_numerator": 0,
+      "direct_denominator": 1,
+      "formula_numerator": 0,
+      "formula_denominator": 1,
+      "passed": true
+    },
+    {
+      "a": 3,
+      "b": 3,
+      "V": "sign",
+      "W": "trivial",
+      "first_cycle_type": [
+        1,
+        1,
+        1
+      ],
+      "second_cycle_type": [
+        5,
+        1
+      ],
+      "direct_numerator": 0,
+      "direct_denominator": 1,
+      "formula_numerator": 0,
+      "formula_denominator": 1,
+      "passed": true
+    },
+    {
+      "a": 3,
+      "b": 3,
+      "V": "sign",
+      "W": "trivial",
+      "first_cycle_type": [
+        1,
+        1,
+        1
+      ],
+      "second_cycle_type": [
+        2,
+        2,
+        2
+      ],
+      "direct_numerator": -6,
+      "direct_denominator": 1,
+      "formula_numerator": -6,
+      "formula_denominator": 1,
+      "passed": true
+    },
+    {
+      "a": 3,
+      "b": 3,
+      "V": "sign",
+      "W": "trivial",
+      "first_cycle_type": [
+        1,
+        1,
+        1
+      ],
+      "second_cycle_type": [
+        4,
+        2
+      ],
+      "direct_numerator": 0,
+      "direct_denominator": 1,
+      "formula_numerator": 0,
+      "formula_denominator": 1,
+      "passed": true
+    },
+    {
+      "a": 3,
+      "b": 3,
+      "V": "sign",
+      "W": "trivial",
+      "first_cycle_type": [
+        1,
+        1,
+        1
+      ],
+      "second_cycle_type": [
+        3,
+        3
+      ],
+      "direct_numerator": 0,
+      "direct_denominator": 1,
+      "formula_numerator": 0,
+      "formula_denominator": 1,
+      "passed": true
+    },
+    {
+      "a": 3,
+      "b": 3,
+      "V": "sign",
+      "W": "trivial",
+      "first_cycle_type": [
+        1,
+        1,
+        1
+      ],
+      "second_cycle_type": [
+        6
+      ],
+      "direct_numerator": 0,
+      "direct_denominator": 1,
+      "formula_numerator": 0,
+      "formula_denominator": 1,
+      "passed": true
+    },
+    {
+      "a": 3,
+      "b": 3,
+      "V": "sign",
+      "W": "trivial",
+      "first_cycle_type": [
+        2,
+        1
+      ],
+      "second_cycle_type": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "direct_numerator": 0,
+      "direct_denominator": 1,
+      "formula_numerator": 0,
+      "formula_denominator": 1,
+      "passed": true
+    },
+    {
+      "a": 3,
+      "b": 3,
+      "V": "sign",
+      "W": "trivial",
+      "first_cycle_type": [
+        2,
+        1
+      ],
+      "second_cycle_type": [
+        2,
+        1,
+        1,
+        1,
+        1
+      ],
+      "direct_numerator": 0,
+      "direct_denominator": 1,
+      "formula_numerator": 0,
+      "formula_denominator": 1,
+      "passed": true
+    },
+    {
+      "a": 3,
+      "b": 3,
+      "V": "sign",
+      "W": "trivial",
+      "first_cycle_type": [
+        2,
+        1
+      ],
+      "second_cycle_type": [
+        3,
+        1,
+        1,
+        1
+      ],
+      "direct_numerator": 0,
+      "direct_denominator": 1,
+      "formula_numerator": 0,
+      "formula_denominator": 1,
+      "passed": true
+    },
+    {
+      "a": 3,
+      "b": 3,
+      "V": "sign",
+      "W": "trivial",
+      "first_cycle_type": [
+        2,
+        1
+      ],
+      "second_cycle_type": [
+        2,
+        2,
+        1,
+        1
+      ],
+      "direct_numerator": 4,
+      "direct_denominator": 1,
+      "formula_numerator": 4,
+      "formula_denominator": 1,
+      "passed": true
+    },
+    {
+      "a": 3,
+      "b": 3,
+      "V": "sign",
+      "W": "trivial",
+      "first_cycle_type": [
+        2,
+        1
+      ],
+      "second_cycle_type": [
+        4,
+        1,
+        1
+      ],
+      "direct_numerator": -2,
+      "direct_denominator": 1,
+      "formula_numerator": -2,
+      "formula_denominator": 1,
+      "passed": true
+    },
+    {
+      "a": 3,
+      "b": 3,
+      "V": "sign",
+      "W": "trivial",
+      "first_cycle_type": [
+        2,
+        1
+      ],
+      "second_cycle_type": [
+        3,
+        2,
+        1
+      ],
+      "direct_numerator": 0,
+      "direct_denominator": 1,
+      "formula_numerator": 0,
+      "formula_denominator": 1,
+      "passed": true
+    },
+    {
+      "a": 3,
+      "b": 3,
+      "V": "sign",
+      "W": "trivial",
+      "first_cycle_type": [
+        2,
+        1
+      ],
+      "second_cycle_type": [
+        5,
+        1
+      ],
+      "direct_numerator": 0,
+      "direct_denominator": 1,
+      "formula_numerator": 0,
+      "formula_denominator": 1,
+      "passed": true
+    },
+    {
+      "a": 3,
+      "b": 3,
+      "V": "sign",
+      "W": "trivial",
+      "first_cycle_type": [
+        2,
+        1
+      ],
+      "second_cycle_type": [
+        2,
+        2,
+        2
+      ],
+      "direct_numerator": -12,
+      "direct_denominator": 1,
+      "formula_numerator": -12,
+      "formula_denominator": 1,
+      "passed": true
+    },
+    {
+      "a": 3,
+      "b": 3,
+      "V": "sign",
+      "W": "trivial",
+      "first_cycle_type": [
+        2,
+        1
+      ],
+      "second_cycle_type": [
+        4,
+        2
+      ],
+      "direct_numerator": 2,
+      "direct_denominator": 1,
+      "formula_numerator": 2,
+      "formula_denominator": 1,
+      "passed": true
+    },
+    {
+      "a": 3,
+      "b": 3,
+      "V": "sign",
+      "W": "trivial",
+      "first_cycle_type": [
+        2,
+        1
+      ],
+      "second_cycle_type": [
+        3,
+        3
+      ],
+      "direct_numerator": 0,
+      "direct_denominator": 1,
+      "formula_numerator": 0,
+      "formula_denominator": 1,
+      "passed": true
+    },
+    {
+      "a": 3,
+      "b": 3,
+      "V": "sign",
+      "W": "trivial",
+      "first_cycle_type": [
+        2,
+        1
+      ],
+      "second_cycle_type": [
+        6
+      ],
+      "direct_numerator": 0,
+      "direct_denominator": 1,
+      "formula_numerator": 0,
+      "formula_denominator": 1,
+      "passed": true
+    },
+    {
+      "a": 3,
+      "b": 3,
+      "V": "sign",
+      "W": "trivial",
+      "first_cycle_type": [
+        3
+      ],
+      "second_cycle_type": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "direct_numerator": 0,
+      "direct_denominator": 1,
+      "formula_numerator": 0,
+      "formula_denominator": 1,
+      "passed": true
+    },
+    {
+      "a": 3,
+      "b": 3,
+      "V": "sign",
+      "W": "trivial",
+      "first_cycle_type": [
+        3
+      ],
+      "second_cycle_type": [
+        2,
+        1,
+        1,
+        1,
+        1
+      ],
+      "direct_numerator": 0,
+      "direct_denominator": 1,
+      "formula_numerator": 0,
+      "formula_denominator": 1,
+      "passed": true
+    },
+    {
+      "a": 3,
+      "b": 3,
+      "V": "sign",
+      "W": "trivial",
+      "first_cycle_type": [
+        3
+      ],
+      "second_cycle_type": [
+        3,
+        1,
+        1,
+        1
+      ],
+      "direct_numerator": 0,
+      "direct_denominator": 1,
+      "formula_numerator": 0,
+      "formula_denominator": 1,
+      "passed": true
+    },
+    {
+      "a": 3,
+      "b": 3,
+      "V": "sign",
+      "W": "trivial",
+      "first_cycle_type": [
+        3
+      ],
+      "second_cycle_type": [
+        2,
+        2,
+        1,
+        1
+      ],
+      "direct_numerator": 0,
+      "direct_denominator": 1,
+      "formula_numerator": 0,
+      "formula_denominator": 1,
+      "passed": true
+    },
+    {
+      "a": 3,
+      "b": 3,
+      "V": "sign",
+      "W": "trivial",
+      "first_cycle_type": [
+        3
+      ],
+      "second_cycle_type": [
+        4,
+        1,
+        1
+      ],
+      "direct_numerator": 0,
+      "direct_denominator": 1,
+      "formula_numerator": 0,
+      "formula_denominator": 1,
+      "passed": true
+    },
+    {
+      "a": 3,
+      "b": 3,
+      "V": "sign",
+      "W": "trivial",
+      "first_cycle_type": [
+        3
+      ],
+      "second_cycle_type": [
+        3,
+        2,
+        1
+      ],
+      "direct_numerator": 0,
+      "direct_denominator": 1,
+      "formula_numerator": 0,
+      "formula_denominator": 1,
+      "passed": true
+    },
+    {
+      "a": 3,
+      "b": 3,
+      "V": "sign",
+      "W": "trivial",
+      "first_cycle_type": [
+        3
+      ],
+      "second_cycle_type": [
+        5,
+        1
+      ],
+      "direct_numerator": 0,
+      "direct_denominator": 1,
+      "formula_numerator": 0,
+      "formula_denominator": 1,
+      "passed": true
+    },
+    {
+      "a": 3,
+      "b": 3,
+      "V": "sign",
+      "W": "trivial",
+      "first_cycle_type": [
+        3
+      ],
+      "second_cycle_type": [
+        2,
+        2,
+        2
+      ],
+      "direct_numerator": 0,
+      "direct_denominator": 1,
+      "formula_numerator": 0,
+      "formula_denominator": 1,
+      "passed": true
+    },
+    {
+      "a": 3,
+      "b": 3,
+      "V": "sign",
+      "W": "trivial",
+      "first_cycle_type": [
+        3
+      ],
+      "second_cycle_type": [
+        4,
+        2
+      ],
+      "direct_numerator": 0,
+      "direct_denominator": 1,
+      "formula_numerator": 0,
+      "formula_denominator": 1,
+      "passed": true
+    },
+    {
+      "a": 3,
+      "b": 3,
+      "V": "sign",
+      "W": "trivial",
+      "first_cycle_type": [
+        3
+      ],
+      "second_cycle_type": [
+        3,
+        3
+      ],
+      "direct_numerator": 9,
+      "direct_denominator": 1,
+      "formula_numerator": 9,
+      "formula_denominator": 1,
+      "passed": true
+    },
+    {
+      "a": 3,
+      "b": 3,
+      "V": "sign",
+      "W": "trivial",
+      "first_cycle_type": [
+        3
+      ],
+      "second_cycle_type": [
+        6
+      ],
+      "direct_numerator": -3,
+      "direct_denominator": 1,
+      "formula_numerator": -3,
+      "formula_denominator": 1,
+      "passed": true
+    },
+    {
+      "a": 3,
+      "b": 3,
+      "V": "sign",
+      "W": "sign",
+      "first_cycle_type": [
+        1,
+        1,
+        1
+      ],
+      "second_cycle_type": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "direct_numerator": 90,
+      "direct_denominator": 1,
+      "formula_numerator": 90,
+      "formula_denominator": 1,
+      "passed": true
+    },
+    {
+      "a": 3,
+      "b": 3,
+      "V": "sign",
+      "W": "sign",
+      "first_cycle_type": [
+        1,
+        1,
+        1
+      ],
+      "second_cycle_type": [
+        2,
+        1,
+        1,
+        1,
+        1
+      ],
+      "direct_numerator": -18,
+      "direct_denominator": 1,
+      "formula_numerator": -18,
+      "formula_denominator": 1,
+      "passed": true
+    },
+    {
+      "a": 3,
+      "b": 3,
+      "V": "sign",
+      "W": "sign",
+      "first_cycle_type": [
+        1,
+        1,
+        1
+      ],
+      "second_cycle_type": [
+        3,
+        1,
+        1,
+        1
+      ],
+      "direct_numerator": 0,
+      "direct_denominator": 1,
+      "formula_numerator": 0,
+      "formula_denominator": 1,
+      "passed": true
+    },
+    {
+      "a": 3,
+      "b": 3,
+      "V": "sign",
+      "W": "sign",
+      "first_cycle_type": [
+        1,
+        1,
+        1
+      ],
+      "second_cycle_type": [
+        2,
+        2,
+        1,
+        1
+      ],
+      "direct_numerator": 6,
+      "direct_denominator": 1,
+      "formula_numerator": 6,
+      "formula_denominator": 1,
+      "passed": true
+    },
+    {
+      "a": 3,
+      "b": 3,
+      "V": "sign",
+      "W": "sign",
+      "first_cycle_type": [
+        1,
+        1,
+        1
+      ],
+      "second_cycle_type": [
+        4,
+        1,
+        1
+      ],
+      "direct_numerator": 0,
+      "direct_denominator": 1,
+      "formula_numerator": 0,
+      "formula_denominator": 1,
+      "passed": true
+    },
+    {
+      "a": 3,
+      "b": 3,
+      "V": "sign",
+      "W": "sign",
+      "first_cycle_type": [
+        1,
+        1,
+        1
+      ],
+      "second_cycle_type": [
+        3,
+        2,
+        1
+      ],
+      "direct_numerator": 0,
+      "direct_denominator": 1,
+      "formula_numerator": 0,
+      "formula_denominator": 1,
+      "passed": true
+    },
+    {
+      "a": 3,
+      "b": 3,
+      "V": "sign",
+      "W": "sign",
+      "first_cycle_type": [
+        1,
+        1,
+        1
+      ],
+      "second_cycle_type": [
+        5,
+        1
+      ],
+      "direct_numerator": 0,
+      "direct_denominator": 1,
+      "formula_numerator": 0,
+      "formula_denominator": 1,
+      "passed": true
+    },
+    {
+      "a": 3,
+      "b": 3,
+      "V": "sign",
+      "W": "sign",
+      "first_cycle_type": [
+        1,
+        1,
+        1
+      ],
+      "second_cycle_type": [
+        2,
+        2,
+        2
+      ],
+      "direct_numerator": -6,
+      "direct_denominator": 1,
+      "formula_numerator": -6,
+      "formula_denominator": 1,
+      "passed": true
+    },
+    {
+      "a": 3,
+      "b": 3,
+      "V": "sign",
+      "W": "sign",
+      "first_cycle_type": [
+        1,
+        1,
+        1
+      ],
+      "second_cycle_type": [
+        4,
+        2
+      ],
+      "direct_numerator": 0,
+      "direct_denominator": 1,
+      "formula_numerator": 0,
+      "formula_denominator": 1,
+      "passed": true
+    },
+    {
+      "a": 3,
+      "b": 3,
+      "V": "sign",
+      "W": "sign",
+      "first_cycle_type": [
+        1,
+        1,
+        1
+      ],
+      "second_cycle_type": [
+        3,
+        3
+      ],
+      "direct_numerator": 0,
+      "direct_denominator": 1,
+      "formula_numerator": 0,
+      "formula_denominator": 1,
+      "passed": true
+    },
+    {
+      "a": 3,
+      "b": 3,
+      "V": "sign",
+      "W": "sign",
+      "first_cycle_type": [
+        1,
+        1,
+        1
+      ],
+      "second_cycle_type": [
+        6
+      ],
+      "direct_numerator": 0,
+      "direct_denominator": 1,
+      "formula_numerator": 0,
+      "formula_denominator": 1,
+      "passed": true
+    },
+    {
+      "a": 3,
+      "b": 3,
+      "V": "sign",
+      "W": "sign",
+      "first_cycle_type": [
+        2,
+        1
+      ],
+      "second_cycle_type": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "direct_numerator": 0,
+      "direct_denominator": 1,
+      "formula_numerator": 0,
+      "formula_denominator": 1,
+      "passed": true
+    },
+    {
+      "a": 3,
+      "b": 3,
+      "V": "sign",
+      "W": "sign",
+      "first_cycle_type": [
+        2,
+        1
+      ],
+      "second_cycle_type": [
+        2,
+        1,
+        1,
+        1,
+        1
+      ],
+      "direct_numerator": 0,
+      "direct_denominator": 1,
+      "formula_numerator": 0,
+      "formula_denominator": 1,
+      "passed": true
+    },
+    {
+      "a": 3,
+      "b": 3,
+      "V": "sign",
+      "W": "sign",
+      "first_cycle_type": [
+        2,
+        1
+      ],
+      "second_cycle_type": [
+        3,
+        1,
+        1,
+        1
+      ],
+      "direct_numerator": 0,
+      "direct_denominator": 1,
+      "formula_numerator": 0,
+      "formula_denominator": 1,
+      "passed": true
+    },
+    {
+      "a": 3,
+      "b": 3,
+      "V": "sign",
+      "W": "sign",
+      "first_cycle_type": [
+        2,
+        1
+      ],
+      "second_cycle_type": [
+        2,
+        2,
+        1,
+        1
+      ],
+      "direct_numerator": -4,
+      "direct_denominator": 1,
+      "formula_numerator": -4,
+      "formula_denominator": 1,
+      "passed": true
+    },
+    {
+      "a": 3,
+      "b": 3,
+      "V": "sign",
+      "W": "sign",
+      "first_cycle_type": [
+        2,
+        1
+      ],
+      "second_cycle_type": [
+        4,
+        1,
+        1
+      ],
+      "direct_numerator": 2,
+      "direct_denominator": 1,
+      "formula_numerator": 2,
+      "formula_denominator": 1,
+      "passed": true
+    },
+    {
+      "a": 3,
+      "b": 3,
+      "V": "sign",
+      "W": "sign",
+      "first_cycle_type": [
+        2,
+        1
+      ],
+      "second_cycle_type": [
+        3,
+        2,
+        1
+      ],
+      "direct_numerator": 0,
+      "direct_denominator": 1,
+      "formula_numerator": 0,
+      "formula_denominator": 1,
+      "passed": true
+    },
+    {
+      "a": 3,
+      "b": 3,
+      "V": "sign",
+      "W": "sign",
+      "first_cycle_type": [
+        2,
+        1
+      ],
+      "second_cycle_type": [
+        5,
+        1
+      ],
+      "direct_numerator": 0,
+      "direct_denominator": 1,
+      "formula_numerator": 0,
+      "formula_denominator": 1,
+      "passed": true
+    },
+    {
+      "a": 3,
+      "b": 3,
+      "V": "sign",
+      "W": "sign",
+      "first_cycle_type": [
+        2,
+        1
+      ],
+      "second_cycle_type": [
+        2,
+        2,
+        2
+      ],
+      "direct_numerator": 12,
+      "direct_denominator": 1,
+      "formula_numerator": 12,
+      "formula_denominator": 1,
+      "passed": true
+    },
+    {
+      "a": 3,
+      "b": 3,
+      "V": "sign",
+      "W": "sign",
+      "first_cycle_type": [
+        2,
+        1
+      ],
+      "second_cycle_type": [
+        4,
+        2
+      ],
+      "direct_numerator": -2,
+      "direct_denominator": 1,
+      "formula_numerator": -2,
+      "formula_denominator": 1,
+      "passed": true
+    },
+    {
+      "a": 3,
+      "b": 3,
+      "V": "sign",
+      "W": "sign",
+      "first_cycle_type": [
+        2,
+        1
+      ],
+      "second_cycle_type": [
+        3,
+        3
+      ],
+      "direct_numerator": 0,
+      "direct_denominator": 1,
+      "formula_numerator": 0,
+      "formula_denominator": 1,
+      "passed": true
+    },
+    {
+      "a": 3,
+      "b": 3,
+      "V": "sign",
+      "W": "sign",
+      "first_cycle_type": [
+        2,
+        1
+      ],
+      "second_cycle_type": [
+        6
+      ],
+      "direct_numerator": 0,
+      "direct_denominator": 1,
+      "formula_numerator": 0,
+      "formula_denominator": 1,
+      "passed": true
+    },
+    {
+      "a": 3,
+      "b": 3,
+      "V": "sign",
+      "W": "sign",
+      "first_cycle_type": [
+        3
+      ],
+      "second_cycle_type": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "direct_numerator": 0,
+      "direct_denominator": 1,
+      "formula_numerator": 0,
+      "formula_denominator": 1,
+      "passed": true
+    },
+    {
+      "a": 3,
+      "b": 3,
+      "V": "sign",
+      "W": "sign",
+      "first_cycle_type": [
+        3
+      ],
+      "second_cycle_type": [
+        2,
+        1,
+        1,
+        1,
+        1
+      ],
+      "direct_numerator": 0,
+      "direct_denominator": 1,
+      "formula_numerator": 0,
+      "formula_denominator": 1,
+      "passed": true
+    },
+    {
+      "a": 3,
+      "b": 3,
+      "V": "sign",
+      "W": "sign",
+      "first_cycle_type": [
+        3
+      ],
+      "second_cycle_type": [
+        3,
+        1,
+        1,
+        1
+      ],
+      "direct_numerator": 0,
+      "direct_denominator": 1,
+      "formula_numerator": 0,
+      "formula_denominator": 1,
+      "passed": true
+    },
+    {
+      "a": 3,
+      "b": 3,
+      "V": "sign",
+      "W": "sign",
+      "first_cycle_type": [
+        3
+      ],
+      "second_cycle_type": [
+        2,
+        2,
+        1,
+        1
+      ],
+      "direct_numerator": 0,
+      "direct_denominator": 1,
+      "formula_numerator": 0,
+      "formula_denominator": 1,
+      "passed": true
+    },
+    {
+      "a": 3,
+      "b": 3,
+      "V": "sign",
+      "W": "sign",
+      "first_cycle_type": [
+        3
+      ],
+      "second_cycle_type": [
+        4,
+        1,
+        1
+      ],
+      "direct_numerator": 0,
+      "direct_denominator": 1,
+      "formula_numerator": 0,
+      "formula_denominator": 1,
+      "passed": true
+    },
+    {
+      "a": 3,
+      "b": 3,
+      "V": "sign",
+      "W": "sign",
+      "first_cycle_type": [
+        3
+      ],
+      "second_cycle_type": [
+        3,
+        2,
+        1
+      ],
+      "direct_numerator": 0,
+      "direct_denominator": 1,
+      "formula_numerator": 0,
+      "formula_denominator": 1,
+      "passed": true
+    },
+    {
+      "a": 3,
+      "b": 3,
+      "V": "sign",
+      "W": "sign",
+      "first_cycle_type": [
+        3
+      ],
+      "second_cycle_type": [
+        5,
+        1
+      ],
+      "direct_numerator": 0,
+      "direct_denominator": 1,
+      "formula_numerator": 0,
+      "formula_denominator": 1,
+      "passed": true
+    },
+    {
+      "a": 3,
+      "b": 3,
+      "V": "sign",
+      "W": "sign",
+      "first_cycle_type": [
+        3
+      ],
+      "second_cycle_type": [
+        2,
+        2,
+        2
+      ],
+      "direct_numerator": 0,
+      "direct_denominator": 1,
+      "formula_numerator": 0,
+      "formula_denominator": 1,
+      "passed": true
+    },
+    {
+      "a": 3,
+      "b": 3,
+      "V": "sign",
+      "W": "sign",
+      "first_cycle_type": [
+        3
+      ],
+      "second_cycle_type": [
+        4,
+        2
+      ],
+      "direct_numerator": 0,
+      "direct_denominator": 1,
+      "formula_numerator": 0,
+      "formula_denominator": 1,
+      "passed": true
+    },
+    {
+      "a": 3,
+      "b": 3,
+      "V": "sign",
+      "W": "sign",
+      "first_cycle_type": [
+        3
+      ],
+      "second_cycle_type": [
+        3,
+        3
+      ],
+      "direct_numerator": 9,
+      "direct_denominator": 1,
+      "formula_numerator": 9,
+      "formula_denominator": 1,
+      "passed": true
+    },
+    {
+      "a": 3,
+      "b": 3,
+      "V": "sign",
+      "W": "sign",
+      "first_cycle_type": [
+        3
+      ],
+      "second_cycle_type": [
+        6
+      ],
+      "direct_numerator": -3,
+      "direct_denominator": 1,
+      "formula_numerator": -3,
+      "formula_denominator": 1,
+      "passed": true
+    },
+    {
+      "a": 3,
+      "b": 3,
+      "V": "sign",
+      "W": "standard",
+      "first_cycle_type": [
+        1,
+        1,
+        1
+      ],
+      "second_cycle_type": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "direct_numerator": 180,
+      "direct_denominator": 1,
+      "formula_numerator": 180,
+      "formula_denominator": 1,
+      "passed": true
+    },
+    {
+      "a": 3,
+      "b": 3,
+      "V": "sign",
+      "W": "standard",
+      "first_cycle_type": [
+        1,
+        1,
+        1
+      ],
+      "second_cycle_type": [
+        2,
+        1,
+        1,
+        1,
+        1
+      ],
+      "direct_numerator": -36,
+      "direct_denominator": 1,
+      "formula_numerator": -36,
+      "formula_denominator": 1,
+      "passed": true
+    },
+    {
+      "a": 3,
+      "b": 3,
+      "V": "sign",
+      "W": "standard",
+      "first_cycle_type": [
+        1,
+        1,
+        1
+      ],
+      "second_cycle_type": [
+        3,
+        1,
+        1,
+        1
+      ],
+      "direct_numerator": 0,
+      "direct_denominator": 1,
+      "formula_numerator": 0,
+      "formula_denominator": 1,
+      "passed": true
+    },
+    {
+      "a": 3,
+      "b": 3,
+      "V": "sign",
+      "W": "standard",
+      "first_cycle_type": [
+        1,
+        1,
+        1
+      ],
+      "second_cycle_type": [
+        2,
+        2,
+        1,
+        1
+      ],
+      "direct_numerator": 12,
+      "direct_denominator": 1,
+      "formula_numerator": 12,
+      "formula_denominator": 1,
+      "passed": true
+    },
+    {
+      "a": 3,
+      "b": 3,
+      "V": "sign",
+      "W": "standard",
+      "first_cycle_type": [
+        1,
+        1,
+        1
+      ],
+      "second_cycle_type": [
+        4,
+        1,
+        1
+      ],
+      "direct_numerator": 0,
+      "direct_denominator": 1,
+      "formula_numerator": 0,
+      "formula_denominator": 1,
+      "passed": true
+    },
+    {
+      "a": 3,
+      "b": 3,
+      "V": "sign",
+      "W": "standard",
+      "first_cycle_type": [
+        1,
+        1,
+        1
+      ],
+      "second_cycle_type": [
+        3,
+        2,
+        1
+      ],
+      "direct_numerator": 0,
+      "direct_denominator": 1,
+      "formula_numerator": 0,
+      "formula_denominator": 1,
+      "passed": true
+    },
+    {
+      "a": 3,
+      "b": 3,
+      "V": "sign",
+      "W": "standard",
+      "first_cycle_type": [
+        1,
+        1,
+        1
+      ],
+      "second_cycle_type": [
+        5,
+        1
+      ],
+      "direct_numerator": 0,
+      "direct_denominator": 1,
+      "formula_numerator": 0,
+      "formula_denominator": 1,
+      "passed": true
+    },
+    {
+      "a": 3,
+      "b": 3,
+      "V": "sign",
+      "W": "standard",
+      "first_cycle_type": [
+        1,
+        1,
+        1
+      ],
+      "second_cycle_type": [
+        2,
+        2,
+        2
+      ],
+      "direct_numerator": -12,
+      "direct_denominator": 1,
+      "formula_numerator": -12,
+      "formula_denominator": 1,
+      "passed": true
+    },
+    {
+      "a": 3,
+      "b": 3,
+      "V": "sign",
+      "W": "standard",
+      "first_cycle_type": [
+        1,
+        1,
+        1
+      ],
+      "second_cycle_type": [
+        4,
+        2
+      ],
+      "direct_numerator": 0,
+      "direct_denominator": 1,
+      "formula_numerator": 0,
+      "formula_denominator": 1,
+      "passed": true
+    },
+    {
+      "a": 3,
+      "b": 3,
+      "V": "sign",
+      "W": "standard",
+      "first_cycle_type": [
+        1,
+        1,
+        1
+      ],
+      "second_cycle_type": [
+        3,
+        3
+      ],
+      "direct_numerator": 0,
+      "direct_denominator": 1,
+      "formula_numerator": 0,
+      "formula_denominator": 1,
+      "passed": true
+    },
+    {
+      "a": 3,
+      "b": 3,
+      "V": "sign",
+      "W": "standard",
+      "first_cycle_type": [
+        1,
+        1,
+        1
+      ],
+      "second_cycle_type": [
+        6
+      ],
+      "direct_numerator": 0,
+      "direct_denominator": 1,
+      "formula_numerator": 0,
+      "formula_denominator": 1,
+      "passed": true
+    },
+    {
+      "a": 3,
+      "b": 3,
+      "V": "sign",
+      "W": "standard",
+      "first_cycle_type": [
+        2,
+        1
+      ],
+      "second_cycle_type": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "direct_numerator": 0,
+      "direct_denominator": 1,
+      "formula_numerator": 0,
+      "formula_denominator": 1,
+      "passed": true
+    },
+    {
+      "a": 3,
+      "b": 3,
+      "V": "sign",
+      "W": "standard",
+      "first_cycle_type": [
+        2,
+        1
+      ],
+      "second_cycle_type": [
+        2,
+        1,
+        1,
+        1,
+        1
+      ],
+      "direct_numerator": 0,
+      "direct_denominator": 1,
+      "formula_numerator": 0,
+      "formula_denominator": 1,
+      "passed": true
+    },
+    {
+      "a": 3,
+      "b": 3,
+      "V": "sign",
+      "W": "standard",
+      "first_cycle_type": [
+        2,
+        1
+      ],
+      "second_cycle_type": [
+        3,
+        1,
+        1,
+        1
+      ],
+      "direct_numerator": 0,
+      "direct_denominator": 1,
+      "formula_numerator": 0,
+      "formula_denominator": 1,
+      "passed": true
+    },
+    {
+      "a": 3,
+      "b": 3,
+      "V": "sign",
+      "W": "standard",
+      "first_cycle_type": [
+        2,
+        1
+      ],
+      "second_cycle_type": [
+        2,
+        2,
+        1,
+        1
+      ],
+      "direct_numerator": 0,
+      "direct_denominator": 1,
+      "formula_numerator": 0,
+      "formula_denominator": 1,
+      "passed": true
+    },
+    {
+      "a": 3,
+      "b": 3,
+      "V": "sign",
+      "W": "standard",
+      "first_cycle_type": [
+        2,
+        1
+      ],
+      "second_cycle_type": [
+        4,
+        1,
+        1
+      ],
+      "direct_numerator": 0,
+      "direct_denominator": 1,
+      "formula_numerator": 0,
+      "formula_denominator": 1,
+      "passed": true
+    },
+    {
+      "a": 3,
+      "b": 3,
+      "V": "sign",
+      "W": "standard",
+      "first_cycle_type": [
+        2,
+        1
+      ],
+      "second_cycle_type": [
+        3,
+        2,
+        1
+      ],
+      "direct_numerator": 0,
+      "direct_denominator": 1,
+      "formula_numerator": 0,
+      "formula_denominator": 1,
+      "passed": true
+    },
+    {
+      "a": 3,
+      "b": 3,
+      "V": "sign",
+      "W": "standard",
+      "first_cycle_type": [
+        2,
+        1
+      ],
+      "second_cycle_type": [
+        5,
+        1
+      ],
+      "direct_numerator": 0,
+      "direct_denominator": 1,
+      "formula_numerator": 0,
+      "formula_denominator": 1,
+      "passed": true
+    },
+    {
+      "a": 3,
+      "b": 3,
+      "V": "sign",
+      "W": "standard",
+      "first_cycle_type": [
+        2,
+        1
+      ],
+      "second_cycle_type": [
+        2,
+        2,
+        2
+      ],
+      "direct_numerator": 0,
+      "direct_denominator": 1,
+      "formula_numerator": 0,
+      "formula_denominator": 1,
+      "passed": true
+    },
+    {
+      "a": 3,
+      "b": 3,
+      "V": "sign",
+      "W": "standard",
+      "first_cycle_type": [
+        2,
+        1
+      ],
+      "second_cycle_type": [
+        4,
+        2
+      ],
+      "direct_numerator": 0,
+      "direct_denominator": 1,
+      "formula_numerator": 0,
+      "formula_denominator": 1,
+      "passed": true
+    },
+    {
+      "a": 3,
+      "b": 3,
+      "V": "sign",
+      "W": "standard",
+      "first_cycle_type": [
+        2,
+        1
+      ],
+      "second_cycle_type": [
+        3,
+        3
+      ],
+      "direct_numerator": 0,
+      "direct_denominator": 1,
+      "formula_numerator": 0,
+      "formula_denominator": 1,
+      "passed": true
+    },
+    {
+      "a": 3,
+      "b": 3,
+      "V": "sign",
+      "W": "standard",
+      "first_cycle_type": [
+        2,
+        1
+      ],
+      "second_cycle_type": [
+        6
+      ],
+      "direct_numerator": 0,
+      "direct_denominator": 1,
+      "formula_numerator": 0,
+      "formula_denominator": 1,
+      "passed": true
+    },
+    {
+      "a": 3,
+      "b": 3,
+      "V": "sign",
+      "W": "standard",
+      "first_cycle_type": [
+        3
+      ],
+      "second_cycle_type": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "direct_numerator": 0,
+      "direct_denominator": 1,
+      "formula_numerator": 0,
+      "formula_denominator": 1,
+      "passed": true
+    },
+    {
+      "a": 3,
+      "b": 3,
+      "V": "sign",
+      "W": "standard",
+      "first_cycle_type": [
+        3
+      ],
+      "second_cycle_type": [
+        2,
+        1,
+        1,
+        1,
+        1
+      ],
+      "direct_numerator": 0,
+      "direct_denominator": 1,
+      "formula_numerator": 0,
+      "formula_denominator": 1,
+      "passed": true
+    },
+    {
+      "a": 3,
+      "b": 3,
+      "V": "sign",
+      "W": "standard",
+      "first_cycle_type": [
+        3
+      ],
+      "second_cycle_type": [
+        3,
+        1,
+        1,
+        1
+      ],
+      "direct_numerator": 0,
+      "direct_denominator": 1,
+      "formula_numerator": 0,
+      "formula_denominator": 1,
+      "passed": true
+    },
+    {
+      "a": 3,
+      "b": 3,
+      "V": "sign",
+      "W": "standard",
+      "first_cycle_type": [
+        3
+      ],
+      "second_cycle_type": [
+        2,
+        2,
+        1,
+        1
+      ],
+      "direct_numerator": 0,
+      "direct_denominator": 1,
+      "formula_numerator": 0,
+      "formula_denominator": 1,
+      "passed": true
+    },
+    {
+      "a": 3,
+      "b": 3,
+      "V": "sign",
+      "W": "standard",
+      "first_cycle_type": [
+        3
+      ],
+      "second_cycle_type": [
+        4,
+        1,
+        1
+      ],
+      "direct_numerator": 0,
+      "direct_denominator": 1,
+      "formula_numerator": 0,
+      "formula_denominator": 1,
+      "passed": true
+    },
+    {
+      "a": 3,
+      "b": 3,
+      "V": "sign",
+      "W": "standard",
+      "first_cycle_type": [
+        3
+      ],
+      "second_cycle_type": [
+        3,
+        2,
+        1
+      ],
+      "direct_numerator": 0,
+      "direct_denominator": 1,
+      "formula_numerator": 0,
+      "formula_denominator": 1,
+      "passed": true
+    },
+    {
+      "a": 3,
+      "b": 3,
+      "V": "sign",
+      "W": "standard",
+      "first_cycle_type": [
+        3
+      ],
+      "second_cycle_type": [
+        5,
+        1
+      ],
+      "direct_numerator": 0,
+      "direct_denominator": 1,
+      "formula_numerator": 0,
+      "formula_denominator": 1,
+      "passed": true
+    },
+    {
+      "a": 3,
+      "b": 3,
+      "V": "sign",
+      "W": "standard",
+      "first_cycle_type": [
+        3
+      ],
+      "second_cycle_type": [
+        2,
+        2,
+        2
+      ],
+      "direct_numerator": 0,
+      "direct_denominator": 1,
+      "formula_numerator": 0,
+      "formula_denominator": 1,
+      "passed": true
+    },
+    {
+      "a": 3,
+      "b": 3,
+      "V": "sign",
+      "W": "standard",
+      "first_cycle_type": [
+        3
+      ],
+      "second_cycle_type": [
+        4,
+        2
+      ],
+      "direct_numerator": 0,
+      "direct_denominator": 1,
+      "formula_numerator": 0,
+      "formula_denominator": 1,
+      "passed": true
+    },
+    {
+      "a": 3,
+      "b": 3,
+      "V": "sign",
+      "W": "standard",
+      "first_cycle_type": [
+        3
+      ],
+      "second_cycle_type": [
+        3,
+        3
+      ],
+      "direct_numerator": -9,
+      "direct_denominator": 1,
+      "formula_numerator": -9,
+      "formula_denominator": 1,
+      "passed": true
+    },
+    {
+      "a": 3,
+      "b": 3,
+      "V": "sign",
+      "W": "standard",
+      "first_cycle_type": [
+        3
+      ],
+      "second_cycle_type": [
+        6
+      ],
+      "direct_numerator": 3,
+      "direct_denominator": 1,
+      "formula_numerator": 3,
+      "formula_denominator": 1,
+      "passed": true
+    },
+    {
+      "a": 3,
+      "b": 3,
+      "V": "standard",
+      "W": "trivial",
+      "first_cycle_type": [
+        1,
+        1,
+        1
+      ],
+      "second_cycle_type": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "direct_numerator": 720,
+      "direct_denominator": 1,
+      "formula_numerator": 720,
+      "formula_denominator": 1,
+      "passed": true
+    },
+    {
+      "a": 3,
+      "b": 3,
+      "V": "standard",
+      "W": "trivial",
+      "first_cycle_type": [
+        1,
+        1,
+        1
+      ],
+      "second_cycle_type": [
+        2,
+        1,
+        1,
+        1,
+        1
+      ],
+      "direct_numerator": 0,
+      "direct_denominator": 1,
+      "formula_numerator": 0,
+      "formula_denominator": 1,
+      "passed": true
+    },
+    {
+      "a": 3,
+      "b": 3,
+      "V": "standard",
+      "W": "trivial",
+      "first_cycle_type": [
+        1,
+        1,
+        1
+      ],
+      "second_cycle_type": [
+        3,
+        1,
+        1,
+        1
+      ],
+      "direct_numerator": 0,
+      "direct_denominator": 1,
+      "formula_numerator": 0,
+      "formula_denominator": 1,
+      "passed": true
+    },
+    {
+      "a": 3,
+      "b": 3,
+      "V": "standard",
+      "W": "trivial",
+      "first_cycle_type": [
+        1,
+        1,
+        1
+      ],
+      "second_cycle_type": [
+        2,
+        2,
+        1,
+        1
+      ],
+      "direct_numerator": 0,
+      "direct_denominator": 1,
+      "formula_numerator": 0,
+      "formula_denominator": 1,
+      "passed": true
+    },
+    {
+      "a": 3,
+      "b": 3,
+      "V": "standard",
+      "W": "trivial",
+      "first_cycle_type": [
+        1,
+        1,
+        1
+      ],
+      "second_cycle_type": [
+        4,
+        1,
+        1
+      ],
+      "direct_numerator": 0,
+      "direct_denominator": 1,
+      "formula_numerator": 0,
+      "formula_denominator": 1,
+      "passed": true
+    },
+    {
+      "a": 3,
+      "b": 3,
+      "V": "standard",
+      "W": "trivial",
+      "first_cycle_type": [
+        1,
+        1,
+        1
+      ],
+      "second_cycle_type": [
+        3,
+        2,
+        1
+      ],
+      "direct_numerator": 0,
+      "direct_denominator": 1,
+      "formula_numerator": 0,
+      "formula_denominator": 1,
+      "passed": true
+    },
+    {
+      "a": 3,
+      "b": 3,
+      "V": "standard",
+      "W": "trivial",
+      "first_cycle_type": [
+        1,
+        1,
+        1
+      ],
+      "second_cycle_type": [
+        5,
+        1
+      ],
+      "direct_numerator": 0,
+      "direct_denominator": 1,
+      "formula_numerator": 0,
+      "formula_denominator": 1,
+      "passed": true
+    },
+    {
+      "a": 3,
+      "b": 3,
+      "V": "standard",
+      "W": "trivial",
+      "first_cycle_type": [
+        1,
+        1,
+        1
+      ],
+      "second_cycle_type": [
+        2,
+        2,
+        2
+      ],
+      "direct_numerator": 0,
+      "direct_denominator": 1,
+      "formula_numerator": 0,
+      "formula_denominator": 1,
+      "passed": true
+    },
+    {
+      "a": 3,
+      "b": 3,
+      "V": "standard",
+      "W": "trivial",
+      "first_cycle_type": [
+        1,
+        1,
+        1
+      ],
+      "second_cycle_type": [
+        4,
+        2
+      ],
+      "direct_numerator": 0,
+      "direct_denominator": 1,
+      "formula_numerator": 0,
+      "formula_denominator": 1,
+      "passed": true
+    },
+    {
+      "a": 3,
+      "b": 3,
+      "V": "standard",
+      "W": "trivial",
+      "first_cycle_type": [
+        1,
+        1,
+        1
+      ],
+      "second_cycle_type": [
+        3,
+        3
+      ],
+      "direct_numerator": 0,
+      "direct_denominator": 1,
+      "formula_numerator": 0,
+      "formula_denominator": 1,
+      "passed": true
+    },
+    {
+      "a": 3,
+      "b": 3,
+      "V": "standard",
+      "W": "trivial",
+      "first_cycle_type": [
+        1,
+        1,
+        1
+      ],
+      "second_cycle_type": [
+        6
+      ],
+      "direct_numerator": 0,
+      "direct_denominator": 1,
+      "formula_numerator": 0,
+      "formula_denominator": 1,
+      "passed": true
+    },
+    {
+      "a": 3,
+      "b": 3,
+      "V": "standard",
+      "W": "trivial",
+      "first_cycle_type": [
+        2,
+        1
+      ],
+      "second_cycle_type": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "direct_numerator": 0,
+      "direct_denominator": 1,
+      "formula_numerator": 0,
+      "formula_denominator": 1,
+      "passed": true
+    },
+    {
+      "a": 3,
+      "b": 3,
+      "V": "standard",
+      "W": "trivial",
+      "first_cycle_type": [
+        2,
+        1
+      ],
+      "second_cycle_type": [
+        2,
+        1,
+        1,
+        1,
+        1
+      ],
+      "direct_numerator": 0,
+      "direct_denominator": 1,
+      "formula_numerator": 0,
+      "formula_denominator": 1,
+      "passed": true
+    },
+    {
+      "a": 3,
+      "b": 3,
+      "V": "standard",
+      "W": "trivial",
+      "first_cycle_type": [
+        2,
+        1
+      ],
+      "second_cycle_type": [
+        3,
+        1,
+        1,
+        1
+      ],
+      "direct_numerator": 0,
+      "direct_denominator": 1,
+      "formula_numerator": 0,
+      "formula_denominator": 1,
+      "passed": true
+    },
+    {
+      "a": 3,
+      "b": 3,
+      "V": "standard",
+      "W": "trivial",
+      "first_cycle_type": [
+        2,
+        1
+      ],
+      "second_cycle_type": [
+        2,
+        2,
+        1,
+        1
+      ],
+      "direct_numerator": 16,
+      "direct_denominator": 1,
+      "formula_numerator": 16,
+      "formula_denominator": 1,
+      "passed": true
+    },
+    {
+      "a": 3,
+      "b": 3,
+      "V": "standard",
+      "W": "trivial",
+      "first_cycle_type": [
+        2,
+        1
+      ],
+      "second_cycle_type": [
+        4,
+        1,
+        1
+      ],
+      "direct_numerator": 0,
+      "direct_denominator": 1,
+      "formula_numerator": 0,
+      "formula_denominator": 1,
+      "passed": true
+    },
+    {
+      "a": 3,
+      "b": 3,
+      "V": "standard",
+      "W": "trivial",
+      "first_cycle_type": [
+        2,
+        1
+      ],
+      "second_cycle_type": [
+        3,
+        2,
+        1
+      ],
+      "direct_numerator": 0,
+      "direct_denominator": 1,
+      "formula_numerator": 0,
+      "formula_denominator": 1,
+      "passed": true
+    },
+    {
+      "a": 3,
+      "b": 3,
+      "V": "standard",
+      "W": "trivial",
+      "first_cycle_type": [
+        2,
+        1
+      ],
+      "second_cycle_type": [
+        5,
+        1
+      ],
+      "direct_numerator": 0,
+      "direct_denominator": 1,
+      "formula_numerator": 0,
+      "formula_denominator": 1,
+      "passed": true
+    },
+    {
+      "a": 3,
+      "b": 3,
+      "V": "standard",
+      "W": "trivial",
+      "first_cycle_type": [
+        2,
+        1
+      ],
+      "second_cycle_type": [
+        2,
+        2,
+        2
+      ],
+      "direct_numerator": 0,
+      "direct_denominator": 1,
+      "formula_numerator": 0,
+      "formula_denominator": 1,
+      "passed": true
+    },
+    {
+      "a": 3,
+      "b": 3,
+      "V": "standard",
+      "W": "trivial",
+      "first_cycle_type": [
+        2,
+        1
+      ],
+      "second_cycle_type": [
+        4,
+        2
+      ],
+      "direct_numerator": 0,
+      "direct_denominator": 1,
+      "formula_numerator": 0,
+      "formula_denominator": 1,
+      "passed": true
+    },
+    {
+      "a": 3,
+      "b": 3,
+      "V": "standard",
+      "W": "trivial",
+      "first_cycle_type": [
+        2,
+        1
+      ],
+      "second_cycle_type": [
+        3,
+        3
+      ],
+      "direct_numerator": 0,
+      "direct_denominator": 1,
+      "formula_numerator": 0,
+      "formula_denominator": 1,
+      "passed": true
+    },
+    {
+      "a": 3,
+      "b": 3,
+      "V": "standard",
+      "W": "trivial",
+      "first_cycle_type": [
+        2,
+        1
+      ],
+      "second_cycle_type": [
+        6
+      ],
+      "direct_numerator": 0,
+      "direct_denominator": 1,
+      "formula_numerator": 0,
+      "formula_denominator": 1,
+      "passed": true
+    },
+    {
+      "a": 3,
+      "b": 3,
+      "V": "standard",
+      "W": "trivial",
+      "first_cycle_type": [
+        3
+      ],
+      "second_cycle_type": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "direct_numerator": 0,
+      "direct_denominator": 1,
+      "formula_numerator": 0,
+      "formula_denominator": 1,
+      "passed": true
+    },
+    {
+      "a": 3,
+      "b": 3,
+      "V": "standard",
+      "W": "trivial",
+      "first_cycle_type": [
+        3
+      ],
+      "second_cycle_type": [
+        2,
+        1,
+        1,
+        1,
+        1
+      ],
+      "direct_numerator": 0,
+      "direct_denominator": 1,
+      "formula_numerator": 0,
+      "formula_denominator": 1,
+      "passed": true
+    },
+    {
+      "a": 3,
+      "b": 3,
+      "V": "standard",
+      "W": "trivial",
+      "first_cycle_type": [
+        3
+      ],
+      "second_cycle_type": [
+        3,
+        1,
+        1,
+        1
+      ],
+      "direct_numerator": 0,
+      "direct_denominator": 1,
+      "formula_numerator": 0,
+      "formula_denominator": 1,
+      "passed": true
+    },
+    {
+      "a": 3,
+      "b": 3,
+      "V": "standard",
+      "W": "trivial",
+      "first_cycle_type": [
+        3
+      ],
+      "second_cycle_type": [
+        2,
+        2,
+        1,
+        1
+      ],
+      "direct_numerator": 0,
+      "direct_denominator": 1,
+      "formula_numerator": 0,
+      "formula_denominator": 1,
+      "passed": true
+    },
+    {
+      "a": 3,
+      "b": 3,
+      "V": "standard",
+      "W": "trivial",
+      "first_cycle_type": [
+        3
+      ],
+      "second_cycle_type": [
+        4,
+        1,
+        1
+      ],
+      "direct_numerator": 0,
+      "direct_denominator": 1,
+      "formula_numerator": 0,
+      "formula_denominator": 1,
+      "passed": true
+    },
+    {
+      "a": 3,
+      "b": 3,
+      "V": "standard",
+      "W": "trivial",
+      "first_cycle_type": [
+        3
+      ],
+      "second_cycle_type": [
+        3,
+        2,
+        1
+      ],
+      "direct_numerator": 0,
+      "direct_denominator": 1,
+      "formula_numerator": 0,
+      "formula_denominator": 1,
+      "passed": true
+    },
+    {
+      "a": 3,
+      "b": 3,
+      "V": "standard",
+      "W": "trivial",
+      "first_cycle_type": [
+        3
+      ],
+      "second_cycle_type": [
+        5,
+        1
+      ],
+      "direct_numerator": 0,
+      "direct_denominator": 1,
+      "formula_numerator": 0,
+      "formula_denominator": 1,
+      "passed": true
+    },
+    {
+      "a": 3,
+      "b": 3,
+      "V": "standard",
+      "W": "trivial",
+      "first_cycle_type": [
+        3
+      ],
+      "second_cycle_type": [
+        2,
+        2,
+        2
+      ],
+      "direct_numerator": 0,
+      "direct_denominator": 1,
+      "formula_numerator": 0,
+      "formula_denominator": 1,
+      "passed": true
+    },
+    {
+      "a": 3,
+      "b": 3,
+      "V": "standard",
+      "W": "trivial",
+      "first_cycle_type": [
+        3
+      ],
+      "second_cycle_type": [
+        4,
+        2
+      ],
+      "direct_numerator": 0,
+      "direct_denominator": 1,
+      "formula_numerator": 0,
+      "formula_denominator": 1,
+      "passed": true
+    },
+    {
+      "a": 3,
+      "b": 3,
+      "V": "standard",
+      "W": "trivial",
+      "first_cycle_type": [
+        3
+      ],
+      "second_cycle_type": [
+        3,
+        3
+      ],
+      "direct_numerator": 18,
+      "direct_denominator": 1,
+      "formula_numerator": 18,
+      "formula_denominator": 1,
+      "passed": true
+    },
+    {
+      "a": 3,
+      "b": 3,
+      "V": "standard",
+      "W": "trivial",
+      "first_cycle_type": [
+        3
+      ],
+      "second_cycle_type": [
+        6
+      ],
+      "direct_numerator": 0,
+      "direct_denominator": 1,
+      "formula_numerator": 0,
+      "formula_denominator": 1,
+      "passed": true
+    },
+    {
+      "a": 3,
+      "b": 3,
+      "V": "standard",
+      "W": "sign",
+      "first_cycle_type": [
+        1,
+        1,
+        1
+      ],
+      "second_cycle_type": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "direct_numerator": 720,
+      "direct_denominator": 1,
+      "formula_numerator": 720,
+      "formula_denominator": 1,
+      "passed": true
+    },
+    {
+      "a": 3,
+      "b": 3,
+      "V": "standard",
+      "W": "sign",
+      "first_cycle_type": [
+        1,
+        1,
+        1
+      ],
+      "second_cycle_type": [
+        2,
+        1,
+        1,
+        1,
+        1
+      ],
+      "direct_numerator": 0,
+      "direct_denominator": 1,
+      "formula_numerator": 0,
+      "formula_denominator": 1,
+      "passed": true
+    },
+    {
+      "a": 3,
+      "b": 3,
+      "V": "standard",
+      "W": "sign",
+      "first_cycle_type": [
+        1,
+        1,
+        1
+      ],
+      "second_cycle_type": [
+        3,
+        1,
+        1,
+        1
+      ],
+      "direct_numerator": 0,
+      "direct_denominator": 1,
+      "formula_numerator": 0,
+      "formula_denominator": 1,
+      "passed": true
+    },
+    {
+      "a": 3,
+      "b": 3,
+      "V": "standard",
+      "W": "sign",
+      "first_cycle_type": [
+        1,
+        1,
+        1
+      ],
+      "second_cycle_type": [
+        2,
+        2,
+        1,
+        1
+      ],
+      "direct_numerator": 0,
+      "direct_denominator": 1,
+      "formula_numerator": 0,
+      "formula_denominator": 1,
+      "passed": true
+    },
+    {
+      "a": 3,
+      "b": 3,
+      "V": "standard",
+      "W": "sign",
+      "first_cycle_type": [
+        1,
+        1,
+        1
+      ],
+      "second_cycle_type": [
+        4,
+        1,
+        1
+      ],
+      "direct_numerator": 0,
+      "direct_denominator": 1,
+      "formula_numerator": 0,
+      "formula_denominator": 1,
+      "passed": true
+    },
+    {
+      "a": 3,
+      "b": 3,
+      "V": "standard",
+      "W": "sign",
+      "first_cycle_type": [
+        1,
+        1,
+        1
+      ],
+      "second_cycle_type": [
+        3,
+        2,
+        1
+      ],
+      "direct_numerator": 0,
+      "direct_denominator": 1,
+      "formula_numerator": 0,
+      "formula_denominator": 1,
+      "passed": true
+    },
+    {
+      "a": 3,
+      "b": 3,
+      "V": "standard",
+      "W": "sign",
+      "first_cycle_type": [
+        1,
+        1,
+        1
+      ],
+      "second_cycle_type": [
+        5,
+        1
+      ],
+      "direct_numerator": 0,
+      "direct_denominator": 1,
+      "formula_numerator": 0,
+      "formula_denominator": 1,
+      "passed": true
+    },
+    {
+      "a": 3,
+      "b": 3,
+      "V": "standard",
+      "W": "sign",
+      "first_cycle_type": [
+        1,
+        1,
+        1
+      ],
+      "second_cycle_type": [
+        2,
+        2,
+        2
+      ],
+      "direct_numerator": 0,
+      "direct_denominator": 1,
+      "formula_numerator": 0,
+      "formula_denominator": 1,
+      "passed": true
+    },
+    {
+      "a": 3,
+      "b": 3,
+      "V": "standard",
+      "W": "sign",
+      "first_cycle_type": [
+        1,
+        1,
+        1
+      ],
+      "second_cycle_type": [
+        4,
+        2
+      ],
+      "direct_numerator": 0,
+      "direct_denominator": 1,
+      "formula_numerator": 0,
+      "formula_denominator": 1,
+      "passed": true
+    },
+    {
+      "a": 3,
+      "b": 3,
+      "V": "standard",
+      "W": "sign",
+      "first_cycle_type": [
+        1,
+        1,
+        1
+      ],
+      "second_cycle_type": [
+        3,
+        3
+      ],
+      "direct_numerator": 0,
+      "direct_denominator": 1,
+      "formula_numerator": 0,
+      "formula_denominator": 1,
+      "passed": true
+    },
+    {
+      "a": 3,
+      "b": 3,
+      "V": "standard",
+      "W": "sign",
+      "first_cycle_type": [
+        1,
+        1,
+        1
+      ],
+      "second_cycle_type": [
+        6
+      ],
+      "direct_numerator": 0,
+      "direct_denominator": 1,
+      "formula_numerator": 0,
+      "formula_denominator": 1,
+      "passed": true
+    },
+    {
+      "a": 3,
+      "b": 3,
+      "V": "standard",
+      "W": "sign",
+      "first_cycle_type": [
+        2,
+        1
+      ],
+      "second_cycle_type": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "direct_numerator": 0,
+      "direct_denominator": 1,
+      "formula_numerator": 0,
+      "formula_denominator": 1,
+      "passed": true
+    },
+    {
+      "a": 3,
+      "b": 3,
+      "V": "standard",
+      "W": "sign",
+      "first_cycle_type": [
+        2,
+        1
+      ],
+      "second_cycle_type": [
+        2,
+        1,
+        1,
+        1,
+        1
+      ],
+      "direct_numerator": 0,
+      "direct_denominator": 1,
+      "formula_numerator": 0,
+      "formula_denominator": 1,
+      "passed": true
+    },
+    {
+      "a": 3,
+      "b": 3,
+      "V": "standard",
+      "W": "sign",
+      "first_cycle_type": [
+        2,
+        1
+      ],
+      "second_cycle_type": [
+        3,
+        1,
+        1,
+        1
+      ],
+      "direct_numerator": 0,
+      "direct_denominator": 1,
+      "formula_numerator": 0,
+      "formula_denominator": 1,
+      "passed": true
+    },
+    {
+      "a": 3,
+      "b": 3,
+      "V": "standard",
+      "W": "sign",
+      "first_cycle_type": [
+        2,
+        1
+      ],
+      "second_cycle_type": [
+        2,
+        2,
+        1,
+        1
+      ],
+      "direct_numerator": -16,
+      "direct_denominator": 1,
+      "formula_numerator": -16,
+      "formula_denominator": 1,
+      "passed": true
+    },
+    {
+      "a": 3,
+      "b": 3,
+      "V": "standard",
+      "W": "sign",
+      "first_cycle_type": [
+        2,
+        1
+      ],
+      "second_cycle_type": [
+        4,
+        1,
+        1
+      ],
+      "direct_numerator": 0,
+      "direct_denominator": 1,
+      "formula_numerator": 0,
+      "formula_denominator": 1,
+      "passed": true
+    },
+    {
+      "a": 3,
+      "b": 3,
+      "V": "standard",
+      "W": "sign",
+      "first_cycle_type": [
+        2,
+        1
+      ],
+      "second_cycle_type": [
+        3,
+        2,
+        1
+      ],
+      "direct_numerator": 0,
+      "direct_denominator": 1,
+      "formula_numerator": 0,
+      "formula_denominator": 1,
+      "passed": true
+    },
+    {
+      "a": 3,
+      "b": 3,
+      "V": "standard",
+      "W": "sign",
+      "first_cycle_type": [
+        2,
+        1
+      ],
+      "second_cycle_type": [
+        5,
+        1
+      ],
+      "direct_numerator": 0,
+      "direct_denominator": 1,
+      "formula_numerator": 0,
+      "formula_denominator": 1,
+      "passed": true
+    },
+    {
+      "a": 3,
+      "b": 3,
+      "V": "standard",
+      "W": "sign",
+      "first_cycle_type": [
+        2,
+        1
+      ],
+      "second_cycle_type": [
+        2,
+        2,
+        2
+      ],
+      "direct_numerator": 0,
+      "direct_denominator": 1,
+      "formula_numerator": 0,
+      "formula_denominator": 1,
+      "passed": true
+    },
+    {
+      "a": 3,
+      "b": 3,
+      "V": "standard",
+      "W": "sign",
+      "first_cycle_type": [
+        2,
+        1
+      ],
+      "second_cycle_type": [
+        4,
+        2
+      ],
+      "direct_numerator": 0,
+      "direct_denominator": 1,
+      "formula_numerator": 0,
+      "formula_denominator": 1,
+      "passed": true
+    },
+    {
+      "a": 3,
+      "b": 3,
+      "V": "standard",
+      "W": "sign",
+      "first_cycle_type": [
+        2,
+        1
+      ],
+      "second_cycle_type": [
+        3,
+        3
+      ],
+      "direct_numerator": 0,
+      "direct_denominator": 1,
+      "formula_numerator": 0,
+      "formula_denominator": 1,
+      "passed": true
+    },
+    {
+      "a": 3,
+      "b": 3,
+      "V": "standard",
+      "W": "sign",
+      "first_cycle_type": [
+        2,
+        1
+      ],
+      "second_cycle_type": [
+        6
+      ],
+      "direct_numerator": 0,
+      "direct_denominator": 1,
+      "formula_numerator": 0,
+      "formula_denominator": 1,
+      "passed": true
+    },
+    {
+      "a": 3,
+      "b": 3,
+      "V": "standard",
+      "W": "sign",
+      "first_cycle_type": [
+        3
+      ],
+      "second_cycle_type": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "direct_numerator": 0,
+      "direct_denominator": 1,
+      "formula_numerator": 0,
+      "formula_denominator": 1,
+      "passed": true
+    },
+    {
+      "a": 3,
+      "b": 3,
+      "V": "standard",
+      "W": "sign",
+      "first_cycle_type": [
+        3
+      ],
+      "second_cycle_type": [
+        2,
+        1,
+        1,
+        1,
+        1
+      ],
+      "direct_numerator": 0,
+      "direct_denominator": 1,
+      "formula_numerator": 0,
+      "formula_denominator": 1,
+      "passed": true
+    },
+    {
+      "a": 3,
+      "b": 3,
+      "V": "standard",
+      "W": "sign",
+      "first_cycle_type": [
+        3
+      ],
+      "second_cycle_type": [
+        3,
+        1,
+        1,
+        1
+      ],
+      "direct_numerator": 0,
+      "direct_denominator": 1,
+      "formula_numerator": 0,
+      "formula_denominator": 1,
+      "passed": true
+    },
+    {
+      "a": 3,
+      "b": 3,
+      "V": "standard",
+      "W": "sign",
+      "first_cycle_type": [
+        3
+      ],
+      "second_cycle_type": [
+        2,
+        2,
+        1,
+        1
+      ],
+      "direct_numerator": 0,
+      "direct_denominator": 1,
+      "formula_numerator": 0,
+      "formula_denominator": 1,
+      "passed": true
+    },
+    {
+      "a": 3,
+      "b": 3,
+      "V": "standard",
+      "W": "sign",
+      "first_cycle_type": [
+        3
+      ],
+      "second_cycle_type": [
+        4,
+        1,
+        1
+      ],
+      "direct_numerator": 0,
+      "direct_denominator": 1,
+      "formula_numerator": 0,
+      "formula_denominator": 1,
+      "passed": true
+    },
+    {
+      "a": 3,
+      "b": 3,
+      "V": "standard",
+      "W": "sign",
+      "first_cycle_type": [
+        3
+      ],
+      "second_cycle_type": [
+        3,
+        2,
+        1
+      ],
+      "direct_numerator": 0,
+      "direct_denominator": 1,
+      "formula_numerator": 0,
+      "formula_denominator": 1,
+      "passed": true
+    },
+    {
+      "a": 3,
+      "b": 3,
+      "V": "standard",
+      "W": "sign",
+      "first_cycle_type": [
+        3
+      ],
+      "second_cycle_type": [
+        5,
+        1
+      ],
+      "direct_numerator": 0,
+      "direct_denominator": 1,
+      "formula_numerator": 0,
+      "formula_denominator": 1,
+      "passed": true
+    },
+    {
+      "a": 3,
+      "b": 3,
+      "V": "standard",
+      "W": "sign",
+      "first_cycle_type": [
+        3
+      ],
+      "second_cycle_type": [
+        2,
+        2,
+        2
+      ],
+      "direct_numerator": 0,
+      "direct_denominator": 1,
+      "formula_numerator": 0,
+      "formula_denominator": 1,
+      "passed": true
+    },
+    {
+      "a": 3,
+      "b": 3,
+      "V": "standard",
+      "W": "sign",
+      "first_cycle_type": [
+        3
+      ],
+      "second_cycle_type": [
+        4,
+        2
+      ],
+      "direct_numerator": 0,
+      "direct_denominator": 1,
+      "formula_numerator": 0,
+      "formula_denominator": 1,
+      "passed": true
+    },
+    {
+      "a": 3,
+      "b": 3,
+      "V": "standard",
+      "W": "sign",
+      "first_cycle_type": [
+        3
+      ],
+      "second_cycle_type": [
+        3,
+        3
+      ],
+      "direct_numerator": 18,
+      "direct_denominator": 1,
+      "formula_numerator": 18,
+      "formula_denominator": 1,
+      "passed": true
+    },
+    {
+      "a": 3,
+      "b": 3,
+      "V": "standard",
+      "W": "sign",
+      "first_cycle_type": [
+        3
+      ],
+      "second_cycle_type": [
+        6
+      ],
+      "direct_numerator": 0,
+      "direct_denominator": 1,
+      "formula_numerator": 0,
+      "formula_denominator": 1,
+      "passed": true
+    },
+    {
+      "a": 3,
+      "b": 3,
+      "V": "standard",
+      "W": "standard",
+      "first_cycle_type": [
+        1,
+        1,
+        1
+      ],
+      "second_cycle_type": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "direct_numerator": 1440,
+      "direct_denominator": 1,
+      "formula_numerator": 1440,
+      "formula_denominator": 1,
+      "passed": true
+    },
+    {
+      "a": 3,
+      "b": 3,
+      "V": "standard",
+      "W": "standard",
+      "first_cycle_type": [
+        1,
+        1,
+        1
+      ],
+      "second_cycle_type": [
+        2,
+        1,
+        1,
+        1,
+        1
+      ],
+      "direct_numerator": 0,
+      "direct_denominator": 1,
+      "formula_numerator": 0,
+      "formula_denominator": 1,
+      "passed": true
+    },
+    {
+      "a": 3,
+      "b": 3,
+      "V": "standard",
+      "W": "standard",
+      "first_cycle_type": [
+        1,
+        1,
+        1
+      ],
+      "second_cycle_type": [
+        3,
+        1,
+        1,
+        1
+      ],
+      "direct_numerator": 0,
+      "direct_denominator": 1,
+      "formula_numerator": 0,
+      "formula_denominator": 1,
+      "passed": true
+    },
+    {
+      "a": 3,
+      "b": 3,
+      "V": "standard",
+      "W": "standard",
+      "first_cycle_type": [
+        1,
+        1,
+        1
+      ],
+      "second_cycle_type": [
+        2,
+        2,
+        1,
+        1
+      ],
+      "direct_numerator": 0,
+      "direct_denominator": 1,
+      "formula_numerator": 0,
+      "formula_denominator": 1,
+      "passed": true
+    },
+    {
+      "a": 3,
+      "b": 3,
+      "V": "standard",
+      "W": "standard",
+      "first_cycle_type": [
+        1,
+        1,
+        1
+      ],
+      "second_cycle_type": [
+        4,
+        1,
+        1
+      ],
+      "direct_numerator": 0,
+      "direct_denominator": 1,
+      "formula_numerator": 0,
+      "formula_denominator": 1,
+      "passed": true
+    },
+    {
+      "a": 3,
+      "b": 3,
+      "V": "standard",
+      "W": "standard",
+      "first_cycle_type": [
+        1,
+        1,
+        1
+      ],
+      "second_cycle_type": [
+        3,
+        2,
+        1
+      ],
+      "direct_numerator": 0,
+      "direct_denominator": 1,
+      "formula_numerator": 0,
+      "formula_denominator": 1,
+      "passed": true
+    },
+    {
+      "a": 3,
+      "b": 3,
+      "V": "standard",
+      "W": "standard",
+      "first_cycle_type": [
+        1,
+        1,
+        1
+      ],
+      "second_cycle_type": [
+        5,
+        1
+      ],
+      "direct_numerator": 0,
+      "direct_denominator": 1,
+      "formula_numerator": 0,
+      "formula_denominator": 1,
+      "passed": true
+    },
+    {
+      "a": 3,
+      "b": 3,
+      "V": "standard",
+      "W": "standard",
+      "first_cycle_type": [
+        1,
+        1,
+        1
+      ],
+      "second_cycle_type": [
+        2,
+        2,
+        2
+      ],
+      "direct_numerator": 0,
+      "direct_denominator": 1,
+      "formula_numerator": 0,
+      "formula_denominator": 1,
+      "passed": true
+    },
+    {
+      "a": 3,
+      "b": 3,
+      "V": "standard",
+      "W": "standard",
+      "first_cycle_type": [
+        1,
+        1,
+        1
+      ],
+      "second_cycle_type": [
+        4,
+        2
+      ],
+      "direct_numerator": 0,
+      "direct_denominator": 1,
+      "formula_numerator": 0,
+      "formula_denominator": 1,
+      "passed": true
+    },
+    {
+      "a": 3,
+      "b": 3,
+      "V": "standard",
+      "W": "standard",
+      "first_cycle_type": [
+        1,
+        1,
+        1
+      ],
+      "second_cycle_type": [
+        3,
+        3
+      ],
+      "direct_numerator": 0,
+      "direct_denominator": 1,
+      "formula_numerator": 0,
+      "formula_denominator": 1,
+      "passed": true
+    },
+    {
+      "a": 3,
+      "b": 3,
+      "V": "standard",
+      "W": "standard",
+      "first_cycle_type": [
+        1,
+        1,
+        1
+      ],
+      "second_cycle_type": [
+        6
+      ],
+      "direct_numerator": 0,
+      "direct_denominator": 1,
+      "formula_numerator": 0,
+      "formula_denominator": 1,
+      "passed": true
+    },
+    {
+      "a": 3,
+      "b": 3,
+      "V": "standard",
+      "W": "standard",
+      "first_cycle_type": [
+        2,
+        1
+      ],
+      "second_cycle_type": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "direct_numerator": 0,
+      "direct_denominator": 1,
+      "formula_numerator": 0,
+      "formula_denominator": 1,
+      "passed": true
+    },
+    {
+      "a": 3,
+      "b": 3,
+      "V": "standard",
+      "W": "standard",
+      "first_cycle_type": [
+        2,
+        1
+      ],
+      "second_cycle_type": [
+        2,
+        1,
+        1,
+        1,
+        1
+      ],
+      "direct_numerator": 0,
+      "direct_denominator": 1,
+      "formula_numerator": 0,
+      "formula_denominator": 1,
+      "passed": true
+    },
+    {
+      "a": 3,
+      "b": 3,
+      "V": "standard",
+      "W": "standard",
+      "first_cycle_type": [
+        2,
+        1
+      ],
+      "second_cycle_type": [
+        3,
+        1,
+        1,
+        1
+      ],
+      "direct_numerator": 0,
+      "direct_denominator": 1,
+      "formula_numerator": 0,
+      "formula_denominator": 1,
+      "passed": true
+    },
+    {
+      "a": 3,
+      "b": 3,
+      "V": "standard",
+      "W": "standard",
+      "first_cycle_type": [
+        2,
+        1
+      ],
+      "second_cycle_type": [
+        2,
+        2,
+        1,
+        1
+      ],
+      "direct_numerator": 0,
+      "direct_denominator": 1,
+      "formula_numerator": 0,
+      "formula_denominator": 1,
+      "passed": true
+    },
+    {
+      "a": 3,
+      "b": 3,
+      "V": "standard",
+      "W": "standard",
+      "first_cycle_type": [
+        2,
+        1
+      ],
+      "second_cycle_type": [
+        4,
+        1,
+        1
+      ],
+      "direct_numerator": 0,
+      "direct_denominator": 1,
+      "formula_numerator": 0,
+      "formula_denominator": 1,
+      "passed": true
+    },
+    {
+      "a": 3,
+      "b": 3,
+      "V": "standard",
+      "W": "standard",
+      "first_cycle_type": [
+        2,
+        1
+      ],
+      "second_cycle_type": [
+        3,
+        2,
+        1
+      ],
+      "direct_numerator": 0,
+      "direct_denominator": 1,
+      "formula_numerator": 0,
+      "formula_denominator": 1,
+      "passed": true
+    },
+    {
+      "a": 3,
+      "b": 3,
+      "V": "standard",
+      "W": "standard",
+      "first_cycle_type": [
+        2,
+        1
+      ],
+      "second_cycle_type": [
+        5,
+        1
+      ],
+      "direct_numerator": 0,
+      "direct_denominator": 1,
+      "formula_numerator": 0,
+      "formula_denominator": 1,
+      "passed": true
+    },
+    {
+      "a": 3,
+      "b": 3,
+      "V": "standard",
+      "W": "standard",
+      "first_cycle_type": [
+        2,
+        1
+      ],
+      "second_cycle_type": [
+        2,
+        2,
+        2
+      ],
+      "direct_numerator": 0,
+      "direct_denominator": 1,
+      "formula_numerator": 0,
+      "formula_denominator": 1,
+      "passed": true
+    },
+    {
+      "a": 3,
+      "b": 3,
+      "V": "standard",
+      "W": "standard",
+      "first_cycle_type": [
+        2,
+        1
+      ],
+      "second_cycle_type": [
+        4,
+        2
+      ],
+      "direct_numerator": 0,
+      "direct_denominator": 1,
+      "formula_numerator": 0,
+      "formula_denominator": 1,
+      "passed": true
+    },
+    {
+      "a": 3,
+      "b": 3,
+      "V": "standard",
+      "W": "standard",
+      "first_cycle_type": [
+        2,
+        1
+      ],
+      "second_cycle_type": [
+        3,
+        3
+      ],
+      "direct_numerator": 0,
+      "direct_denominator": 1,
+      "formula_numerator": 0,
+      "formula_denominator": 1,
+      "passed": true
+    },
+    {
+      "a": 3,
+      "b": 3,
+      "V": "standard",
+      "W": "standard",
+      "first_cycle_type": [
+        2,
+        1
+      ],
+      "second_cycle_type": [
+        6
+      ],
+      "direct_numerator": 0,
+      "direct_denominator": 1,
+      "formula_numerator": 0,
+      "formula_denominator": 1,
+      "passed": true
+    },
+    {
+      "a": 3,
+      "b": 3,
+      "V": "standard",
+      "W": "standard",
+      "first_cycle_type": [
+        3
+      ],
+      "second_cycle_type": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "direct_numerator": 0,
+      "direct_denominator": 1,
+      "formula_numerator": 0,
+      "formula_denominator": 1,
+      "passed": true
+    },
+    {
+      "a": 3,
+      "b": 3,
+      "V": "standard",
+      "W": "standard",
+      "first_cycle_type": [
+        3
+      ],
+      "second_cycle_type": [
+        2,
+        1,
+        1,
+        1,
+        1
+      ],
+      "direct_numerator": 0,
+      "direct_denominator": 1,
+      "formula_numerator": 0,
+      "formula_denominator": 1,
+      "passed": true
+    },
+    {
+      "a": 3,
+      "b": 3,
+      "V": "standard",
+      "W": "standard",
+      "first_cycle_type": [
+        3
+      ],
+      "second_cycle_type": [
+        3,
+        1,
+        1,
+        1
+      ],
+      "direct_numerator": 0,
+      "direct_denominator": 1,
+      "formula_numerator": 0,
+      "formula_denominator": 1,
+      "passed": true
+    },
+    {
+      "a": 3,
+      "b": 3,
+      "V": "standard",
+      "W": "standard",
+      "first_cycle_type": [
+        3
+      ],
+      "second_cycle_type": [
+        2,
+        2,
+        1,
+        1
+      ],
+      "direct_numerator": 0,
+      "direct_denominator": 1,
+      "formula_numerator": 0,
+      "formula_denominator": 1,
+      "passed": true
+    },
+    {
+      "a": 3,
+      "b": 3,
+      "V": "standard",
+      "W": "standard",
+      "first_cycle_type": [
+        3
+      ],
+      "second_cycle_type": [
+        4,
+        1,
+        1
+      ],
+      "direct_numerator": 0,
+      "direct_denominator": 1,
+      "formula_numerator": 0,
+      "formula_denominator": 1,
+      "passed": true
+    },
+    {
+      "a": 3,
+      "b": 3,
+      "V": "standard",
+      "W": "standard",
+      "first_cycle_type": [
+        3
+      ],
+      "second_cycle_type": [
+        3,
+        2,
+        1
+      ],
+      "direct_numerator": 0,
+      "direct_denominator": 1,
+      "formula_numerator": 0,
+      "formula_denominator": 1,
+      "passed": true
+    },
+    {
+      "a": 3,
+      "b": 3,
+      "V": "standard",
+      "W": "standard",
+      "first_cycle_type": [
+        3
+      ],
+      "second_cycle_type": [
+        5,
+        1
+      ],
+      "direct_numerator": 0,
+      "direct_denominator": 1,
+      "formula_numerator": 0,
+      "formula_denominator": 1,
+      "passed": true
+    },
+    {
+      "a": 3,
+      "b": 3,
+      "V": "standard",
+      "W": "standard",
+      "first_cycle_type": [
+        3
+      ],
+      "second_cycle_type": [
+        2,
+        2,
+        2
+      ],
+      "direct_numerator": 0,
+      "direct_denominator": 1,
+      "formula_numerator": 0,
+      "formula_denominator": 1,
+      "passed": true
+    },
+    {
+      "a": 3,
+      "b": 3,
+      "V": "standard",
+      "W": "standard",
+      "first_cycle_type": [
+        3
+      ],
+      "second_cycle_type": [
+        4,
+        2
+      ],
+      "direct_numerator": 0,
+      "direct_denominator": 1,
+      "formula_numerator": 0,
+      "formula_denominator": 1,
+      "passed": true
+    },
+    {
+      "a": 3,
+      "b": 3,
+      "V": "standard",
+      "W": "standard",
+      "first_cycle_type": [
+        3
+      ],
+      "second_cycle_type": [
+        3,
+        3
+      ],
+      "direct_numerator": -18,
+      "direct_denominator": 1,
+      "formula_numerator": -18,
+      "formula_denominator": 1,
+      "passed": true
+    },
+    {
+      "a": 3,
+      "b": 3,
+      "V": "standard",
+      "W": "standard",
+      "first_cycle_type": [
+        3
+      ],
+      "second_cycle_type": [
+        6
+      ],
+      "direct_numerator": 0,
+      "direct_denominator": 1,
+      "formula_numerator": 0,
+      "formula_denominator": 1,
+      "passed": true
+    }
+  ]
+}
