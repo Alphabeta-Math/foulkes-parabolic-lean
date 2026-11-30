@@ -1,0 +1,2 @@
+import FoulkesBranching.RisingFactorialRatioPolynomial
+#print axioms RisingFactorialRatioPolynomial

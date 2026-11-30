@@ -1,0 +1,21 @@
+import Mathlib.LinearAlgebra.UnitaryGroup
+import TauCeti.RepresentationTheory.ClassicalGroups.Weight.Differential
+import TauCeti.Algebra.AlgebraicGroup.Tangent.Antipode
+
+open TauCeti WithConv
+#check TauCeti.eq_of_forall_algHom_apply_eq
+#check SeparatingDual.eq_iff_forall_dual_eq
+#check Derivation.apply_antipode
+#check HopfAlgebra.antipodeAlgHom
+#check HopfAlgebra.antipodeAlgHom_apply
+#check SymmetricAlgebra.antipode_ι
+#check Comodule.apply_matrixCoefficient
+#check GeneralLinear.mapDomain_rootSubgroupCoordinateMap
+#check BialgHom.mapDomain_apply
+#check TauCeti.algEquivSelf_derivationComp_apply
+#check AdditiveGroup.toAdd_gaPointsMulEquiv
+#check AdditiveGroup.gaTangentLinearEquiv
+#check Matrix.single_neg
+#check LinearMap.neg_apply
+#check transvectionWeylElement_inv
+#check transvectionWeylElement_mul_transvectionUnit_mul_inv_self

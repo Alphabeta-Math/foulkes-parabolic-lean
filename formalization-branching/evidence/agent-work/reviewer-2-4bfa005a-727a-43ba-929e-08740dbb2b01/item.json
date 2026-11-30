@@ -1,0 +1,21 @@
+{
+  "id": "BranchingRaisingCoefficient",
+  "title": "Exact branching raising coefficient",
+  "article": {
+    "statement": "All indices for $GL_m$ are zero based. Let $\\gamma_0\\ge\\cdots\\ge\n\\gamma_{m-1}\\ge0$ be integers, $m\\ge2$, and let $V=L_\\gamma$ carry a\npositive $U(m)$-invariant Hermitian form, with $E_{ij}^*=E_{ji}$. Put\n$F=E_{10}$, $E=E_{01}$, $H=E_{00}-E_{11}$, and\n\\[\n W=\\exp(F)\\exp(-E)\\exp(F).\n\\]\nOn the first two coordinates $W$ is the unitary matrix\n$\\left(\\begin{smallmatrix}0&-1\\\\1&0\\end{smallmatrix}\\right)$.\nFor an empty product or sum below use one or zero, respectively.\n\nChoose integers $c_j$ for $2\\le j\\le m-1$ with\n\\[\n \\gamma_{j-1}\\ge c_j\\ge\\gamma_j.\n\\]\nDefine\n\\[\n p=\\gamma_0-\\gamma_1,\\quad s_j=c_j-\\gamma_j,\\quad\n S=\\sum_{j=2}^{m-1}s_j,\\quad k=p-S,\\quad\n b_j=\\gamma_1-c_j+j,\\quad a_j=b_j+s_j=\\gamma_1-\\gamma_j+j.\n\\]\nAssume $k\\ge0$. Each $b_j\\ge j\\ge2$.\n\nOrder the coordinates as $1,2,\\ldots,m-1,0$. Then $F$ becomes the\nmatrix unit $E_{1m}$ in one-based notation. Apply Molev's explicit\nbranching construction [1, Theorem 2.1, Lemma 2.6, Theorem 2.7,\nLemma 2.13]. Write $\\xi_B$ for its highest vector of Levi type\n$(B,c_2,\\ldots,c_{m-1})$, where $\\gamma_1\\le B\\le\\gamma_0$.\n\nThe first raising operator is $z_{1m}=E_{1m}$, and Lemma 2.13 gives\n\\[\n F\\xi_B=A_B\\xi_{B+1},\\qquad\n A_B=(\\gamma_0-B)\\prod_{i=1}^{m-1}(B-\\gamma_i+i).\n\\tag{1}\n\\]\nThis formula is used for $B<\\gamma_0$, and $F\\xi_{\\gamma_0}=0$.\nThere is no projection or tensor-factor identification in (1):\n$[E_{ij},F]=0$ for $1\\le i<j\\le m-1$.",
+    "locator": "Ian Xiao, A root-string moment proof of branching nonvanishing, p. 2, Exact branching input and the moment formula, equation (1), citing Molev Lemma 2.13; conventions p. 1",
+    "url": "https://raw.githubusercontent.com/Alphabeta-Math/foulkes-parabolic-lean/28c7b0d0a89b0d789460d0dcf6c90b8c47be669d/english/general-branching-overlap.pdf#page=2"
+  },
+  "kind": "theorem",
+  "main": true,
+  "portal": null,
+  "deps": [],
+  "external": [
+    "GelfandTsetlinLines",
+    "WeylBranchMultiplicity",
+    "InterlacingMembership",
+    "WeylDifferential",
+    "BlockRestrictionDifferential",
+    "MatrixUnitProducts"
+  ]
+}

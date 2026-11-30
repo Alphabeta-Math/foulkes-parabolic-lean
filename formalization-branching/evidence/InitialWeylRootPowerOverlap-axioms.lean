@@ -1,0 +1,2 @@
+import FoulkesBranching.InitialWeylRootPowerOverlap
+#print axioms InitialWeylRootPowerOverlap

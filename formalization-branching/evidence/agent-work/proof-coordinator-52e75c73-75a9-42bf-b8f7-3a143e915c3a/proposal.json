@@ -1,0 +1,367 @@
+{
+  "routes": [
+    {
+      "id": "MolevNormalizedLowererHighestness",
+      "deps": [],
+      "available": [
+        {
+          "module": "TauCeti.Algebra.Lie.Matrix.Single",
+          "declaration": "Matrix.lie_single_single",
+          "revision": "b2350004c40546f72a9ed4f47921b94b9517174e",
+          "url": "https://github.com/TauCetiProject/TauCeti/blob/b2350004c40546f72a9ed4f47921b94b9517174e/TauCeti/Algebra/Lie/Matrix/Single.lean#L36",
+          "use": "The two Kronecker terms of the matrix-unit Lie bracket for any finite decidable index type and ring of entries. The narrow module can be connected if using this declaration directly. The retained matrix-product proof gives the same bracket under the current header."
+        },
+        {
+          "module": "Mathlib.Algebra.Lie.Basic",
+          "declaration": "LieHom.map_lie",
+          "revision": "048fffa1dbcd080d3058fab41d8c188168595c22",
+          "url": "https://github.com/leanprover-community/mathlib4/blob/048fffa1dbcd080d3058fab41d8c188168595c22/Mathlib/Algebra/Lie/Basic.lean#L367",
+          "use": "Applies the bracket calculation to the actual endomorphism-valued Lie homomorphism."
+        },
+        {
+          "module": "Mathlib.Data.Finset.Powerset",
+          "declaration": "Finset.mem_powerset",
+          "revision": "048fffa1dbcd080d3058fab41d8c188168595c22",
+          "url": "https://github.com/leanprover-community/mathlib4/blob/048fffa1dbcd080d3058fab41d8c188168595c22/Mathlib/Data/Finset/Powerset.lean#L36",
+          "use": "Membership gives precisely the subset condition in the symbolic chain interval."
+        },
+        {
+          "module": "Mathlib.Data.Finset.Powerset",
+          "declaration": "Finset.powerset_insert",
+          "revision": "048fffa1dbcd080d3058fab41d8c188168595c22",
+          "url": "https://github.com/leanprover-community/mathlib4/blob/048fffa1dbcd080d3058fab41d8c188168595c22/Mathlib/Data/Finset/Powerset.lean#L110",
+          "use": "Splits the powerset into chains with and without a selected index. Prove disjointness for the uninserted base interval when applying a sum split."
+        },
+        {
+          "module": "Mathlib.Data.Finset.Sort",
+          "declaration": "Finset.mem_sort",
+          "revision": "048fffa1dbcd080d3058fab41d8c188168595c22",
+          "url": "https://github.com/leanprover-community/mathlib4/blob/048fffa1dbcd080d3058fab41d8c188168595c22/Mathlib/Data/Finset/Sort.lean#L110",
+          "use": "Transfers chain membership from the sorted list to its original finset."
+        },
+        {
+          "module": "Mathlib.Data.Finset.Sort",
+          "declaration": "Finset.sort_cons",
+          "revision": "048fffa1dbcd080d3058fab41d8c188168595c22",
+          "url": "https://github.com/leanprover-community/mathlib4/blob/048fffa1dbcd080d3058fab41d8c188168595c22/Mathlib/Data/Finset/Sort.lean#L117",
+          "use": "A fresh element preceding a sorted finite set can be exposed on the left of the list."
+        }
+      ],
+      "approach": "Use BranchingPrerequisiteTypes.MolevNormalizedLowererHighestnessType as the exact interface to elaborate. The retained prototype at the installed pins specifies a Lie action on a complex module, the upper-left Levi, its integral weight and positive-root hypotheses, and the precise lowerer. Its type was checked in the shared slot. Use that same finite-set sum and List.zipWith factor order. Keep the right Cartan factors, the empty chain and the last axis as in (2.10). file:///home/lazyinspirit/Projects/foulkes-parabolic-lean/formalization-branching/evidence/agent-work/proof-main-fe4ce278-cc28-4a5a-9da0-b75f03d28320/PrerequisiteTypes.lean Next check the effect of one adjacent Levi root E_(a,a+1) on the normalized lowerer applied to an arbitrary simultaneous weight vector killed by Levi positives. Evaluate the right Cartan factors on v as products of the scalar differences ν_i−ν_j, where ν_j=μ_j−j+1 in one-based coordinates. Use the matrix-unit bracket and induction over the symbolic ordered path. If a<i the bracket vanishes. If a=i, match the paths differing by a+1. The bracket at the edge (a+1,a) contributes H_a−H_(a+1) acting on the suffix. That suffix has lowered μ_(a+1) by one, so this factor is ν_a−ν_(a+1) and cancels the other path. If i<a, split each powerset sum by membership of a and a+1 and keep the shared remainder symbolic. Neither-inclusion contributes a zero bracket and the two single-inclusion contributions share a root word with opposite signs. Their coefficient difference cancels the both-inclusion contribution, with the same +1 shift on the suffix. Use membership and sorted-list lemmas to justify the reindexing before simplifying individual coefficients. Then generate all positive Levi roots from adjacent ones via brackets. The earlier support diagonal_chain and lowering_weight verify the suffix weight mechanism in the cyclic frame. The missing new work is the path cancellation for positive roots. Keep it separate from the weight computation already available to the consumer. file:///home/lazyinspirit/Projects/foulkes-parabolic-lean/formalization-branching/evidence/agent-work/proof-main-fe4ce278-cc28-4a5a-9da0-b75f03d28320/CheckedSupport.lean https://arxiv.org/pdf/math/0211289v2#page=13"
+    },
+    {
+      "id": "MolevCapelliScalarAction",
+      "deps": [],
+      "available": [
+        {
+          "module": "TauCeti.Algebra.Lie.Matrix.Single",
+          "declaration": "Matrix.lie_single_single",
+          "revision": "b2350004c40546f72a9ed4f47921b94b9517174e",
+          "url": "https://github.com/TauCetiProject/TauCeti/blob/b2350004c40546f72a9ed4f47921b94b9517174e/TauCeti/Algebra/Lie/Matrix/Single.lean#L36",
+          "use": "The two Kronecker terms of the matrix-unit Lie bracket for any finite decidable index type and ring of entries. The narrow module can be connected if using this declaration directly. The retained matrix-product proof gives the same bracket under the current header."
+        },
+        {
+          "module": "Mathlib.Algebra.Lie.Basic",
+          "declaration": "LieHom.map_lie",
+          "revision": "048fffa1dbcd080d3058fab41d8c188168595c22",
+          "url": "https://github.com/leanprover-community/mathlib4/blob/048fffa1dbcd080d3058fab41d8c188168595c22/Mathlib/Algebra/Lie/Basic.lean#L367",
+          "use": "Applies the bracket calculation to the actual endomorphism-valued Lie homomorphism."
+        },
+        {
+          "module": "Mathlib.LinearAlgebra.ExteriorAlgebra.Basic",
+          "declaration": "ExteriorAlgebra.ι_sq_zero",
+          "revision": "048fffa1dbcd080d3058fab41d8c188168595c22",
+          "url": "https://github.com/leanprover-community/mathlib4/blob/048fffa1dbcd080d3058fab41d8c188168595c22/Mathlib/LinearAlgebra/ExteriorAlgebra/Basic.lean#L90",
+          "use": "Each exterior generator squares to zero."
+        },
+        {
+          "module": "Mathlib.LinearAlgebra.ExteriorAlgebra.Basic",
+          "declaration": "ExteriorAlgebra.ι_add_mul_swap",
+          "revision": "048fffa1dbcd080d3058fab41d8c188168595c22",
+          "url": "https://github.com/leanprover-community/mathlib4/blob/048fffa1dbcd080d3058fab41d8c188168595c22/Mathlib/LinearAlgebra/ExteriorAlgebra/Basic.lean#L247",
+          "use": "Adjacent exterior generators anticommute."
+        },
+        {
+          "module": "Mathlib.LinearAlgebra.ExteriorAlgebra.Basic",
+          "declaration": "ExteriorAlgebra.ιMulti_apply",
+          "revision": "048fffa1dbcd080d3058fab41d8c188168595c22",
+          "url": "https://github.com/leanprover-community/mathlib4/blob/048fffa1dbcd080d3058fab41d8c188168595c22/Mathlib/LinearAlgebra/ExteriorAlgebra/Basic.lean#L300",
+          "use": "Turns the alternating exterior product back into an ordered List.ofFn product."
+        },
+        {
+          "module": "Mathlib.LinearAlgebra.ExteriorAlgebra.Basis",
+          "declaration": "Module.Basis.ExteriorAlgebra",
+          "revision": "048fffa1dbcd080d3058fab41d8c188168595c22",
+          "url": "https://github.com/leanprover-community/mathlib4/blob/048fffa1dbcd080d3058fab41d8c188168595c22/Mathlib/LinearAlgebra/ExteriorAlgebra/Basis.lean#L32",
+          "use": "The exterior basis is indexed by finite subsets of the original basis. Use the coordinate of univ to extract the ordered top wedge coefficient."
+        },
+        {
+          "module": "Mathlib.LinearAlgebra.ExteriorAlgebra.Basis",
+          "declaration": "ExteriorAlgebra.basis_apply_ofCard",
+          "revision": "048fffa1dbcd080d3058fab41d8c188168595c22",
+          "url": "https://github.com/leanprover-community/mathlib4/blob/048fffa1dbcd080d3058fab41d8c188168595c22/Mathlib/LinearAlgebra/ExteriorAlgebra/Basis.lean#L41",
+          "use": "Identifies the finite-set basis vector with the ordered wedge, including the top finite set."
+        },
+        {
+          "module": "Mathlib.RingTheory.TensorProduct.Basic",
+          "declaration": "Algebra.TensorProduct.tmul_mul_tmul",
+          "revision": "048fffa1dbcd080d3058fab41d8c188168595c22",
+          "url": "https://github.com/leanprover-community/mathlib4/blob/048fffa1dbcd080d3058fab41d8c188168595c22/Mathlib/RingTheory/TensorProduct/Basic.lean#L101",
+          "use": "Multiplication of pure tensors keeps the endomorphism factors in their original order."
+        },
+        {
+          "module": "Mathlib.LinearAlgebra.TensorProduct.Map",
+          "declaration": "TensorProduct.map",
+          "revision": "048fffa1dbcd080d3058fab41d8c188168595c22",
+          "url": "https://github.com/leanprover-community/mathlib4/blob/048fffa1dbcd080d3058fab41d8c188168595c22/Mathlib/LinearAlgebra/TensorProduct/Map.lean#L56",
+          "use": "Applies a linear top-wedge coordinate on the exterior factor and the identity on endomorphisms."
+        }
+      ],
+      "approach": "Use the checked BranchingPrerequisiteTypes.MolevCapelliScalarActionType interface. It has a matrix Lie homomorphism, a top vector with diagonal weight and all positive roots zero, and cyclic generation as stability of submodules. Its Capelli determinant sums over permutations with their sign and multiplies in increasing column order with zero-based shifts u−j. Fix u throughout each argument. The checked type fixes the operator expression independently of the route for its proof. file:///home/lazyinspirit/Projects/foulkes-parabolic-lean/formalization-branching/evidence/agent-work/proof-main-fe4ce278-cc28-4a5a-9da0-b75f03d28320/PrerequisiteTypes.lean A route to centrality works in the exterior algebra of the coordinate space tensored with Module.End. Put η_j(t)=∑_i θ_i(E_ij+tδ_ij·1), where θ_i are the exterior generators. First check the two-column identity η_j(t+1)η_k(t)=−η_k(t+1)η_j(t) using the two matrix-unit bracket terms and the anticommutation rule for θ. Keep sums symbolic and compare coefficients before expanding the determinant. With j=k this makes a repeated column vanish over ℂ. Then check a product lemma for shifting the labels by adjacent swaps while keeping the parameter shift attached to its column position. Extend the commutator with E_ab by the derivation on the exterior factor θ_i↦−δ_(i,a)θ_b. The combined derivation on η_j is −δ_(j,a)η_b with the same parameter. For a≠b a column replacement repeats b and gives zero. For a=b the column contribution is minus the product and equals the exterior derivation of the top wedge factor, leaving the endomorphism commutator zero. Extract the top wedge coefficient using the finite-set exterior basis. Match it to the exact signed column determinant using ordered factor products and alternating reordering. This proves commutation with every E_ab and still needs to be connected in Lean. On top, for each nonidentity permutation use its largest moved column j. Columns greater than j act by diagonal scalars, while σ(j)<j gives a positive root on top. Only the identity permutation contributes. Finally use the kernel of C_m(u) minus the proposed scalar map. It contains top and is stable under all matrix units by the proved commutator, so cyclic generation makes it top. Gelfand trace-power eigenvalues concern a different expression and would need a separate identification before supplying the determinant. The route here uses the checked exterior and matrix APIs and a local centrality proof. https://arxiv.org/pdf/math/0211289v2#page=18"
+    },
+    {
+      "id": "MolevCapelliRaiseLowerEvaluation",
+      "deps": [],
+      "available": [
+        {
+          "module": "TauCeti.Algebra.Lie.Matrix.Single",
+          "declaration": "Matrix.lie_single_single",
+          "revision": "b2350004c40546f72a9ed4f47921b94b9517174e",
+          "url": "https://github.com/TauCetiProject/TauCeti/blob/b2350004c40546f72a9ed4f47921b94b9517174e/TauCeti/Algebra/Lie/Matrix/Single.lean#L36",
+          "use": "The two Kronecker terms of the matrix-unit Lie bracket for any finite decidable index type and ring of entries. The narrow module can be connected if using this declaration directly. The retained matrix-product proof gives the same bracket under the current header."
+        },
+        {
+          "module": "Mathlib.Algebra.Lie.Basic",
+          "declaration": "LieHom.map_lie",
+          "revision": "048fffa1dbcd080d3058fab41d8c188168595c22",
+          "url": "https://github.com/leanprover-community/mathlib4/blob/048fffa1dbcd080d3058fab41d8c188168595c22/Mathlib/Algebra/Lie/Basic.lean#L367",
+          "use": "Applies the bracket calculation to the actual endomorphism-valued Lie homomorphism."
+        },
+        {
+          "module": "Mathlib.Data.Finset.Powerset",
+          "declaration": "Finset.mem_powerset",
+          "revision": "048fffa1dbcd080d3058fab41d8c188168595c22",
+          "url": "https://github.com/leanprover-community/mathlib4/blob/048fffa1dbcd080d3058fab41d8c188168595c22/Mathlib/Data/Finset/Powerset.lean#L36",
+          "use": "Membership gives precisely the subset condition in the symbolic chain interval."
+        },
+        {
+          "module": "Mathlib.Data.Finset.Powerset",
+          "declaration": "Finset.powerset_insert",
+          "revision": "048fffa1dbcd080d3058fab41d8c188168595c22",
+          "url": "https://github.com/leanprover-community/mathlib4/blob/048fffa1dbcd080d3058fab41d8c188168595c22/Mathlib/Data/Finset/Powerset.lean#L110",
+          "use": "Splits the powerset into chains with and without a selected index. Prove disjointness for the uninserted base interval when applying a sum split."
+        },
+        {
+          "module": "Mathlib.Data.Finset.Sort",
+          "declaration": "Finset.mem_sort",
+          "revision": "048fffa1dbcd080d3058fab41d8c188168595c22",
+          "url": "https://github.com/leanprover-community/mathlib4/blob/048fffa1dbcd080d3058fab41d8c188168595c22/Mathlib/Data/Finset/Sort.lean#L110",
+          "use": "Transfers chain membership from the sorted list to its original finset."
+        },
+        {
+          "module": "Mathlib.Data.Finset.Sort",
+          "declaration": "Finset.sort_cons",
+          "revision": "048fffa1dbcd080d3058fab41d8c188168595c22",
+          "url": "https://github.com/leanprover-community/mathlib4/blob/048fffa1dbcd080d3058fab41d8c188168595c22/Mathlib/Data/Finset/Sort.lean#L117",
+          "use": "A fresh element preceding a sorted finite set can be exposed on the left of the list."
+        }
+      ],
+      "approach": "Use the shared checked BranchingPrerequisiteTypes.MolevCapelliRaiseLowerEvaluationType interface. It is an equality on the supplied Levi-highest vector for an arbitrary matrix Lie action, with a dominant integral Levi row. The exact right-ordered complement factors are fixed. The raiser lists its internal indices in decreasing order and the lowerer in increasing order. This instance of (2.25) uses the scalar U_i=1−ν_i, ν_i=μ_i−i+1 in one-based coordinates. The closed type was checked at the native pins. file:///home/lazyinspirit/Projects/foulkes-parabolic-lean/formalization-branching/evidence/agent-work/proof-main-fe4ce278-cc28-4a5a-9da0-b75f03d28320/PrerequisiteTypes.lean As a sign and ordering check on the intended proof, in ambient rank two reduce the two column terms at U_1 on v. The diagonal product becomes (E_22−μ_1)v, since E_11 and E_22 commute. The other term is −E_21 E_12 v. The commutator [E_12,E_21]=E_11−E_22 gives −E_12 E_21 v, the claimed raise-after-lower expression. For arbitrary rank, isolate Molev (2.23) on the given highest vector as a local normal-ordering lemma, or prove its specialization at U_i directly. To check the normal ordering, split the column sum by the last-row and last-column occurrences. Commute positive Levi roots to the far right using the two matrix-unit bracket terms, where they annihilate v. Identify the surviving ordered chains with the zipWith lowerer and raiser by grouping the path and complement. Keep right Cartan factors until they act on the same Levi weight vector. The target interpolation formula has diagonal contribution (u+E_mm)∏_j(u+ν_j−1) acting on v, minus the ordered raise-after-lower terms with coefficients ∏_(j≠l)(u+ν_j−1)/(ν_l−ν_j). Check this reduction at symbolic column length rather than expanding the whole permutation sum at a concrete rank. Producing this local reduction is the missing proof. Distinctness of ν follows from weak decrease of μ and strict index shift. At U_i the diagonal term and all summands indexed by l≠i vanish. Each remaining factor for l=i equals −1, and the preceding minus sign gives (−1)^(m−1). Verify the equality on v with ordinary complex scalars, avoiding Cartan denominators on unconstrained intermediate vectors. If using the published projector presentation, supply its finite-action and denominator justifications in this module before applying (2.23). The scalar-action endpoint has a different full cyclic-top hypothesis and supplies no proof of this evaluation for an arbitrary Levi-highest vector. These tasks can proceed independently. https://arxiv.org/pdf/math/0211289v2#page=19"
+    },
+    {
+      "id": "BranchingRaisingCoefficient",
+      "deps": [
+        "MolevNormalizedLowererHighestness",
+        "MolevCapelliScalarAction",
+        "MolevCapelliRaiseLowerEvaluation"
+      ],
+      "available": [
+        {
+          "module": "TauCeti.RepresentationTheory.ClassicalGroups.Rational",
+          "declaration": "TauCeti.IsPolynomialRep",
+          "revision": "b2350004c40546f72a9ed4f47921b94b9517174e",
+          "url": "https://github.com/TauCetiProject/TauCeti/blob/b2350004c40546f72a9ed4f47921b94b9517174e/TauCeti/RepresentationTheory/ClassicalGroups/Rational.lean#L117",
+          "use": "The exact group-level polynomiality predicate in the reviewed statement. Exported through Differential.Basic."
+        },
+        {
+          "module": "TauCeti.RepresentationTheory.ClassicalGroups.Rational",
+          "declaration": "TauCeti.IsPolynomialRep.isRationalRep",
+          "revision": "b2350004c40546f72a9ed4f47921b94b9517174e",
+          "url": "https://github.com/TauCetiProject/TauCeti/blob/b2350004c40546f72a9ed4f47921b94b9517174e/TauCeti/RepresentationTheory/ClassicalGroups/Rational.lean#L218",
+          "use": "The reviewed proof converts the polynomiality hypothesis for the same representation into rationality before differentiating."
+        },
+        {
+          "module": "TauCeti.RepresentationTheory.ClassicalGroups.Differential.Basic",
+          "declaration": "TauCeti.IsRationalRep.differential",
+          "revision": "b2350004c40546f72a9ed4f47921b94b9517174e",
+          "url": "https://github.com/TauCetiProject/TauCeti/blob/b2350004c40546f72a9ed4f47921b94b9517174e/TauCeti/RepresentationTheory/ClassicalGroups/Differential/Basic.lean#L250",
+          "use": "Actual complex Lie homomorphism from the matrix Lie algebra to Module.End ℂ V. Required by the statement and the mapped bracket calculation."
+        },
+        {
+          "module": "TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Transvection",
+          "declaration": "TauCeti.transvectionWeylElement",
+          "revision": "b2350004c40546f72a9ed4f47921b94b9517174e",
+          "url": "https://github.com/TauCetiProject/TauCeti/blob/b2350004c40546f72a9ed4f47921b94b9517174e/TauCeti/LinearAlgebra/Matrix/GeneralLinearGroup/Transvection.lean#L276",
+          "use": "The reviewed type names the actual GL representative of the ordered distinct pair of axes. Supplies the required statement import."
+        },
+        {
+          "module": "Mathlib.Algebra.Lie.Basic",
+          "declaration": "LieHom.map_lie",
+          "revision": "048fffa1dbcd080d3058fab41d8c188168595c22",
+          "url": "https://github.com/leanprover-community/mathlib4/blob/048fffa1dbcd080d3058fab41d8c188168595c22/Mathlib/Algebra/Lie/Basic.lean#L367",
+          "use": "Transfers a calculated matrix commutator to the commutator of the actual endomorphisms."
+        },
+        {
+          "module": "Init.Data.List.OfFn",
+          "declaration": "List.ofFn_succ",
+          "revision": "b35cb10cf2ced51a2fd1880cfdbf75c71ab7a35a",
+          "url": "https://github.com/leanprover/lean4/blob/b35cb10cf2ced51a2fd1880cfdbf75c71ab7a35a/src/Init/Data/List/OfFn.lean#L81",
+          "use": "Exposes the first lowering power and preserves order on the remaining symbolic Fin list."
+        },
+        {
+          "module": "Mathlib.Algebra.Lie.Sl2",
+          "declaration": "IsSl2Triple.HasPrimitiveVectorWith.lie_e_pow_succ_toEnd_f",
+          "revision": "048fffa1dbcd080d3058fab41d8c188168595c22",
+          "url": "https://github.com/leanprover-community/mathlib4/blob/048fffa1dbcd080d3058fab41d8c188168595c22/Mathlib/Algebra/Lie/Sl2.lean#L165",
+          "use": "The retained rank-two support uses this raising string on a primitive vector for the rotated triple."
+        },
+        {
+          "module": "Mathlib.Algebra.Lie.Sl2",
+          "declaration": "IsSl2Triple.HasPrimitiveVectorWith.pow_toEnd_f_ne_zero_of_eq_nat",
+          "revision": "048fffa1dbcd080d3058fab41d8c188168595c22",
+          "url": "https://github.com/leanprover-community/mathlib4/blob/048fffa1dbcd080d3058fab41d8c188168595c22/Mathlib/Algebra/Lie/Sl2.lean#L198",
+          "use": "The retained rank-two support uses this when the primitive weight is the cast of a natural and the lowering exponent is bounded by it."
+        },
+        {
+          "module": "Mathlib.Data.Matrix.Basis",
+          "declaration": "Matrix.single_mul_single_same",
+          "revision": "048fffa1dbcd080d3058fab41d8c188168595c22",
+          "url": "https://github.com/leanprover-community/mathlib4/blob/048fffa1dbcd080d3058fab41d8c188168595c22/Mathlib/Data/Matrix/Basis.lean#L332",
+          "use": "Product with matching middle indices, over finite indices with decidable equality."
+        },
+        {
+          "module": "Mathlib.Data.Matrix.Basis",
+          "declaration": "Matrix.single_mul_single_of_ne",
+          "revision": "048fffa1dbcd080d3058fab41d8c188168595c22",
+          "url": "https://github.com/leanprover-community/mathlib4/blob/048fffa1dbcd080d3058fab41d8c188168595c22/Mathlib/Data/Matrix/Basis.lean#L347",
+          "use": "Zero product when middle indices differ. Combine with LieHom.map_lie for the actual differential."
+        },
+        {
+          "module": "TauCeti.RepresentationTheory.ClassicalGroups.Differential.Basic",
+          "declaration": "TauCeti.IsRationalRep.isIrreducible_differential",
+          "revision": "b2350004c40546f72a9ed4f47921b94b9517174e",
+          "url": "https://github.com/TauCetiProject/TauCeti/blob/b2350004c40546f72a9ed4f47921b94b9517174e/TauCeti/RepresentationTheory/ClassicalGroups/Differential/Basic.lean#L315",
+          "use": "The actual differentiated complex GL action is Lie-irreducible when the rational group representation is irreducible."
+        },
+        {
+          "module": "TauCeti.RepresentationTheory.ClassicalGroups.Rational",
+          "declaration": "TauCeti.IsPolynomialRep.finite",
+          "revision": "b2350004c40546f72a9ed4f47921b94b9517174e",
+          "url": "https://github.com/TauCetiProject/TauCeti/blob/b2350004c40546f72a9ed4f47921b94b9517174e/TauCeti/RepresentationTheory/ClassicalGroups/Rational.lean#L159",
+          "use": "Installs Module.Finite for the reviewed raising theorem, which has no explicit finiteness binder."
+        },
+        {
+          "module": "Mathlib.Algebra.Lie.Matrix",
+          "declaration": "Matrix.reindexLieEquiv",
+          "revision": "048fffa1dbcd080d3058fab41d8c188168595c22",
+          "url": "https://github.com/leanprover-community/mathlib4/blob/048fffa1dbcd080d3058fab41d8c188168595c22/Mathlib/Algebra/Lie/Matrix.lean#L85",
+          "use": "Transport the actual Lie action along the cyclic finite index equivalence."
+        },
+        {
+          "module": "TauCeti.RepresentationTheory.ClassicalGroups.GelfandTsetlin.Line",
+          "declaration": "TauCeti.gtLine_succ",
+          "revision": "b2350004c40546f72a9ed4f47921b94b9517174e",
+          "url": "https://github.com/TauCetiProject/TauCeti/blob/b2350004c40546f72a9ed4f47921b94b9517174e/TauCeti/RepresentationTheory/ClassicalGroups/GelfandTsetlin/Line.lean#L130",
+          "use": "Identifies the line by an intertwiner for the next row, without fixing the length of a chosen lowering word."
+        },
+        {
+          "module": "TauCeti.RepresentationTheory.ClassicalGroups.GelfandTsetlin.Line",
+          "declaration": "TauCeti.finrank_gtLine",
+          "revision": "b2350004c40546f72a9ed4f47921b94b9517174e",
+          "url": "https://github.com/TauCetiProject/TauCeti/blob/b2350004c40546f72a9ed4f47921b94b9517174e/TauCeti/RepresentationTheory/ClassicalGroups/GelfandTsetlin/Line.lean#L143",
+          "use": "One-dimensional canonical GT line, usable for a highest pattern after matching the cyclic block restriction."
+        },
+        {
+          "module": "TauCeti.Algebra.Lie.GeneralLinear.GelfandInvariant.Basic",
+          "declaration": "TauCeti.gelfandInvariant_mem_center",
+          "revision": "b2350004c40546f72a9ed4f47921b94b9517174e",
+          "url": "https://github.com/TauCetiProject/TauCeti/blob/b2350004c40546f72a9ed4f47921b94b9517174e/TauCeti/Algebra/Lie/GeneralLinear/GelfandInvariant/Basic.lean#L160",
+          "use": "The centrality theorem is for the trace of a power of the generator matrix. Any identification with the shifted column determinant is an extra identity."
+        },
+        {
+          "module": "TauCeti.Algebra.Lie.GeneralLinear.GelfandInvariant.HighestWeight",
+          "declaration": "TauCeti.gelfandInvariant_smul_of_isGlHighestWeightVector_of_lieSpan_eq_top",
+          "revision": "b2350004c40546f72a9ed4f47921b94b9517174e",
+          "url": "https://github.com/TauCetiProject/TauCeti/blob/b2350004c40546f72a9ed4f47921b94b9517174e/TauCeti/Algebra/Lie/GeneralLinear/GelfandInvariant/HighestWeight.lean#L215",
+          "use": "Eigenvalue of the Gelfand power-sum invariant on a module generated by a highest vector. The cyclic generation hypothesis and invariant identification must be supplied."
+        },
+        {
+          "module": "TauCeti.RepresentationTheory.ClassicalGroups.GelfandTsetlin.Count",
+          "declaration": "TauCeti.mem_interlacingWeights",
+          "revision": "b2350004c40546f72a9ed4f47921b94b9517174e",
+          "url": "https://github.com/TauCetiProject/TauCeti/blob/b2350004c40546f72a9ed4f47921b94b9517174e/TauCeti/RepresentationTheory/ClassicalGroups/GelfandTsetlin/Count.lean#L132",
+          "use": "Finset membership iff the underlying rows interlace. Build the dominant lower row using its bounds first."
+        },
+        {
+          "module": "TauCeti.RepresentationTheory.ClassicalGroups.Branching.Canonical",
+          "declaration": "TauCeti.finrank_intertwiningMap_rationalWeylRep_comp_glBlockSucc",
+          "revision": "b2350004c40546f72a9ed4f47921b94b9517174e",
+          "url": "https://github.com/TauCetiProject/TauCeti/blob/b2350004c40546f72a9ed4f47921b94b9517174e/TauCeti/RepresentationTheory/ClassicalGroups/Branching/Canonical.lean#L43",
+          "use": "The intertwiner space has dimension one for an interlacing dominant row and zero otherwise."
+        },
+        {
+          "module": "TauCeti.RepresentationTheory.ClassicalGroups.Branching.Canonical",
+          "declaration": "TauCeti.existsUnique_subrepresentation_rationalWeylRep_comp_glBlockSucc",
+          "revision": "b2350004c40546f72a9ed4f47921b94b9517174e",
+          "url": "https://github.com/TauCetiProject/TauCeti/blob/b2350004c40546f72a9ed4f47921b94b9517174e/TauCeti/RepresentationTheory/ClassicalGroups/Branching/Canonical.lean#L83",
+          "use": "One subrepresentation of the specified constituent type for an interlacing row, before passing to its top line."
+        },
+        {
+          "module": "TauCeti.RepresentationTheory.ClassicalGroups.Branching.Differential",
+          "declaration": "TauCeti.IsRationalRep.differential_comp_glBlockSucc",
+          "revision": "b2350004c40546f72a9ed4f47921b94b9517174e",
+          "url": "https://github.com/TauCetiProject/TauCeti/blob/b2350004c40546f72a9ed4f47921b94b9517174e/TauCeti/RepresentationTheory/ClassicalGroups/Branching/Differential.lean#L65",
+          "use": "For a rational GL(n+1) action, block restriction differentiates through glEmbedding with Fin.castSuccEmb. Reindex the omitted axis to the last position."
+        },
+        {
+          "module": "Mathlib.Algebra.Lie.Matrix",
+          "declaration": "Matrix.reindexLieEquiv_apply",
+          "revision": "048fffa1dbcd080d3058fab41d8c188168595c22",
+          "url": "https://github.com/leanprover-community/mathlib4/blob/048fffa1dbcd080d3058fab41d8c188168595c22/Mathlib/Algebra/Lie/Matrix.lean#L93",
+          "use": "Reduction of the Lie equivalence to matrix reindexing, usable to verify its action on each matrix unit."
+        },
+        {
+          "module": "Mathlib.Logic.Equiv.Fin.Rotate",
+          "declaration": "finRotate_of_lt",
+          "revision": "048fffa1dbcd080d3058fab41d8c188168595c22",
+          "url": "https://github.com/leanprover-community/mathlib4/blob/048fffa1dbcd080d3058fab41d8c188168595c22/Mathlib/Logic/Equiv/Fin/Rotate.lean#L37",
+          "use": "Cyclic reindex on a castSucc index is the successor index."
+        },
+        {
+          "module": "Mathlib.Logic.Equiv.Fin.Rotate",
+          "declaration": "finRotate_last",
+          "revision": "048fffa1dbcd080d3058fab41d8c188168595c22",
+          "url": "https://github.com/leanprover-community/mathlib4/blob/048fffa1dbcd080d3058fab41d8c188168595c22/Mathlib/Logic/Equiv/Fin/Rotate.lean#L47",
+          "use": "The usual last index rotates to 0."
+        },
+        {
+          "module": "Mathlib.Data.Matrix.Basis",
+          "declaration": "Matrix.matrix_eq_sum_single",
+          "revision": "048fffa1dbcd080d3058fab41d8c188168595c22",
+          "url": "https://github.com/leanprover-community/mathlib4/blob/048fffa1dbcd080d3058fab41d8c188168595c22/Mathlib/Data/Matrix/Basis.lean#L179",
+          "use": "Expands each matrix as a finite sum of its single entries so stability under units implies stability under all matrices."
+        },
+        {
+          "module": "Mathlib.Algebra.BigOperators.Fin",
+          "declaration": "Fin.prod_univ_succ",
+          "revision": "048fffa1dbcd080d3058fab41d8c188168595c22",
+          "url": "https://github.com/leanprover-community/mathlib4/blob/048fffa1dbcd080d3058fab41d8c188168595c22/Mathlib/Algebra/BigOperators/Fin.lean#L76",
+          "use": "Separates the zero-index scalar factor in Molev’s product to recover the reviewed A_B."
+        }
+      ],
+      "approach": "Dispatch after the three planned suppliers have compiled. The current native TauCeti imports and the retained rank-two implementation are checked. Use the exact BranchingRaisingChecks.lowerBound, positiveLeviRootCommutes, firstLoweringStep and reviewedRankTwo support, and carry forward the newly checked lowering_weight, ordered_lowering_weight, interlacing_lowering_diagonal, first_raise_lowering_tail, raising_scalar_ne_zero and first_raising_scalar. These already cover weight transport for the explicit list, its first factor, the needed first-raiser tail relation, and nonzero scalar factors. Their retained source was checked with the native pin. file:///home/lazyinspirit/Projects/foulkes-parabolic-lean/formalization-branching/evidence/agent-work/proof-main-fe4ce278-cc28-4a5a-9da0-b75f03d28320/CheckedSupport.lean Connect each compiled interface to the same actual differential. Compose with Matrix.reindexLieEquiv of finRotate to transport the usual last axis to 0 and castSucc indices to succ. Prove the matrix-unit equality by extensionality first. Rewrite the entire sorted path expression using those index equalities while keeping the ordered factors and the same top. For cyclic generation, take a submodule stable under all displayed units. Matrix.matrix_eq_sum_single and linearity imply stability under the rotated whole Lie action. Surjectivity of the reindexing and actual differential irreducibility force top's nonzero submodule to be the entire carrier. Use the import-configured header and match the three checked interfaces on that action. file:///home/lazyinspirit/Projects/foulkes-parabolic-lean/formalization-branching/evidence/agent-work/proof-main-fe4ce278-cc28-4a5a-9da0-b75f03d28320/PrerequisiteTypes.lean For all-rank integration, apply the ordered lowering powers right to left from top, keeping each intermediate row in the coordinatewise interlacing intervals. Each row is dominant because adjacent coordinates bracket the intervening γ. Use MolevNormalizedLowererHighestness for the positive-root conditions at each step and the checked weight computation for its diagonal eigenvalues. At a step in coordinate i with target value t, apply MolevCapelliRaiseLowerEvaluation on the pre-step highest row whose i-th coordinate is t+1, then replace the Capelli action by MolevCapelliScalarAction. The factor on that vector is −∏_j(t−i−(γ_j−j)) with zero-based i,j. The checked raising_scalar_ne_zero applies exactly for γ_(i+1)≤t<γ_i. Thus a nonzero vector stays nonzero under this lowering by applying the composite and observing its nonzero value. This avoids rearranging different lowerers. For B<γ₀ use the checked firstLoweringStep to identify ξ_B=Z₀ ξ_(B+1) and use the i=0 composition. The checked first_raising_scalar gives A_B, and the first raiser is F by its empty intermediate chain. For B=γ₀ the first exponent is zero. Move F through each tail lowerer using first_raise_lowering_tail on the intermediate highest vectors, then apply F top=0. Reuse the retained commutator for the separate Levi-root field."
+    }
+  ],
+  "repairs": [],
+  "holds": []
+}

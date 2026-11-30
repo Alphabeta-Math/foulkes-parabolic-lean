@@ -1,0 +1,165 @@
+{
+  "routes": [
+    {
+      "id": "BranchingRaisingCoefficient",
+      "deps": [],
+      "available": [
+        {
+          "module": "TauCeti.RepresentationTheory.ClassicalGroups.Rational",
+          "declaration": "TauCeti.IsPolynomialRep",
+          "revision": "b2350004c40546f72a9ed4f47921b94b9517174e",
+          "url": "https://github.com/TauCetiProject/TauCeti/blob/b2350004c40546f72a9ed4f47921b94b9517174e/TauCeti/RepresentationTheory/ClassicalGroups/Rational.lean#L117",
+          "use": "The exact group-level polynomiality predicate in the reviewed statement. Exported through Differential.Basic."
+        },
+        {
+          "module": "TauCeti.RepresentationTheory.ClassicalGroups.Rational",
+          "declaration": "TauCeti.IsPolynomialRep.isRationalRep",
+          "revision": "b2350004c40546f72a9ed4f47921b94b9517174e",
+          "url": "https://github.com/TauCetiProject/TauCeti/blob/b2350004c40546f72a9ed4f47921b94b9517174e/TauCeti/RepresentationTheory/ClassicalGroups/Rational.lean#L218",
+          "use": "The reviewed proof converts the polynomiality hypothesis for the same representation into rationality before differentiating."
+        },
+        {
+          "module": "TauCeti.RepresentationTheory.ClassicalGroups.Differential.Basic",
+          "declaration": "TauCeti.IsRationalRep.differential",
+          "revision": "b2350004c40546f72a9ed4f47921b94b9517174e",
+          "url": "https://github.com/TauCetiProject/TauCeti/blob/b2350004c40546f72a9ed4f47921b94b9517174e/TauCeti/RepresentationTheory/ClassicalGroups/Differential/Basic.lean#L250",
+          "use": "Actual complex Lie homomorphism from the matrix Lie algebra to Module.End ℂ V. Required by the statement and the mapped bracket calculation."
+        },
+        {
+          "module": "TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Transvection",
+          "declaration": "TauCeti.transvectionWeylElement",
+          "revision": "b2350004c40546f72a9ed4f47921b94b9517174e",
+          "url": "https://github.com/TauCetiProject/TauCeti/blob/b2350004c40546f72a9ed4f47921b94b9517174e/TauCeti/LinearAlgebra/Matrix/GeneralLinearGroup/Transvection.lean#L276",
+          "use": "The reviewed type names the actual GL representative of the ordered distinct pair of axes. Supplies the required statement import."
+        },
+        {
+          "module": "Mathlib.Algebra.Lie.Basic",
+          "declaration": "LieHom.map_lie",
+          "revision": "048fffa1dbcd080d3058fab41d8c188168595c22",
+          "url": "https://github.com/leanprover-community/mathlib4/blob/048fffa1dbcd080d3058fab41d8c188168595c22/Mathlib/Algebra/Lie/Basic.lean#L367",
+          "use": "Transfers a calculated matrix commutator to the commutator of the actual endomorphisms."
+        },
+        {
+          "module": "Init.Data.List.OfFn",
+          "declaration": "List.ofFn_succ",
+          "revision": "b35cb10cf2ced51a2fd1880cfdbf75c71ab7a35a",
+          "url": "https://github.com/leanprover/lean4/blob/b35cb10cf2ced51a2fd1880cfdbf75c71ab7a35a/src/Init/Data/List/OfFn.lean#L81",
+          "use": "Exposes the first lowering power and preserves order on the remaining symbolic Fin list."
+        },
+        {
+          "module": "Mathlib.Algebra.Lie.Sl2",
+          "declaration": "IsSl2Triple.HasPrimitiveVectorWith.lie_e_pow_succ_toEnd_f",
+          "revision": "048fffa1dbcd080d3058fab41d8c188168595c22",
+          "url": "https://github.com/leanprover-community/mathlib4/blob/048fffa1dbcd080d3058fab41d8c188168595c22/Mathlib/Algebra/Lie/Sl2.lean#L165",
+          "use": "The retained rank-two support uses this raising string on a primitive vector for the rotated triple."
+        },
+        {
+          "module": "Mathlib.Algebra.Lie.Sl2",
+          "declaration": "IsSl2Triple.HasPrimitiveVectorWith.pow_toEnd_f_ne_zero_of_eq_nat",
+          "revision": "048fffa1dbcd080d3058fab41d8c188168595c22",
+          "url": "https://github.com/leanprover-community/mathlib4/blob/048fffa1dbcd080d3058fab41d8c188168595c22/Mathlib/Algebra/Lie/Sl2.lean#L198",
+          "use": "The retained rank-two support uses this when the primitive weight is the cast of a natural and the lowering exponent is bounded by it."
+        },
+        {
+          "module": "Mathlib.Data.Matrix.Basis",
+          "declaration": "Matrix.single_mul_single_same",
+          "revision": "048fffa1dbcd080d3058fab41d8c188168595c22",
+          "url": "https://github.com/leanprover-community/mathlib4/blob/048fffa1dbcd080d3058fab41d8c188168595c22/Mathlib/Data/Matrix/Basis.lean#L332",
+          "use": "Product with matching middle indices, over finite indices with decidable equality."
+        },
+        {
+          "module": "Mathlib.Data.Matrix.Basis",
+          "declaration": "Matrix.single_mul_single_of_ne",
+          "revision": "048fffa1dbcd080d3058fab41d8c188168595c22",
+          "url": "https://github.com/leanprover-community/mathlib4/blob/048fffa1dbcd080d3058fab41d8c188168595c22/Mathlib/Data/Matrix/Basis.lean#L347",
+          "use": "Zero product when middle indices differ. Combine with LieHom.map_lie for the actual differential."
+        },
+        {
+          "module": "TauCeti.RepresentationTheory.ClassicalGroups.Differential.Basic",
+          "declaration": "TauCeti.IsRationalRep.isIrreducible_differential",
+          "revision": "b2350004c40546f72a9ed4f47921b94b9517174e",
+          "url": "https://github.com/TauCetiProject/TauCeti/blob/b2350004c40546f72a9ed4f47921b94b9517174e/TauCeti/RepresentationTheory/ClassicalGroups/Differential/Basic.lean#L315",
+          "use": "The actual differentiated complex GL action is Lie-irreducible when the rational group representation is irreducible."
+        },
+        {
+          "module": "TauCeti.RepresentationTheory.ClassicalGroups.Rational",
+          "declaration": "TauCeti.IsPolynomialRep.finite",
+          "revision": "b2350004c40546f72a9ed4f47921b94b9517174e",
+          "url": "https://github.com/TauCetiProject/TauCeti/blob/b2350004c40546f72a9ed4f47921b94b9517174e/TauCeti/RepresentationTheory/ClassicalGroups/Rational.lean#L159",
+          "use": "Installs Module.Finite for the reviewed raising theorem, which has no explicit finiteness binder."
+        },
+        {
+          "module": "Mathlib.Algebra.Lie.Matrix",
+          "declaration": "Matrix.reindexLieEquiv",
+          "revision": "048fffa1dbcd080d3058fab41d8c188168595c22",
+          "url": "https://github.com/leanprover-community/mathlib4/blob/048fffa1dbcd080d3058fab41d8c188168595c22/Mathlib/Algebra/Lie/Matrix.lean#L85",
+          "use": "Transport the actual Lie action along the cyclic finite index equivalence."
+        },
+        {
+          "module": "TauCeti.RepresentationTheory.ClassicalGroups.GelfandTsetlin.Line",
+          "declaration": "TauCeti.gtLine_succ",
+          "revision": "b2350004c40546f72a9ed4f47921b94b9517174e",
+          "url": "https://github.com/TauCetiProject/TauCeti/blob/b2350004c40546f72a9ed4f47921b94b9517174e/TauCeti/RepresentationTheory/ClassicalGroups/GelfandTsetlin/Line.lean#L130",
+          "use": "Identifies the line by an intertwiner for the next row, without fixing the length of a chosen lowering word."
+        },
+        {
+          "module": "TauCeti.RepresentationTheory.ClassicalGroups.GelfandTsetlin.Line",
+          "declaration": "TauCeti.finrank_gtLine",
+          "revision": "b2350004c40546f72a9ed4f47921b94b9517174e",
+          "url": "https://github.com/TauCetiProject/TauCeti/blob/b2350004c40546f72a9ed4f47921b94b9517174e/TauCeti/RepresentationTheory/ClassicalGroups/GelfandTsetlin/Line.lean#L143",
+          "use": "One-dimensional canonical GT line, usable for a highest pattern after matching the cyclic block restriction."
+        },
+        {
+          "module": "TauCeti.Algebra.Lie.GeneralLinear.GelfandInvariant.Basic",
+          "declaration": "TauCeti.gelfandInvariant_mem_center",
+          "revision": "b2350004c40546f72a9ed4f47921b94b9517174e",
+          "url": "https://github.com/TauCetiProject/TauCeti/blob/b2350004c40546f72a9ed4f47921b94b9517174e/TauCeti/Algebra/Lie/GeneralLinear/GelfandInvariant/Basic.lean#L160",
+          "use": "The centrality theorem is for the trace of a power of the generator matrix. Any identification with the shifted column determinant is an extra identity."
+        },
+        {
+          "module": "TauCeti.Algebra.Lie.GeneralLinear.GelfandInvariant.HighestWeight",
+          "declaration": "TauCeti.gelfandInvariant_smul_of_isGlHighestWeightVector_of_lieSpan_eq_top",
+          "revision": "b2350004c40546f72a9ed4f47921b94b9517174e",
+          "url": "https://github.com/TauCetiProject/TauCeti/blob/b2350004c40546f72a9ed4f47921b94b9517174e/TauCeti/Algebra/Lie/GeneralLinear/GelfandInvariant/HighestWeight.lean#L215",
+          "use": "Eigenvalue of the Gelfand power-sum invariant on a module generated by a highest vector. The cyclic generation hypothesis and invariant identification must be supplied."
+        },
+        {
+          "module": "TauCeti.RepresentationTheory.ClassicalGroups.GelfandTsetlin.Count",
+          "declaration": "TauCeti.mem_interlacingWeights",
+          "revision": "b2350004c40546f72a9ed4f47921b94b9517174e",
+          "url": "https://github.com/TauCetiProject/TauCeti/blob/b2350004c40546f72a9ed4f47921b94b9517174e/TauCeti/RepresentationTheory/ClassicalGroups/GelfandTsetlin/Count.lean#L132",
+          "use": "Finset membership iff the underlying rows interlace. Build the dominant lower row using its bounds first."
+        },
+        {
+          "module": "TauCeti.RepresentationTheory.ClassicalGroups.Branching.Canonical",
+          "declaration": "TauCeti.finrank_intertwiningMap_rationalWeylRep_comp_glBlockSucc",
+          "revision": "b2350004c40546f72a9ed4f47921b94b9517174e",
+          "url": "https://github.com/TauCetiProject/TauCeti/blob/b2350004c40546f72a9ed4f47921b94b9517174e/TauCeti/RepresentationTheory/ClassicalGroups/Branching/Canonical.lean#L43",
+          "use": "The intertwiner space has dimension one for an interlacing dominant row and zero otherwise."
+        },
+        {
+          "module": "TauCeti.RepresentationTheory.ClassicalGroups.Branching.Canonical",
+          "declaration": "TauCeti.existsUnique_subrepresentation_rationalWeylRep_comp_glBlockSucc",
+          "revision": "b2350004c40546f72a9ed4f47921b94b9517174e",
+          "url": "https://github.com/TauCetiProject/TauCeti/blob/b2350004c40546f72a9ed4f47921b94b9517174e/TauCeti/RepresentationTheory/ClassicalGroups/Branching/Canonical.lean#L83",
+          "use": "One subrepresentation of the specified constituent type for an interlacing row, before passing to its top line."
+        },
+        {
+          "module": "TauCeti.RepresentationTheory.ClassicalGroups.Branching.Differential",
+          "declaration": "TauCeti.IsRationalRep.differential_comp_glBlockSucc",
+          "revision": "b2350004c40546f72a9ed4f47921b94b9517174e",
+          "url": "https://github.com/TauCetiProject/TauCeti/blob/b2350004c40546f72a9ed4f47921b94b9517174e/TauCeti/RepresentationTheory/ClassicalGroups/Branching/Differential.lean#L65",
+          "use": "For a rational GL(n+1) action, block restriction differentiates through glEmbedding with Fin.castSuccEmb. Reindex the omitted axis to the last position."
+        }
+      ],
+      "approach": "Connect the pinned TauCeti.RepresentationTheory.ClassicalGroups.Differential.Basic and TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Transvection modules through the native import configuration for BranchingRaisingCoefficient in the package's assigned workspace. The first publicly imports TauCeti.RepresentationTheory.ClassicalGroups.Rational, which supplies IsPolynomialRep and its rationality conversion. EngineImports.lean and ReviewedType.lean have the identical reviewed proposition body. The former has only Mathlib headers, and the latter includes the two TauCeti headers. I replayed the unchanged proposition with these headers through the shared Lean slot at the project pin. It elaborated and its axiom print showed only propext, Classical.choice and Quot.sound. This checks the type and required declaration signatures. The driver's mathlibImports field is restricted to Mathlib, so this route needs an owner-side binding of the two modules to input.itemImports.BranchingRaisingCoefficient, or a native import configuration with the same effect. Confirm the generated proof-driver header elaborates the reviewed type before releasing this item's hold. file:///home/lazyinspirit/Projects/foulkes-parabolic-lean/formalization-branching/evidence/agent-work/proof-main-5ddc5563-e09e-4e5a-b756-c3c67370b7c8/ReviewedType.lean Carry forward the checked BranchingRaisingChecks.lowerBound, BranchingRaisingChecks.positiveLeviRootCommutes, BranchingRaisingChecks.firstLoweringStep, BranchingRaisingChecks.rankTwoString and BranchingRaisingChecks.reviewedRankTwo as source for local support. They were reported axiom-checked with the three standard axioms. In particular the firstLoweringStep result is already generic in n, γ, c, the endomorphism family and top, and requires only B<γ₀. It proves the exact leftmost factor identity Z₀ ξ_(B+1)=ξ_B without a commutation hypothesis. The rank-two proof uses the actual two-axis action and covers the empty tail. Preserve these declarations while developing the other rank cases. file:///home/lazyinspirit/Projects/foulkes-parabolic-lean/formalization-branching/evidence/agent-work/proof-main-5ddc5563-e09e-4e5a-b756-c3c67370b7c8/RaisingChecks.lean For the next new Lean check, isolate the weight shift of the single normalized lowerer Zᵢ on the rotated matrix frame. Prove for an arbitrary symbolic increasing chain that a bracket with Eₐₐ is a scalar multiple of its ordered root product. Apply the two matrix-unit product lemmas and map_lie, then induct on the chain to telescope the middle indices. The scalar is δ_(a,last)−δ_(a,i), and the right Cartan factors commute with Eₐₐ. Sum over the original symbolic powerset, then iterate on the lowering powers to obtain the diagonal fields of ξ_B. Separately prove the positive-root condition for adjacent Levi units on a Levi-highest v, pairing path insertion and deletion terms including Cartan commutators. Extend from adjacent to all positive Levi units by Lie brackets. Keep the ordered products fixed throughout. For the coefficient, firstLoweringStep reduces the reviewed B<γ₀ case to F Z₀ ξ_(B+1)=A_B ξ_(B+1). Check the relevant Capelli evaluation as a separate lemma on a Levi-highest weight vector of weight μ+eᵢ in cyclic order. With one-based operator indices and zero-based γ and μ, the composition z_(i+1,m) z_(m,i+1) has scalar −∏_j(μ_i−i−(γ_j−j)). The first-index case yields A_B. Derive this from the shifted column determinant evaluated with coefficients on the left at −hᵢ+1, including its scalar on the actual highest-weight module. The pinned Gelfand-invariant theorem computes trace powers on a cyclic highest vector, so the identification with this determinant requires a proof. For nonvanishing, prove the corresponding relations for all needed indices and use the ordered lowering and raising relations to reduce to the nonzero top with nonzero interlacing factors. For B=γ₀ the first lowering exponent is zero. Use the off-diagonal raise/lower relations to move F through the remaining factors and apply its annihilation of top. Compare with Molev (2.9), (2.10), (2.18), (2.19), (2.25), (2.27), and (2.28). https://arxiv.org/pdf/math/0211289v2 The checked canonical branching declarations supply interlacing multiplicity and GT line information for the canonical Weyl representation restricted along the upper-left block. Applying them requires the canonical representation and cyclic coordinate transport. The explicit normalized lowering vectors and coefficients still need the local arguments above. file:///home/lazyinspirit/Projects/foulkes-parabolic-lean/formalization-branching/evidence/agent-work/proof-main-5ddc5563-e09e-4e5a-b756-c3c67370b7c8/CheckSuppliers.lean"
+    }
+  ],
+  "repairs": [],
+  "holds": [
+    {
+      "id": "BranchingRaisingCoefficient",
+      "reason": "The native proof driver needs an owner-side import binding in the assigned workspace for TauCeti.RepresentationTheory.ClassicalGroups.Differential.Basic and TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Transvection. The unchanged reviewed type passed the exact-pin header check with those modules. Release this scoped hold after the generated header has the imports so the retained support and the new all-rank calculation can proceed."
+    }
+  ]
+}

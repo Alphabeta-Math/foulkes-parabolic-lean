@@ -1,0 +1,14 @@
+import TauCeti.Algebra.Lie.GeneralLinear.Pieri
+import TauCeti.Algebra.Lie.GeneralLinear.Casimir
+import FoulkesBranching.InitialLeviHighestLine
+
+#check @TauCeti.gl_dual_standard_pieri
+#check @TauCeti.glCasimir_smul_of_isGlHighestWeightVector
+#check @TauCeti.glCasimir_smul_of_isGlHighestWeightVector_of_lieSpan_eq_top
+#check @TauCeti.representation_glCasimir_apply
+#check @TauCeti.IsRationalRep.isInternal_weightSpace
+#check @TauCeti.forall_one_lie_eq_sum_smul_of_isGlHighestWeightVector
+#check @branchingLeviHighestLineOfInterlaces
+#check @InitialLeviHighestLine
+#print axioms branchingLeviHighestLineOfInterlaces
+#print axioms InitialLeviHighestLine

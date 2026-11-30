@@ -1,0 +1,16 @@
+{
+  "accepted": true,
+  "request": {
+    "endpoint": "e172520e56b930bf6557fce4747c1e6438e4e18503ebd6b6507f78b0e0b7b39b",
+    "decision": {
+      "id": "PolynomialFiniteDifferenceIdentity",
+      "reason": "The exact independently reviewed complex-polynomial endpoint is a specialization of the already compiled generic commutative-ring finite-difference support. Mathlib.natDegree_le_of_degree_le handles the zero polynomial. The source-bound probe and axiom receipts are in ../docs/research/branching-support; normal native Step4 compilation/axiom/coordinator gates remain required.",
+      "proof": "by\n  intro S Q hQ\n  exact FoulkesBranchingProbe.alternating_binomial_eval Q S (Polynomial.natDegree_le_of_degree_le hQ)",
+      "support": "open Finset Polynomial\nopen scoped fwdDiff\nnamespace FoulkesBranchingProbe\nvariable {R : Type*} [CommRing R]\n/-- For a polynomial Q of degree at most n, its n-th signed binomial sum\nat the nonnegative integers is n! times the coefficient of X^n. -/\ntheorem signed_binomial_eval (P : Polynomial R) (n : ℕ) (hn : P.natDegree ≤ n) :\n    ∑ i ∈ Finset.range (n + 1), (-1 : R) ^ (n - i) * (n.choose i : R) * P.eval (i : R) =\n      (n.factorial : R) * P.coeff n := by\n  rcases lt_or_eq_of_le hn with hlt | heq\n  · have h := congrFun (Polynomial.fwdDiff_iter_eq_zero_of_degree_lt hlt) (0 : R)\n    simp only [fwdDiff_iter_eq_sum_shift, zero_add, nsmul_eq_mul, mul_one,\n      Pi.zero_apply, zsmul_eq_mul, Int.cast_mul, Int.cast_pow, Int.cast_neg,\n      Int.cast_one, Int.cast_natCast] at h\n    rw [P.coeff_eq_zero_of_natDegree_lt hlt, mul_zero]\n    exact h\n  · have h := congrFun P.fwdDiff_iter_degree_eq_factorial (0 : R)\n    rw [heq] at h\n    simp only [fwdDiff_iter_eq_sum_shift, zero_add, nsmul_eq_mul, mul_one,\n      Pi.smul_apply, smul_eq_mul, Pi.natCast_apply, zsmul_eq_mul, Int.cast_mul,\n      Int.cast_pow, Int.cast_neg, Int.cast_one, Int.cast_natCast] at h\n    simpa only [Polynomial.leadingCoeff, heq, mul_comm] using h\n/-- The same finite-difference identity with sign (-1)^i, as in the English note. -/\ntheorem alternating_binomial_eval (P : Polynomial R) (n : ℕ) (hn : P.natDegree ≤ n) :\n    ∑ i ∈ Finset.range (n + 1), (-1 : R) ^ i * (n.choose i : R) * P.eval (i : R) =\n      (-1 : R) ^ n * (n.factorial : R) * P.coeff n := by\n  have h := congrArg (fun x : R => (-1 : R)^n * x) (signed_binomial_eval P n hn)\n  rw [Finset.mul_sum] at h\n  calc\n    _ = ∑ i ∈ Finset.range (n+1), (-1 : R)^n *\n        ((-1 : R)^(n-i) * (n.choose i : R) * P.eval (i : R)) := by\n      apply Finset.sum_congr rfl\n      intro i hi\n      have hi' : i ≤ n := Nat.le_of_lt_succ (Finset.mem_range.mp hi)\n      have hs : (-1 : R)^n * (-1 : R)^(n-i) = (-1 : R)^i := by\n        conv_lhs => lhs; rw [← Nat.sub_add_cancel hi', pow_add]\n        have hsquare : (-1 : R)^(n-i) * (-1 : R)^(n-i) = 1 := by\n          rw [← mul_pow]; simp\n        calc\n          _ = ((-1 : R)^(n-i) * (-1 : R)^(n-i)) * (-1 : R)^i := by ring\n          _ = (-1 : R)^i := by rw [hsquare, one_mul]\n      rw [← mul_assoc, ← mul_assoc, hs]\n    _ = _ := by simpa only [mul_assoc] using h\nend FoulkesBranchingProbe\n",
+      "mathlibImports": [
+        "Mathlib.Algebra.Group.ForwardDiff",
+        "Mathlib.Tactic"
+      ]
+    }
+  }
+}

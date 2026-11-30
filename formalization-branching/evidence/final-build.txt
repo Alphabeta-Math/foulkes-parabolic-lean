@@ -1,0 +1,1538 @@
+⚠ [2694/2695] Built FoulkesBranching.RisingFactorial (722ms)
+warning: FoulkesBranching/RisingFactorial.lean: imports `Mathlib.RingTheory.Polynomial.Pochhammer` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [2695/2695] Ran FoulkesBranching.RisingFactorial:irArts
+warning: FoulkesBranching/RisingFactorial.lean: imports `Mathlib.RingTheory.Polynomial.Pochhammer` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+Build completed successfully (2695 jobs).
+
+⚠ [2604/2605] Built FoulkesBranching.VandermondeIdentity (653ms)
+warning: FoulkesBranching/VandermondeIdentity.lean: imports `Mathlib.Data.Nat.Choose.Vandermonde` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [2605/2605] Ran FoulkesBranching.VandermondeIdentity:irArts
+warning: FoulkesBranching/VandermondeIdentity.lean: imports `Mathlib.Data.Nat.Choose.Vandermonde` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+Build completed successfully (2605 jobs).
+
+⚠ [11531/11532] Built FoulkesBranching.FiniteDimensionalSlTwoRepresentations (3.3s)
+warning: FoulkesBranching/FiniteDimensionalSlTwoRepresentations.lean: imports `Mathlib.Analysis.Complex.Polynomial.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [11532/11532] Ran FoulkesBranching.FiniteDimensionalSlTwoRepresentations:irArts
+warning: FoulkesBranching/FiniteDimensionalSlTwoRepresentations.lean: imports `Mathlib.Analysis.Complex.Polynomial.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+Build completed successfully (11532 jobs).
+
+⚠ [6370/6371] Built FoulkesBranching.PolynomialFiniteDifferenceIdentity (1.4s)
+warning: FoulkesBranching/PolynomialFiniteDifferenceIdentity.lean: imports `Mathlib.Algebra.Group.ForwardDiff` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: FoulkesBranching/PolynomialFiniteDifferenceIdentity.lean: imports `Mathlib.Tactic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [6371/6371] Ran FoulkesBranching.PolynomialFiniteDifferenceIdentity:irArts
+warning: FoulkesBranching/PolynomialFiniteDifferenceIdentity.lean: imports `Mathlib.Algebra.Group.ForwardDiff` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: FoulkesBranching/PolynomialFiniteDifferenceIdentity.lean: imports `Mathlib.Tactic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+Build completed successfully (6371 jobs).
+
+⚠ [11531/11532] Built FoulkesBranching.WeylRootPowerOverlapTransfer (2.8s)
+warning: FoulkesBranching/WeylRootPowerOverlapTransfer.lean: imports `Mathlib.LinearAlgebra.UnitaryGroup` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [11532/11532] Ran FoulkesBranching.WeylRootPowerOverlapTransfer:irArts
+warning: FoulkesBranching/WeylRootPowerOverlapTransfer.lean: imports `Mathlib.LinearAlgebra.UnitaryGroup` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+Build completed successfully (11532 jobs).
+
+✔ [11531/11532] Built FoulkesBranching.MolevNormalizedLowererHighestness (2.5s)
+Build completed successfully (11532 jobs).
+
+✔ [11531/11532] Built FoulkesBranching.MolevCapelliScalarAction (2.7s)
+Build completed successfully (11532 jobs).
+
+✔ [11531/11532] Built FoulkesBranching.MolevCapelliRaiseLowerEvaluation (5.2s)
+Build completed successfully (11532 jobs).
+
+⚠ [11533/11536] Replayed FoulkesBranching.WeylRootPowerOverlapTransfer
+warning: FoulkesBranching/WeylRootPowerOverlapTransfer.lean: imports `Mathlib.LinearAlgebra.UnitaryGroup` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [11534/11536] Ran FoulkesBranching.WeylRootPowerOverlapTransfer:irArts
+warning: FoulkesBranching/WeylRootPowerOverlapTransfer.lean: imports `Mathlib.LinearAlgebra.UnitaryGroup` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [11535/11536] Built FoulkesBranching.InitialLeviHighestLine (3.6s)
+warning: FoulkesBranching/InitialLeviHighestLine.lean: imports `Mathlib.RingTheory.Nilpotent.Exp` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: FoulkesBranching/InitialLeviHighestLine.lean:201:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: FoulkesBranching/InitialLeviHighestLine.lean:236:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: FoulkesBranching/InitialLeviHighestLine.lean:237:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: FoulkesBranching/InitialLeviHighestLine.lean:238:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: FoulkesBranching/InitialLeviHighestLine.lean:270:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: FoulkesBranching/InitialLeviHighestLine.lean:271:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: FoulkesBranching/InitialLeviHighestLine.lean:272:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: FoulkesBranching/InitialLeviHighestLine.lean:370:6: Unused tactic linter: `change σ a₀ (transvectionUnit hij.ne t) (f x a₀) = _` does not change the goal.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: FoulkesBranching/InitialLeviHighestLine.lean:625:41: This simp argument is unused:
+  Matrix.single_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Matrix.transvection, Matrix.one_apply]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: FoulkesBranching/InitialLeviHighestLine.lean:625:62: This simp argument is unused:
+  Matrix.one_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Matrix.transvection, Matrix.single_apply]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: FoulkesBranching/InitialLeviHighestLine.lean:626:43: This simp argument is unused:
+  Matrix.single_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Matrix.transvection, Matrix.one_apply, (Fin.castSucc_lt_last i).ne, (Fin.castSucc_lt_last b).ne.symm]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: FoulkesBranching/InitialLeviHighestLine.lean:626:64: This simp argument is unused:
+  Matrix.one_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Matrix.transvection, Matrix.single_apply, (Fin.castSucc_lt_last i).ne, (Fin.castSucc_lt_last b).ne.symm]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: FoulkesBranching/InitialLeviHighestLine.lean:630:41: This simp argument is unused:
+  Matrix.single_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Matrix.transvection, Matrix.one_apply, (Fin.castSucc_lt_last j).ne]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: FoulkesBranching/InitialLeviHighestLine.lean:630:62: This simp argument is unused:
+  Matrix.one_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Matrix.transvection, Matrix.single_apply, (Fin.castSucc_lt_last j).ne]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: FoulkesBranching/InitialLeviHighestLine.lean:860:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: FoulkesBranching/InitialLeviHighestLine.lean:858:2: Try this: intro n γ hγ _ V _ _ _ ρ hIrred hpoly htop B hsym hpos _ dE _ F E H gW W c hc p s S k b a _ μ
+
+Note: This linter can be disabled with `set_option linter.tacticAnalysis.introMerge false`
+⚠ [11536/11536] Ran FoulkesBranching.InitialLeviHighestLine:irArts
+warning: FoulkesBranching/InitialLeviHighestLine.lean: imports `Mathlib.RingTheory.Nilpotent.Exp` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+Build completed successfully (11536 jobs).
+
+✔ [11537/11538] Built FoulkesBranching.BranchingRaisingCoefficient (3.9s)
+Build completed successfully (11538 jobs).
+
+⚠ [11533/11538] Replayed FoulkesBranching.FiniteDimensionalSlTwoRepresentations
+warning: FoulkesBranching/FiniteDimensionalSlTwoRepresentations.lean: imports `Mathlib.Analysis.Complex.Polynomial.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [11534/11538] Ran FoulkesBranching.FiniteDimensionalSlTwoRepresentations:irArts
+warning: FoulkesBranching/FiniteDimensionalSlTwoRepresentations.lean: imports `Mathlib.Analysis.Complex.Polynomial.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [11535/11538] Replayed FoulkesBranching.RisingFactorial
+warning: FoulkesBranching/RisingFactorial.lean: imports `Mathlib.RingTheory.Polynomial.Pochhammer` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [11536/11538] Ran FoulkesBranching.RisingFactorial:irArts
+warning: FoulkesBranching/RisingFactorial.lean: imports `Mathlib.RingTheory.Polynomial.Pochhammer` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [11537/11538] Built FoulkesBranching.IrreducibleSuTwoMomentsAndOverlap (3.1s)
+warning: FoulkesBranching/IrreducibleSuTwoMomentsAndOverlap.lean: imports `Mathlib.LinearAlgebra.UnitaryGroup` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: FoulkesBranching/IrreducibleSuTwoMomentsAndOverlap.lean: imports `Mathlib.RingTheory.Nilpotent.Exp` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+info: FoulkesBranching/IrreducibleSuTwoMomentsAndOverlap.lean:236:4: Try this:
+  [apply] ring_nf
+  
+  The `ring` tactic failed to close the goal. Use `ring_nf` to obtain a normal form.
+    
+  Note that `ring` works primarily in *commutative* rings. If you have a noncommutative ring, abelian group or module, consider using `noncomm_ring`, `abel` or `module` instead.
+⚠ [11538/11538] Ran FoulkesBranching.IrreducibleSuTwoMomentsAndOverlap:irArts
+warning: FoulkesBranching/IrreducibleSuTwoMomentsAndOverlap.lean: imports `Mathlib.LinearAlgebra.UnitaryGroup` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: FoulkesBranching/IrreducibleSuTwoMomentsAndOverlap.lean: imports `Mathlib.RingTheory.Nilpotent.Exp` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+Build completed successfully (11538 jobs).
+
+⚠ [11531/11534] Replayed FoulkesBranching.VandermondeIdentity
+warning: FoulkesBranching/VandermondeIdentity.lean: imports `Mathlib.Data.Nat.Choose.Vandermonde` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [11532/11534] Ran FoulkesBranching.VandermondeIdentity:irArts
+warning: FoulkesBranching/VandermondeIdentity.lean: imports `Mathlib.Data.Nat.Choose.Vandermonde` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+✔ [11533/11534] Built FoulkesBranching.IrreducibleSuTwoMomentPolynomial (2.1s)
+Build completed successfully (11534 jobs).
+
+⚠ [2754/2757] Replayed FoulkesBranching.RisingFactorial
+warning: FoulkesBranching/RisingFactorial.lean: imports `Mathlib.RingTheory.Polynomial.Pochhammer` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [2755/2757] Ran FoulkesBranching.RisingFactorial:irArts
+warning: FoulkesBranching/RisingFactorial.lean: imports `Mathlib.RingTheory.Polynomial.Pochhammer` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [2756/2757] Built FoulkesBranching.RisingFactorialRatioPolynomial (959ms)
+warning: FoulkesBranching/RisingFactorialRatioPolynomial.lean: imports `Mathlib.Basic.Complex.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: FoulkesBranching/RisingFactorialRatioPolynomial.lean: imports `Mathlib.Algebra.Polynomial.BigOperators` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [2757/2757] Ran FoulkesBranching.RisingFactorialRatioPolynomial:irArts
+warning: FoulkesBranching/RisingFactorialRatioPolynomial.lean: imports `Mathlib.Basic.Complex.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: FoulkesBranching/RisingFactorialRatioPolynomial.lean: imports `Mathlib.Algebra.Polynomial.BigOperators` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+Build completed successfully (2757 jobs).
+
+✔ [11539/11540] Built FoulkesBranching.BranchingSquaredNorm (2.7s)
+Build completed successfully (11540 jobs).
+
+⚠ [11531/11544] Replayed FoulkesBranching.FiniteDimensionalSlTwoRepresentations
+warning: FoulkesBranching/FiniteDimensionalSlTwoRepresentations.lean: imports `Mathlib.Analysis.Complex.Polynomial.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [11532/11544] Ran FoulkesBranching.FiniteDimensionalSlTwoRepresentations:irArts
+warning: FoulkesBranching/FiniteDimensionalSlTwoRepresentations.lean: imports `Mathlib.Analysis.Complex.Polynomial.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [11535/11544] Replayed FoulkesBranching.RisingFactorial
+warning: FoulkesBranching/RisingFactorial.lean: imports `Mathlib.RingTheory.Polynomial.Pochhammer` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [11536/11544] Ran FoulkesBranching.RisingFactorial:irArts
+warning: FoulkesBranching/RisingFactorial.lean: imports `Mathlib.RingTheory.Polynomial.Pochhammer` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [11537/11544] Replayed FoulkesBranching.IrreducibleSuTwoMomentsAndOverlap
+warning: FoulkesBranching/IrreducibleSuTwoMomentsAndOverlap.lean: imports `Mathlib.LinearAlgebra.UnitaryGroup` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: FoulkesBranching/IrreducibleSuTwoMomentsAndOverlap.lean: imports `Mathlib.RingTheory.Nilpotent.Exp` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+info: FoulkesBranching/IrreducibleSuTwoMomentsAndOverlap.lean:236:4: Try this:
+  [apply] ring_nf
+  
+  The `ring` tactic failed to close the goal. Use `ring_nf` to obtain a normal form.
+    
+  Note that `ring` works primarily in *commutative* rings. If you have a noncommutative ring, abelian group or module, consider using `noncomm_ring`, `abel` or `module` instead.
+⚠ [11538/11544] Ran FoulkesBranching.IrreducibleSuTwoMomentsAndOverlap:irArts
+warning: FoulkesBranching/IrreducibleSuTwoMomentsAndOverlap.lean: imports `Mathlib.LinearAlgebra.UnitaryGroup` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: FoulkesBranching/IrreducibleSuTwoMomentsAndOverlap.lean: imports `Mathlib.RingTheory.Nilpotent.Exp` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [11539/11544] Replayed FoulkesBranching.VandermondeIdentity
+warning: FoulkesBranching/VandermondeIdentity.lean: imports `Mathlib.Data.Nat.Choose.Vandermonde` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [11540/11544] Ran FoulkesBranching.VandermondeIdentity:irArts
+warning: FoulkesBranching/VandermondeIdentity.lean: imports `Mathlib.Data.Nat.Choose.Vandermonde` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+✔ [11543/11544] Built FoulkesBranching.SuTwoMomentIdentity (3.2s)
+Build completed successfully (11544 jobs).
+
+⚠ [11533/11538] Replayed FoulkesBranching.WeylRootPowerOverlapTransfer
+warning: FoulkesBranching/WeylRootPowerOverlapTransfer.lean: imports `Mathlib.LinearAlgebra.UnitaryGroup` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [11534/11538] Ran FoulkesBranching.WeylRootPowerOverlapTransfer:irArts
+warning: FoulkesBranching/WeylRootPowerOverlapTransfer.lean: imports `Mathlib.LinearAlgebra.UnitaryGroup` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [11535/11538] Replayed FoulkesBranching.InitialLeviHighestLine
+warning: FoulkesBranching/InitialLeviHighestLine.lean: imports `Mathlib.RingTheory.Nilpotent.Exp` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: FoulkesBranching/InitialLeviHighestLine.lean:201:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: FoulkesBranching/InitialLeviHighestLine.lean:236:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: FoulkesBranching/InitialLeviHighestLine.lean:237:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: FoulkesBranching/InitialLeviHighestLine.lean:238:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: FoulkesBranching/InitialLeviHighestLine.lean:270:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: FoulkesBranching/InitialLeviHighestLine.lean:271:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: FoulkesBranching/InitialLeviHighestLine.lean:272:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: FoulkesBranching/InitialLeviHighestLine.lean:370:6: Unused tactic linter: `change σ a₀ (transvectionUnit hij.ne t) (f x a₀) = _` does not change the goal.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: FoulkesBranching/InitialLeviHighestLine.lean:625:41: This simp argument is unused:
+  Matrix.single_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Matrix.transvection, Matrix.one_apply]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: FoulkesBranching/InitialLeviHighestLine.lean:625:62: This simp argument is unused:
+  Matrix.one_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Matrix.transvection, Matrix.single_apply]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: FoulkesBranching/InitialLeviHighestLine.lean:626:43: This simp argument is unused:
+  Matrix.single_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Matrix.transvection, Matrix.one_apply, (Fin.castSucc_lt_last i).ne, (Fin.castSucc_lt_last b).ne.symm]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: FoulkesBranching/InitialLeviHighestLine.lean:626:64: This simp argument is unused:
+  Matrix.one_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Matrix.transvection, Matrix.single_apply, (Fin.castSucc_lt_last i).ne, (Fin.castSucc_lt_last b).ne.symm]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: FoulkesBranching/InitialLeviHighestLine.lean:630:41: This simp argument is unused:
+  Matrix.single_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Matrix.transvection, Matrix.one_apply, (Fin.castSucc_lt_last j).ne]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: FoulkesBranching/InitialLeviHighestLine.lean:630:62: This simp argument is unused:
+  Matrix.one_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Matrix.transvection, Matrix.single_apply, (Fin.castSucc_lt_last j).ne]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: FoulkesBranching/InitialLeviHighestLine.lean:860:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: FoulkesBranching/InitialLeviHighestLine.lean:858:2: Try this: intro n γ hγ _ V _ _ _ ρ hIrred hpoly htop B hsym hpos _ dE _ F E H gW W c hc p s S k b a _ μ
+
+Note: This linter can be disabled with `set_option linter.tacticAnalysis.introMerge false`
+⚠ [11536/11538] Ran FoulkesBranching.InitialLeviHighestLine:irArts
+warning: FoulkesBranching/InitialLeviHighestLine.lean: imports `Mathlib.RingTheory.Nilpotent.Exp` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+✔ [11537/11538] Built FoulkesBranching.AdmissibleBranchParameters (5.6s)
+Build completed successfully (11538 jobs).
+
+✔ [11541/11542] Built FoulkesBranching.BranchingStepNormRatio (2.6s)
+Build completed successfully (11542 jobs).
+
+⚠ [11533/11552] Replayed FoulkesBranching.WeylRootPowerOverlapTransfer
+warning: FoulkesBranching/WeylRootPowerOverlapTransfer.lean: imports `Mathlib.LinearAlgebra.UnitaryGroup` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [11534/11552] Ran FoulkesBranching.WeylRootPowerOverlapTransfer:irArts
+warning: FoulkesBranching/WeylRootPowerOverlapTransfer.lean: imports `Mathlib.LinearAlgebra.UnitaryGroup` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [11535/11552] Replayed FoulkesBranching.InitialLeviHighestLine
+warning: FoulkesBranching/InitialLeviHighestLine.lean: imports `Mathlib.RingTheory.Nilpotent.Exp` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: FoulkesBranching/InitialLeviHighestLine.lean:201:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: FoulkesBranching/InitialLeviHighestLine.lean:236:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: FoulkesBranching/InitialLeviHighestLine.lean:237:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: FoulkesBranching/InitialLeviHighestLine.lean:238:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: FoulkesBranching/InitialLeviHighestLine.lean:270:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: FoulkesBranching/InitialLeviHighestLine.lean:271:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: FoulkesBranching/InitialLeviHighestLine.lean:272:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: FoulkesBranching/InitialLeviHighestLine.lean:370:6: Unused tactic linter: `change σ a₀ (transvectionUnit hij.ne t) (f x a₀) = _` does not change the goal.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: FoulkesBranching/InitialLeviHighestLine.lean:625:41: This simp argument is unused:
+  Matrix.single_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Matrix.transvection, Matrix.one_apply]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: FoulkesBranching/InitialLeviHighestLine.lean:625:62: This simp argument is unused:
+  Matrix.one_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Matrix.transvection, Matrix.single_apply]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: FoulkesBranching/InitialLeviHighestLine.lean:626:43: This simp argument is unused:
+  Matrix.single_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Matrix.transvection, Matrix.one_apply, (Fin.castSucc_lt_last i).ne, (Fin.castSucc_lt_last b).ne.symm]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: FoulkesBranching/InitialLeviHighestLine.lean:626:64: This simp argument is unused:
+  Matrix.one_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Matrix.transvection, Matrix.single_apply, (Fin.castSucc_lt_last i).ne, (Fin.castSucc_lt_last b).ne.symm]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: FoulkesBranching/InitialLeviHighestLine.lean:630:41: This simp argument is unused:
+  Matrix.single_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Matrix.transvection, Matrix.one_apply, (Fin.castSucc_lt_last j).ne]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: FoulkesBranching/InitialLeviHighestLine.lean:630:62: This simp argument is unused:
+  Matrix.one_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Matrix.transvection, Matrix.single_apply, (Fin.castSucc_lt_last j).ne]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: FoulkesBranching/InitialLeviHighestLine.lean:860:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: FoulkesBranching/InitialLeviHighestLine.lean:858:2: Try this: intro n γ hγ _ V _ _ _ ρ hIrred hpoly htop B hsym hpos _ dE _ F E H gW W c hc p s S k b a _ μ
+
+Note: This linter can be disabled with `set_option linter.tacticAnalysis.introMerge false`
+⚠ [11536/11552] Ran FoulkesBranching.InitialLeviHighestLine:irArts
+warning: FoulkesBranching/InitialLeviHighestLine.lean: imports `Mathlib.RingTheory.Nilpotent.Exp` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [11549/11552] Replayed FoulkesBranching.RisingFactorial
+warning: FoulkesBranching/RisingFactorial.lean: imports `Mathlib.RingTheory.Polynomial.Pochhammer` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [11550/11552] Ran FoulkesBranching.RisingFactorial:irArts
+warning: FoulkesBranching/RisingFactorial.lean: imports `Mathlib.RingTheory.Polynomial.Pochhammer` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+✔ [11551/11552] Built FoulkesBranching.RootStringNormMoments (3.2s)
+Build completed successfully (11552 jobs).
+
+⚠ [11533/11554] Replayed FoulkesBranching.WeylRootPowerOverlapTransfer
+warning: FoulkesBranching/WeylRootPowerOverlapTransfer.lean: imports `Mathlib.LinearAlgebra.UnitaryGroup` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [11534/11554] Ran FoulkesBranching.WeylRootPowerOverlapTransfer:irArts
+warning: FoulkesBranching/WeylRootPowerOverlapTransfer.lean: imports `Mathlib.LinearAlgebra.UnitaryGroup` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [11535/11554] Replayed FoulkesBranching.InitialLeviHighestLine
+warning: FoulkesBranching/InitialLeviHighestLine.lean: imports `Mathlib.RingTheory.Nilpotent.Exp` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: FoulkesBranching/InitialLeviHighestLine.lean:201:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: FoulkesBranching/InitialLeviHighestLine.lean:236:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: FoulkesBranching/InitialLeviHighestLine.lean:237:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: FoulkesBranching/InitialLeviHighestLine.lean:238:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: FoulkesBranching/InitialLeviHighestLine.lean:270:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: FoulkesBranching/InitialLeviHighestLine.lean:271:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: FoulkesBranching/InitialLeviHighestLine.lean:272:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: FoulkesBranching/InitialLeviHighestLine.lean:370:6: Unused tactic linter: `change σ a₀ (transvectionUnit hij.ne t) (f x a₀) = _` does not change the goal.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: FoulkesBranching/InitialLeviHighestLine.lean:625:41: This simp argument is unused:
+  Matrix.single_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Matrix.transvection, Matrix.one_apply]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: FoulkesBranching/InitialLeviHighestLine.lean:625:62: This simp argument is unused:
+  Matrix.one_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Matrix.transvection, Matrix.single_apply]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: FoulkesBranching/InitialLeviHighestLine.lean:626:43: This simp argument is unused:
+  Matrix.single_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Matrix.transvection, Matrix.one_apply, (Fin.castSucc_lt_last i).ne, (Fin.castSucc_lt_last b).ne.symm]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: FoulkesBranching/InitialLeviHighestLine.lean:626:64: This simp argument is unused:
+  Matrix.one_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Matrix.transvection, Matrix.single_apply, (Fin.castSucc_lt_last i).ne, (Fin.castSucc_lt_last b).ne.symm]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: FoulkesBranching/InitialLeviHighestLine.lean:630:41: This simp argument is unused:
+  Matrix.single_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Matrix.transvection, Matrix.one_apply, (Fin.castSucc_lt_last j).ne]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: FoulkesBranching/InitialLeviHighestLine.lean:630:62: This simp argument is unused:
+  Matrix.one_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Matrix.transvection, Matrix.single_apply, (Fin.castSucc_lt_last j).ne]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: FoulkesBranching/InitialLeviHighestLine.lean:860:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: FoulkesBranching/InitialLeviHighestLine.lean:858:2: Try this: intro n γ hγ _ V _ _ _ ρ hIrred hpoly htop B hsym hpos _ dE _ F E H gW W c hc p s S k b a _ μ
+
+Note: This linter can be disabled with `set_option linter.tacticAnalysis.introMerge false`
+⚠ [11536/11554] Ran FoulkesBranching.InitialLeviHighestLine:irArts
+warning: FoulkesBranching/InitialLeviHighestLine.lean: imports `Mathlib.RingTheory.Nilpotent.Exp` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [11549/11554] Replayed FoulkesBranching.RisingFactorial
+warning: FoulkesBranching/RisingFactorial.lean: imports `Mathlib.RingTheory.Polynomial.Pochhammer` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [11550/11554] Ran FoulkesBranching.RisingFactorial:irArts
+warning: FoulkesBranching/RisingFactorial.lean: imports `Mathlib.RingTheory.Polynomial.Pochhammer` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+✔ [11553/11554] Built FoulkesBranching.BranchingMomentDerivative (2.1s)
+Build completed successfully (11554 jobs).
+
+⚠ [11533/11554] Replayed FoulkesBranching.WeylRootPowerOverlapTransfer
+warning: FoulkesBranching/WeylRootPowerOverlapTransfer.lean: imports `Mathlib.LinearAlgebra.UnitaryGroup` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [11534/11554] Ran FoulkesBranching.WeylRootPowerOverlapTransfer:irArts
+warning: FoulkesBranching/WeylRootPowerOverlapTransfer.lean: imports `Mathlib.LinearAlgebra.UnitaryGroup` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [11535/11554] Replayed FoulkesBranching.InitialLeviHighestLine
+warning: FoulkesBranching/InitialLeviHighestLine.lean: imports `Mathlib.RingTheory.Nilpotent.Exp` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: FoulkesBranching/InitialLeviHighestLine.lean:201:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: FoulkesBranching/InitialLeviHighestLine.lean:236:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: FoulkesBranching/InitialLeviHighestLine.lean:237:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: FoulkesBranching/InitialLeviHighestLine.lean:238:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: FoulkesBranching/InitialLeviHighestLine.lean:270:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: FoulkesBranching/InitialLeviHighestLine.lean:271:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: FoulkesBranching/InitialLeviHighestLine.lean:272:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: FoulkesBranching/InitialLeviHighestLine.lean:370:6: Unused tactic linter: `change σ a₀ (transvectionUnit hij.ne t) (f x a₀) = _` does not change the goal.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: FoulkesBranching/InitialLeviHighestLine.lean:625:41: This simp argument is unused:
+  Matrix.single_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Matrix.transvection, Matrix.one_apply]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: FoulkesBranching/InitialLeviHighestLine.lean:625:62: This simp argument is unused:
+  Matrix.one_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Matrix.transvection, Matrix.single_apply]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: FoulkesBranching/InitialLeviHighestLine.lean:626:43: This simp argument is unused:
+  Matrix.single_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Matrix.transvection, Matrix.one_apply, (Fin.castSucc_lt_last i).ne, (Fin.castSucc_lt_last b).ne.symm]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: FoulkesBranching/InitialLeviHighestLine.lean:626:64: This simp argument is unused:
+  Matrix.one_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Matrix.transvection, Matrix.single_apply, (Fin.castSucc_lt_last i).ne, (Fin.castSucc_lt_last b).ne.symm]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: FoulkesBranching/InitialLeviHighestLine.lean:630:41: This simp argument is unused:
+  Matrix.single_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Matrix.transvection, Matrix.one_apply, (Fin.castSucc_lt_last j).ne]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: FoulkesBranching/InitialLeviHighestLine.lean:630:62: This simp argument is unused:
+  Matrix.one_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Matrix.transvection, Matrix.single_apply, (Fin.castSucc_lt_last j).ne]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: FoulkesBranching/InitialLeviHighestLine.lean:860:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: FoulkesBranching/InitialLeviHighestLine.lean:858:2: Try this: intro n γ hγ _ V _ _ _ ρ hIrred hpoly htop B hsym hpos _ dE _ F E H gW W c hc p s S k b a _ μ
+
+Note: This linter can be disabled with `set_option linter.tacticAnalysis.introMerge false`
+⚠ [11536/11554] Ran FoulkesBranching.InitialLeviHighestLine:irArts
+warning: FoulkesBranching/InitialLeviHighestLine.lean: imports `Mathlib.RingTheory.Nilpotent.Exp` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [11549/11554] Replayed FoulkesBranching.RisingFactorial
+warning: FoulkesBranching/RisingFactorial.lean: imports `Mathlib.RingTheory.Polynomial.Pochhammer` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [11550/11554] Ran FoulkesBranching.RisingFactorial:irArts
+warning: FoulkesBranching/RisingFactorial.lean: imports `Mathlib.RingTheory.Polynomial.Pochhammer` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+✔ [11553/11554] Built FoulkesBranching.RootPowerLeviHighestVectors (3.0s)
+Build completed successfully (11554 jobs).
+
+⚠ [11530/11700] Replayed FoulkesBranching.FiniteDimensionalSlTwoRepresentations
+warning: FoulkesBranching/FiniteDimensionalSlTwoRepresentations.lean: imports `Mathlib.Analysis.Complex.Polynomial.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [11531/11700] Ran FoulkesBranching.FiniteDimensionalSlTwoRepresentations:irArts
+warning: FoulkesBranching/FiniteDimensionalSlTwoRepresentations.lean: imports `Mathlib.Analysis.Complex.Polynomial.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [11534/11700] Replayed FoulkesBranching.RisingFactorial
+warning: FoulkesBranching/RisingFactorial.lean: imports `Mathlib.RingTheory.Polynomial.Pochhammer` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [11535/11700] Ran FoulkesBranching.RisingFactorial:irArts
+warning: FoulkesBranching/RisingFactorial.lean: imports `Mathlib.RingTheory.Polynomial.Pochhammer` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [11536/11700] Replayed FoulkesBranching.IrreducibleSuTwoMomentsAndOverlap
+warning: FoulkesBranching/IrreducibleSuTwoMomentsAndOverlap.lean: imports `Mathlib.LinearAlgebra.UnitaryGroup` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: FoulkesBranching/IrreducibleSuTwoMomentsAndOverlap.lean: imports `Mathlib.RingTheory.Nilpotent.Exp` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+info: FoulkesBranching/IrreducibleSuTwoMomentsAndOverlap.lean:236:4: Try this:
+  [apply] ring_nf
+  
+  The `ring` tactic failed to close the goal. Use `ring_nf` to obtain a normal form.
+    
+  Note that `ring` works primarily in *commutative* rings. If you have a noncommutative ring, abelian group or module, consider using `noncomm_ring`, `abel` or `module` instead.
+⚠ [11537/11700] Ran FoulkesBranching.IrreducibleSuTwoMomentsAndOverlap:irArts
+warning: FoulkesBranching/IrreducibleSuTwoMomentsAndOverlap.lean: imports `Mathlib.LinearAlgebra.UnitaryGroup` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: FoulkesBranching/IrreducibleSuTwoMomentsAndOverlap.lean: imports `Mathlib.RingTheory.Nilpotent.Exp` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [11538/11700] Replayed FoulkesBranching.VandermondeIdentity
+warning: FoulkesBranching/VandermondeIdentity.lean: imports `Mathlib.Data.Nat.Choose.Vandermonde` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [11539/11700] Ran FoulkesBranching.VandermondeIdentity:irArts
+warning: FoulkesBranching/VandermondeIdentity.lean: imports `Mathlib.Data.Nat.Choose.Vandermonde` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [11544/11700] Replayed FoulkesBranching.WeylRootPowerOverlapTransfer
+warning: FoulkesBranching/WeylRootPowerOverlapTransfer.lean: imports `Mathlib.LinearAlgebra.UnitaryGroup` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [11545/11700] Ran FoulkesBranching.WeylRootPowerOverlapTransfer:irArts
+warning: FoulkesBranching/WeylRootPowerOverlapTransfer.lean: imports `Mathlib.LinearAlgebra.UnitaryGroup` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [11546/11700] Replayed FoulkesBranching.InitialLeviHighestLine
+warning: FoulkesBranching/InitialLeviHighestLine.lean: imports `Mathlib.RingTheory.Nilpotent.Exp` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: FoulkesBranching/InitialLeviHighestLine.lean:201:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: FoulkesBranching/InitialLeviHighestLine.lean:236:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: FoulkesBranching/InitialLeviHighestLine.lean:237:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: FoulkesBranching/InitialLeviHighestLine.lean:238:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: FoulkesBranching/InitialLeviHighestLine.lean:270:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: FoulkesBranching/InitialLeviHighestLine.lean:271:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: FoulkesBranching/InitialLeviHighestLine.lean:272:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: FoulkesBranching/InitialLeviHighestLine.lean:370:6: Unused tactic linter: `change σ a₀ (transvectionUnit hij.ne t) (f x a₀) = _` does not change the goal.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: FoulkesBranching/InitialLeviHighestLine.lean:625:41: This simp argument is unused:
+  Matrix.single_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Matrix.transvection, Matrix.one_apply]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: FoulkesBranching/InitialLeviHighestLine.lean:625:62: This simp argument is unused:
+  Matrix.one_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Matrix.transvection, Matrix.single_apply]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: FoulkesBranching/InitialLeviHighestLine.lean:626:43: This simp argument is unused:
+  Matrix.single_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Matrix.transvection, Matrix.one_apply, (Fin.castSucc_lt_last i).ne, (Fin.castSucc_lt_last b).ne.symm]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: FoulkesBranching/InitialLeviHighestLine.lean:626:64: This simp argument is unused:
+  Matrix.one_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Matrix.transvection, Matrix.single_apply, (Fin.castSucc_lt_last i).ne, (Fin.castSucc_lt_last b).ne.symm]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: FoulkesBranching/InitialLeviHighestLine.lean:630:41: This simp argument is unused:
+  Matrix.single_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Matrix.transvection, Matrix.one_apply, (Fin.castSucc_lt_last j).ne]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: FoulkesBranching/InitialLeviHighestLine.lean:630:62: This simp argument is unused:
+  Matrix.one_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Matrix.transvection, Matrix.single_apply, (Fin.castSucc_lt_last j).ne]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: FoulkesBranching/InitialLeviHighestLine.lean:860:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: FoulkesBranching/InitialLeviHighestLine.lean:858:2: Try this: intro n γ hγ _ V _ _ _ ρ hIrred hpoly htop B hsym hpos _ dE _ F E H gW W c hc p s S k b a _ μ
+
+Note: This linter can be disabled with `set_option linter.tacticAnalysis.introMerge false`
+⚠ [11547/11700] Ran FoulkesBranching.InitialLeviHighestLine:irArts
+warning: FoulkesBranching/InitialLeviHighestLine.lean: imports `Mathlib.RingTheory.Nilpotent.Exp` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [11564/11700] Replayed FoulkesBranching.RisingFactorialRatioPolynomial
+warning: FoulkesBranching/RisingFactorialRatioPolynomial.lean: imports `Mathlib.Basic.Complex.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: FoulkesBranching/RisingFactorialRatioPolynomial.lean: imports `Mathlib.Algebra.Polynomial.BigOperators` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [11565/11700] Ran FoulkesBranching.RisingFactorialRatioPolynomial:irArts
+warning: FoulkesBranching/RisingFactorialRatioPolynomial.lean: imports `Mathlib.Basic.Complex.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: FoulkesBranching/RisingFactorialRatioPolynomial.lean: imports `Mathlib.Algebra.Polynomial.BigOperators` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [12007/12010] Replayed FoulkesBranching.PolynomialFiniteDifferenceIdentity
+warning: FoulkesBranching/PolynomialFiniteDifferenceIdentity.lean: imports `Mathlib.Algebra.Group.ForwardDiff` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: FoulkesBranching/PolynomialFiniteDifferenceIdentity.lean: imports `Mathlib.Tactic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [12008/12010] Ran FoulkesBranching.PolynomialFiniteDifferenceIdentity:irArts
+warning: FoulkesBranching/PolynomialFiniteDifferenceIdentity.lean: imports `Mathlib.Algebra.Group.ForwardDiff` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: FoulkesBranching/PolynomialFiniteDifferenceIdentity.lean: imports `Mathlib.Tactic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+✔ [12009/12010] Built FoulkesBranching.InitialWeylRootPowerOverlap (2.9s)
+Build completed successfully (12010 jobs).
+
+⚠ [11530/11750] Replayed FoulkesBranching.FiniteDimensionalSlTwoRepresentations
+warning: FoulkesBranching/FiniteDimensionalSlTwoRepresentations.lean: imports `Mathlib.Analysis.Complex.Polynomial.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [11531/11750] Ran FoulkesBranching.FiniteDimensionalSlTwoRepresentations:irArts
+warning: FoulkesBranching/FiniteDimensionalSlTwoRepresentations.lean: imports `Mathlib.Analysis.Complex.Polynomial.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [11534/11750] Replayed FoulkesBranching.RisingFactorial
+warning: FoulkesBranching/RisingFactorial.lean: imports `Mathlib.RingTheory.Polynomial.Pochhammer` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [11535/11750] Ran FoulkesBranching.RisingFactorial:irArts
+warning: FoulkesBranching/RisingFactorial.lean: imports `Mathlib.RingTheory.Polynomial.Pochhammer` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [11536/11750] Replayed FoulkesBranching.IrreducibleSuTwoMomentsAndOverlap
+warning: FoulkesBranching/IrreducibleSuTwoMomentsAndOverlap.lean: imports `Mathlib.LinearAlgebra.UnitaryGroup` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: FoulkesBranching/IrreducibleSuTwoMomentsAndOverlap.lean: imports `Mathlib.RingTheory.Nilpotent.Exp` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+info: FoulkesBranching/IrreducibleSuTwoMomentsAndOverlap.lean:236:4: Try this:
+  [apply] ring_nf
+  
+  The `ring` tactic failed to close the goal. Use `ring_nf` to obtain a normal form.
+    
+  Note that `ring` works primarily in *commutative* rings. If you have a noncommutative ring, abelian group or module, consider using `noncomm_ring`, `abel` or `module` instead.
+⚠ [11537/11750] Ran FoulkesBranching.IrreducibleSuTwoMomentsAndOverlap:irArts
+warning: FoulkesBranching/IrreducibleSuTwoMomentsAndOverlap.lean: imports `Mathlib.LinearAlgebra.UnitaryGroup` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: FoulkesBranching/IrreducibleSuTwoMomentsAndOverlap.lean: imports `Mathlib.RingTheory.Nilpotent.Exp` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [11538/11750] Replayed FoulkesBranching.VandermondeIdentity
+warning: FoulkesBranching/VandermondeIdentity.lean: imports `Mathlib.Data.Nat.Choose.Vandermonde` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [11539/11750] Ran FoulkesBranching.VandermondeIdentity:irArts
+warning: FoulkesBranching/VandermondeIdentity.lean: imports `Mathlib.Data.Nat.Choose.Vandermonde` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [11544/11750] Replayed FoulkesBranching.WeylRootPowerOverlapTransfer
+warning: FoulkesBranching/WeylRootPowerOverlapTransfer.lean: imports `Mathlib.LinearAlgebra.UnitaryGroup` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [11545/11750] Ran FoulkesBranching.WeylRootPowerOverlapTransfer:irArts
+warning: FoulkesBranching/WeylRootPowerOverlapTransfer.lean: imports `Mathlib.LinearAlgebra.UnitaryGroup` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [11546/11750] Replayed FoulkesBranching.InitialLeviHighestLine
+warning: FoulkesBranching/InitialLeviHighestLine.lean: imports `Mathlib.RingTheory.Nilpotent.Exp` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: FoulkesBranching/InitialLeviHighestLine.lean:201:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: FoulkesBranching/InitialLeviHighestLine.lean:236:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: FoulkesBranching/InitialLeviHighestLine.lean:237:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: FoulkesBranching/InitialLeviHighestLine.lean:238:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: FoulkesBranching/InitialLeviHighestLine.lean:270:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: FoulkesBranching/InitialLeviHighestLine.lean:271:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: FoulkesBranching/InitialLeviHighestLine.lean:272:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: FoulkesBranching/InitialLeviHighestLine.lean:370:6: Unused tactic linter: `change σ a₀ (transvectionUnit hij.ne t) (f x a₀) = _` does not change the goal.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: FoulkesBranching/InitialLeviHighestLine.lean:625:41: This simp argument is unused:
+  Matrix.single_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Matrix.transvection, Matrix.one_apply]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: FoulkesBranching/InitialLeviHighestLine.lean:625:62: This simp argument is unused:
+  Matrix.one_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Matrix.transvection, Matrix.single_apply]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: FoulkesBranching/InitialLeviHighestLine.lean:626:43: This simp argument is unused:
+  Matrix.single_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Matrix.transvection, Matrix.one_apply, (Fin.castSucc_lt_last i).ne, (Fin.castSucc_lt_last b).ne.symm]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: FoulkesBranching/InitialLeviHighestLine.lean:626:64: This simp argument is unused:
+  Matrix.one_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Matrix.transvection, Matrix.single_apply, (Fin.castSucc_lt_last i).ne, (Fin.castSucc_lt_last b).ne.symm]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: FoulkesBranching/InitialLeviHighestLine.lean:630:41: This simp argument is unused:
+  Matrix.single_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Matrix.transvection, Matrix.one_apply, (Fin.castSucc_lt_last j).ne]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: FoulkesBranching/InitialLeviHighestLine.lean:630:62: This simp argument is unused:
+  Matrix.one_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Matrix.transvection, Matrix.single_apply, (Fin.castSucc_lt_last j).ne]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: FoulkesBranching/InitialLeviHighestLine.lean:860:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: FoulkesBranching/InitialLeviHighestLine.lean:858:2: Try this: intro n γ hγ _ V _ _ _ ρ hIrred hpoly htop B hsym hpos _ dE _ F E H gW W c hc p s S k b a _ μ
+
+Note: This linter can be disabled with `set_option linter.tacticAnalysis.introMerge false`
+⚠ [11547/11750] Ran FoulkesBranching.InitialLeviHighestLine:irArts
+warning: FoulkesBranching/InitialLeviHighestLine.lean: imports `Mathlib.RingTheory.Nilpotent.Exp` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [11564/11750] Replayed FoulkesBranching.RisingFactorialRatioPolynomial
+warning: FoulkesBranching/RisingFactorialRatioPolynomial.lean: imports `Mathlib.Basic.Complex.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: FoulkesBranching/RisingFactorialRatioPolynomial.lean: imports `Mathlib.Algebra.Polynomial.BigOperators` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [11565/11750] Ran FoulkesBranching.RisingFactorialRatioPolynomial:irArts
+warning: FoulkesBranching/RisingFactorialRatioPolynomial.lean: imports `Mathlib.Basic.Complex.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: FoulkesBranching/RisingFactorialRatioPolynomial.lean: imports `Mathlib.Algebra.Polynomial.BigOperators` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [12007/12016] Replayed FoulkesBranching.PolynomialFiniteDifferenceIdentity
+warning: FoulkesBranching/PolynomialFiniteDifferenceIdentity.lean: imports `Mathlib.Algebra.Group.ForwardDiff` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: FoulkesBranching/PolynomialFiniteDifferenceIdentity.lean: imports `Mathlib.Tactic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [12008/12016] Ran FoulkesBranching.PolynomialFiniteDifferenceIdentity:irArts
+warning: FoulkesBranching/PolynomialFiniteDifferenceIdentity.lean: imports `Mathlib.Algebra.Group.ForwardDiff` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: FoulkesBranching/PolynomialFiniteDifferenceIdentity.lean: imports `Mathlib.Tactic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+✔ [12015/12016] Built FoulkesBranching.RootPowerBranchingNonvanishing (3.3s)
+Build completed successfully (12016 jobs).
+
+⚠ [11530/11884] Replayed FoulkesBranching.FiniteDimensionalSlTwoRepresentations
+warning: FoulkesBranching/FiniteDimensionalSlTwoRepresentations.lean: imports `Mathlib.Analysis.Complex.Polynomial.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [11531/11884] Ran FoulkesBranching.FiniteDimensionalSlTwoRepresentations:irArts
+warning: FoulkesBranching/FiniteDimensionalSlTwoRepresentations.lean: imports `Mathlib.Analysis.Complex.Polynomial.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [11534/11884] Replayed FoulkesBranching.RisingFactorial
+warning: FoulkesBranching/RisingFactorial.lean: imports `Mathlib.RingTheory.Polynomial.Pochhammer` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [11535/11884] Ran FoulkesBranching.RisingFactorial:irArts
+warning: FoulkesBranching/RisingFactorial.lean: imports `Mathlib.RingTheory.Polynomial.Pochhammer` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [11536/11884] Replayed FoulkesBranching.IrreducibleSuTwoMomentsAndOverlap
+warning: FoulkesBranching/IrreducibleSuTwoMomentsAndOverlap.lean: imports `Mathlib.LinearAlgebra.UnitaryGroup` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: FoulkesBranching/IrreducibleSuTwoMomentsAndOverlap.lean: imports `Mathlib.RingTheory.Nilpotent.Exp` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+info: FoulkesBranching/IrreducibleSuTwoMomentsAndOverlap.lean:236:4: Try this:
+  [apply] ring_nf
+  
+  The `ring` tactic failed to close the goal. Use `ring_nf` to obtain a normal form.
+    
+  Note that `ring` works primarily in *commutative* rings. If you have a noncommutative ring, abelian group or module, consider using `noncomm_ring`, `abel` or `module` instead.
+⚠ [11537/11884] Ran FoulkesBranching.IrreducibleSuTwoMomentsAndOverlap:irArts
+warning: FoulkesBranching/IrreducibleSuTwoMomentsAndOverlap.lean: imports `Mathlib.LinearAlgebra.UnitaryGroup` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: FoulkesBranching/IrreducibleSuTwoMomentsAndOverlap.lean: imports `Mathlib.RingTheory.Nilpotent.Exp` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [11538/11884] Replayed FoulkesBranching.VandermondeIdentity
+warning: FoulkesBranching/VandermondeIdentity.lean: imports `Mathlib.Data.Nat.Choose.Vandermonde` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [11539/11884] Ran FoulkesBranching.VandermondeIdentity:irArts
+warning: FoulkesBranching/VandermondeIdentity.lean: imports `Mathlib.Data.Nat.Choose.Vandermonde` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [11544/11884] Replayed FoulkesBranching.WeylRootPowerOverlapTransfer
+warning: FoulkesBranching/WeylRootPowerOverlapTransfer.lean: imports `Mathlib.LinearAlgebra.UnitaryGroup` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [11545/11884] Ran FoulkesBranching.WeylRootPowerOverlapTransfer:irArts
+warning: FoulkesBranching/WeylRootPowerOverlapTransfer.lean: imports `Mathlib.LinearAlgebra.UnitaryGroup` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [11546/11884] Replayed FoulkesBranching.InitialLeviHighestLine
+warning: FoulkesBranching/InitialLeviHighestLine.lean: imports `Mathlib.RingTheory.Nilpotent.Exp` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: FoulkesBranching/InitialLeviHighestLine.lean:201:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: FoulkesBranching/InitialLeviHighestLine.lean:236:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: FoulkesBranching/InitialLeviHighestLine.lean:237:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: FoulkesBranching/InitialLeviHighestLine.lean:238:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: FoulkesBranching/InitialLeviHighestLine.lean:270:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: FoulkesBranching/InitialLeviHighestLine.lean:271:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: FoulkesBranching/InitialLeviHighestLine.lean:272:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: FoulkesBranching/InitialLeviHighestLine.lean:370:6: Unused tactic linter: `change σ a₀ (transvectionUnit hij.ne t) (f x a₀) = _` does not change the goal.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: FoulkesBranching/InitialLeviHighestLine.lean:625:41: This simp argument is unused:
+  Matrix.single_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Matrix.transvection, Matrix.one_apply]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: FoulkesBranching/InitialLeviHighestLine.lean:625:62: This simp argument is unused:
+  Matrix.one_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Matrix.transvection, Matrix.single_apply]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: FoulkesBranching/InitialLeviHighestLine.lean:626:43: This simp argument is unused:
+  Matrix.single_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Matrix.transvection, Matrix.one_apply, (Fin.castSucc_lt_last i).ne, (Fin.castSucc_lt_last b).ne.symm]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: FoulkesBranching/InitialLeviHighestLine.lean:626:64: This simp argument is unused:
+  Matrix.one_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Matrix.transvection, Matrix.single_apply, (Fin.castSucc_lt_last i).ne, (Fin.castSucc_lt_last b).ne.symm]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: FoulkesBranching/InitialLeviHighestLine.lean:630:41: This simp argument is unused:
+  Matrix.single_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Matrix.transvection, Matrix.one_apply, (Fin.castSucc_lt_last j).ne]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: FoulkesBranching/InitialLeviHighestLine.lean:630:62: This simp argument is unused:
+  Matrix.one_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Matrix.transvection, Matrix.single_apply, (Fin.castSucc_lt_last j).ne]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: FoulkesBranching/InitialLeviHighestLine.lean:860:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: FoulkesBranching/InitialLeviHighestLine.lean:858:2: Try this: intro n γ hγ _ V _ _ _ ρ hIrred hpoly htop B hsym hpos _ dE _ F E H gW W c hc p s S k b a _ μ
+
+Note: This linter can be disabled with `set_option linter.tacticAnalysis.introMerge false`
+⚠ [11547/11884] Ran FoulkesBranching.InitialLeviHighestLine:irArts
+warning: FoulkesBranching/InitialLeviHighestLine.lean: imports `Mathlib.RingTheory.Nilpotent.Exp` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [11564/11884] Replayed FoulkesBranching.RisingFactorialRatioPolynomial
+warning: FoulkesBranching/RisingFactorialRatioPolynomial.lean: imports `Mathlib.Basic.Complex.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: FoulkesBranching/RisingFactorialRatioPolynomial.lean: imports `Mathlib.Algebra.Polynomial.BigOperators` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [11565/11884] Ran FoulkesBranching.RisingFactorialRatioPolynomial:irArts
+warning: FoulkesBranching/RisingFactorialRatioPolynomial.lean: imports `Mathlib.Basic.Complex.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: FoulkesBranching/RisingFactorialRatioPolynomial.lean: imports `Mathlib.Algebra.Polynomial.BigOperators` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [12007/12012] Replayed FoulkesBranching.PolynomialFiniteDifferenceIdentity
+warning: FoulkesBranching/PolynomialFiniteDifferenceIdentity.lean: imports `Mathlib.Algebra.Group.ForwardDiff` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: FoulkesBranching/PolynomialFiniteDifferenceIdentity.lean: imports `Mathlib.Tactic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [12008/12012] Ran FoulkesBranching.PolynomialFiniteDifferenceIdentity:irArts
+warning: FoulkesBranching/PolynomialFiniteDifferenceIdentity.lean: imports `Mathlib.Algebra.Group.ForwardDiff` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: FoulkesBranching/PolynomialFiniteDifferenceIdentity.lean: imports `Mathlib.Tactic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+✔ [12011/12012] Built FoulkesBranching.RankFourUnitVectorOverlap (2.5s)
+Build completed successfully (12012 jobs).
+
+⚠ [11530/11884] Replayed FoulkesBranching.FiniteDimensionalSlTwoRepresentations
+warning: FoulkesBranching/FiniteDimensionalSlTwoRepresentations.lean: imports `Mathlib.Analysis.Complex.Polynomial.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [11531/11884] Ran FoulkesBranching.FiniteDimensionalSlTwoRepresentations:irArts
+warning: FoulkesBranching/FiniteDimensionalSlTwoRepresentations.lean: imports `Mathlib.Analysis.Complex.Polynomial.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [11534/11884] Replayed FoulkesBranching.RisingFactorial
+warning: FoulkesBranching/RisingFactorial.lean: imports `Mathlib.RingTheory.Polynomial.Pochhammer` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [11535/11884] Ran FoulkesBranching.RisingFactorial:irArts
+warning: FoulkesBranching/RisingFactorial.lean: imports `Mathlib.RingTheory.Polynomial.Pochhammer` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [11536/11884] Replayed FoulkesBranching.IrreducibleSuTwoMomentsAndOverlap
+warning: FoulkesBranching/IrreducibleSuTwoMomentsAndOverlap.lean: imports `Mathlib.LinearAlgebra.UnitaryGroup` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: FoulkesBranching/IrreducibleSuTwoMomentsAndOverlap.lean: imports `Mathlib.RingTheory.Nilpotent.Exp` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+info: FoulkesBranching/IrreducibleSuTwoMomentsAndOverlap.lean:236:4: Try this:
+  [apply] ring_nf
+  
+  The `ring` tactic failed to close the goal. Use `ring_nf` to obtain a normal form.
+    
+  Note that `ring` works primarily in *commutative* rings. If you have a noncommutative ring, abelian group or module, consider using `noncomm_ring`, `abel` or `module` instead.
+⚠ [11537/11884] Ran FoulkesBranching.IrreducibleSuTwoMomentsAndOverlap:irArts
+warning: FoulkesBranching/IrreducibleSuTwoMomentsAndOverlap.lean: imports `Mathlib.LinearAlgebra.UnitaryGroup` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: FoulkesBranching/IrreducibleSuTwoMomentsAndOverlap.lean: imports `Mathlib.RingTheory.Nilpotent.Exp` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [11538/11884] Replayed FoulkesBranching.VandermondeIdentity
+warning: FoulkesBranching/VandermondeIdentity.lean: imports `Mathlib.Data.Nat.Choose.Vandermonde` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [11539/11884] Ran FoulkesBranching.VandermondeIdentity:irArts
+warning: FoulkesBranching/VandermondeIdentity.lean: imports `Mathlib.Data.Nat.Choose.Vandermonde` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [11544/11884] Replayed FoulkesBranching.WeylRootPowerOverlapTransfer
+warning: FoulkesBranching/WeylRootPowerOverlapTransfer.lean: imports `Mathlib.LinearAlgebra.UnitaryGroup` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [11545/11884] Ran FoulkesBranching.WeylRootPowerOverlapTransfer:irArts
+warning: FoulkesBranching/WeylRootPowerOverlapTransfer.lean: imports `Mathlib.LinearAlgebra.UnitaryGroup` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [11546/11884] Replayed FoulkesBranching.InitialLeviHighestLine
+warning: FoulkesBranching/InitialLeviHighestLine.lean: imports `Mathlib.RingTheory.Nilpotent.Exp` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: FoulkesBranching/InitialLeviHighestLine.lean:201:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: FoulkesBranching/InitialLeviHighestLine.lean:236:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: FoulkesBranching/InitialLeviHighestLine.lean:237:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: FoulkesBranching/InitialLeviHighestLine.lean:238:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: FoulkesBranching/InitialLeviHighestLine.lean:270:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: FoulkesBranching/InitialLeviHighestLine.lean:271:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: FoulkesBranching/InitialLeviHighestLine.lean:272:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: FoulkesBranching/InitialLeviHighestLine.lean:370:6: Unused tactic linter: `change σ a₀ (transvectionUnit hij.ne t) (f x a₀) = _` does not change the goal.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: FoulkesBranching/InitialLeviHighestLine.lean:625:41: This simp argument is unused:
+  Matrix.single_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Matrix.transvection, Matrix.one_apply]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: FoulkesBranching/InitialLeviHighestLine.lean:625:62: This simp argument is unused:
+  Matrix.one_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Matrix.transvection, Matrix.single_apply]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: FoulkesBranching/InitialLeviHighestLine.lean:626:43: This simp argument is unused:
+  Matrix.single_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Matrix.transvection, Matrix.one_apply, (Fin.castSucc_lt_last i).ne, (Fin.castSucc_lt_last b).ne.symm]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: FoulkesBranching/InitialLeviHighestLine.lean:626:64: This simp argument is unused:
+  Matrix.one_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Matrix.transvection, Matrix.single_apply, (Fin.castSucc_lt_last i).ne, (Fin.castSucc_lt_last b).ne.symm]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: FoulkesBranching/InitialLeviHighestLine.lean:630:41: This simp argument is unused:
+  Matrix.single_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Matrix.transvection, Matrix.one_apply, (Fin.castSucc_lt_last j).ne]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: FoulkesBranching/InitialLeviHighestLine.lean:630:62: This simp argument is unused:
+  Matrix.one_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Matrix.transvection, Matrix.single_apply, (Fin.castSucc_lt_last j).ne]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: FoulkesBranching/InitialLeviHighestLine.lean:860:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: FoulkesBranching/InitialLeviHighestLine.lean:858:2: Try this: intro n γ hγ _ V _ _ _ ρ hIrred hpoly htop B hsym hpos _ dE _ F E H gW W c hc p s S k b a _ μ
+
+Note: This linter can be disabled with `set_option linter.tacticAnalysis.introMerge false`
+⚠ [11547/11884] Ran FoulkesBranching.InitialLeviHighestLine:irArts
+warning: FoulkesBranching/InitialLeviHighestLine.lean: imports `Mathlib.RingTheory.Nilpotent.Exp` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [11564/11884] Replayed FoulkesBranching.RisingFactorialRatioPolynomial
+warning: FoulkesBranching/RisingFactorialRatioPolynomial.lean: imports `Mathlib.Basic.Complex.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: FoulkesBranching/RisingFactorialRatioPolynomial.lean: imports `Mathlib.Algebra.Polynomial.BigOperators` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [11565/11884] Ran FoulkesBranching.RisingFactorialRatioPolynomial:irArts
+warning: FoulkesBranching/RisingFactorialRatioPolynomial.lean: imports `Mathlib.Basic.Complex.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: FoulkesBranching/RisingFactorialRatioPolynomial.lean: imports `Mathlib.Algebra.Polynomial.BigOperators` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [12007/12018] Replayed FoulkesBranching.PolynomialFiniteDifferenceIdentity
+warning: FoulkesBranching/PolynomialFiniteDifferenceIdentity.lean: imports `Mathlib.Algebra.Group.ForwardDiff` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: FoulkesBranching/PolynomialFiniteDifferenceIdentity.lean: imports `Mathlib.Tactic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [12008/12018] Ran FoulkesBranching.PolynomialFiniteDifferenceIdentity:irArts
+warning: FoulkesBranching/PolynomialFiniteDifferenceIdentity.lean: imports `Mathlib.Algebra.Group.ForwardDiff` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: FoulkesBranching/PolynomialFiniteDifferenceIdentity.lean: imports `Mathlib.Tactic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+✔ [12017/12018] Built FoulkesBranching.AdmissibleBranchingOverlapNonvanishing (2.2s)
+Build completed successfully (12018 jobs).
+
+⚠ [2687/2699] Replayed FoulkesBranching.VandermondeIdentity
+warning: FoulkesBranching/VandermondeIdentity.lean: imports `Mathlib.Data.Nat.Choose.Vandermonde` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [2688/2699] Ran FoulkesBranching.VandermondeIdentity:irArts
+warning: FoulkesBranching/VandermondeIdentity.lean: imports `Mathlib.Data.Nat.Choose.Vandermonde` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [2697/3041] Replayed FoulkesBranching.RisingFactorial
+warning: FoulkesBranching/RisingFactorial.lean: imports `Mathlib.RingTheory.Polynomial.Pochhammer` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [2698/3041] Ran FoulkesBranching.RisingFactorial:irArts
+warning: FoulkesBranching/RisingFactorial.lean: imports `Mathlib.RingTheory.Polynomial.Pochhammer` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [11534/11812] Replayed FoulkesBranching.FiniteDimensionalSlTwoRepresentations
+warning: FoulkesBranching/FiniteDimensionalSlTwoRepresentations.lean: imports `Mathlib.Analysis.Complex.Polynomial.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [11535/11812] Ran FoulkesBranching.FiniteDimensionalSlTwoRepresentations:irArts
+warning: FoulkesBranching/FiniteDimensionalSlTwoRepresentations.lean: imports `Mathlib.Analysis.Complex.Polynomial.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [11536/11812] Replayed FoulkesBranching.WeylRootPowerOverlapTransfer
+warning: FoulkesBranching/WeylRootPowerOverlapTransfer.lean: imports `Mathlib.LinearAlgebra.UnitaryGroup` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [11537/11812] Ran FoulkesBranching.WeylRootPowerOverlapTransfer:irArts
+warning: FoulkesBranching/WeylRootPowerOverlapTransfer.lean: imports `Mathlib.LinearAlgebra.UnitaryGroup` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [11540/11812] Replayed FoulkesBranching.InitialLeviHighestLine
+warning: FoulkesBranching/InitialLeviHighestLine.lean: imports `Mathlib.RingTheory.Nilpotent.Exp` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: FoulkesBranching/InitialLeviHighestLine.lean:201:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: FoulkesBranching/InitialLeviHighestLine.lean:236:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: FoulkesBranching/InitialLeviHighestLine.lean:237:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: FoulkesBranching/InitialLeviHighestLine.lean:238:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: FoulkesBranching/InitialLeviHighestLine.lean:270:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: FoulkesBranching/InitialLeviHighestLine.lean:271:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: FoulkesBranching/InitialLeviHighestLine.lean:272:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: FoulkesBranching/InitialLeviHighestLine.lean:370:6: Unused tactic linter: `change σ a₀ (transvectionUnit hij.ne t) (f x a₀) = _` does not change the goal.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: FoulkesBranching/InitialLeviHighestLine.lean:625:41: This simp argument is unused:
+  Matrix.single_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Matrix.transvection, Matrix.one_apply]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: FoulkesBranching/InitialLeviHighestLine.lean:625:62: This simp argument is unused:
+  Matrix.one_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Matrix.transvection, Matrix.single_apply]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: FoulkesBranching/InitialLeviHighestLine.lean:626:43: This simp argument is unused:
+  Matrix.single_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Matrix.transvection, Matrix.one_apply, (Fin.castSucc_lt_last i).ne, (Fin.castSucc_lt_last b).ne.symm]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: FoulkesBranching/InitialLeviHighestLine.lean:626:64: This simp argument is unused:
+  Matrix.one_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Matrix.transvection, Matrix.single_apply, (Fin.castSucc_lt_last i).ne, (Fin.castSucc_lt_last b).ne.symm]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: FoulkesBranching/InitialLeviHighestLine.lean:630:41: This simp argument is unused:
+  Matrix.single_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Matrix.transvection, Matrix.one_apply, (Fin.castSucc_lt_last j).ne]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: FoulkesBranching/InitialLeviHighestLine.lean:630:62: This simp argument is unused:
+  Matrix.one_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Matrix.transvection, Matrix.single_apply, (Fin.castSucc_lt_last j).ne]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: FoulkesBranching/InitialLeviHighestLine.lean:860:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: FoulkesBranching/InitialLeviHighestLine.lean:858:2: Try this: intro n γ hγ _ V _ _ _ ρ hIrred hpoly htop B hsym hpos _ dE _ F E H gW W c hc p s S k b a _ μ
+
+Note: This linter can be disabled with `set_option linter.tacticAnalysis.introMerge false`
+⚠ [11541/11812] Ran FoulkesBranching.InitialLeviHighestLine:irArts
+warning: FoulkesBranching/InitialLeviHighestLine.lean: imports `Mathlib.RingTheory.Nilpotent.Exp` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [11542/11812] Replayed FoulkesBranching.IrreducibleSuTwoMomentsAndOverlap
+warning: FoulkesBranching/IrreducibleSuTwoMomentsAndOverlap.lean: imports `Mathlib.LinearAlgebra.UnitaryGroup` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: FoulkesBranching/IrreducibleSuTwoMomentsAndOverlap.lean: imports `Mathlib.RingTheory.Nilpotent.Exp` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+info: FoulkesBranching/IrreducibleSuTwoMomentsAndOverlap.lean:236:4: Try this:
+  [apply] ring_nf
+  
+  The `ring` tactic failed to close the goal. Use `ring_nf` to obtain a normal form.
+    
+  Note that `ring` works primarily in *commutative* rings. If you have a noncommutative ring, abelian group or module, consider using `noncomm_ring`, `abel` or `module` instead.
+⚠ [11543/11812] Ran FoulkesBranching.IrreducibleSuTwoMomentsAndOverlap:irArts
+warning: FoulkesBranching/IrreducibleSuTwoMomentsAndOverlap.lean: imports `Mathlib.LinearAlgebra.UnitaryGroup` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: FoulkesBranching/IrreducibleSuTwoMomentsAndOverlap.lean: imports `Mathlib.RingTheory.Nilpotent.Exp` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [11564/11812] Replayed FoulkesBranching.RisingFactorialRatioPolynomial
+warning: FoulkesBranching/RisingFactorialRatioPolynomial.lean: imports `Mathlib.Basic.Complex.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: FoulkesBranching/RisingFactorialRatioPolynomial.lean: imports `Mathlib.Algebra.Polynomial.BigOperators` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [11565/11812] Ran FoulkesBranching.RisingFactorialRatioPolynomial:irArts
+warning: FoulkesBranching/RisingFactorialRatioPolynomial.lean: imports `Mathlib.Basic.Complex.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: FoulkesBranching/RisingFactorialRatioPolynomial.lean: imports `Mathlib.Algebra.Polynomial.BigOperators` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [12007/12023] Replayed FoulkesBranching.PolynomialFiniteDifferenceIdentity
+warning: FoulkesBranching/PolynomialFiniteDifferenceIdentity.lean: imports `Mathlib.Algebra.Group.ForwardDiff` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: FoulkesBranching/PolynomialFiniteDifferenceIdentity.lean: imports `Mathlib.Tactic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [12008/12023] Ran FoulkesBranching.PolynomialFiniteDifferenceIdentity:irArts
+warning: FoulkesBranching/PolynomialFiniteDifferenceIdentity.lean: imports `Mathlib.Algebra.Group.ForwardDiff` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: FoulkesBranching/PolynomialFiniteDifferenceIdentity.lean: imports `Mathlib.Tactic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+✔ [12021/12023] Built FoulkesBranching (1.8s)
+Build completed successfully (12023 jobs).

@@ -1,0 +1,217 @@
+{
+  "RisingFactorial": {
+    "statement": [],
+    "proof": [],
+    "unused": [],
+    "through_planned_imports": []
+  },
+  "VandermondeIdentity": {
+    "statement": [],
+    "proof": [],
+    "unused": [],
+    "through_planned_imports": []
+  },
+  "FiniteDimensionalSlTwoRepresentations": {
+    "statement": [],
+    "proof": [],
+    "unused": [],
+    "through_planned_imports": []
+  },
+  "InitialLeviHighestLine": {
+    "statement": [],
+    "proof": [],
+    "unused": [
+      "WeylRootPowerOverlapTransfer"
+    ],
+    "through_planned_imports": []
+  },
+  "RootPowerBranchingNonvanishing": {
+    "statement": [],
+    "proof": [
+      "AdmissibleBranchParameters",
+      "InitialLeviHighestLine",
+      "InitialWeylRootPowerOverlap",
+      "RootPowerLeviHighestVectors",
+      "WeylRootPowerOverlapTransfer"
+    ],
+    "unused": [],
+    "through_planned_imports": []
+  },
+  "AdmissibleBranchingOverlapNonvanishing": {
+    "statement": [],
+    "proof": [
+      "AdmissibleBranchParameters",
+      "RootPowerBranchingNonvanishing"
+    ],
+    "unused": [],
+    "through_planned_imports": []
+  },
+  "BranchingRaisingCoefficient": {
+    "statement": [],
+    "proof": [
+      "MolevCapelliRaiseLowerEvaluation",
+      "MolevCapelliScalarAction",
+      "MolevNormalizedLowererHighestness"
+    ],
+    "unused": [],
+    "through_planned_imports": []
+  },
+  "BranchingSquaredNorm": {
+    "statement": [],
+    "proof": [
+      "BranchingRaisingCoefficient"
+    ],
+    "unused": [],
+    "through_planned_imports": []
+  },
+  "BranchingStepNormRatio": {
+    "statement": [],
+    "proof": [
+      "BranchingRaisingCoefficient",
+      "BranchingSquaredNorm"
+    ],
+    "unused": [],
+    "through_planned_imports": []
+  },
+  "RootStringNormMoments": {
+    "statement": [
+      "RisingFactorial"
+    ],
+    "proof": [
+      "BranchingRaisingCoefficient",
+      "BranchingStepNormRatio",
+      "InitialLeviHighestLine",
+      "RisingFactorial"
+    ],
+    "unused": [],
+    "through_planned_imports": []
+  },
+  "SuTwoMomentIdentity": {
+    "statement": [],
+    "proof": [
+      "FiniteDimensionalSlTwoRepresentations",
+      "IrreducibleSuTwoMomentPolynomial",
+      "IrreducibleSuTwoMomentsAndOverlap",
+      "RisingFactorial"
+    ],
+    "unused": [],
+    "through_planned_imports": [
+      "RisingFactorial"
+    ]
+  },
+  "IrreducibleSuTwoMomentsAndOverlap": {
+    "statement": [
+      "RisingFactorial"
+    ],
+    "proof": [
+      "FiniteDimensionalSlTwoRepresentations",
+      "RisingFactorial"
+    ],
+    "unused": [],
+    "through_planned_imports": []
+  },
+  "IrreducibleSuTwoMomentPolynomial": {
+    "statement": [],
+    "proof": [
+      "VandermondeIdentity"
+    ],
+    "unused": [],
+    "through_planned_imports": []
+  },
+  "BranchingMomentDerivative": {
+    "statement": [],
+    "proof": [
+      "RisingFactorial",
+      "RootStringNormMoments"
+    ],
+    "unused": [],
+    "through_planned_imports": [
+      "RisingFactorial"
+    ]
+  },
+  "RisingFactorialRatioPolynomial": {
+    "statement": [
+      "RisingFactorial"
+    ],
+    "proof": [
+      "RisingFactorial"
+    ],
+    "unused": [],
+    "through_planned_imports": []
+  },
+  "PolynomialFiniteDifferenceIdentity": {
+    "statement": [],
+    "proof": [],
+    "unused": [],
+    "through_planned_imports": []
+  },
+  "InitialWeylRootPowerOverlap": {
+    "statement": [],
+    "proof": [
+      "BranchingMomentDerivative",
+      "InitialLeviHighestLine",
+      "PolynomialFiniteDifferenceIdentity",
+      "RisingFactorial",
+      "RisingFactorialRatioPolynomial",
+      "RootStringNormMoments",
+      "SuTwoMomentIdentity"
+    ],
+    "unused": [],
+    "through_planned_imports": [
+      "InitialLeviHighestLine",
+      "RisingFactorial"
+    ]
+  },
+  "RootPowerLeviHighestVectors": {
+    "statement": [],
+    "proof": [
+      "InitialLeviHighestLine",
+      "RisingFactorial",
+      "RootStringNormMoments"
+    ],
+    "unused": [],
+    "through_planned_imports": [
+      "RisingFactorial"
+    ]
+  },
+  "WeylRootPowerOverlapTransfer": {
+    "statement": [],
+    "proof": [],
+    "unused": [],
+    "through_planned_imports": []
+  },
+  "AdmissibleBranchParameters": {
+    "statement": [],
+    "proof": [
+      "InitialLeviHighestLine"
+    ],
+    "unused": [],
+    "through_planned_imports": []
+  },
+  "RankFourUnitVectorOverlap": {
+    "statement": [],
+    "proof": [
+      "InitialWeylRootPowerOverlap"
+    ],
+    "unused": [],
+    "through_planned_imports": []
+  },
+  "MolevNormalizedLowererHighestness": {
+    "statement": [],
+    "proof": [],
+    "unused": [],
+    "through_planned_imports": []
+  },
+  "MolevCapelliScalarAction": {
+    "statement": [],
+    "proof": [],
+    "unused": [],
+    "through_planned_imports": []
+  },
+  "MolevCapelliRaiseLowerEvaluation": {
+    "statement": [],
+    "proof": [],
+    "unused": [],
+    "through_planned_imports": []
+  }
+}

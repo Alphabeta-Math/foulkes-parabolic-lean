@@ -1,0 +1,49 @@
+{
+  "source_sha256": "839277dc15638e9b23be31a65185acd8a4b33086c6da4ae6c363197c9930e54c",
+  "commands": [
+    [
+      "bash",
+      "/home/lazyinspirit/Projects/workflow-engines/tools/lean-workflow/compile-with-slot.sh",
+      "/run/user/1000/leanworkflow-2accf0ced4c8a57e.compile.lock",
+      "/home/lazyinspirit/.elan/toolchains/leanprover--lean4---v4.36.0-rc2/bin/lean",
+      "-j1",
+      "-o",
+      ".lake/build/lib/lean/FoulkesBranching/InitialLeviHighestLine.olean",
+      "FoulkesBranching/InitialLeviHighestLine.lean"
+    ],
+    [
+      "bash",
+      "/home/lazyinspirit/Projects/workflow-engines/tools/lean-workflow/compile-with-slot.sh",
+      "/run/user/1000/leanworkflow-2accf0ced4c8a57e.compile.lock",
+      "/home/lazyinspirit/.elan/toolchains/leanprover--lean4---v4.36.0-rc2/bin/lean",
+      "-j1",
+      "evidence/InitialLeviHighestLine-axioms.lean"
+    ]
+  ],
+  "build": {
+    "code": 0,
+    "output": "FoulkesBranching/InitialLeviHighestLine.lean:201:2: warning: Try this: \n  letI̵\n\nThe goal is a proposition, so `let` is preferred over `letI`.\nThe difference between `let` and `letI` is that `letI` inlines the value.\nBut this is not relevant for proofs because of proof irrelevance.\n\nNote: This linter can be disabled with `set_option linter.style.haveILetI false`\nFoulkesBranching/InitialLeviHighestLine.lean:236:2: warning: Try this: \n  letI̵\n\nThe goal is a proposition, so `let` is preferred over `letI`.\nThe difference between `let` and `letI` is that `letI` inlines the value.\nBut this is not relevant for proofs because of proof irrelevance.\n\nNote: This linter can be disabled with `set_option linter.style.haveILetI false`\nFoulkesBranching/InitialLeviHighestLine.lean:237:2: warning: Try this: \n  letI̵\n\nThe goal is a proposition, so `let` is preferred over `letI`.\nThe difference between `let` and `letI` is that `letI` inlines the value.\nBut this is not relevant for proofs because of proof irrelevance.\n\nNote: This linter can be disabled with `set_option linter.style.haveILetI false`\nFoulkesBranching/InitialLeviHighestLine.lean:238:2: warning: Try this: \n  letI̵\n\nThe goal is a proposition, so `let` is preferred over `letI`.\nThe difference between `let` and `letI` is that `letI` inlines the value.\nBut this is not relevant for proofs because of proof irrelevance.\n\nNote: This linter can be disabled with `set_option linter.style.haveILetI false`\nFoulkesBranching/InitialLeviHighestLine.lean:270:2: warning: Try this: \n  letI̵\n\nThe goal is a proposition, so `let` is preferred over `letI`.\nThe difference between `let` and `letI` is that `letI` inlines the value.\nBut this is not relevant for proofs because of proof irrelevance.\n\nNote: This linter can be disabled with `set_option linter.style.haveILetI false`\nFoulkesBranching/InitialLeviHighestLine.lean:271:2: warning: Try this: \n  letI̵\n\nThe goal is a proposition, so `let` is preferred over `letI`.\nThe difference between `let` and `letI` is that `letI` inlines the value.\nBut this is not relevant for proofs because of proof irrelevance.\n\nNote: This linter can be disabled with `set_option linter.style.haveILetI false`\nFoulkesBranching/InitialLeviHighestLine.lean:272:2: warning: Try this: \n  letI̵\n\nThe goal is a proposition, so `let` is preferred over `letI`.\nThe difference between `let` and `letI` is that `letI` inlines the value.\nBut this is not relevant for proofs because of proof irrelevance.\n\nNote: This linter can be disabled with `set_option linter.style.haveILetI false`\nFoulkesBranching/InitialLeviHighestLine.lean:370:6: warning: Unused tactic linter: `change σ a₀ (transvectionUnit hij.ne t) (f x a₀) = _` does not change the goal.\n\nNote: This linter can be disabled with `set_option linter.unusedTactic false`\nFoulkesBranching/InitialLeviHighestLine.lean:625:41: warning: This simp argument is unused:\n  Matrix.single_apply\n\nHint: Omit it from the simp argument list.\n  [apply] simp [Matrix.transvection, Matrix.one_apply]\n\nNote: This linter can be disabled with `set_option linter.unusedSimpArgs false`\nFoulkesBranching/InitialLeviHighestLine.lean:625:62: warning: This simp argument is unused:\n  Matrix.one_apply\n\nHint: Omit it from the simp argument list.\n  [apply] simp [Matrix.transvection, Matrix.single_apply]\n\nNote: This linter can be disabled with `set_option linter.unusedSimpArgs false`\nFoulkesBranching/InitialLeviHighestLine.lean:626:43: warning: This simp argument is unused:\n  Matrix.single_apply\n\nHint: Omit it from the simp argument list.\n  [apply] simp [Matrix.transvection, Matrix.one_apply, (Fin.castSucc_lt_last i).ne, (Fin.castSucc_lt_last b).ne.symm]\n\nNote: This linter can be disabled with `set_option linter.unusedSimpArgs false`\nFoulkesBranching/InitialLeviHighestLine.lean:626:64: warning: This simp argument is unused:\n  Matrix.one_apply\n\nHint: Omit it from the simp argument list.\n  [apply] simp [Matrix.transvection, Matrix.single_apply, (Fin.castSucc_lt_last i).ne, (Fin.castSucc_lt_last b).ne.symm]\n\nNote: This linter can be disabled with `set_option linter.unusedSimpArgs false`\nFoulkesBranching/InitialLeviHighestLine.lean:630:41: warning: This simp argument is unused:\n  Matrix.single_apply\n\nHint: Omit it from the simp argument list.\n  [apply] simp [Matrix.transvection, Matrix.one_apply, (Fin.castSucc_lt_last j).ne]\n\nNote: This linter can be disabled with `set_option linter.unusedSimpArgs false`\nFoulkesBranching/InitialLeviHighestLine.lean:630:62: warning: This simp argument is unused:\n  Matrix.one_apply\n\nHint: Omit it from the simp argument list.\n  [apply] simp [Matrix.transvection, Matrix.single_apply, (Fin.castSucc_lt_last j).ne]\n\nNote: This linter can be disabled with `set_option linter.unusedSimpArgs false`\nFoulkesBranching/InitialLeviHighestLine.lean:860:2: warning: Try this: \n  letI̵\n\nThe goal is a proposition, so `let` is preferred over `letI`.\nThe difference between `let` and `letI` is that `letI` inlines the value.\nBut this is not relevant for proofs because of proof irrelevance.\n\nNote: This linter can be disabled with `set_option linter.style.haveILetI false`\nFoulkesBranching/InitialLeviHighestLine.lean:858:2: warning: Try this: intro n γ hγ _ V _ _ _ ρ hIrred hpoly htop B hsym hpos _ dE _ F E H gW W c hc p s S k b a _ μ\n\nNote: This linter can be disabled with `set_option linter.tacticAnalysis.introMerge false`\n"
+  },
+  "axioms": {
+    "code": 0,
+    "output": "'RisingFactorial' depends on axioms: [propext, Classical.choice, Quot.sound]\n'VandermondeIdentity' depends on axioms: [propext, Classical.choice, Quot.sound]\n'FiniteDimensionalSlTwoRepresentations' depends on axioms: [propext, Classical.choice, Quot.sound]\n'InitialLeviHighestLine' depends on axioms: [propext, Classical.choice, Quot.sound]\n'RootPowerBranchingNonvanishing' depends on axioms: [propext, Classical.choice, Quot.sound]\n'AdmissibleBranchingOverlapNonvanishing' depends on axioms: [propext, Classical.choice, Quot.sound]\n'BranchingRaisingCoefficient' depends on axioms: [propext, Classical.choice, Quot.sound]\n'BranchingSquaredNorm' depends on axioms: [propext, Classical.choice, Quot.sound]\n'BranchingStepNormRatio' depends on axioms: [propext, Classical.choice, Quot.sound]\n'RootStringNormMoments' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SuTwoMomentIdentity' depends on axioms: [propext, Classical.choice, Quot.sound]\n'IrreducibleSuTwoMomentsAndOverlap' depends on axioms: [propext, Classical.choice, Quot.sound]\n'IrreducibleSuTwoMomentPolynomial' depends on axioms: [propext, Classical.choice, Quot.sound]\n'BranchingMomentDerivative' depends on axioms: [propext, Classical.choice, Quot.sound]\n'RisingFactorialRatioPolynomial' depends on axioms: [propext, Classical.choice, Quot.sound]\n'PolynomialFiniteDifferenceIdentity' depends on axioms: [propext, Classical.choice, Quot.sound]\n'InitialWeylRootPowerOverlap' depends on axioms: [propext, Classical.choice, Quot.sound]\n'RootPowerLeviHighestVectors' depends on axioms: [propext, Classical.choice, Quot.sound]\n'WeylRootPowerOverlapTransfer' depends on axioms: [propext, Classical.choice, Quot.sound]\n'AdmissibleBranchParameters' depends on axioms: [propext, Classical.choice, Quot.sound]\n'RankFourUnitVectorOverlap' depends on axioms: [propext, Classical.choice, Quot.sound]\n'MolevNormalizedLowererHighestness' depends on axioms: [propext, Classical.choice, Quot.sound]\n'MolevCapelliScalarAction' depends on axioms: [propext, Classical.choice, Quot.sound]\n'MolevCapelliRaiseLowerEvaluation' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+  },
+  "ok": true,
+  "workspace_sha256": "0feacdb66641b45c5fac19936462282c7168552d30b488216d67b01e00965105",
+  "olean_sha256": "6b9d44ce8e42f6ddb2ad1c654ac728a254eb820317bea561c7e50d91efba1d8b",
+  "finalLibraryAudit": {
+    "sourceSha256": "839277dc15638e9b23be31a65185acd8a4b33086c6da4ae6c363197c9930e54c",
+    "oleanSha256": "6b9d44ce8e42f6ddb2ad1c654ac728a254eb820317bea561c7e50d91efba1d8b",
+    "previousOleanSha256": "76d65f1ec36141ed478eee8ccde5808bd1a735f443b38689397011f88fd4be0f",
+    "command": [
+      "bash",
+      "/home/lazyinspirit/Projects/workflow-engines/tools/lean-workflow/compile-with-slot.sh",
+      "/run/user/1000/leanworkflow-2accf0ced4c8a57e.compile.lock",
+      "/home/lazyinspirit/.elan/toolchains/leanprover--lean4---v4.36.0-rc2/bin/lean",
+      "-j1",
+      "/home/lazyinspirit/Projects/foulkes-parabolic-lean/formalization-branching/evidence/final-library-axioms.lean"
+    ],
+    "log": "evidence/final-library-axioms.log",
+    "timestamp": "2026-11-30T03:12:17.565Z"
+  }
+}

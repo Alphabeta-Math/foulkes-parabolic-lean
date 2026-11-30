@@ -1,0 +1,13 @@
+{
+  "accepted": true,
+  "request": {
+    "endpoint": "5eac65d9f16a3c417c97513088ae30a18a181c60f0a92ee27f879459d4aebc9a",
+    "decision": {
+      "id": "RisingFactorial",
+      "reason": "The independently reviewed definition body is exactly Mathlib ascPochhammer in the pinned Pochhammer module. Reuse that existing definition; retain native compilation, axiom audit and final graph checks.",
+      "mathlibImports": [
+        "Mathlib.RingTheory.Polynomial.Pochhammer"
+      ]
+    }
+  }
+}

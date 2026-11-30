@@ -1,0 +1,35 @@
+import Mathlib.Algebra.Lie.Sl2
+import TauCeti.Algebra.Lie.GeneralLinear.GelfandInvariant.HighestWeight
+import TauCeti.RepresentationTheory.ClassicalGroups.Branching.Differential
+import TauCeti.RepresentationTheory.ClassicalGroups.GelfandTsetlin.Basis
+import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Transvection
+
+#check Matrix.lie_single_single
+#check Matrix.single_mul_single_same
+#check Matrix.single_mul_single_of_ne
+#check Matrix.reindexLieEquiv
+#check LieRingModule.compLieHom
+#check LieModule.compLieHom
+#check LieModule.toEnd
+#check IsSl2Triple.HasPrimitiveVectorWith.lie_e_pow_succ_toEnd_f
+#check IsSl2Triple.HasPrimitiveVectorWith.pow_toEnd_f_ne_zero_of_eq_nat
+#check TauCeti.IsRationalRep.isIrreducible_differential
+#check TauCeti.IsPolynomialRep.finite
+#check TauCeti.mem_interlacingWeights
+#check TauCeti.finrank_intertwiningMap_rationalWeylRep_comp_glBlockSucc
+#check TauCeti.existsUnique_subrepresentation_rationalWeylRep_comp_glBlockSucc
+#check TauCeti.IsRationalRep.differential_comp_glBlockSucc
+#check TauCeti.gtLine_succ
+#check TauCeti.finrank_gtLine
+#check TauCeti.gelfandInvariant_mem_center
+#check TauCeti.gelfandInvariant_smul_of_isGlHighestWeightVector_of_lieSpan_eq_top
+#print axioms TauCeti.IsRationalRep.isIrreducible_differential
+#print axioms TauCeti.IsPolynomialRep.finite
+#print axioms TauCeti.mem_interlacingWeights
+#print axioms TauCeti.finrank_intertwiningMap_rationalWeylRep_comp_glBlockSucc
+#print axioms TauCeti.existsUnique_subrepresentation_rationalWeylRep_comp_glBlockSucc
+#print axioms TauCeti.IsRationalRep.differential_comp_glBlockSucc
+#print axioms TauCeti.gtLine_succ
+#print axioms TauCeti.finrank_gtLine
+#print axioms TauCeti.gelfandInvariant_mem_center
+#print axioms TauCeti.gelfandInvariant_smul_of_isGlHighestWeightVector_of_lieSpan_eq_top

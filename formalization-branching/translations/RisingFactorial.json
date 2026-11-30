@@ -1,0 +1,10 @@
+{
+  "type": "∀ (R : Type*) [Semiring R], Nat → Polynomial R",
+  "value": "@ascPochhammer",
+  "source": "portal",
+  "sourceReason": "The plan selects the standalone Alphabeta Math Library item def-rising-factorial, lines 32–38. Following the owner's instruction to reuse exact Mathlib results, the translation uses ascPochhammer for the polynomial in the indeterminate X. Lean verified the empty product 1, the successor formula that appends X + n, and the displayed cases n = 1 and n = 2. The pinned defect ledger has no finding that applies to this definition. https://github.com/Alphabeta-Math/alphabetamath/blob/4790dfb4c8e98c6f0239da1ed091f7530d32d465/items/def-rising-factorial.md#L32-L38",
+  "artifacts": [
+    "/home/lazyinspirit/Projects/foulkes-parabolic-lean/formalization-branching/evidence/agent-work/translator-d679ec82-fb47-40d4-b971-f21873ae5234/CheckRisingFactorial.lean",
+    "/home/lazyinspirit/Projects/foulkes-parabolic-lean/formalization-branching/evidence/agent-work/translator-d679ec82-fb47-40d4-b971-f21873ae5234/defect-report.json"
+  ]
+}

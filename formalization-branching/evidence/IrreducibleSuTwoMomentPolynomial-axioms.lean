@@ -1,0 +1,2 @@
+import FoulkesBranching.IrreducibleSuTwoMomentPolynomial
+#print axioms IrreducibleSuTwoMomentPolynomial

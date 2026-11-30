@@ -1,0 +1,2 @@
+import WeylRootPowerOverlapTransfer
+#print axioms WeylRootPowerOverlapTransfer

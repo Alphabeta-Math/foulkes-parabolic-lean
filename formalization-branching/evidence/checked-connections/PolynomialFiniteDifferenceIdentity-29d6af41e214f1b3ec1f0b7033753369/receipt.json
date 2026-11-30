@@ -1,0 +1,52 @@
+{
+  "id": "PolynomialFiniteDifferenceIdentity",
+  "lean": "leanprover/lean4:v4.36.0-rc2",
+  "leanRevision": "b35cb10cf2ced51a2fd1880cfdbf75c71ab7a35a",
+  "mathlib": "048fffa1dbcd080d3058fab41d8c188168595c22",
+  "workspace": "/home/lazyinspirit/Projects/foulkes-parabolic-lean/formalization-branching",
+  "manifestSha256": "dd10737d0eb2f4bcf509fa92ecd8f7dfec59b2ffd32f1b4393a9b1ba9772a970",
+  "imports": [
+    {
+      "module": "Mathlib.Algebra.Group.ForwardDiff",
+      "files": [
+        {
+          "file": "/home/lazyinspirit/Projects/.foulkes-cache/package/TauCeti-b2350004c40546f72a9ed4f47921b94b9517174e/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Algebra/Group/ForwardDiff.olean",
+          "sha256": "ef4b6fe698a1ad3591cd2080253d877072918c97eeb8fd1daabdf0b4a7222659"
+        },
+        {
+          "file": "/home/lazyinspirit/Projects/.foulkes-cache/package/TauCeti-b2350004c40546f72a9ed4f47921b94b9517174e/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Algebra/Group/ForwardDiff.olean.private",
+          "sha256": "a18afd9e325f46d5db7641b6781565cdc3af83423b91d5b223e3fa1fa787b184"
+        },
+        {
+          "file": "/home/lazyinspirit/Projects/.foulkes-cache/package/TauCeti-b2350004c40546f72a9ed4f47921b94b9517174e/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Algebra/Group/ForwardDiff.olean.server",
+          "sha256": "963ac7bdd43280cde0705acae8517cf85f33e4053157908db55781833e89e84b"
+        }
+      ]
+    },
+    {
+      "module": "FiniteDifference",
+      "files": [
+        {
+          "file": "/home/lazyinspirit/Projects/.foulkes-cache/branching-probes/FiniteDifference.olean",
+          "sha256": "638d69ea4d6a21146671b18127c9c9961c0e738fc41c10015fed6c52034807b3"
+        }
+      ]
+    }
+  ],
+  "searchPaths": [
+    "/home/lazyinspirit/Projects/.foulkes-cache/branching-probes"
+  ],
+  "universes": [],
+  "statementSha256": "e836cf52d6275b3d4fa8e5855eb8206e0c7bfdd0356336734b7d995ac6229944",
+  "sourceSha256": "5927637b811efa2cfebc89ad0fa01d21ac1c43d393ba6b99c53c4125a592c802",
+  "oleanSha256": "db4055820aa2859a67b86cca193b9606fbb78dd882159f10fff89119a9296603",
+  "build": {
+    "code": 0,
+    "output": ""
+  },
+  "audit": {
+    "code": 0,
+    "output": "'LeanWorkflowCheckedConnection' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+  },
+  "scope": "The exact supplied statement was checked in this workspace. Importability and interpretation in another workspace are separate obligations."
+}

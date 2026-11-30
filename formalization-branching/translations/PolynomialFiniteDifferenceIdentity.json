@@ -1,0 +1,10 @@
+{
+  "type": "∀ (S : Nat) (Q : Polynomial Complex), Polynomial.degree Q ≤ (S : WithBot Nat) → Finset.sum (Finset.range (S + 1)) (fun ℓ => (-1 : Complex) ^ ℓ * (Nat.choose S ℓ : Complex) * Polynomial.eval (ℓ : Complex) Q) = (-1 : Complex) ^ S * (Nat.factorial S : Complex) * AddMonoidAlgebra.coeff Q S",
+  "value": null,
+  "source": "article",
+  "sourceReason": "Ian Xiao, A root-string moment proof of branching nonvanishing, p. 3, unnumbered finite-difference identity between equations (5) and (6). The pinned defect report contains no finding for this identity. The Lean statement was checked over Complex and includes both endpoints of the sum and the zero polynomial. The owner identifies branching nonvanishing as an established partial result and the full Foulkes positive decomposition as unresolved. https://raw.githubusercontent.com/Alphabeta-Math/foulkes-parabolic-lean/28c7b0d0a89b0d789460d0dcf6c90b8c47be669d/english/general-branching-overlap.pdf#page=3",
+  "artifacts": [
+    "/home/lazyinspirit/Projects/foulkes-parabolic-lean/formalization-branching/evidence/agent-work/translator-7d620b66-f74e-4e60-8260-60bf6f217829/Endpoint.lean",
+    "/home/lazyinspirit/Projects/foulkes-parabolic-lean/formalization-branching/evidence/agent-work/translator-7d620b66-f74e-4e60-8260-60bf6f217829/defect-report.json"
+  ]
+}

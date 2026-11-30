@@ -1,0 +1,2 @@
+import FoulkesBranching.RankFourUnitVectorOverlap
+#print axioms RankFourUnitVectorOverlap

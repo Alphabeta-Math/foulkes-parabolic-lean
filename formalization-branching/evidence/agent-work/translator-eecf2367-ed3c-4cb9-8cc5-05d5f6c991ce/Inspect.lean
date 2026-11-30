@@ -1,0 +1,24 @@
+import Mathlib.Analysis.Calculus.Deriv.Basic
+import Mathlib.Analysis.Normed.Algebra.MatrixExponential
+import Mathlib.Data.Complex.Basic
+import Mathlib.Data.Nat.Choose.Vandermonde
+import Mathlib.LinearAlgebra.UnitaryGroup
+import TauCeti.RepresentationTheory.ClassicalGroups.SymmetricPower.Basic
+import Mathlib.Algebra.Lie.Classical
+
+#check SymmetricPower
+#check SymmetricPower.tprod
+#check Pi.basisFun
+#check TauCeti.symPowerRep
+#check LieAlgebra.SpecialLinear.single
+#check LieAlgebra.SpecialLinear.singleSubSingle
+#check LieModule.toEnd
+#check HasDerivAt
+#check NormedSpace.exp
+#check Submonoid.inclusion
+#check Unitary.toUnits
+#check Matrix.specialUnitaryGroup_le_unitaryGroup
+#check Matrix.conjTranspose
+#check Polynomial.C
+#check Polynomial.X
+#check starRingEnd

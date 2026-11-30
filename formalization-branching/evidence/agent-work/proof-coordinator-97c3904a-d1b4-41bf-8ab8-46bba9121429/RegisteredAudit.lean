@@ -1,0 +1,8 @@
+import FoulkesBranching.RisingFactorial
+import FoulkesBranching.VandermondeIdentity
+import FoulkesBranching.PolynomialFiniteDifferenceIdentity
+import FoulkesBranching.RisingFactorialRatioPolynomial
+#print axioms RisingFactorial
+#print axioms VandermondeIdentity
+#print axioms PolynomialFiniteDifferenceIdentity
+#print axioms RisingFactorialRatioPolynomial

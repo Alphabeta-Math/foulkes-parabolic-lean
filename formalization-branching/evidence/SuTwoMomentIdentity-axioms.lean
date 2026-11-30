@@ -1,0 +1,2 @@
+import FoulkesBranching.SuTwoMomentIdentity
+#print axioms SuTwoMomentIdentity

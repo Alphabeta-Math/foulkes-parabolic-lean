@@ -1,0 +1,174 @@
+{
+  "PolynomialFiniteDifferenceIdentity": {
+    "status": "Verified local support proof, standard axioms; native endpoint integration still required",
+    "localIntegration": "Native author may adapt this verified proof to the independently reviewed PolynomialFiniteDifferenceIdentity endpoint. Source is generic; no unknown norm or representation bridge assumed.",
+    "authorization": "Owner explicitly authorized formalizing strongest established partial results after the bounded full-target search. This record supplies routing evidence only.",
+    "sources": [
+      {
+        "declaration": "FoulkesBranchingProbe.signed_binomial_eval; FoulkesBranchingProbe.alternating_binomial_eval",
+        "lean": "leanprover/lean4:v4.36.0-rc2",
+        "revision": "sha256:c701d78167f451b38ad967138b725ce85f183e3d1c60b58ee8d842b4c0448de5",
+        "sourceUrl": "file:///home/lazyinspirit/Projects/foulkes-parabolic-lean/docs/research/branching-support/FiniteDifference.lean",
+        "verificationUrl": "file:///home/lazyinspirit/Projects/foulkes-parabolic-lean/docs/research/branching-support/receipt.json"
+      }
+    ]
+  },
+  "InitialLeviHighestLine": {
+    "status": "Verified prerequisite supplier APIs, not endpoint proof",
+    "localIntegration": "Actual module, branching multiplicity/unique-subrepresentation, positive Hermitian form, GT orthonormal basis and sl2 complete reducibility have checked suppliers. No exact explicit Molev raising/norm formula Lean supplier was located. Those remain genuine local proof obligations. Connection notes for the continuing native coordinator: ../docs/research/branching-support/ROUTE_NOTES.md. Formally identify the cyclic relabelings and common lowering construction before combining norm and raising statements; prove the omitted weight/common-line link and retain the full complex pairing, including rank two. These notes grant no proof credit.",
+    "sources": [
+      {
+        "declaration": "TauCeti.rationalWeylRep",
+        "lean": "leanprover/lean4:v4.36.0-rc2",
+        "revision": "b2350004c40546f72a9ed4f47921b94b9517174e",
+        "sourceUrl": "https://github.com/TauCetiProject/TauCeti/tree/b2350004c40546f72a9ed4f47921b94b9517174e",
+        "verificationUrl": "file:///home/lazyinspirit/Projects/foulkes-parabolic-lean/docs/research/branching-support/BranchingSuppliers-receipt.json"
+      },
+      {
+        "declaration": "TauCeti.finrank_intertwiningMap_rationalWeylRep_comp_glBlockSucc",
+        "lean": "leanprover/lean4:v4.36.0-rc2",
+        "revision": "b2350004c40546f72a9ed4f47921b94b9517174e",
+        "sourceUrl": "https://github.com/TauCetiProject/TauCeti/tree/b2350004c40546f72a9ed4f47921b94b9517174e",
+        "verificationUrl": "file:///home/lazyinspirit/Projects/foulkes-parabolic-lean/docs/research/branching-support/BranchingSuppliers-receipt.json"
+      },
+      {
+        "declaration": "TauCeti.existsUnique_subrepresentation_rationalWeylRep_comp_glBlockSucc",
+        "lean": "leanprover/lean4:v4.36.0-rc2",
+        "revision": "b2350004c40546f72a9ed4f47921b94b9517174e",
+        "sourceUrl": "https://github.com/TauCetiProject/TauCeti/tree/b2350004c40546f72a9ed4f47921b94b9517174e",
+        "verificationUrl": "file:///home/lazyinspirit/Projects/foulkes-parabolic-lean/docs/research/branching-support/BranchingSuppliers-receipt.json"
+      }
+    ]
+  },
+  "RootPowerBranchingNonvanishing": {
+    "status": "Verified prerequisite supplier APIs, not endpoint proof",
+    "localIntegration": "Actual module, branching multiplicity/unique-subrepresentation, positive Hermitian form, GT orthonormal basis and sl2 complete reducibility have checked suppliers. No exact explicit Molev raising/norm formula Lean supplier was located. Those remain genuine local proof obligations. NEW LOCAL ROUTE FOR THE CONTINUING COORDINATOR (English derivation, NOT verified Lean credit): /home/lazyinspirit/Projects/foulkes-parabolic-lean/docs/research/branching-support/ADJOINT_NORM_ROUTE.md. The explicit first lowering operator has empty-chain term E_m1 times a Cartan product; all nonempty paths start with a Levi-lowering operator whose adjoint annihilates xi_B. Since Z xi_(B+1)=xi_B, derive N_B=A_B*C_B*N_(B+1), C_B=product(B-c_j+j), directly from the accepted raising endpoint. Then prove BranchingStepNormRatio from raising/adjointness and derive BranchingSquaredNorm by factorial telescoping. Formally check exact operator ordering and canonical-frame equality; remove the old Norm->Ratio edge before adding Ratio->Norm. Every original endpoint remains unchanged; no norm assumption or nonstandard axiom is introduced.",
+    "sources": [
+      {
+        "declaration": "TauCeti.weylForm",
+        "lean": "leanprover/lean4:v4.36.0-rc2",
+        "revision": "b2350004c40546f72a9ed4f47921b94b9517174e",
+        "sourceUrl": "https://github.com/TauCetiProject/TauCeti/tree/b2350004c40546f72a9ed4f47921b94b9517174e",
+        "verificationUrl": "file:///home/lazyinspirit/Projects/foulkes-parabolic-lean/docs/research/branching-support/BranchingSuppliers-receipt.json"
+      },
+      {
+        "declaration": "TauCeti.isSymm_weylForm",
+        "lean": "leanprover/lean4:v4.36.0-rc2",
+        "revision": "b2350004c40546f72a9ed4f47921b94b9517174e",
+        "sourceUrl": "https://github.com/TauCetiProject/TauCeti/tree/b2350004c40546f72a9ed4f47921b94b9517174e",
+        "verificationUrl": "file:///home/lazyinspirit/Projects/foulkes-parabolic-lean/docs/research/branching-support/BranchingSuppliers-receipt.json"
+      },
+      {
+        "declaration": "TauCeti.weylForm_apply_self_pos",
+        "lean": "leanprover/lean4:v4.36.0-rc2",
+        "revision": "b2350004c40546f72a9ed4f47921b94b9517174e",
+        "sourceUrl": "https://github.com/TauCetiProject/TauCeti/tree/b2350004c40546f72a9ed4f47921b94b9517174e",
+        "verificationUrl": "file:///home/lazyinspirit/Projects/foulkes-parabolic-lean/docs/research/branching-support/BranchingSuppliers-receipt.json"
+      },
+      {
+        "declaration": "TauCeti.weylForm_rationalWeylRep_apply",
+        "lean": "leanprover/lean4:v4.36.0-rc2",
+        "revision": "b2350004c40546f72a9ed4f47921b94b9517174e",
+        "sourceUrl": "https://github.com/TauCetiProject/TauCeti/tree/b2350004c40546f72a9ed4f47921b94b9517174e",
+        "verificationUrl": "file:///home/lazyinspirit/Projects/foulkes-parabolic-lean/docs/research/branching-support/BranchingSuppliers-receipt.json"
+      },
+      {
+        "declaration": "TauCeti.weylForm_intertwiningMap_apply_eq_zero",
+        "lean": "leanprover/lean4:v4.36.0-rc2",
+        "revision": "b2350004c40546f72a9ed4f47921b94b9517174e",
+        "sourceUrl": "https://github.com/TauCetiProject/TauCeti/tree/b2350004c40546f72a9ed4f47921b94b9517174e",
+        "verificationUrl": "file:///home/lazyinspirit/Projects/foulkes-parabolic-lean/docs/research/branching-support/BranchingSuppliers-receipt.json"
+      },
+      {
+        "declaration": "TauCeti.exists_forall_weylForm_intertwiningMap_apply_eq",
+        "lean": "leanprover/lean4:v4.36.0-rc2",
+        "revision": "b2350004c40546f72a9ed4f47921b94b9517174e",
+        "sourceUrl": "https://github.com/TauCetiProject/TauCeti/tree/b2350004c40546f72a9ed4f47921b94b9517174e",
+        "verificationUrl": "file:///home/lazyinspirit/Projects/foulkes-parabolic-lean/docs/research/branching-support/BranchingSuppliers-receipt.json"
+      },
+      {
+        "declaration": "TauCeti.gtBasis",
+        "lean": "leanprover/lean4:v4.36.0-rc2",
+        "revision": "b2350004c40546f72a9ed4f47921b94b9517174e",
+        "sourceUrl": "https://github.com/TauCetiProject/TauCeti/tree/b2350004c40546f72a9ed4f47921b94b9517174e",
+        "verificationUrl": "file:///home/lazyinspirit/Projects/foulkes-parabolic-lean/docs/research/branching-support/BranchingSuppliers-receipt.json"
+      },
+      {
+        "declaration": "TauCeti.weylForm_gtBasis_self",
+        "lean": "leanprover/lean4:v4.36.0-rc2",
+        "revision": "b2350004c40546f72a9ed4f47921b94b9517174e",
+        "sourceUrl": "https://github.com/TauCetiProject/TauCeti/tree/b2350004c40546f72a9ed4f47921b94b9517174e",
+        "verificationUrl": "file:///home/lazyinspirit/Projects/foulkes-parabolic-lean/docs/research/branching-support/BranchingSuppliers-receipt.json"
+      },
+      {
+        "declaration": "TauCeti.weylForm_gtBasis_of_ne",
+        "lean": "leanprover/lean4:v4.36.0-rc2",
+        "revision": "b2350004c40546f72a9ed4f47921b94b9517174e",
+        "sourceUrl": "https://github.com/TauCetiProject/TauCeti/tree/b2350004c40546f72a9ed4f47921b94b9517174e",
+        "verificationUrl": "file:///home/lazyinspirit/Projects/foulkes-parabolic-lean/docs/research/branching-support/BranchingSuppliers-receipt.json"
+      }
+    ]
+  },
+  "SuTwoMomentIdentity": {
+    "status": "Verified prerequisite supplier APIs, not endpoint proof",
+    "localIntegration": "Actual module, branching multiplicity/unique-subrepresentation, positive Hermitian form, GT orthonormal basis and sl2 complete reducibility have checked suppliers. No exact explicit Molev raising/norm formula Lean supplier was located. Those remain genuine local proof obligations.",
+    "sources": [
+      {
+        "declaration": "TauCeti.exists_isCompl_sl_fin_two",
+        "lean": "leanprover/lean4:v4.36.0-rc2",
+        "revision": "b2350004c40546f72a9ed4f47921b94b9517174e",
+        "sourceUrl": "https://github.com/TauCetiProject/TauCeti/tree/b2350004c40546f72a9ed4f47921b94b9517174e",
+        "verificationUrl": "file:///home/lazyinspirit/Projects/foulkes-parabolic-lean/docs/research/branching-support/BranchingSuppliers-receipt.json"
+      }
+    ]
+  },
+  "WeylRootPowerOverlapTransfer": {
+    "status": "Actual native author reports an exact compiled candidate with standard axioms; registration pending import repair, not proof credit",
+    "localIntegration": "The import configuration is now corrected. Reuse the retained complete proof and support in /home/lazyinspirit/Projects/foulkes-parabolic-lean/formalization-branching/evidence/proof-main-c58bb95a-542f-4671-8941-f5f30b8217ba.json. Remove only the obsolete configuration blocker when returning the candidate through normal native authoring. Preserve all external provenance. Check only the current driver-header connection, not upstream rebuilds or a new proof.",
+    "sources": [
+      {
+        "declaration": "Exact reviewed WeylRootPowerOverlapTransfer candidate proof and support in the native author record",
+        "lean": "leanprover/lean4:v4.36.0-rc2",
+        "revision": "source-sha256:02f9b953cca8154258ee2ffebc86d3ca7ffeef5255ba4ad5608e59469e308576",
+        "sourceUrl": "file:///home/lazyinspirit/Projects/foulkes-parabolic-lean/formalization-branching/evidence/agent-work/proof-main-5ded59fb-a4db-442e-8e5e-b8345dd9fa31/CheckEndpoint.lean",
+        "verificationUrl": "file:///home/lazyinspirit/Projects/foulkes-parabolic-lean/formalization-branching/evidence/proof-main-c58bb95a-542f-4671-8941-f5f30b8217ba.json"
+      }
+    ]
+  },
+  "FiniteDimensionalSlTwoRepresentations": {
+    "status": "Actual native author reports an exact compiled candidate with standard axioms; registration pending import repair, not proof credit",
+    "localIntegration": "The import configuration is now corrected. Reuse the retained complete proof and support in /home/lazyinspirit/Projects/foulkes-parabolic-lean/formalization-branching/evidence/proof-main-d0aa967c-1ea5-45e2-b665-106baf4cf36b.json. Remove only the obsolete configuration blocker when returning the candidate through normal native authoring. Preserve all external provenance. Check only the current driver-header connection, not upstream rebuilds or a new proof.",
+    "sources": [
+      {
+        "declaration": "Exact reviewed FiniteDimensionalSlTwoRepresentations candidate proof and support in the native author record",
+        "lean": "leanprover/lean4:v4.36.0-rc2",
+        "revision": "source-sha256:0073dc7446a07e92d8a596d73b2cebc274e89fac3dfbb214b35d061198abb75c",
+        "sourceUrl": "file:///home/lazyinspirit/Projects/foulkes-parabolic-lean/formalization-branching/evidence/agent-work/proof-main-81733f29-9b66-43a9-befd-e3931ccd54d9/Endpoint.lean",
+        "verificationUrl": "file:///home/lazyinspirit/Projects/foulkes-parabolic-lean/formalization-branching/evidence/proof-main-d0aa967c-1ea5-45e2-b665-106baf4cf36b.json"
+      }
+    ]
+  },
+  "BranchingRaisingCoefficient": {
+    "status": "Imported dual-standard Pieri and Casimir APIs compiled and standard-axiom checked; alternative all-rank route NOT a verified Lean proof",
+    "localIntegration": "Consider the optional alternative route in /home/lazyinspirit/Projects/foulkes-parabolic-lean/docs/research/branching-support/PIERI_CASIMIR_ROUTE.md. It may avoid adding noncommutative Capelli infrastructure: standard-Pieri via reverse-transpose twist, Levi-highest tensor coupling, scalar arrowhead characteristic polynomial, triangular polynomial path identity recover exact literal ordered lowerers. Adapters remain substantial local work. No claim this is faster than existing Molev route, no fake proof credit, no statement weakening. The pinned module supplies DUAL-standard Pieri only. Do not infer standard-Pieri already exists. Preserve active independent author work; coordinator decides applicability. Cache-only module preflight succeeded; no broad upstream rebuild required.",
+    "sources": [
+      {
+        "declaration": "TauCeti.gl_dual_standard_pieri; TauCeti.glCasimir_smul_of_isGlHighestWeightVector; TauCeti.representation_glCasimir_apply",
+        "lean": "leanprover/lean4:v4.36.0-rc2",
+        "revision": "b2350004c40546f72a9ed4f47921b94b9517174e",
+        "sourceUrl": "https://github.com/TauCetiProject/TauCeti/tree/b2350004c40546f72a9ed4f47921b94b9517174e/TauCeti/Algebra/Lie/GeneralLinear",
+        "verificationUrl": "file:///home/lazyinspirit/Projects/foulkes-parabolic-lean/docs/research/branching-support/PieriProbe-receipt.json"
+      }
+    ]
+  },
+  "MolevCapelliScalarAction": {
+    "status": "Exact faithful candidate compiled with standard axioms and accepted by two fresh independent endpoint reviewers; native adoption/registration pending",
+    "localIntegration": "Reuse the complete proof, support and all external provenance in /home/lazyinspirit/Projects/foulkes-parabolic-lean/formalization-branching/evidence/proof-main-5ea47389-fd98-4207-9fba-5c7b6614ce91.json. It already has arbitrary m and Complex gamma, adapting genuine TauCeti quantum-minor proofs at 4015761eda3b1a2376b3fc5193ff0e3f5e4c707f to the pinned toolchain. DO NOT re-prove centrality. Two fresh endpoint reviews at /home/lazyinspirit/Projects/foulkes-parabolic-lean/docs/reviews/capelli-scalar-final/decisions.json accept its determinant/order/scalar scopes; one rejects only the absence of top != 0, implicit in the English highest-weight vector. Restore that faithful premise top \u2260 0 immediately before the diagonal-weight premise; the retained broader proof remains valid, so add an unused binder or a local wrapper. Do not modify or narrow the English statement. Keep the previous report and reviews unchanged. Return the corrected newly-authored helper statement plus exact retained proof/support/provenance through normal native authoring. That corrected endpoint will receive two fresh independent reviews. Root directly fetched and read the exact Centrality.lean source through GitHub; it is genuine, but only normal native compilation/axiom checking grants proof credit. ROOT NOW PREPARED AND COMPILED THE EXACT FAITHFUL CANDIDATE: /home/lazyinspirit/Projects/foulkes-parabolic-lean/workflow/capelli-scalar-faithful-candidate.json. It preserves the original full support and all ten external provenance records; only type top\u22600 and one unused intro binder were added. Full same-header compilation and standard-axiom receipt: /home/lazyinspirit/Projects/foulkes-parabolic-lean/docs/research/branching-support/CapelliScalarFaithful-receipt.json. New two-review decisions will appear at docs/reviews/capelli-scalar-nonzero. Native author should reuse that exact candidate without re-proving centrality; source/English must remain unchanged. BOTH final reviews now accept the exact top\u22600 candidate; read docs/reviews/capelli-scalar-nonzero/decisions.json. Reuse its full proof, support and provenance through normal authoring; no further semantic repair is requested.",
+    "sources": []
+  },
+  "MolevCapelliRaiseLowerEvaluation": {
+    "status": "Four native helper subproofs returned compiled local components; main integration active, no full endpoint proof credit yet",
+    "localIntegration": "The four helper reports contain checked row/column equality, chain classification, right normalization, and left normalization with the checked conversion supplied by helper1. Integrate those actual compiled links; no new axiom or weaker endpoint. Before writing final consolidated proof source, repair generated comment locators using /home/lazyinspirit/Projects/foulkes-parabolic-lean/docs/research/branching-support/citation-locator-repair.json: quantum column formula is Molev(2.35), reverse-row formula(2.36), quantum-minor raiser/lowerer interpretation Proposition2.19/(2.38). Retain valid original references to Lemma2.13/(2.28), which are about the raising coefficient. This is a generated citation mistake, not a source theorem defect; preserve immutable helper evidence. Final important support endpoints need English\u2013Lean fidelity coverage and exact connections to the originally twice-accepted evaluation type.",
+    "sources": []
+  }
+}

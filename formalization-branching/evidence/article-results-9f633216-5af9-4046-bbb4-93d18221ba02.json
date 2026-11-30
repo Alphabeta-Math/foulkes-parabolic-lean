@@ -1,0 +1,183 @@
+{
+  "role": "article-results",
+  "context": {
+    "title": "Root-string moments and all-rank branching nonvanishing",
+    "request": "Formalize ALL main and important intermediate results of Ian Xiao's four-page reviewed English note A root-string moment proof of branching nonvanishing; local TeX ../english/general-branching-overlap.tex, exact reviewed original and two independent English acceptances ../docs/reviews/general-overlap-english. This is an established PARTIAL result; the full Foulkes positive decomposition remains unresolved. At the owner's explicit ten-minute research cutoff, stop searching for a full solution and formalize strongest proved partials. Preserve actual irreducible polynomial GL_m module, positive U(m)-invariant Hermitian form, adjoint matrix units, first TWO omitted axes only, W actual Weyl operator, normalized unit highest vector, precise interlacing, signs and nonzero factorial overlap. Do not replace the endpoint by a numerical identity assuming the branching norm formula, SL2 decomposition, or unknown representation bridge. Inventory exact norm input, SU2 moment identity, finite-difference evaluation, actual Levi-highest lines and main theorem. Use existing Mathlib and TauCeti proofs faithfully, checking exact types, hypotheses and axioms. TauCeti b2350004c40546f72a9ed4f47921b94b9517174e with Mathlib048fffa1dbcd080d3058fab41d8c188168595c22 is already installed via compatible source/artifact cache; do not mix parent65d artifacts. Promising exact source modules: TauCeti.RepresentationTheory.ClassicalGroups.Branching.Canonical (actual rationalWeylRep branching, finrank_intertwiningMap_rationalWeylRep_comp_glBlockSucc, existsUnique_subrepresentation_rationalWeylRep_comp_glBlockSucc), WeylModule.ContravariantForm (positive Hermitian weylForm and star action), GelfandTsetlin, Algebra.Lie.Sl2. Source existence alone is not verified proof coverage. Inspect /home/lazyinspirit/Projects/.foulkes-cache/tauceti-b235-cache-map.jsonl for exact cached artifacts and fetch minimal matching closure instead of broad upstream rebuilds. No established explicit Mickelsson norm Lean supplier yet located; prove the actual norm bridge if needed, no axioms or conditional endpoint weakening. Existing English proof cites exact Molev math/0211289v2 factors. Own Mackey/string diagram paper explains application only; do not pretend it proves the local GT norm. Use native Steps1-4, one translator plus TWO independent fresh GPT6.1 Sol/high endpoint reviewers, other roles GPT6.2 Sol/high. Model router globally caps native workers at5 across both child packages, one compilation, one proof team for this package. Shared helpers reused, at most5 intermediate results per main chain; ordinary proof decomposition local. Preserve strongest faithful English/Lean endpoints and readable proof. No sorry, no unproved axioms, no Foulkes solution or worldwide novelty claim. No publication/push/PR by workers; defer Step5 closeout; keep Ian Xiao authorship and actual AI disclosure. The sibling three-row-family native workflow is independent; do not alter its state or parent state.",
+    "article": "https://raw.githubusercontent.com/Alphabeta-Math/foulkes-parabolic-lean/28c7b0d0a89b0d789460d0dcf6c90b8c47be669d/english/general-branching-overlap.pdf",
+    "portal": "https://github.com/Alphabeta-Math/foulkes-parabolic-lean/blob/28c7b0d0a89b0d789460d0dcf6c90b8c47be669d/english/general-branching-overlap.tex",
+    "defectReport": "https://raw.githubusercontent.com/Alphabeta-Math/foulkes-parabolic-lean/a8819d7d484444e4914a0736dc3ba8b952523fb8/docs/research/literature-error-ledger.json",
+    "directory": "/home/lazyinspirit/Projects/foulkes-parabolic-lean/formalization-branching",
+    "github": "Alphabeta-Math/foulkes-parabolic-lean",
+    "visibility": "public",
+    "lean": "leanprover/lean4:v4.36.0-rc2",
+    "mathlib": "048fffa1dbcd080d3058fab41d8c188168595c22",
+    "moduleRoot": "FoulkesBranching",
+    "existing": true,
+    "deferCloseout": true,
+    "imports": []
+  },
+  "answer": [
+    {
+      "id": "InitialLeviHighestLine",
+      "title": "Existence and uniqueness of the starting Levi-highest line",
+      "article": {
+        "statement": "All indices for $GL_m$ are zero based. Let $\\gamma_0\\ge\\cdots\\ge\n\\gamma_{m-1}\\ge0$ be integers, $m\\ge2$, and let $V=L_\\gamma$ carry a\npositive $U(m)$-invariant Hermitian form, with $E_{ij}^*=E_{ji}$. Put\n$F=E_{10}$, $E=E_{01}$, $H=E_{00}-E_{11}$, and\n\\[\n W=\\exp(F)\\exp(-E)\\exp(F).\n\\]\nOn the first two coordinates $W$ is the unitary matrix\n$\\left(\\begin{smallmatrix}0&-1\\\\1&0\\end{smallmatrix}\\right)$.\nFor an empty product or sum below use one or zero, respectively.\n\nChoose integers $c_j$ for $2\\le j\\le m-1$ with\n\\[\n \\gamma_{j-1}\\ge c_j\\ge\\gamma_j.\n\\]\nDefine\n\\[\n p=\\gamma_0-\\gamma_1,\\quad s_j=c_j-\\gamma_j,\\quad\n S=\\sum_{j=2}^{m-1}s_j,\\quad k=p-S,\\quad\n b_j=\\gamma_1-c_j+j,\\quad a_j=b_j+s_j=\\gamma_1-\\gamma_j+j.\n\\]\nAssume $k\\ge0$. Each $b_j\\ge j\\ge2$.\n\nLet $w$ be a unit vector of weight\n\\[\n (\\gamma_0-S,\\gamma_1,c_2,\\ldots,c_{m-1})\n\\]\nhighest for the Levi on rows $1,\\ldots,m-1$; branching gives a unique\nsuch line. It has $H$-weight $k$.",
+        "locator": "Ian Xiao, A root-string moment proof of branching nonvanishing, p. 1, setup preceding Theorem 1",
+        "url": "https://raw.githubusercontent.com/Alphabeta-Math/foulkes-parabolic-lean/28c7b0d0a89b0d789460d0dcf6c90b8c47be669d/english/general-branching-overlap.pdf#page=1"
+      }
+    },
+    {
+      "id": "RootPowerBranchingNonvanishing",
+      "title": "Theorem 1. Root-power overlap for the two omitted-axis Levis",
+      "article": {
+        "statement": "We give an explicit nonzero root-power pairing between highest-weight lines\nfor the two Levis omitting the first and second axes in an irreducible\npolynomial representation of $\\mathrm{GL}_m$, for arbitrary $m\\ge2$.\n\nAll indices for $GL_m$ are zero based. Let $\\gamma_0\\ge\\cdots\\ge\n\\gamma_{m-1}\\ge0$ be integers, $m\\ge2$, and let $V=L_\\gamma$ carry a\npositive $U(m)$-invariant Hermitian form, with $E_{ij}^*=E_{ji}$. Put\n$F=E_{10}$, $E=E_{01}$, $H=E_{00}-E_{11}$, and\n\\[\n W=\\exp(F)\\exp(-E)\\exp(F).\n\\]\nOn the first two coordinates $W$ is the unitary matrix\n$\\left(\\begin{smallmatrix}0&-1\\\\1&0\\end{smallmatrix}\\right)$.\nFor an empty product or sum below use one or zero, respectively.\n\nChoose integers $c_j$ for $2\\le j\\le m-1$ with\n\\[\n \\gamma_{j-1}\\ge c_j\\ge\\gamma_j.\n\\]\nDefine\n\\[\n p=\\gamma_0-\\gamma_1,\\quad s_j=c_j-\\gamma_j,\\quad\n S=\\sum_{j=2}^{m-1}s_j,\\quad k=p-S,\\quad\n b_j=\\gamma_1-c_j+j,\\quad a_j=b_j+s_j=\\gamma_1-\\gamma_j+j.\n\\]\nAssume $k\\ge0$. Each $b_j\\ge j\\ge2$.\n\nLet $w$ be a unit vector of weight\n\\[\n (\\gamma_0-S,\\gamma_1,c_2,\\ldots,c_{m-1})\n\\]\nhighest for the Levi on rows $1,\\ldots,m-1$; branching gives a unique\nsuch line. It has $H$-weight $k$.\n\nFor integers $b,d\\ge0$ with $b+d\\le k$, put\n\\[\n h=k-b-d,\\qquad v_b=F^bw,\\qquad z_d=WF^dw.\n\\]\nThese are nonzero highest vectors for the Levis omitting row $0$ and\nrow $1$, of respective weights\n\\[\n (\\gamma_0-S-b,\\gamma_1+b,c_2,\\ldots),\\qquad\n (\\gamma_1+d,\\gamma_0-S-d,c_2,\\ldots).\n\\]\nTheir root-power overlap is\n\\[\n \\boxed{\\displaystyle\n \\langle z_d,F^h v_b\\rangle\n =(-1)^{S+d}\\frac{p!}{\\prod_{j=2}^{m-1}(b_j)^{\\overline{s_j}}}\\ne0.}\n\\]\nConsequently every admissible pair of highest lines for these two Levis,\nwith the same tail and a nonnegative power of $F$, has nonzero overlap.",
+        "locator": "Ian Xiao, A root-string moment proof of branching nonvanishing, pp. 1–2, Theorem 1 (main)",
+        "url": "https://raw.githubusercontent.com/Alphabeta-Math/foulkes-parabolic-lean/28c7b0d0a89b0d789460d0dcf6c90b8c47be669d/english/general-branching-overlap.pdf#page=1"
+      }
+    },
+    {
+      "id": "AdmissibleBranchingOverlapNonvanishing",
+      "title": "Nonzero overlap for every admissible pair of highest lines",
+      "article": {
+        "statement": "All indices for $GL_m$ are zero based. Let $\\gamma_0\\ge\\cdots\\ge\n\\gamma_{m-1}\\ge0$ be integers, $m\\ge2$, and let $V=L_\\gamma$ carry a\npositive $U(m)$-invariant Hermitian form, with $E_{ij}^*=E_{ji}$. Put\n$F=E_{10}$, $E=E_{01}$, $H=E_{00}-E_{11}$, and\n\\[\n W=\\exp(F)\\exp(-E)\\exp(F).\n\\]\nOn the first two coordinates $W$ is the unitary matrix\n$\\left(\\begin{smallmatrix}0&-1\\\\1&0\\end{smallmatrix}\\right)$.\nFor an empty product or sum below use one or zero, respectively.\n\nChoose integers $c_j$ for $2\\le j\\le m-1$ with\n\\[\n \\gamma_{j-1}\\ge c_j\\ge\\gamma_j.\n\\]\nDefine\n\\[\n p=\\gamma_0-\\gamma_1,\\quad s_j=c_j-\\gamma_j,\\quad\n S=\\sum_{j=2}^{m-1}s_j,\\quad k=p-S,\\quad\n b_j=\\gamma_1-c_j+j,\\quad a_j=b_j+s_j=\\gamma_1-\\gamma_j+j.\n\\]\nAssume $k\\ge0$. Each $b_j\\ge j\\ge2$.\n\nConsequently every admissible pair of highest lines for these two Levis,\nwith the same tail and a nonnegative power of $F$, has nonzero overlap.\n\nConversely, any admissible source branch\n$(B,c_2,\\ldots)$ and target branch $(D,c_2,\\ldots)$ has\n$b=B-\\gamma_1$, $d=D-\\gamma_1$ and\n$h=p-S-b-d$. Thus $h\\ge0$ is exactly the theorem's inequality.",
+        "locator": "Ian Xiao, A root-string moment proof of branching nonvanishing, p. 2, consequence at the end of Theorem 1 and p. 4, Finish the changed-Levi statement; conventions p. 1",
+        "url": "https://raw.githubusercontent.com/Alphabeta-Math/foulkes-parabolic-lean/28c7b0d0a89b0d789460d0dcf6c90b8c47be669d/english/general-branching-overlap.pdf#page=2"
+      }
+    },
+    {
+      "id": "BranchingRaisingCoefficient",
+      "title": "Exact branching raising coefficient",
+      "article": {
+        "statement": "All indices for $GL_m$ are zero based. Let $\\gamma_0\\ge\\cdots\\ge\n\\gamma_{m-1}\\ge0$ be integers, $m\\ge2$, and let $V=L_\\gamma$ carry a\npositive $U(m)$-invariant Hermitian form, with $E_{ij}^*=E_{ji}$. Put\n$F=E_{10}$, $E=E_{01}$, $H=E_{00}-E_{11}$, and\n\\[\n W=\\exp(F)\\exp(-E)\\exp(F).\n\\]\nOn the first two coordinates $W$ is the unitary matrix\n$\\left(\\begin{smallmatrix}0&-1\\\\1&0\\end{smallmatrix}\\right)$.\nFor an empty product or sum below use one or zero, respectively.\n\nChoose integers $c_j$ for $2\\le j\\le m-1$ with\n\\[\n \\gamma_{j-1}\\ge c_j\\ge\\gamma_j.\n\\]\nDefine\n\\[\n p=\\gamma_0-\\gamma_1,\\quad s_j=c_j-\\gamma_j,\\quad\n S=\\sum_{j=2}^{m-1}s_j,\\quad k=p-S,\\quad\n b_j=\\gamma_1-c_j+j,\\quad a_j=b_j+s_j=\\gamma_1-\\gamma_j+j.\n\\]\nAssume $k\\ge0$. Each $b_j\\ge j\\ge2$.\n\nOrder the coordinates as $1,2,\\ldots,m-1,0$. Then $F$ becomes the\nmatrix unit $E_{1m}$ in one-based notation. Apply Molev's explicit\nbranching construction [1, Theorem 2.1, Lemma 2.6, Theorem 2.7,\nLemma 2.13]. Write $\\xi_B$ for its highest vector of Levi type\n$(B,c_2,\\ldots,c_{m-1})$, where $\\gamma_1\\le B\\le\\gamma_0$.\n\nThe first raising operator is $z_{1m}=E_{1m}$, and Lemma 2.13 gives\n\\[\n F\\xi_B=A_B\\xi_{B+1},\\qquad\n A_B=(\\gamma_0-B)\\prod_{i=1}^{m-1}(B-\\gamma_i+i).\n\\tag{1}\n\\]\nThis formula is used for $B<\\gamma_0$, and $F\\xi_{\\gamma_0}=0$.\nThere is no projection or tensor-factor identification in (1):\n$[E_{ij},F]=0$ for $1\\le i<j\\le m-1$.",
+        "locator": "Ian Xiao, A root-string moment proof of branching nonvanishing, p. 2, Exact branching input and the moment formula, equation (1), citing Molev Lemma 2.13; conventions p. 1",
+        "url": "https://raw.githubusercontent.com/Alphabeta-Math/foulkes-parabolic-lean/28c7b0d0a89b0d789460d0dcf6c90b8c47be669d/english/general-branching-overlap.pdf#page=2"
+      }
+    },
+    {
+      "id": "BranchingSquaredNorm",
+      "title": "Exact branching squared norm",
+      "article": {
+        "statement": "All indices for $GL_m$ are zero based. Let $\\gamma_0\\ge\\cdots\\ge\n\\gamma_{m-1}\\ge0$ be integers, $m\\ge2$, and let $V=L_\\gamma$ carry a\npositive $U(m)$-invariant Hermitian form, with $E_{ij}^*=E_{ji}$. Put\n$F=E_{10}$, $E=E_{01}$, $H=E_{00}-E_{11}$, and\n\\[\n W=\\exp(F)\\exp(-E)\\exp(F).\n\\]\nOn the first two coordinates $W$ is the unitary matrix\n$\\left(\\begin{smallmatrix}0&-1\\\\1&0\\end{smallmatrix}\\right)$.\nFor an empty product or sum below use one or zero, respectively.\n\nChoose integers $c_j$ for $2\\le j\\le m-1$ with\n\\[\n \\gamma_{j-1}\\ge c_j\\ge\\gamma_j.\n\\]\nDefine\n\\[\n p=\\gamma_0-\\gamma_1,\\quad s_j=c_j-\\gamma_j,\\quad\n S=\\sum_{j=2}^{m-1}s_j,\\quad k=p-S,\\quad\n b_j=\\gamma_1-c_j+j,\\quad a_j=b_j+s_j=\\gamma_1-\\gamma_j+j.\n\\]\nAssume $k\\ge0$. Each $b_j\\ge j\\ge2$.\n\nOrder the coordinates as $1,2,\\ldots,m-1,0$. Then $F$ becomes the\nmatrix unit $E_{1m}$ in one-based notation. Apply Molev's explicit\nbranching construction [1, Theorem 2.1, Lemma 2.6, Theorem 2.7,\nLemma 2.13]. Write $\\xi_B$ for its highest vector of Levi type\n$(B,c_2,\\ldots,c_{m-1})$, where $\\gamma_1\\le B\\le\\gamma_0$.\n\nFor completeness, the $B$-dependent factors of the squared norm in\nMolev's Proposition 2.4 are\n\\[\n N_B=\\|\\xi_B\\|^2\n =K\\frac{(\\gamma_0-B)!}\n {\\displaystyle\n  \\prod_{i=1}^{m-1}(B-\\gamma_i+i-1)!\n  \\prod_{j=2}^{m-1}(B-c_j+j-1)!},\n\\tag{2}\n\\]\nwhere $K>0$ is independent of $B$.",
+        "locator": "Ian Xiao, A root-string moment proof of branching nonvanishing, p. 2, Exact branching input and the moment formula, equation (2), citing Molev Proposition 2.4; conventions p. 1",
+        "url": "https://raw.githubusercontent.com/Alphabeta-Math/foulkes-parabolic-lean/28c7b0d0a89b0d789460d0dcf6c90b8c47be669d/english/general-branching-overlap.pdf#page=2"
+      }
+    },
+    {
+      "id": "BranchingStepNormRatio",
+      "title": "Adjacent branching norm ratios and the norm of one root step",
+      "article": {
+        "statement": "All indices for $GL_m$ are zero based. Let $\\gamma_0\\ge\\cdots\\ge\n\\gamma_{m-1}\\ge0$ be integers, $m\\ge2$, and let $V=L_\\gamma$ carry a\npositive $U(m)$-invariant Hermitian form, with $E_{ij}^*=E_{ji}$. Put\n$F=E_{10}$, $E=E_{01}$, $H=E_{00}-E_{11}$, and\n\\[\n W=\\exp(F)\\exp(-E)\\exp(F).\n\\]\nOn the first two coordinates $W$ is the unitary matrix\n$\\left(\\begin{smallmatrix}0&-1\\\\1&0\\end{smallmatrix}\\right)$.\nFor an empty product or sum below use one or zero, respectively.\n\nChoose integers $c_j$ for $2\\le j\\le m-1$ with\n\\[\n \\gamma_{j-1}\\ge c_j\\ge\\gamma_j.\n\\]\nDefine\n\\[\n p=\\gamma_0-\\gamma_1,\\quad s_j=c_j-\\gamma_j,\\quad\n S=\\sum_{j=2}^{m-1}s_j,\\quad k=p-S,\\quad\n b_j=\\gamma_1-c_j+j,\\quad a_j=b_j+s_j=\\gamma_1-\\gamma_j+j.\n\\]\nAssume $k\\ge0$. Each $b_j\\ge j\\ge2$.\n\nOrder the coordinates as $1,2,\\ldots,m-1,0$. Then $F$ becomes the\nmatrix unit $E_{1m}$ in one-based notation. Apply Molev's explicit\nbranching construction [1, Theorem 2.1, Lemma 2.6, Theorem 2.7,\nLemma 2.13]. Write $\\xi_B$ for its highest vector of Levi type\n$(B,c_2,\\ldots,c_{m-1})$, where $\\gamma_1\\le B\\le\\gamma_0$.\n\nThe first raising operator is $z_{1m}=E_{1m}$, and Lemma 2.13 gives\n\\[\n F\\xi_B=A_B\\xi_{B+1},\\qquad\n A_B=(\\gamma_0-B)\\prod_{i=1}^{m-1}(B-\\gamma_i+i).\n\\tag{1}\n\\]\nThis formula is used for $B<\\gamma_0$, and $F\\xi_{\\gamma_0}=0$.\n\nFor completeness, the $B$-dependent factors of the squared norm in\nMolev's Proposition 2.4 are\n\\[\n N_B=\\|\\xi_B\\|^2\n =K\\frac{(\\gamma_0-B)!}\n {\\displaystyle\n  \\prod_{i=1}^{m-1}(B-\\gamma_i+i-1)!\n  \\prod_{j=2}^{m-1}(B-c_j+j-1)!},\n\\tag{2}\n\\]\nwhere $K>0$ is independent of $B$.\n\nThus\n\\[\n \\frac{N_{B+1}}{N_B}\n =\\frac1{A_B\\prod_{j=2}^{m-1}(B-c_j+j)},\n\\]\nand (1) implies\n\\[\n \\frac{\\|F\\xi_B\\|^2}{\\|\\xi_B\\|^2}\n =\\frac{(\\gamma_0-B)\\prod_{i=1}^{m-1}(B-\\gamma_i+i)}\n {\\prod_{j=2}^{m-1}(B-c_j+j)}.\n\\tag{3}\n\\]",
+        "locator": "Ian Xiao, A root-string moment proof of branching nonvanishing, p. 2, Exact branching input and the moment formula, ratio preceding equation (3) and equation (3); conventions p. 1",
+        "url": "https://raw.githubusercontent.com/Alphabeta-Math/foulkes-parabolic-lean/28c7b0d0a89b0d789460d0dcf6c90b8c47be669d/english/general-branching-overlap.pdf#page=2"
+      }
+    },
+    {
+      "id": "RootStringNormMoments",
+      "title": "Root-string squared norms and terminal vanishing",
+      "article": {
+        "statement": "All indices for $GL_m$ are zero based. Let $\\gamma_0\\ge\\cdots\\ge\n\\gamma_{m-1}\\ge0$ be integers, $m\\ge2$, and let $V=L_\\gamma$ carry a\npositive $U(m)$-invariant Hermitian form, with $E_{ij}^*=E_{ji}$. Put\n$F=E_{10}$, $E=E_{01}$, $H=E_{00}-E_{11}$, and\n\\[\n W=\\exp(F)\\exp(-E)\\exp(F).\n\\]\nOn the first two coordinates $W$ is the unitary matrix\n$\\left(\\begin{smallmatrix}0&-1\\\\1&0\\end{smallmatrix}\\right)$.\nFor an empty product or sum below use one or zero, respectively.\n\nChoose integers $c_j$ for $2\\le j\\le m-1$ with\n\\[\n \\gamma_{j-1}\\ge c_j\\ge\\gamma_j.\n\\]\nDefine\n\\[\n p=\\gamma_0-\\gamma_1,\\quad s_j=c_j-\\gamma_j,\\quad\n S=\\sum_{j=2}^{m-1}s_j,\\quad k=p-S,\\quad\n b_j=\\gamma_1-c_j+j,\\quad a_j=b_j+s_j=\\gamma_1-\\gamma_j+j.\n\\]\nAssume $k\\ge0$. Each $b_j\\ge j\\ge2$.\n\nLet $w$ be a unit vector of weight\n\\[\n (\\gamma_0-S,\\gamma_1,c_2,\\ldots,c_{m-1})\n\\]\nhighest for the Levi on rows $1,\\ldots,m-1$; branching gives a unique\nsuch line. It has $H$-weight $k$.\n\nIterating from $B=\\gamma_1$, with $\\|w\\|=1$, gives\n\\[\n n_\\ell:=\\|F^\\ell w\\|^2\n =(p)_{\\underline{\\ell}}\\,\\ell!\n   \\prod_{j=2}^{m-1}\\frac{(a_j)^{\\overline{\\ell}}}{(b_j)^{\\overline{\\ell}}}\n \\quad(0\\le\\ell\\le p),\n \\qquad F^{p+1}w=0.\n\\tag{4}\n\\]\nEvery displayed moment is positive. All factorials in (2) and all\nfactors in (1)--(4) are valid under interlacing. In particular (4)\nproves every $F^bw$ in the theorem is nonzero.",
+        "locator": "Ian Xiao, A root-string moment proof of branching nonvanishing, p. 2, Exact branching input and the moment formula, equation (4) and following paragraph; conventions p. 1",
+        "url": "https://raw.githubusercontent.com/Alphabeta-Math/foulkes-parabolic-lean/28c7b0d0a89b0d789460d0dcf6c90b8c47be669d/english/general-branching-overlap.pdf#page=2"
+      }
+    },
+    {
+      "id": "SuTwoMomentIdentity",
+      "title": "Lemma 2. An SU(2) moment identity",
+      "article": {
+        "statement": "\\[\n W=\\exp(F)\\exp(-E)\\exp(F).\n\\]\n\nIn a finite-dimensional $\\mathfrak{sl}_2(\\mathbb C)$-module equipped with an\n$SU(2)$-invariant positive Hermitian form and $E^*=F$, let $v$ have\nintegral $H$-weight $k\\ge0$. Define the finite\npolynomial\n\\[\n G_v(z)=\\sum_{\\ell\\ge0}\\frac{\\|F^\\ell v\\|^2}{(\\ell!)^2}z^\\ell.\n\\]\nThen\n\\[\n \\langle Wv,F^kv\\rangle=G_v^{(k)}(-1).\n\\]",
+        "locator": "Ian Xiao, A root-string moment proof of branching nonvanishing, p. 3, Lemma 2 (moment); Weyl operator convention p. 1",
+        "url": "https://raw.githubusercontent.com/Alphabeta-Math/foulkes-parabolic-lean/28c7b0d0a89b0d789460d0dcf6c90b8c47be669d/english/general-branching-overlap.pdf#page=3"
+      }
+    },
+    {
+      "id": "IrreducibleSuTwoMomentsAndOverlap",
+      "title": "Squared norms and Weyl overlap in a symmetric-power component",
+      "article": {
+        "statement": "\\[\n W=\\exp(F)\\exp(-E)\\exp(F).\n\\]\n\nIn a finite-dimensional $\\mathfrak{sl}_2(\\mathbb C)$-module equipped with an\n$SU(2)$-invariant positive Hermitian form and $E^*=F$, let $v$ have\nintegral $H$-weight $k\\ge0$.\n\nDecompose orthogonally into irreducible $SU(2)$ modules. A weight-$k$\ncomponent lies in a copy of $\\operatorname{Sym}^{k+2r}\\mathbb C^2$, $r\\ge0$,\nand is a multiple of $u=x_0^{k+r}x_1^r$. Multiplicities cause no change,\nsince the operators act trivially on the multiplicity factors. Directly,\n\\[\n \\frac{\\|F^\\ell u\\|^2}{\\|u\\|^2}\n =(k+r)_{\\underline{\\ell}}\\,(r+1)^{\\overline{\\ell}},\n \\qquad\n \\frac{\\langle Wu,F^ku\\rangle}{\\|u\\|^2}\n =(-1)^r\\frac{(k+r)!}{r!}.\n\\]",
+        "locator": "Ian Xiao, A root-string moment proof of branching nonvanishing, p. 3, proof of Lemma 2, symmetric-power component formulas; Weyl operator convention p. 1",
+        "url": "https://raw.githubusercontent.com/Alphabeta-Math/foulkes-parabolic-lean/28c7b0d0a89b0d789460d0dcf6c90b8c47be669d/english/general-branching-overlap.pdf#page=3"
+      }
+    },
+    {
+      "id": "IrreducibleSuTwoMomentPolynomial",
+      "title": "Binomial expansion of the irreducible moment polynomial",
+      "article": {
+        "statement": "In a finite-dimensional $\\mathfrak{sl}_2(\\mathbb C)$-module equipped with an\n$SU(2)$-invariant positive Hermitian form and $E^*=F$, let $v$ have\nintegral $H$-weight $k\\ge0$.\n\nDecompose orthogonally into irreducible $SU(2)$ modules. A weight-$k$\ncomponent lies in a copy of $\\operatorname{Sym}^{k+2r}\\mathbb C^2$, $r\\ge0$,\nand is a multiple of $u=x_0^{k+r}x_1^r$.\n\nThe normalized moment polynomial is\n\\[\n \\sum_\\ell {k+r\\choose\\ell}{r+\\ell\\choose\\ell}z^\\ell\n =\\sum_{t=0}^r{k+r\\choose t}{r\\choose t}\n                   z^t(1+z)^{k+r-t}.\n\\]\nTo verify the equality, compare the coefficient of $z^\\ell$ and use\n$\\sum_t{\\ell\\choose t}{r\\choose t}={r+\\ell\\choose\\ell}$.",
+        "locator": "Ian Xiao, A root-string moment proof of branching nonvanishing, p. 3, proof of Lemma 2, normalized moment polynomial and coefficient identity",
+        "url": "https://raw.githubusercontent.com/Alphabeta-Math/foulkes-parabolic-lean/28c7b0d0a89b0d789460d0dcf6c90b8c47be669d/english/general-branching-overlap.pdf#page=3"
+      }
+    },
+    {
+      "id": "BranchingMomentDerivative",
+      "title": "Derivative of the branching moment polynomial at minus one",
+      "article": {
+        "statement": "All indices for $GL_m$ are zero based. Let $\\gamma_0\\ge\\cdots\\ge\n\\gamma_{m-1}\\ge0$ be integers, $m\\ge2$, and let $V=L_\\gamma$ carry a\npositive $U(m)$-invariant Hermitian form, with $E_{ij}^*=E_{ji}$. Put\n$F=E_{10}$, $E=E_{01}$, $H=E_{00}-E_{11}$, and\n\\[\n W=\\exp(F)\\exp(-E)\\exp(F).\n\\]\nOn the first two coordinates $W$ is the unitary matrix\n$\\left(\\begin{smallmatrix}0&-1\\\\1&0\\end{smallmatrix}\\right)$.\nFor an empty product or sum below use one or zero, respectively.\n\nChoose integers $c_j$ for $2\\le j\\le m-1$ with\n\\[\n \\gamma_{j-1}\\ge c_j\\ge\\gamma_j.\n\\]\nDefine\n\\[\n p=\\gamma_0-\\gamma_1,\\quad s_j=c_j-\\gamma_j,\\quad\n S=\\sum_{j=2}^{m-1}s_j,\\quad k=p-S,\\quad\n b_j=\\gamma_1-c_j+j,\\quad a_j=b_j+s_j=\\gamma_1-\\gamma_j+j.\n\\]\nAssume $k\\ge0$. Each $b_j\\ge j\\ge2$.\n\nLet $w$ be a unit vector of weight\n\\[\n (\\gamma_0-S,\\gamma_1,c_2,\\ldots,c_{m-1})\n\\]\nhighest for the Levi on rows $1,\\ldots,m-1$; branching gives a unique\nsuch line. It has $H$-weight $k$.\n\n\\[\n G_v(z)=\\sum_{\\ell\\ge0}\\frac{\\|F^\\ell v\\|^2}{(\\ell!)^2}z^\\ell.\n\\]\n\nApply Lemma 2 to $w$ and use (4). Differentiating $k$ times\nand using $p-k=S$ gives\n\\[\n G_w^{(k)}(-1)\n =(p)_{\\underline{k}}\\prod_j\\frac{(a_j)^{\\overline{k}}}{(b_j)^{\\overline{k}}}\n   \\sum_{\\ell=0}^S(-1)^\\ell{S\\choose\\ell}\n         \\prod_j\\frac{(a_j+k)^{\\overline{\\ell}}}{(b_j+k)^{\\overline{\\ell}}}.\n\\tag{5}\n\\]",
+        "locator": "Ian Xiao, A root-string moment proof of branching nonvanishing, p. 3, Endpoint evaluation by a finite difference, equation (5), with Lemma 2 and equation (4) on p. 2; conventions p. 1",
+        "url": "https://raw.githubusercontent.com/Alphabeta-Math/foulkes-parabolic-lean/28c7b0d0a89b0d789460d0dcf6c90b8c47be669d/english/general-branching-overlap.pdf#page=3"
+      }
+    },
+    {
+      "id": "RisingFactorialRatioPolynomial",
+      "title": "Shifted rising-factorial ratio and its product's leading coefficient",
+      "article": {
+        "statement": "Choose integers $c_j$ for $2\\le j\\le m-1$ with\n\\[\n \\gamma_{j-1}\\ge c_j\\ge\\gamma_j.\n\\]\nDefine\n\\[\n p=\\gamma_0-\\gamma_1,\\quad s_j=c_j-\\gamma_j,\\quad\n S=\\sum_{j=2}^{m-1}s_j,\\quad k=p-S,\\quad\n b_j=\\gamma_1-c_j+j,\\quad a_j=b_j+s_j=\\gamma_1-\\gamma_j+j.\n\\]\nAssume $k\\ge0$. Each $b_j\\ge j\\ge2$.\n\nSince $a_j=b_j+s_j$,\n\\[\n \\frac{(a_j+k)^{\\overline{\\ell}}}{(b_j+k)^{\\overline{\\ell}}}\n =\\frac{(b_j+k+\\ell)^{\\overline{s_j}}}{(b_j+k)^{\\overline{s_j}}}.\n\\]\nThe product in (5) is a polynomial in $\\ell$ of degree $S$, with\nleading coefficient $1/\\prod_j(b_j+k)^{\\overline{s_j}}$.",
+        "locator": "Ian Xiao, A root-string moment proof of branching nonvanishing, p. 3, Endpoint evaluation by a finite difference, display and degree statement after equation (5); conventions p. 1",
+        "url": "https://raw.githubusercontent.com/Alphabeta-Math/foulkes-parabolic-lean/28c7b0d0a89b0d789460d0dcf6c90b8c47be669d/english/general-branching-overlap.pdf#page=3"
+      }
+    },
+    {
+      "id": "PolynomialFiniteDifferenceIdentity",
+      "title": "Alternating finite difference of a polynomial of degree at most S",
+      "article": {
+        "statement": "The elementary finite-difference identity\n\\[\n \\sum_{\\ell=0}^S(-1)^\\ell{S\\choose\\ell}Q(\\ell)\n =(-1)^SS![\\ell^S]Q(\\ell)\n \\quad(\\deg Q\\le S)\n\\]\ntherefore evaluates the sum.",
+        "locator": "Ian Xiao, A root-string moment proof of branching nonvanishing, p. 3, Endpoint evaluation by a finite difference, unnumbered finite-difference identity between equations (5) and (6)",
+        "url": "https://raw.githubusercontent.com/Alphabeta-Math/foulkes-parabolic-lean/28c7b0d0a89b0d789460d0dcf6c90b8c47be669d/english/general-branching-overlap.pdf#page=3"
+      }
+    },
+    {
+      "id": "InitialWeylRootPowerOverlap",
+      "title": "Signed nonzero factorial overlap for the starting highest vector",
+      "article": {
+        "statement": "All indices for $GL_m$ are zero based. Let $\\gamma_0\\ge\\cdots\\ge\n\\gamma_{m-1}\\ge0$ be integers, $m\\ge2$, and let $V=L_\\gamma$ carry a\npositive $U(m)$-invariant Hermitian form, with $E_{ij}^*=E_{ji}$. Put\n$F=E_{10}$, $E=E_{01}$, $H=E_{00}-E_{11}$, and\n\\[\n W=\\exp(F)\\exp(-E)\\exp(F).\n\\]\nOn the first two coordinates $W$ is the unitary matrix\n$\\left(\\begin{smallmatrix}0&-1\\\\1&0\\end{smallmatrix}\\right)$.\nFor an empty product or sum below use one or zero, respectively.\n\nChoose integers $c_j$ for $2\\le j\\le m-1$ with\n\\[\n \\gamma_{j-1}\\ge c_j\\ge\\gamma_j.\n\\]\nDefine\n\\[\n p=\\gamma_0-\\gamma_1,\\quad s_j=c_j-\\gamma_j,\\quad\n S=\\sum_{j=2}^{m-1}s_j,\\quad k=p-S,\\quad\n b_j=\\gamma_1-c_j+j,\\quad a_j=b_j+s_j=\\gamma_1-\\gamma_j+j.\n\\]\nAssume $k\\ge0$. Each $b_j\\ge j\\ge2$.\n\nLet $w$ be a unit vector of weight\n\\[\n (\\gamma_0-S,\\gamma_1,c_2,\\ldots,c_{m-1})\n\\]\nhighest for the Levi on rows $1,\\ldots,m-1$; branching gives a unique\nsuch line. It has $H$-weight $k$.\n\n\\[\n \\langle Ww,F^kw\\rangle\n =(-1)^S\\frac{p!}{\\prod_j(b_j)^{\\overline{s_j}}}.\n\\tag{6}\n\\]\nAll denominators are positive, so this is nonzero.",
+        "locator": "Ian Xiao, A root-string moment proof of branching nonvanishing, p. 3, Endpoint evaluation by a finite difference, equation (6) and the sentence following it; conventions p. 1",
+        "url": "https://raw.githubusercontent.com/Alphabeta-Math/foulkes-parabolic-lean/28c7b0d0a89b0d789460d0dcf6c90b8c47be669d/english/general-branching-overlap.pdf#page=3"
+      }
+    },
+    {
+      "id": "RootPowerLeviHighestVectors",
+      "title": "Highest vectors and weights for the two Levis",
+      "article": {
+        "statement": "All indices for $GL_m$ are zero based. Let $\\gamma_0\\ge\\cdots\\ge\n\\gamma_{m-1}\\ge0$ be integers, $m\\ge2$, and let $V=L_\\gamma$ carry a\npositive $U(m)$-invariant Hermitian form, with $E_{ij}^*=E_{ji}$. Put\n$F=E_{10}$, $E=E_{01}$, $H=E_{00}-E_{11}$, and\n\\[\n W=\\exp(F)\\exp(-E)\\exp(F).\n\\]\nOn the first two coordinates $W$ is the unitary matrix\n$\\left(\\begin{smallmatrix}0&-1\\\\1&0\\end{smallmatrix}\\right)$.\nFor an empty product or sum below use one or zero, respectively.\n\nChoose integers $c_j$ for $2\\le j\\le m-1$ with\n\\[\n \\gamma_{j-1}\\ge c_j\\ge\\gamma_j.\n\\]\nDefine\n\\[\n p=\\gamma_0-\\gamma_1,\\quad s_j=c_j-\\gamma_j,\\quad\n S=\\sum_{j=2}^{m-1}s_j,\\quad k=p-S,\\quad\n b_j=\\gamma_1-c_j+j,\\quad a_j=b_j+s_j=\\gamma_1-\\gamma_j+j.\n\\]\nAssume $k\\ge0$. Each $b_j\\ge j\\ge2$.\n\nLet $w$ be a unit vector of weight\n\\[\n (\\gamma_0-S,\\gamma_1,c_2,\\ldots,c_{m-1})\n\\]\nhighest for the Levi on rows $1,\\ldots,m-1$; branching gives a unique\nsuch line. It has $H$-weight $k$.\n\nFor integers $b,d\\ge0$ with $b+d\\le k$, put\n\\[\n h=k-b-d,\\qquad v_b=F^bw,\\qquad z_d=WF^dw.\n\\]\nThese are nonzero highest vectors for the Levis omitting row $0$ and\nrow $1$, of respective weights\n\\[\n (\\gamma_0-S-b,\\gamma_1+b,c_2,\\ldots),\\qquad\n (\\gamma_1+d,\\gamma_0-S-d,c_2,\\ldots).\n\\]\n\n$F$ commutes with all positive root operators of the Levi omitting $0$,\nso each $F^bw$ has the claimed highest property and weight.\n$W$ conjugates this Levi to the one omitting $1$, preserving its highest\nconditions up to harmless root-vector signs, and swaps the first two\nweights. Thus $WF^dw$ is the target highest vector.",
+        "locator": "Ian Xiao, A root-string moment proof of branching nonvanishing, pp. 1–2, highest-vector assertion of Theorem 1 and p. 4, Finish the changed-Levi statement",
+        "url": "https://raw.githubusercontent.com/Alphabeta-Math/foulkes-parabolic-lean/28c7b0d0a89b0d789460d0dcf6c90b8c47be669d/english/general-branching-overlap.pdf#page=4"
+      }
+    },
+    {
+      "id": "WeylRootPowerOverlapTransfer",
+      "title": "Weyl conjugation and signed adjoint transfer of root powers",
+      "article": {
+        "statement": "All indices for $GL_m$ are zero based. Let $\\gamma_0\\ge\\cdots\\ge\n\\gamma_{m-1}\\ge0$ be integers, $m\\ge2$, and let $V=L_\\gamma$ carry a\npositive $U(m)$-invariant Hermitian form, with $E_{ij}^*=E_{ji}$. Put\n$F=E_{10}$, $E=E_{01}$, $H=E_{00}-E_{11}$, and\n\\[\n W=\\exp(F)\\exp(-E)\\exp(F).\n\\]\nOn the first two coordinates $W$ is the unitary matrix\n$\\left(\\begin{smallmatrix}0&-1\\\\1&0\\end{smallmatrix}\\right)$.\nFor an empty product or sum below use one or zero, respectively.\n\nChoose integers $c_j$ for $2\\le j\\le m-1$ with\n\\[\n \\gamma_{j-1}\\ge c_j\\ge\\gamma_j.\n\\]\nDefine\n\\[\n p=\\gamma_0-\\gamma_1,\\quad s_j=c_j-\\gamma_j,\\quad\n S=\\sum_{j=2}^{m-1}s_j,\\quad k=p-S,\\quad\n b_j=\\gamma_1-c_j+j,\\quad a_j=b_j+s_j=\\gamma_1-\\gamma_j+j.\n\\]\nAssume $k\\ge0$. Each $b_j\\ge j\\ge2$.\n\nLet $w$ be a unit vector of weight\n\\[\n (\\gamma_0-S,\\gamma_1,c_2,\\ldots,c_{m-1})\n\\]\nhighest for the Levi on rows $1,\\ldots,m-1$; branching gives a unique\nsuch line. It has $H$-weight $k$.\n\nFor integers $b,d\\ge0$ with $b+d\\le k$, put\n\\[\n h=k-b-d,\\qquad v_b=F^bw,\\qquad z_d=WF^dw.\n\\]\n\nAlso\n$WF^d=(-E)^dW$ and $E^*=F$, whence\n\\[\n \\langle WF^dw,F^{k-d}w\\rangle\n =(-1)^d\\langle Ww,F^kw\\rangle.\n\\]",
+        "locator": "Ian Xiao, A root-string moment proof of branching nonvanishing, p. 4, Finish the changed-Levi statement, unnumbered overlap identity; hypotheses pp. 1–2",
+        "url": "https://raw.githubusercontent.com/Alphabeta-Math/foulkes-parabolic-lean/28c7b0d0a89b0d789460d0dcf6c90b8c47be669d/english/general-branching-overlap.pdf#page=4"
+      }
+    },
+    {
+      "id": "AdmissibleBranchParameters",
+      "title": "Converse parametrization of admissible same-tail branch pairs",
+      "article": {
+        "statement": "All indices for $GL_m$ are zero based. Let $\\gamma_0\\ge\\cdots\\ge\n\\gamma_{m-1}\\ge0$ be integers, $m\\ge2$, and let $V=L_\\gamma$ carry a\npositive $U(m)$-invariant Hermitian form, with $E_{ij}^*=E_{ji}$. Put\n$F=E_{10}$, $E=E_{01}$, $H=E_{00}-E_{11}$, and\n\\[\n W=\\exp(F)\\exp(-E)\\exp(F).\n\\]\nOn the first two coordinates $W$ is the unitary matrix\n$\\left(\\begin{smallmatrix}0&-1\\\\1&0\\end{smallmatrix}\\right)$.\nFor an empty product or sum below use one or zero, respectively.\n\nChoose integers $c_j$ for $2\\le j\\le m-1$ with\n\\[\n \\gamma_{j-1}\\ge c_j\\ge\\gamma_j.\n\\]\nDefine\n\\[\n p=\\gamma_0-\\gamma_1,\\quad s_j=c_j-\\gamma_j,\\quad\n S=\\sum_{j=2}^{m-1}s_j,\\quad k=p-S,\\quad\n b_j=\\gamma_1-c_j+j,\\quad a_j=b_j+s_j=\\gamma_1-\\gamma_j+j.\n\\]\nAssume $k\\ge0$. Each $b_j\\ge j\\ge2$.\n\nOrder the coordinates as $1,2,\\ldots,m-1,0$. Then $F$ becomes the\nmatrix unit $E_{1m}$ in one-based notation. Apply Molev's explicit\nbranching construction [1, Theorem 2.1, Lemma 2.6, Theorem 2.7,\nLemma 2.13]. Write $\\xi_B$ for its highest vector of Levi type\n$(B,c_2,\\ldots,c_{m-1})$, where $\\gamma_1\\le B\\le\\gamma_0$.\n\nConversely, any admissible source branch\n$(B,c_2,\\ldots)$ and target branch $(D,c_2,\\ldots)$ has\n$b=B-\\gamma_1$, $d=D-\\gamma_1$ and\n$h=p-S-b-d$. Thus $h\\ge0$ is exactly the theorem's inequality.",
+        "locator": "Ian Xiao, A root-string moment proof of branching nonvanishing, p. 4, Finish the changed-Levi statement, final paragraph; branching range p. 2 and conventions p. 1",
+        "url": "https://raw.githubusercontent.com/Alphabeta-Math/foulkes-parabolic-lean/28c7b0d0a89b0d789460d0dcf6c90b8c47be669d/english/general-branching-overlap.pdf#page=4"
+      }
+    },
+    {
+      "id": "RankFourUnitVectorOverlap",
+      "title": "Full-flag regression for highest weight (8, 2, 1, 0) and tail (2, 1)",
+      "article": {
+        "statement": "All indices for $GL_m$ are zero based. Let $\\gamma_0\\ge\\cdots\\ge\n\\gamma_{m-1}\\ge0$ be integers, $m\\ge2$, and let $V=L_\\gamma$ carry a\npositive $U(m)$-invariant Hermitian form, with $E_{ij}^*=E_{ji}$. Put\n$F=E_{10}$, $E=E_{01}$, $H=E_{00}-E_{11}$, and\n\\[\n W=\\exp(F)\\exp(-E)\\exp(F).\n\\]\nOn the first two coordinates $W$ is the unitary matrix\n$\\left(\\begin{smallmatrix}0&-1\\\\1&0\\end{smallmatrix}\\right)$.\nFor an empty product or sum below use one or zero, respectively.\n\nChoose integers $c_j$ for $2\\le j\\le m-1$ with\n\\[\n \\gamma_{j-1}\\ge c_j\\ge\\gamma_j.\n\\]\nDefine\n\\[\n p=\\gamma_0-\\gamma_1,\\quad s_j=c_j-\\gamma_j,\\quad\n S=\\sum_{j=2}^{m-1}s_j,\\quad k=p-S,\\quad\n b_j=\\gamma_1-c_j+j,\\quad a_j=b_j+s_j=\\gamma_1-\\gamma_j+j.\n\\]\nAssume $k\\ge0$. Each $b_j\\ge j\\ge2$.\n\nLet $w$ be a unit vector of weight\n\\[\n (\\gamma_0-S,\\gamma_1,c_2,\\ldots,c_{m-1})\n\\]\nhighest for the Levi on rows $1,\\ldots,m-1$; branching gives a unique\nsuch line. It has $H$-weight $k$.\n\nIn the full-flag regression $\\gamma=(8,2,1,0)$ with common tail $(2,1)$,\nwe have $p=6$, $S=2$, $k=4$, $(b_2,b_3)=(2,4)$, and (6) gives\n$\\langle Ww,F^4w\\rangle=90$ for unit $w$.",
+        "locator": "Ian Xiao, A root-string moment proof of branching nonvanishing, p. 4, Scope and regression, unit-vector example using equation (6); conventions p. 1",
+        "url": "https://raw.githubusercontent.com/Alphabeta-Math/foulkes-parabolic-lean/28c7b0d0a89b0d789460d0dcf6c90b8c47be669d/english/general-branching-overlap.pdf#page=4"
+      }
+    }
+  ]
+}

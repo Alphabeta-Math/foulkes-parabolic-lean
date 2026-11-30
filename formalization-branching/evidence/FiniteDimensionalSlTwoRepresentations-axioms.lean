@@ -1,0 +1,2 @@
+import FoulkesBranching.FiniteDimensionalSlTwoRepresentations
+#print axioms FiniteDimensionalSlTwoRepresentations

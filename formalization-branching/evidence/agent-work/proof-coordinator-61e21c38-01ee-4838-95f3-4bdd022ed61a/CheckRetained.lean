@@ -1,0 +1,16 @@
+import Check
+import CapelliEvaluationBase
+import FoulkesBranching.MolevNormalizedLowererHighestness
+#check @MolevCapelliScalarAction
+#check @Matrix.branchingCapelli_commute_quantumMinor_self
+#check @Matrix.branchingCapelli_quantumMinor_eq_columnDet
+#check @Matrix.branchingCapelli_quantumMinor_smul_of_highestWeight
+#check @Matrix.branchingCapelli_lie_quantumMinor
+#check @Matrix.branchingCapelli_quantumMinor_eq_zero_of_not_injective_right
+#check @MolevNormalizedLowererHighestness
+#check @MolevCapelliEvaluationSupport.assemble_evaluations
+#check @MolevCapelliEvaluationSupport.cut_capelli_at_weight
+#print axioms MolevCapelliScalarAction
+#print axioms MolevNormalizedLowererHighestness
+#print axioms MolevCapelliEvaluationSupport.cut_capelli_at_weight
+#print axioms MolevCapelliEvaluationSupport.assemble_evaluations

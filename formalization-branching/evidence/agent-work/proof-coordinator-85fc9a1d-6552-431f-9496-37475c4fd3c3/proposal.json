@@ -1,0 +1,419 @@
+{
+  "routes": [
+    {
+      "id": "WeylRootPowerOverlapTransfer",
+      "deps": [],
+      "available": [
+        {
+          "module": "TauCeti.Algebra.AlgebraicGroup.Representation.PointsAction.Basic",
+          "declaration": "TauCeti.Comodule.apply_matrixCoefficient",
+          "revision": "b2350004c40546f72a9ed4f47921b94b9517174e",
+          "url": "https://github.com/TauCetiProject/TauCeti/blob/b2350004c40546f72a9ed4f47921b94b9517174e/TauCeti/Algebra/AlgebraicGroup/Representation/PointsAction/Basic.lean#L176",
+          "use": "Evaluation of the comodule coefficient gives the scalar component of the point action."
+        },
+        {
+          "module": "TauCeti.RepresentationTheory.ClassicalGroups.Differential.Basic",
+          "declaration": "TauCeti.IsRationalRep.basePointsRepresentation_comodule_eq_pointsMulEquiv",
+          "revision": "b2350004c40546f72a9ed4f47921b94b9517174e",
+          "url": "https://github.com/TauCetiProject/TauCeti/blob/b2350004c40546f72a9ed4f47921b94b9517174e/TauCeti/RepresentationTheory/ClassicalGroups/Differential/Basic.lean#L196",
+          "use": "Connects the coefficient point action to the actual group representation."
+        },
+        {
+          "module": "TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Root.Subgroup",
+          "declaration": "TauCeti.GeneralLinear.mapDomain_rootSubgroupCoordinateMap",
+          "revision": "b2350004c40546f72a9ed4f47921b94b9517174e",
+          "url": "https://github.com/TauCetiProject/TauCeti/blob/b2350004c40546f72a9ed4f47921b94b9517174e/TauCeti/Algebra/AlgebraicGroup/GeneralLinear/Root/Subgroup.lean#L198",
+          "use": "Maps an additive point into the general linear root subgroup."
+        },
+        {
+          "module": "TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Root.Subgroup",
+          "declaration": "TauCeti.GeneralLinear.pointsMulEquiv_rootSubgroupPoints",
+          "revision": "b2350004c40546f72a9ed4f47921b94b9517174e",
+          "url": "https://github.com/TauCetiProject/TauCeti/blob/b2350004c40546f72a9ed4f47921b94b9517174e/TauCeti/Algebra/AlgebraicGroup/GeneralLinear/Root/Subgroup.lean#L104",
+          "use": "The mapped point is the matrix transvection with the same root parameter."
+        },
+        {
+          "module": "TauCeti.Algebra.AlgebraicGroup.AdditiveGroup.Basic",
+          "declaration": "TauCeti.AdditiveGroup.toAdd_gaPointsMulEquiv",
+          "revision": "b2350004c40546f72a9ed4f47921b94b9517174e",
+          "url": "https://github.com/TauCetiProject/TauCeti/blob/b2350004c40546f72a9ed4f47921b94b9517174e/TauCeti/Algebra/AlgebraicGroup/AdditiveGroup/Basic.lean#L171",
+          "use": "Reads the additive point parameter by evaluating the degree-one generator."
+        },
+        {
+          "module": "TauCeti.RepresentationTheory.ClassicalGroups.Differential.Basic",
+          "declaration": "TauCeti.IsRationalRep.differential_apply",
+          "revision": "b2350004c40546f72a9ed4f47921b94b9517174e",
+          "url": "https://github.com/TauCetiProject/TauCeti/blob/b2350004c40546f72a9ed4f47921b94b9517174e/TauCeti/RepresentationTheory/ClassicalGroups/Differential/Basic.lean#L258",
+          "use": "Identifies the matrix differential with the comodule differential at the corresponding tangent vector."
+        },
+        {
+          "module": "TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Root.Differential",
+          "declaration": "TauCeti.GeneralLinear.tangentMatrix_derivationComp_rootSubgroup",
+          "revision": "b2350004c40546f72a9ed4f47921b94b9517174e",
+          "url": "https://github.com/TauCetiProject/TauCeti/blob/b2350004c40546f72a9ed4f47921b94b9517174e/TauCeti/Algebra/AlgebraicGroup/GeneralLinear/Root/Differential.lean#L68",
+          "use": "The root embedding sends the additive tangent of parameter 1 to Matrix.single i j 1."
+        },
+        {
+          "module": "TauCeti.Algebra.AlgebraicGroup.Tangent.DerivationMap",
+          "declaration": "TauCeti.algEquivSelf_derivationComp_apply",
+          "revision": "b2350004c40546f72a9ed4f47921b94b9517174e",
+          "url": "https://github.com/TauCetiProject/TauCeti/blob/b2350004c40546f72a9ed4f47921b94b9517174e/TauCeti/Algebra/AlgebraicGroup/Tangent/DerivationMap.lean#L158",
+          "use": "Under the counit coefficient equivalences the derivative of the pulled-back function is precomposition."
+        },
+        {
+          "module": "TauCeti.Algebra.AlgebraicGroup.Representation.Differential",
+          "declaration": "Derivation.apply_matrixCoefficient",
+          "revision": "b2350004c40546f72a9ed4f47921b94b9517174e",
+          "url": "https://github.com/TauCetiProject/TauCeti/blob/b2350004c40546f72a9ed4f47921b94b9517174e/TauCeti/Algebra/AlgebraicGroup/Representation/Differential.lean#L163",
+          "use": "Identifies the restricted coefficient derivative with the scalar pairing against the actual differential."
+        },
+        {
+          "module": "TauCeti.RingTheory.FiniteType.PointSeparation",
+          "declaration": "TauCeti.eq_of_forall_algHom_apply_eq",
+          "revision": "b2350004c40546f72a9ed4f47921b94b9517174e",
+          "url": "https://github.com/TauCetiProject/TauCeti/blob/b2350004c40546f72a9ed4f47921b94b9517174e/TauCeti/RingTheory/FiniteType/PointSeparation.lean#L139",
+          "use": "Complex points separate functions on the reduced finite-type additive root coordinate algebra."
+        },
+        {
+          "module": "TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Transvection",
+          "declaration": "TauCeti.transvectionWeylElement_inv",
+          "revision": "b2350004c40546f72a9ed4f47921b94b9517174e",
+          "url": "https://github.com/TauCetiProject/TauCeti/blob/b2350004c40546f72a9ed4f47921b94b9517174e/TauCeti/LinearAlgebra/Matrix/GeneralLinearGroup/Transvection.lean#L418",
+          "use": "The inverse signed representative has swapped axes."
+        },
+        {
+          "module": "TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Transvection",
+          "declaration": "TauCeti.transvectionWeylElement_mul_transvectionUnit_mul_inv_self",
+          "revision": "b2350004c40546f72a9ed4f47921b94b9517174e",
+          "url": "https://github.com/TauCetiProject/TauCeti/blob/b2350004c40546f72a9ed4f47921b94b9517174e/TauCeti/LinearAlgebra/Matrix/GeneralLinearGroup/Transvection.lean#L431",
+          "use": "For distinct axes Weyl conjugation sends the chosen root transvection at t to the opposite root at −t."
+        },
+        {
+          "module": "Mathlib.RingTheory.HopfAlgebra.Convolution",
+          "declaration": "HopfAlgebra.antipodeAlgHom",
+          "revision": "048fffa1dbcd080d3058fab41d8c188168595c22",
+          "url": "https://github.com/leanprover-community/mathlib4/blob/048fffa1dbcd080d3058fab41d8c188168595c22/Mathlib/RingTheory/HopfAlgebra/Convolution.lean#L86",
+          "use": "Packages inversion on the additive root coordinate algebra, with the simp rule antipodeAlgHom_apply from this definition."
+        },
+        {
+          "module": "TauCeti.Algebra.HopfAlgebra.SymmetricAlgebra.Basic",
+          "declaration": "SymmetricAlgebra.antipode_ι",
+          "revision": "b2350004c40546f72a9ed4f47921b94b9517174e",
+          "url": "https://github.com/TauCetiProject/TauCeti/blob/b2350004c40546f72a9ed4f47921b94b9517174e/TauCeti/Algebra/HopfAlgebra/SymmetricAlgebra/Basic.lean#L64",
+          "use": "The induced additive parameter changes sign."
+        },
+        {
+          "module": "TauCeti.Algebra.AlgebraicGroup.Tangent.Antipode",
+          "declaration": "Derivation.apply_antipode",
+          "revision": "b2350004c40546f72a9ed4f47921b94b9517174e",
+          "url": "https://github.com/TauCetiProject/TauCeti/blob/b2350004c40546f72a9ed4f47921b94b9517174e/TauCeti/Algebra/AlgebraicGroup/Tangent/Antipode.lean#L43",
+          "use": "A tangent derivation at the counit sends composition with inversion to its negative."
+        },
+        {
+          "module": "Mathlib.LinearAlgebra.Dual.Lemmas",
+          "declaration": "Module.Projective.exists_dual_ne_zero",
+          "revision": "048fffa1dbcd080d3058fab41d8c188168595c22",
+          "url": "https://github.com/leanprover-community/mathlib4/blob/048fffa1dbcd080d3058fab41d8c188168595c22/Mathlib/LinearAlgebra/Dual/Lemmas.lean#L193",
+          "use": "A nonzero difference is detected by a dual functional, using projectivity of a complex vector space."
+        }
+      ],
+      "approach": "The retained CheckEndpoint.lean has the byte-identical reviewed type and a full proof. I replayed it in the shared Lean slot at the native pins. The endpoint depends on propext, Classical.choice, and Quot.sound. Its exact successful imports are Mathlib.LinearAlgebra.UnitaryGroup and TauCeti.RepresentationTheory.ClassicalGroups.Weight.Differential. The current Mathlib-only driver header omits the TauCeti definitions. Bind TauCeti.RepresentationTheory.ClassicalGroups.Weight.Differential to input.itemImports.WeylRootPowerOverlapTransfer in this consumer workspace. The driver accepts the other module through mathlibImports. Use the checked section from CheckEndpoint.lean as native support and its checked endpoint expression as the connection, keeping the current prerequisite list. The concrete next check is a normal native compile and axiom audit with that generated header after the import binding is present. The retained source SHA-256 is 02f9b953cca8154258ee2ffebc86d3ca7ffeef5255ba4ad5608e59469e308576. file:///home/lazyinspirit/Projects/foulkes-parabolic-lean/formalization-branching/evidence/agent-work/proof-main-5ded59fb-a4db-442e-8e5e-b8345dd9fa31/CheckEndpoint.lean Carry forward branchingRootDerivative, branchingRootCoefficient, branchingRootCoefficient_eval, branchingRootCoefficient_derivative, branchingWeylTransvection, and branchingWeylDifferential as the checked private support. The first two coefficient lemmas match evaluation at additive points and the degree-one tangent coefficient of the same representation. The group conjugation exchanges the two transvections with negative parameter. Point separation and the derivative of the antipode prove W*F=(-E)*W, and the checked endpoint iterates this identity and applies the root adjoint. This proof needs only the linear coefficient. The missing Exponential artifact belongs to an alternative proof and is unnecessary for this connection. The full root exponential comparison required by InitialLeviHighestLine is a separate proof obligation there. file:///home/lazyinspirit/Projects/foulkes-parabolic-lean/formalization-branching/evidence/agent-work/proof-main-5ded59fb-a4db-442e-8e5e-b8345dd9fa31/CheckExponentialImports.lean"
+    },
+    {
+      "id": "InitialLeviHighestLine",
+      "deps": [
+        "WeylRootPowerOverlapTransfer"
+      ],
+      "available": [
+        {
+          "module": "TauCeti.RepresentationTheory.ClassicalGroups.WeylModule.Rational",
+          "declaration": "TauCeti.rationalWeylRep",
+          "revision": "b2350004c40546f72a9ed4f47921b94b9517174e",
+          "url": "https://github.com/TauCetiProject/TauCeti/blob/b2350004c40546f72a9ed4f47921b94b9517174e/TauCeti/RepresentationTheory/ClassicalGroups/WeylModule/Rational.lean#L94",
+          "use": "Actual complex dominant-weight model to which the given rational group action is compared."
+        },
+        {
+          "module": "TauCeti.RepresentationTheory.ClassicalGroups.WeylModule.Rational",
+          "declaration": "TauCeti.isIrreducible_rationalWeylRep",
+          "revision": "b2350004c40546f72a9ed4f47921b94b9517174e",
+          "url": "https://github.com/TauCetiProject/TauCeti/blob/b2350004c40546f72a9ed4f47921b94b9517174e/TauCeti/RepresentationTheory/ClassicalGroups/WeylModule/Rational.lean#L187",
+          "use": "The canonical model is irreducible over the complex field."
+        },
+        {
+          "module": "TauCeti.RepresentationTheory.ClassicalGroups.WeylModule.Rationality",
+          "declaration": "TauCeti.isRationalRep_rationalWeylRep",
+          "revision": "b2350004c40546f72a9ed4f47921b94b9517174e",
+          "url": "https://github.com/TauCetiProject/TauCeti/blob/b2350004c40546f72a9ed4f47921b94b9517174e/TauCeti/RepresentationTheory/ClassicalGroups/WeylModule/Rationality.lean#L55",
+          "use": "Supplies the rationality required to differentiate the canonical model."
+        },
+        {
+          "module": "TauCeti.RepresentationTheory.ClassicalGroups.Weight.HighestWeight",
+          "declaration": "TauCeti.IsRationalRep.nonempty_equiv_of_highestWeightVector",
+          "revision": "b2350004c40546f72a9ed4f47921b94b9517174e",
+          "url": "https://github.com/TauCetiProject/TauCeti/blob/b2350004c40546f72a9ed4f47921b94b9517174e/TauCeti/RepresentationTheory/ClassicalGroups/Weight/HighestWeight.lean#L373",
+          "use": "Requires both actual group actions to be rational and irreducible, with nonzero vectors of the same full integral weight fixed by every positive transvection."
+        },
+        {
+          "module": "TauCeti.RepresentationTheory.ClassicalGroups.WeylModule.Weight.HighestWeight",
+          "declaration": "TauCeti.weightSpace_rationalWeylRep_self_ne_bot",
+          "revision": "b2350004c40546f72a9ed4f47921b94b9517174e",
+          "url": "https://github.com/TauCetiProject/TauCeti/blob/b2350004c40546f72a9ed4f47921b94b9517174e/TauCeti/RepresentationTheory/ClassicalGroups/WeylModule/Weight/HighestWeight.lean#L82",
+          "use": "Provides a nonzero top vector in the canonical weight space."
+        },
+        {
+          "module": "TauCeti.RepresentationTheory.ClassicalGroups.WeylModule.Weight.HighestWeight",
+          "declaration": "TauCeti.rationalWeylRep_apply_transvectionUnit_eq_self",
+          "revision": "b2350004c40546f72a9ed4f47921b94b9517174e",
+          "url": "https://github.com/TauCetiProject/TauCeti/blob/b2350004c40546f72a9ed4f47921b94b9517174e/TauCeti/RepresentationTheory/ClassicalGroups/WeylModule/Weight/HighestWeight.lean#L112",
+          "use": "Canonical top-weight vectors are fixed by each positive transvection over ℂ."
+        },
+        {
+          "module": "TauCeti.RepresentationTheory.ClassicalGroups.Weight.Differential",
+          "declaration": "TauCeti.IsRationalRep.differential_single_apply_eq_zero",
+          "revision": "b2350004c40546f72a9ed4f47921b94b9517174e",
+          "url": "https://github.com/TauCetiProject/TauCeti/blob/b2350004c40546f72a9ed4f47921b94b9517174e/TauCeti/RepresentationTheory/ClassicalGroups/Weight/Differential.lean#L92",
+          "use": "Differentiates fixed vectors of a whole off-diagonal transvection subgroup."
+        },
+        {
+          "module": "TauCeti.RepresentationTheory.ClassicalGroups.Branching.Decomposition",
+          "declaration": "TauCeti.nonempty_equiv_rationalWeylRep_comp_glBlockSucc",
+          "revision": "b2350004c40546f72a9ed4f47921b94b9517174e",
+          "url": "https://github.com/TauCetiProject/TauCeti/blob/b2350004c40546f72a9ed4f47921b94b9517174e/TauCeti/RepresentationTheory/ClassicalGroups/Branching/Decomposition.lean#L65",
+          "use": "Over ℂ, the canonical Weyl model at a dominant weight restricts along diag(g,1) to an internal multiplicity-free list indexed by the interlacing weights via a representation equivalence."
+        },
+        {
+          "module": "TauCeti.RepresentationTheory.ClassicalGroups.Branching.Differential",
+          "declaration": "TauCeti.IsRationalRep.differential_comp_glBlockSucc",
+          "revision": "b2350004c40546f72a9ed4f47921b94b9517174e",
+          "url": "https://github.com/TauCetiProject/TauCeti/blob/b2350004c40546f72a9ed4f47921b94b9517174e/TauCeti/RepresentationTheory/ClassicalGroups/Branching/Differential.lean#L65",
+          "use": "For a rational GL(n+1) action, block restriction differentiates through glEmbedding with Fin.castSuccEmb. Reindex the omitted axis to the last position."
+        },
+        {
+          "module": "TauCeti.RepresentationTheory.ClassicalGroups.Differential.Basic",
+          "declaration": "TauCeti.IsRationalRep.lieModuleEquivOfEquiv",
+          "revision": "b2350004c40546f72a9ed4f47921b94b9517174e",
+          "url": "https://github.com/TauCetiProject/TauCeti/blob/b2350004c40546f72a9ed4f47921b94b9517174e/TauCeti/RepresentationTheory/ClassicalGroups/Differential/Basic.lean#L429",
+          "use": "Intertwines the actual differentiated actions of equivalent rational GL representations."
+        },
+        {
+          "module": "TauCeti.RepresentationTheory.ClassicalGroups.Differential.Basic",
+          "declaration": "TauCeti.IsRationalRep.isIrreducible_differential",
+          "revision": "b2350004c40546f72a9ed4f47921b94b9517174e",
+          "url": "https://github.com/TauCetiProject/TauCeti/blob/b2350004c40546f72a9ed4f47921b94b9517174e/TauCeti/RepresentationTheory/ClassicalGroups/Differential/Basic.lean#L315",
+          "use": "The actual differentiated complex GL action is Lie-irreducible when the rational group representation is irreducible."
+        },
+        {
+          "module": "TauCeti.RepresentationTheory.ClassicalGroups.Weight.Differential",
+          "declaration": "TauCeti.IsRationalRep.differential_single_self_apply_of_mem_weightSpace",
+          "revision": "b2350004c40546f72a9ed4f47921b94b9517174e",
+          "url": "https://github.com/TauCetiProject/TauCeti/blob/b2350004c40546f72a9ed4f47921b94b9517174e/TauCeti/RepresentationTheory/ClassicalGroups/Weight/Differential.lean#L114",
+          "use": "A full integral torus weight gives the corresponding diagonal matrix-unit scalar in dρ."
+        },
+        {
+          "module": "TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Transvection",
+          "declaration": "TauCeti.permutationGL_inv_mul_transvectionUnit_mul_permutationGL",
+          "revision": "b2350004c40546f72a9ed4f47921b94b9517174e",
+          "url": "https://github.com/TauCetiProject/TauCeti/blob/b2350004c40546f72a9ed4f47921b94b9517174e/TauCeti/LinearAlgebra/Matrix/GeneralLinearGroup/Transvection.lean#L560",
+          "use": "Moving a root through a permutation matrix replaces its indices by the explicit permuted pair. Check inverse orientation against the chosen cycle."
+        },
+        {
+          "module": "TauCeti.RepresentationTheory.ClassicalGroups.Weight.Weyl",
+          "declaration": "TauCeti.mem_weightSpace_comp_perm_iff",
+          "revision": "b2350004c40546f72a9ed4f47921b94b9517174e",
+          "url": "https://github.com/TauCetiProject/TauCeti/blob/b2350004c40546f72a9ed4f47921b94b9517174e/TauCeti/RepresentationTheory/ClassicalGroups/Weight/Weyl.lean#L123",
+          "use": "Transfers full torus weight under the actual action of a permutation GL matrix, with its inverse convention fixed in the theorem."
+        },
+        {
+          "module": "TauCeti.RepresentationTheory.ClassicalGroups.GelfandTsetlin.Count",
+          "declaration": "TauCeti.mem_interlacingWeights",
+          "revision": "b2350004c40546f72a9ed4f47921b94b9517174e",
+          "url": "https://github.com/TauCetiProject/TauCeti/blob/b2350004c40546f72a9ed4f47921b94b9517174e/TauCeti/RepresentationTheory/ClassicalGroups/GelfandTsetlin/Count.lean#L132",
+          "use": "Finset membership iff the underlying rows interlace. Build the dominant lower row using its bounds first."
+        },
+        {
+          "module": "TauCeti.RepresentationTheory.ClassicalGroups.Branching.Canonical",
+          "declaration": "TauCeti.finrank_intertwiningMap_rationalWeylRep_comp_glBlockSucc",
+          "revision": "b2350004c40546f72a9ed4f47921b94b9517174e",
+          "url": "https://github.com/TauCetiProject/TauCeti/blob/b2350004c40546f72a9ed4f47921b94b9517174e/TauCeti/RepresentationTheory/ClassicalGroups/Branching/Canonical.lean#L43",
+          "use": "The intertwiner space has dimension one for an interlacing dominant row and zero otherwise."
+        },
+        {
+          "module": "TauCeti.RepresentationTheory.ClassicalGroups.Branching.Canonical",
+          "declaration": "TauCeti.existsUnique_subrepresentation_rationalWeylRep_comp_glBlockSucc",
+          "revision": "b2350004c40546f72a9ed4f47921b94b9517174e",
+          "url": "https://github.com/TauCetiProject/TauCeti/blob/b2350004c40546f72a9ed4f47921b94b9517174e/TauCeti/RepresentationTheory/ClassicalGroups/Branching/Canonical.lean#L83",
+          "use": "One subrepresentation of the specified constituent type for an interlacing row, before passing to its top line."
+        },
+        {
+          "module": "TauCeti.RepresentationTheory.ClassicalGroups.WeylModule.Weight.Multiplicity",
+          "declaration": "TauCeti.finrank_weightSpace_rationalWeylRep_self",
+          "revision": "b2350004c40546f72a9ed4f47921b94b9517174e",
+          "url": "https://github.com/TauCetiProject/TauCeti/blob/b2350004c40546f72a9ed4f47921b94b9517174e/TauCeti/RepresentationTheory/ClassicalGroups/WeylModule/Weight/Multiplicity.lean#L71",
+          "use": "Earlier exact-pin check. The full torus space of the canonical top row has dimension one. Connect the named module if using this route."
+        },
+        {
+          "module": "TauCeti.Algebra.Lie.GeneralLinear.Uniqueness",
+          "declaration": "TauCeti.IsGlHighestWeightVector.weight_eq_of_isIrreducible",
+          "revision": "b2350004c40546f72a9ed4f47921b94b9517174e",
+          "url": "https://github.com/TauCetiProject/TauCeti/blob/b2350004c40546f72a9ed4f47921b94b9517174e/TauCeti/Algebra/Lie/GeneralLinear/Uniqueness.lean#L402",
+          "use": "Two nonzero Lie-highest vectors in one irreducible matrix Lie module have equal weights."
+        },
+        {
+          "module": "TauCeti.Algebra.Lie.GeneralLinear.Uniqueness",
+          "declaration": "TauCeti.weightSpace_eq_span_singleton_of_isGlHighestWeightVector_of_lieSpan_eq_top",
+          "revision": "b2350004c40546f72a9ed4f47921b94b9517174e",
+          "url": "https://github.com/TauCetiProject/TauCeti/blob/b2350004c40546f72a9ed4f47921b94b9517174e/TauCeti/Algebra/Lie/GeneralLinear/Uniqueness.lean#L411",
+          "use": "The Lie weight space is the span of the given highest vector when its Lie span is top. Irreducibility supplies cyclicity."
+        },
+        {
+          "module": "TauCeti.Algebra.Lie.GeneralLinear.HighestWeight",
+          "declaration": "TauCeti.forall_one_lie_eq_sum_smul_of_isGlHighestWeightVector",
+          "revision": "b2350004c40546f72a9ed4f47921b94b9517174e",
+          "url": "https://github.com/TauCetiProject/TauCeti/blob/b2350004c40546f72a9ed4f47921b94b9517174e/TauCeti/Algebra/Lie/GeneralLinear/HighestWeight.lean#L615",
+          "use": "The identity matrix acts by the total highest weight on an irreducible Lie module with the given highest vector."
+        },
+        {
+          "module": "TauCeti.RepresentationTheory.ClassicalGroups.Weight.Decomposition",
+          "declaration": "TauCeti.IsRationalRep.isInternal_weightSpace",
+          "revision": "b2350004c40546f72a9ed4f47921b94b9517174e",
+          "url": "https://github.com/TauCetiProject/TauCeti/blob/b2350004c40546f72a9ed4f47921b94b9517174e/TauCeti/RepresentationTheory/ClassicalGroups/Weight/Decomposition.lean#L240",
+          "use": "Rational torus weight spaces form an internal direct sum. Use its projections to recover torus weight from diagonal eigenvalues."
+        },
+        {
+          "module": "TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Transvection",
+          "declaration": "TauCeti.transvectionWeylElement_def",
+          "revision": "b2350004c40546f72a9ed4f47921b94b9517174e",
+          "url": "https://github.com/TauCetiProject/TauCeti/blob/b2350004c40546f72a9ed4f47921b94b9517174e/TauCeti/LinearAlgebra/Matrix/GeneralLinearGroup/Transvection.lean#L280",
+          "use": "The word is x₁₀(1) x₀₁(−1) x₁₀(1) for the endpoint orientation."
+        },
+        {
+          "module": "Mathlib.Data.Matrix.Basis",
+          "declaration": "Matrix.single_mul_single_same",
+          "revision": "048fffa1dbcd080d3058fab41d8c188168595c22",
+          "url": "https://github.com/leanprover-community/mathlib4/blob/048fffa1dbcd080d3058fab41d8c188168595c22/Mathlib/Data/Matrix/Basis.lean#L332",
+          "use": "Product with matching middle indices, over finite indices with decidable equality."
+        },
+        {
+          "module": "Mathlib.Data.Matrix.Basis",
+          "declaration": "Matrix.single_mul_single_of_ne",
+          "revision": "048fffa1dbcd080d3058fab41d8c188168595c22",
+          "url": "https://github.com/leanprover-community/mathlib4/blob/048fffa1dbcd080d3058fab41d8c188168595c22/Mathlib/Data/Matrix/Basis.lean#L347",
+          "use": "Zero product when middle indices differ. Combine with LieHom.map_lie for the actual differential."
+        },
+        {
+          "module": "TauCeti.RepresentationTheory.ClassicalGroups.Weight.HighestWeight",
+          "declaration": "TauCeti.IsRationalRep.exists_forall_transvectionUnit_eq_sum_smul",
+          "revision": "b2350004c40546f72a9ed4f47921b94b9517174e",
+          "url": "https://github.com/TauCetiProject/TauCeti/blob/b2350004c40546f72a9ed4f47921b94b9517174e/TauCeti/RepresentationTheory/ClassicalGroups/Weight/HighestWeight.lean#L177",
+          "use": "For a rational GL representation and distinct indices gives the finite endomorphism polynomial of the actual root action."
+        },
+        {
+          "module": "TauCeti.LinearAlgebra.PolynomialFamily",
+          "declaration": "TauCeti.eq_of_forall_sum_range_pow_smul_eq",
+          "revision": "b2350004c40546f72a9ed4f47921b94b9517174e",
+          "url": "https://github.com/TauCetiProject/TauCeti/blob/b2350004c40546f72a9ed4f47921b94b9517174e/TauCeti/LinearAlgebra/PolynomialFamily.lean#L102",
+          "use": "Finite power-sum equality over an infinite domain implies the coefficients agree in the torsion-free endomorphism module."
+        },
+        {
+          "module": "TauCeti.Algebra.AlgebraicGroup.AdditiveGroup.Tangent",
+          "declaration": "TauCeti.AdditiveGroup.gaTangentLinearEquiv_symm_apply_ι",
+          "revision": "b2350004c40546f72a9ed4f47921b94b9517174e",
+          "url": "https://github.com/TauCetiProject/TauCeti/blob/b2350004c40546f72a9ed4f47921b94b9517174e/TauCeti/Algebra/AlgebraicGroup/AdditiveGroup/Tangent.lean#L137",
+          "use": "For additive tangent coordinate 1 the derivation takes the degree-one generator to 1."
+        },
+        {
+          "module": "TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Transvection",
+          "declaration": "TauCeti.transvectionUnit_add",
+          "revision": "b2350004c40546f72a9ed4f47921b94b9517174e",
+          "url": "https://github.com/TauCetiProject/TauCeti/blob/b2350004c40546f72a9ed4f47921b94b9517174e/TauCeti/LinearAlgebra/Matrix/GeneralLinearGroup/Transvection.lean#L172",
+          "use": "The additive parameter adds by multiplying the actual matrix transvections."
+        },
+        {
+          "module": "Mathlib.RingTheory.Nilpotent.Exp",
+          "declaration": "IsNilpotent.exp_eq_sum",
+          "revision": "048fffa1dbcd080d3058fab41d8c188168595c22",
+          "url": "https://github.com/leanprover-community/mathlib4/blob/048fffa1dbcd080d3058fab41d8c188168595c22/Mathlib/RingTheory/Nilpotent/Exp.lean#L54",
+          "use": "Use the power-zero bound derived by the recurrence, on the same rational module as the endpoint."
+        },
+        {
+          "module": "TauCeti.Algebra.AlgebraicGroup.Representation.PointsAction.Basic",
+          "declaration": "TauCeti.Comodule.apply_matrixCoefficient",
+          "revision": "b2350004c40546f72a9ed4f47921b94b9517174e",
+          "url": "https://github.com/TauCetiProject/TauCeti/blob/b2350004c40546f72a9ed4f47921b94b9517174e/TauCeti/Algebra/AlgebraicGroup/Representation/PointsAction/Basic.lean#L176",
+          "use": "Evaluation of the comodule coefficient gives the scalar component of the point action."
+        },
+        {
+          "module": "TauCeti.RepresentationTheory.ClassicalGroups.Differential.Basic",
+          "declaration": "TauCeti.IsRationalRep.basePointsRepresentation_comodule_eq_pointsMulEquiv",
+          "revision": "b2350004c40546f72a9ed4f47921b94b9517174e",
+          "url": "https://github.com/TauCetiProject/TauCeti/blob/b2350004c40546f72a9ed4f47921b94b9517174e/TauCeti/RepresentationTheory/ClassicalGroups/Differential/Basic.lean#L196",
+          "use": "Connects the coefficient point action to the actual group representation."
+        },
+        {
+          "module": "TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Root.Subgroup",
+          "declaration": "TauCeti.GeneralLinear.mapDomain_rootSubgroupCoordinateMap",
+          "revision": "b2350004c40546f72a9ed4f47921b94b9517174e",
+          "url": "https://github.com/TauCetiProject/TauCeti/blob/b2350004c40546f72a9ed4f47921b94b9517174e/TauCeti/Algebra/AlgebraicGroup/GeneralLinear/Root/Subgroup.lean#L198",
+          "use": "Maps an additive point into the general linear root subgroup."
+        },
+        {
+          "module": "TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Root.Subgroup",
+          "declaration": "TauCeti.GeneralLinear.pointsMulEquiv_rootSubgroupPoints",
+          "revision": "b2350004c40546f72a9ed4f47921b94b9517174e",
+          "url": "https://github.com/TauCetiProject/TauCeti/blob/b2350004c40546f72a9ed4f47921b94b9517174e/TauCeti/Algebra/AlgebraicGroup/GeneralLinear/Root/Subgroup.lean#L104",
+          "use": "The mapped point is the matrix transvection with the same root parameter."
+        },
+        {
+          "module": "TauCeti.Algebra.AlgebraicGroup.AdditiveGroup.Basic",
+          "declaration": "TauCeti.AdditiveGroup.toAdd_gaPointsMulEquiv",
+          "revision": "b2350004c40546f72a9ed4f47921b94b9517174e",
+          "url": "https://github.com/TauCetiProject/TauCeti/blob/b2350004c40546f72a9ed4f47921b94b9517174e/TauCeti/Algebra/AlgebraicGroup/AdditiveGroup/Basic.lean#L171",
+          "use": "Reads the additive point parameter by evaluating the degree-one generator."
+        },
+        {
+          "module": "TauCeti.RepresentationTheory.ClassicalGroups.Differential.Basic",
+          "declaration": "TauCeti.IsRationalRep.differential_apply",
+          "revision": "b2350004c40546f72a9ed4f47921b94b9517174e",
+          "url": "https://github.com/TauCetiProject/TauCeti/blob/b2350004c40546f72a9ed4f47921b94b9517174e/TauCeti/RepresentationTheory/ClassicalGroups/Differential/Basic.lean#L258",
+          "use": "Identifies the matrix differential with the comodule differential at the corresponding tangent vector."
+        },
+        {
+          "module": "TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Root.Differential",
+          "declaration": "TauCeti.GeneralLinear.tangentMatrix_derivationComp_rootSubgroup",
+          "revision": "b2350004c40546f72a9ed4f47921b94b9517174e",
+          "url": "https://github.com/TauCetiProject/TauCeti/blob/b2350004c40546f72a9ed4f47921b94b9517174e/TauCeti/Algebra/AlgebraicGroup/GeneralLinear/Root/Differential.lean#L68",
+          "use": "The root embedding sends the additive tangent of parameter 1 to Matrix.single i j 1."
+        },
+        {
+          "module": "TauCeti.Algebra.AlgebraicGroup.Tangent.DerivationMap",
+          "declaration": "TauCeti.algEquivSelf_derivationComp_apply",
+          "revision": "b2350004c40546f72a9ed4f47921b94b9517174e",
+          "url": "https://github.com/TauCetiProject/TauCeti/blob/b2350004c40546f72a9ed4f47921b94b9517174e/TauCeti/Algebra/AlgebraicGroup/Tangent/DerivationMap.lean#L158",
+          "use": "Under the counit coefficient equivalences the derivative of the pulled-back function is precomposition."
+        },
+        {
+          "module": "TauCeti.Algebra.AlgebraicGroup.Representation.Differential",
+          "declaration": "Derivation.apply_matrixCoefficient",
+          "revision": "b2350004c40546f72a9ed4f47921b94b9517174e",
+          "url": "https://github.com/TauCetiProject/TauCeti/blob/b2350004c40546f72a9ed4f47921b94b9517174e/TauCeti/Algebra/AlgebraicGroup/Representation/Differential.lean#L163",
+          "use": "Identifies the restricted coefficient derivative with the scalar pairing against the actual differential."
+        },
+        {
+          "module": "TauCeti.RingTheory.FiniteType.PointSeparation",
+          "declaration": "TauCeti.eq_of_forall_algHom_apply_eq",
+          "revision": "b2350004c40546f72a9ed4f47921b94b9517174e",
+          "url": "https://github.com/TauCetiProject/TauCeti/blob/b2350004c40546f72a9ed4f47921b94b9517174e/TauCeti/RingTheory/FiniteType/PointSeparation.lean#L139",
+          "use": "Complex points separate functions on the reduced finite-type additive root coordinate algebra."
+        }
+      ],
+      "approach": "Expose a reusable local theorem for every candidate first coordinate A with the fixed tail. Transport the actual ρ to rationalWeylRep via the supplied group highest vector and a canonical top vector of the same integral weight. For the standard block use the cycle (1,…,m−1,0), implemented by conjugation by a permutation matrix, and match differentials on single units. In the multiplicity-free block decomposition project any nonzero Lie-highest vector to each summand. The Lie highest weight uniqueness theorem forces each nonzero component to have the same integral row as that summand's model top. The cyclic Lie weight-space theorem gives a one-dimensional top line there. Center action dρ(I)=(∑γ)·1 forces the omitted diagonal eigenvalue γ₀−S−(A−γ₁). Obtain full torus weight from simultaneous diagonal eigenvalues by rational weight decomposition and injectivity of integer casts over ℂ. Keep that all-A line, occurrence, and full-weight result available to AdmissibleBranchParameters and the main theorem. Set A=γ₁, characterize membership including zero, and scale a nonzero vector by the inverse real square root of B(v,v). Subtract the first two diagonal weights for H. For the two Weyl conjuncts compute the signed 2×2 block by matrix units and prove the finite root exponential comparison within this item. The newly checked WeylRootPowerOverlapTransfer concludes operator conjugation and an adjoint pairing identity. Its root coefficient evaluation and derivative lemmas are private source support, and its theorem does not identify the group action with the exponential word. The checked unique-subrepresentation result concerns diag(g,1) and an interlacing Weyl constituent. The Lie highest-space identification and omitted-axis recovery are separate proof steps. Use the installed Lie uniqueness and cyclic weight-space route. The earlier audited canonical torus multiplicity declaration can also give the top-line dimension once the full Lie-to-torus equivalence is proved and its named module is connected. Use the checked root coefficient pattern in CheckEndpoint.lean as local source, reusing its evaluation and tangent-derivative arguments. For the next check of the outstanding connection, import TauCeti.RepresentationTheory.ClassicalGroups.Weight.HighestWeight, TauCeti.LinearAlgebra.PolynomialFamily and Mathlib.RingTheory.Nilpotent.Exp alongside the installed differential module. Use the consumer’s native import binding for the TauCeti modules. Take the installed polynomial expansion T(c)=∑_a c^a A_a of the actual root action, extend the family by zero past the finite bound, and pad the range to include 1. For each x and dual functional φ, compare the pullback coefficient with the polynomial ∑_a φ(A_a x)X^a evaluated at the generator of the additive coordinate ring. Equality follows from complex point separation. The counit kills the generator and the unit tangent takes it to 1, so applying the tangent derivation gives A₁=dρ(Eᵢⱼ) after dual separation. This is the first new connection to check with the pinned modules. Then compare the t coefficient of T(c+t)=T(c)T(t) and compare c coefficients of the resulting equality using the finite power-sum equality lemma. With A₀=1 the recurrence is (a+1)A_(a+1)=A_a A₁, including the zero coefficient above the top degree. This gives nilpotence and A_a=A₁^a/a!, so the finite exponential formula applies with the same rational scalar structure. Substitute the three parameters 1, −1 and 1 into the checked Weyl word and use ρ.map_mul. Keep the root polynomial and linear coefficient fact available to the later highest-vector and admissibility proofs. Maintain the scheduled prerequisite. file:///home/lazyinspirit/Projects/foulkes-parabolic-lean/formalization-branching/evidence/agent-work/proof-main-5ded59fb-a4db-442e-8e5e-b8345dd9fa31/CheckEndpoint.lean"
+    }
+  ],
+  "repairs": [],
+  "holds": [
+    {
+      "id": "WeylRootPowerOverlapTransfer",
+      "reason": "The full exact proof is retained and passed the pinned Lean and axiom check. Native compilation requires the owner-side binding of TauCeti.RepresentationTheory.ClassicalGroups.Weight.Differential in input.itemImports.WeylRootPowerOverlapTransfer in the assigned workspace. After the header is configured, let the queued connection or normal native compile and axiom audit resolve this scoped hold."
+    }
+  ]
+}

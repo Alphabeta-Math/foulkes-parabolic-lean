@@ -1,0 +1,10 @@
+{
+  "type": "∀ (m n k : Nat), Nat.choose (m + n) k = Finset.sum (Finset.range (k + 1)) (fun i => Nat.choose m i * Nat.choose n (k - i))",
+  "value": null,
+  "source": "portal",
+  "sourceReason": "The plan selects Alphabeta Math Library item thm-vandermonde-identity, lines 40–47, as the source. The sum includes every index from 0 through k, so natural subtraction agrees with ordinary subtraction at each index. The checked defect report has no finding affecting this identity. The owner clarifies that branching nonvanishing is an established partial result and the full Foulkes positive decomposition remains unresolved. That clarification leaves this arithmetic statement unchanged. https://github.com/Alphabeta-Math/alphabetamath/blob/4790dfb4c8e98c6f0239da1ed091f7530d32d465/items/thm-vandermonde-identity.md#L40-L47",
+  "artifacts": [
+    "/home/lazyinspirit/Projects/foulkes-parabolic-lean/formalization-branching/evidence/agent-work/translator-a4005e8a-9a02-4646-b130-eb2348ed87b2/Check.lean",
+    "/home/lazyinspirit/Projects/foulkes-parabolic-lean/formalization-branching/evidence/agent-work/translator-a4005e8a-9a02-4646-b130-eb2348ed87b2/defect-report.json"
+  ]
+}

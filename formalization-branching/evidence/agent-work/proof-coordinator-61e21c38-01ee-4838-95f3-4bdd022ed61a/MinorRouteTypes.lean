@@ -1,0 +1,9 @@
+import Mathlib.GroupTheory.Perm.Fin
+import Mathlib.GroupTheory.Perm.Finite
+import Mathlib.Data.Finset.Sort
+#check @Equiv.Perm.sign_extendDomain
+#check @sign_finRotate
+#check @Equiv.Perm.mem_sumCongrHom_range_of_perm_mapsTo_inl
+#check @Finset.orderIsoOfFin
+#check @MulOpposite.op_mul
+#check @MulOpposite.unop_mul

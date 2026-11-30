@@ -1,0 +1,14 @@
+{
+  "accepted": true,
+  "request": {
+    "endpoint": "3fd2c850b4454f9df2f514b6b64ebc47e24168a99feb9a37db6a2c9114f998a5",
+    "decision": {
+      "id": "VandermondeIdentity",
+      "reason": "Exact reviewed endpoint follows from pinned Mathlib Nat.add_choose_eq by rewriting its antidiagonal sum as the range sum; no new mathematical assumption or upstream build.",
+      "proof": "by\n  intro m n k\n  simpa only [Finset.Nat.sum_antidiagonal_eq_sum_range_succ_mk] using Nat.add_choose_eq m n k",
+      "mathlibImports": [
+        "Mathlib.Data.Nat.Choose.Vandermonde"
+      ]
+    }
+  }
+}

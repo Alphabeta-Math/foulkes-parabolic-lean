@@ -1,0 +1,200 @@
+import TauCeti.RepresentationTheory.ClassicalGroups.Differential.Basic
+import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Transvection
+import TauCeti.RepresentationTheory.ClassicalGroups.Weight.Differential
+import TauCeti.RepresentationTheory.ClassicalGroups.Branching.Canonical
+import TauCeti.RepresentationTheory.ClassicalGroups.Branching.ContravariantForm
+import TauCeti.RepresentationTheory.ClassicalGroups.WeylModule.ContravariantForm
+import TauCeti.RepresentationTheory.ClassicalGroups.GelfandTsetlin.Basis
+import TauCeti.Algebra.Lie.Sl2.Classification
+import TauCeti.Algebra.Lie.Sl2.CompleteReducibility
+import FoulkesBranching.FiniteDimensionalSlTwoRepresentations
+import FoulkesBranching.IrreducibleSuTwoMomentsAndOverlap
+import FoulkesBranching.IrreducibleSuTwoMomentPolynomial
+
+open scoped BigOperators InnerProductSpace
+open TauCeti
+
+private abbrev SuTwoMomentSL := LieAlgebra.SpecialLinear.sl (Fin 2) ℂ
+
+private theorem suTwoMomentShiftedDerivative (k m : ℕ) (hm : k ≤ m)
+    (P : Polynomial ℂ) :
+    Polynomial.eval (-1) (Polynomial.derivative^[k] (P * (1 + Polynomial.X) ^ m)) =
+      if m = k then Polynomial.eval (-1) P * (k.factorial : ℂ) else 0 := by
+  classical
+  have hshift (j : ℕ) (hj : j ≤ k) :
+      Polynomial.eval (-1) (Polynomial.derivative^[j] ((1 + Polynomial.X : Polynomial ℂ) ^ m)) =
+        if m = j then (j.factorial : ℂ) else 0 := by
+    rw [add_comm, ← Polynomial.C_1, Polynomial.iterate_derivative_X_add_pow]
+    by_cases he : m = j
+    · subst m
+      simp [Nat.descFactorial_self]
+    · have hpos : m - j ≠ 0 := by omega
+      simp [he, hpos]
+  rw [Polynomial.iterate_derivative_mul, Polynomial.eval_finsetSum]
+  rw [Finset.sum_eq_single k]
+  · simp only [Polynomial.eval_smul, Polynomial.eval_mul, Nat.choose_self, one_smul,
+      Nat.sub_self, Function.iterate_zero_apply, hshift k le_rfl]
+    split_ifs <;> simp
+  · intro j hj hjk
+    have hj' := Finset.mem_range.mp hj
+    have hne : m ≠ j := by omega
+    rw [Polynomial.eval_smul, Polynomial.eval_mul, hshift j (by omega), if_neg hne,
+      mul_zero, smul_zero]
+  · simp
+
+private theorem suTwoMomentPolynomialDerivative (k r : ℕ) :
+    Polynomial.eval (-1) (Polynomial.derivative^[k]
+      (∑ ℓ ∈ Finset.range (k + r + 1),
+        Polynomial.C (((k + r).choose ℓ : ℂ) * ((r + ℓ).choose ℓ : ℂ)) *
+          Polynomial.X ^ ℓ)) =
+      (-1 : ℂ) ^ r * ((k + r).factorial : ℂ) / (r.factorial : ℂ) := by
+  classical
+  -- Lemma 2's shifted polynomial has a zero of order at least k in every
+  -- summand at -1. Precisely the summand t = r has order k.
+  rw [irreducibleSuTwoMomentPolynomial_eq, Polynomial.iterate_derivative_sum,
+    Polynomial.eval_finsetSum, Finset.sum_eq_single r]
+  · have hfac : ((k + r).choose r : ℂ) * (r.factorial : ℂ) * (k.factorial : ℂ) =
+        ((k + r).factorial : ℂ) := by
+      exact_mod_cast (show (k + r).choose r * r.factorial * k.factorial = (k + r).factorial by
+        rw [← Nat.choose_mul_factorial_mul_factorial (Nat.le_add_left r k),
+          Nat.add_sub_cancel_right])
+    rw [Nat.add_sub_cancel_right, suTwoMomentShiftedDerivative k k le_rfl, if_pos rfl]
+    simp only [Polynomial.eval_mul, Polynomial.eval_C, Polynomial.eval_pow, Polynomial.eval_X,
+      Nat.choose_self, Nat.cast_one, mul_one]
+    apply (eq_div_iff (by exact_mod_cast Nat.factorial_ne_zero r)).2
+    rw [← hfac]
+    ring
+  · intro t ht htr
+    have ht' := Finset.mem_range.mp ht
+    rw [suTwoMomentShiftedDerivative k (k + r - t) (by omega), if_neg (by omega)]
+  · simp
+
+private theorem suTwoMomentCoefficient (n r ℓ : ℕ) :
+    (n.descFactorial ℓ : ℂ) * ((r + 1).ascFactorial ℓ : ℂ) / (ℓ.factorial : ℂ) ^ 2 =
+      (n.choose ℓ : ℂ) * ((r + ℓ).choose ℓ : ℂ) := by
+  rw [Nat.descFactorial_eq_factorial_mul_choose, Nat.ascFactorial_eq_factorial_mul_choose]
+  push_cast
+  have hf : (ℓ.factorial : ℂ) ≠ 0 := by exact_mod_cast Nat.factorial_ne_zero ℓ
+  field_simp
+  <;> ring
+
+section
+
+variable {V : Type*} [NormedAddCommGroup V] [InnerProductSpace ℂ V]
+
+private theorem suTwoMomentInnerSelf (x : V) :
+    Inner.inner ℂ x x = Complex.ofReal (‖x‖ ^ (2 : ℕ)) := by
+  rw [Complex.ofReal_pow]
+  exact inner_self_eq_norm_sq_to_K x
+
+private noncomputable def suTwoMomentPoly (F : Module.End ℂ V) (m : ℕ) (v : V) :
+    Polynomial ℂ :=
+  ∑ ℓ ∈ Finset.range m,
+    Polynomial.C (Complex.ofReal (‖(F ^ ℓ) v‖ ^ 2) / (ℓ.factorial : ℂ) ^ 2) *
+      Polynomial.X ^ ℓ
+
+private theorem suTwoMomentPoly_zero (F : Module.End ℂ V) (m : ℕ) :
+    suTwoMomentPoly F m 0 = 0 := by
+  simp [suTwoMomentPoly]
+
+private theorem suTwoMomentPoly_smul (F : Module.End ℂ V) (m : ℕ) (c : ℂ) (u : V) :
+    suTwoMomentPoly F m (c • u) = Polynomial.C (star c * c) * suTwoMomentPoly F m u := by
+  unfold suTwoMomentPoly
+  rw [Finset.mul_sum]
+  apply Finset.sum_congr rfl
+  intro ℓ _
+  rw [map_smul, ← suTwoMomentInnerSelf, ← suTwoMomentInnerSelf, inner_smul_left, inner_smul_right,
+    mul_assoc, mul_div_assoc, Polynomial.C_mul, mul_assoc]
+
+private theorem suTwoMomentPoly_add (F : Module.End ℂ V) (m : ℕ) (u w : V)
+    (horth : ∀ ℓ : ℕ, Inner.inner ℂ ((F ^ ℓ) u) ((F ^ ℓ) w) = 0) :
+    suTwoMomentPoly F m (u + w) = suTwoMomentPoly F m u + suTwoMomentPoly F m w := by
+  unfold suTwoMomentPoly
+  rw [← Finset.sum_add_distrib]
+  apply Finset.sum_congr rfl
+  intro ℓ _
+  rw [map_add, norm_add_sq_eq_norm_sq_add_norm_sq_of_inner_eq_zero _ _ (horth ℓ),
+    Complex.ofReal_add, add_div, map_add, add_mul]
+
+variable [LieRingModule SuTwoMomentSL V] [LieModule ℂ SuTwoMomentSL V] [Module.Finite ℂ V]
+
+private noncomputable abbrev suTwoMomentRoot (i : Fin 3) : Module.End ℂ V :=
+  LieModule.toEnd ℂ SuTwoMomentSL V (slFinTwoBasis ℂ i)
+
+local notation "E₂" => suTwoMomentRoot (V := V) 0
+local notation "F₂" => suTwoMomentRoot (V := V) 1
+local notation "H₂" => suTwoMomentRoot (V := V) 2
+local notation "dV" => Module.finrank ℂ V
+
+private noncomputable def suTwoMomentWeyl (V : Type*) [NormedAddCommGroup V]
+    [InnerProductSpace ℂ V] [LieRingModule SuTwoMomentSL V] [LieModule ℂ SuTwoMomentSL V] :
+    Module.End ℂ V :=
+  letI : Module ℚ (Module.End ℂ V) := Module.compHom _ (algebraMap ℚ ℂ)
+  IsNilpotent.exp F₂ * IsNilpotent.exp (-E₂) * IsNilpotent.exp F₂
+
+private theorem suTwoMomentIrreducible
+    (hAdj : ∀ x y : V, Inner.inner ℂ (E₂ x) y = Inner.inner ℂ x (F₂ y))
+    (S : LieSubmodule ℂ SuTwoMomentSL V) (hS : LieModule.IsIrreducible ℂ SuTwoMomentSL S)
+    (k : ℕ) (v : S) (hvH : H₂ (v : V) = (k : ℂ) • (v : V)) :
+    Inner.inner ℂ (suTwoMomentWeyl V (v : V)) ((F₂ ^ k) (v : V)) =
+      Polynomial.eval (-1) (Polynomial.derivative^[k] (suTwoMomentPoly F₂ dV (v : V))) := by
+  classical
+  by_cases hv : v = 0
+  · subst v
+    change Inner.inner ℂ (suTwoMomentWeyl V 0) ((F₂ ^ k) 0) =
+      Polynomial.eval (-1) (Polynomial.derivative^[k] (suTwoMomentPoly F₂ dV 0))
+    simp [suTwoMomentPoly_zero]
+  -- Alphabeta Math steps 2.1 and 3.1 give the irreducible weight string.
+  -- Use the registered Lie/form version of the irreducible formulas
+  -- in the ambient space so that all powers use the endpoint's operator.
+  obtain ⟨r, e, c, hscale, hnorm, hoverlap⟩ :=
+    irreducibleSuTwoMomentsAndOverlapLie V hAdj S hS k v hv hvH
+  let i : Fin (k + 2 * r + 1) := ⟨r, by omega⟩
+  let u : V := (e (Sl2Std.basis ℂ (k + 2 * r) i) : S)
+  change (v : V) = c • u at hscale
+  change ∀ ℓ : ℕ, ‖(F₂ ^ ℓ) u‖ ^ 2 / ‖u‖ ^ 2 =
+    (Nat.descFactorial (k + r) ℓ : ℝ) *
+      Polynomial.eval ((r + 1 : ℕ) : ℝ) (RisingFactorial ℝ ℓ) at hnorm
+  change Inner.inner ℂ (suTwoMomentWeyl V u) ((F₂ ^ k) u) / Complex.ofReal (‖u‖ ^ 2) =
+    (-1 : ℂ) ^ r * (((k + r).factorial : ℂ) / (r.factorial : ℂ)) at hoverlap
+  have hu : u ≠ 0 := by
+    intro he
+    have hzero : e (Sl2Std.basis ℂ (k + 2 * r) i) = 0 := Subtype.ext he
+    exact (Sl2Std.basis ℂ (k + 2 * r)).ne_zero i (e.injective (hzero.trans e.map_zero.symm))
+  have hnorm_ne : ‖u‖ ^ (2 : ℕ) ≠ 0 := pow_ne_zero _ (norm_ne_zero_iff.mpr hu)
+  have hcoef (ℓ : ℕ) :
+      Complex.ofReal (‖(F₂ ^ ℓ) u‖ ^ 2) / (ℓ.factorial : ℂ) ^ 2 =
+        Complex.ofReal (‖u‖ ^ 2) * (((k + r).choose ℓ : ℂ) * ((r + ℓ).choose ℓ : ℂ)) := by
+    have hm := (div_eq_iff hnorm_ne).mp (hnorm ℓ)
+    rw [show Polynomial.eval ((r + 1 : ℕ) : ℝ) (RisingFactorial ℝ ℓ) =
+      ((r + 1).ascFactorial ℓ : ℝ) from ascPochhammer_nat_eq_natCast_ascFactorial ℝ _ _] at hm
+    rw [hm, Complex.ofReal_mul, Complex.ofReal_mul, Complex.ofReal_natCast, Complex.ofReal_natCast,
+      mul_comm _ (Complex.ofReal (‖u‖ ^ 2)), ← mul_div_assoc, suTwoMomentCoefficient]
+  let f : Sl2Std ℂ (k + 2 * r) →ₗ[ℂ] V := S.toSubmodule.subtype.comp e.toLinearEquiv.toLinearMap
+  have hd : k + 2 * r + 1 ≤ dV := by
+    have hf : Function.Injective f := fun x y h => e.injective (Subtype.ext h)
+    simpa only [Sl2Std.finrank_eq] using LinearMap.finrank_le_finrank_of_injective hf
+  have hpoly :
+      suTwoMomentPoly F₂ dV u = Polynomial.C (Complex.ofReal (‖u‖ ^ 2)) *
+        (∑ ℓ ∈ Finset.range (k + r + 1),
+          Polynomial.C (((k + r).choose ℓ : ℂ) * ((r + ℓ).choose ℓ : ℂ)) *
+            Polynomial.X ^ ℓ) := by
+    unfold suTwoMomentPoly
+    simp_rw [hcoef, Polynomial.C_mul, mul_assoc]
+    rw [← Finset.mul_sum]
+    congr 1
+    symm
+    refine Finset.sum_subset (Finset.range_mono (by omega)) ?_
+    intro ℓ _ hℓ
+    have hlt : k + r < ℓ := by
+      simp only [Finset.mem_range] at hℓ
+      omega
+    simp [Nat.choose_eq_zero_of_lt hlt]
+  rw [hscale, map_smul, map_smul, inner_smul_left, inner_smul_right,
+    suTwoMomentPoly_smul, hpoly, Polynomial.iterate_derivative_C_mul,
+    Polynomial.iterate_derivative_C_mul, Polynomial.eval_mul, Polynomial.eval_mul,
+    Polynomial.eval_C, Polynomial.eval_C, suTwoMomentPolynomialDerivative]
+  rw [(div_eq_iff (Complex.ofReal_ne_zero.mpr hnorm_ne)).mp hoverlap]
+  ring
+
+end

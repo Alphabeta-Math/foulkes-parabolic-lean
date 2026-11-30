@@ -1,0 +1,49 @@
+{
+  "source_sha256": "06686cda0e0d3021f31aebe012881134537b9d2d92eb7e43036c006599c5329e",
+  "commands": [
+    [
+      "bash",
+      "/home/lazyinspirit/Projects/workflow-engines/tools/lean-workflow/compile-with-slot.sh",
+      "/run/user/1000/leanworkflow-2accf0ced4c8a57e.compile.lock",
+      "/home/lazyinspirit/.elan/toolchains/leanprover--lean4---v4.36.0-rc2/bin/lean",
+      "-j1",
+      "-o",
+      ".lake/build/lib/lean/FoulkesBranching/AdmissibleBranchingOverlapNonvanishing.olean",
+      "FoulkesBranching/AdmissibleBranchingOverlapNonvanishing.lean"
+    ],
+    [
+      "bash",
+      "/home/lazyinspirit/Projects/workflow-engines/tools/lean-workflow/compile-with-slot.sh",
+      "/run/user/1000/leanworkflow-2accf0ced4c8a57e.compile.lock",
+      "/home/lazyinspirit/.elan/toolchains/leanprover--lean4---v4.36.0-rc2/bin/lean",
+      "-j1",
+      "evidence/AdmissibleBranchingOverlapNonvanishing-axioms.lean"
+    ]
+  ],
+  "build": {
+    "code": 0,
+    "output": ""
+  },
+  "axioms": {
+    "code": 0,
+    "output": "'RisingFactorial' depends on axioms: [propext, Classical.choice, Quot.sound]\n'VandermondeIdentity' depends on axioms: [propext, Classical.choice, Quot.sound]\n'FiniteDimensionalSlTwoRepresentations' depends on axioms: [propext, Classical.choice, Quot.sound]\n'InitialLeviHighestLine' depends on axioms: [propext, Classical.choice, Quot.sound]\n'RootPowerBranchingNonvanishing' depends on axioms: [propext, Classical.choice, Quot.sound]\n'AdmissibleBranchingOverlapNonvanishing' depends on axioms: [propext, Classical.choice, Quot.sound]\n'BranchingRaisingCoefficient' depends on axioms: [propext, Classical.choice, Quot.sound]\n'BranchingSquaredNorm' depends on axioms: [propext, Classical.choice, Quot.sound]\n'BranchingStepNormRatio' depends on axioms: [propext, Classical.choice, Quot.sound]\n'RootStringNormMoments' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SuTwoMomentIdentity' depends on axioms: [propext, Classical.choice, Quot.sound]\n'IrreducibleSuTwoMomentsAndOverlap' depends on axioms: [propext, Classical.choice, Quot.sound]\n'IrreducibleSuTwoMomentPolynomial' depends on axioms: [propext, Classical.choice, Quot.sound]\n'BranchingMomentDerivative' depends on axioms: [propext, Classical.choice, Quot.sound]\n'RisingFactorialRatioPolynomial' depends on axioms: [propext, Classical.choice, Quot.sound]\n'PolynomialFiniteDifferenceIdentity' depends on axioms: [propext, Classical.choice, Quot.sound]\n'InitialWeylRootPowerOverlap' depends on axioms: [propext, Classical.choice, Quot.sound]\n'RootPowerLeviHighestVectors' depends on axioms: [propext, Classical.choice, Quot.sound]\n'WeylRootPowerOverlapTransfer' depends on axioms: [propext, Classical.choice, Quot.sound]\n'AdmissibleBranchParameters' depends on axioms: [propext, Classical.choice, Quot.sound]\n'RankFourUnitVectorOverlap' depends on axioms: [propext, Classical.choice, Quot.sound]\n'MolevNormalizedLowererHighestness' depends on axioms: [propext, Classical.choice, Quot.sound]\n'MolevCapelliScalarAction' depends on axioms: [propext, Classical.choice, Quot.sound]\n'MolevCapelliRaiseLowerEvaluation' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+  },
+  "ok": true,
+  "workspace_sha256": "0feacdb66641b45c5fac19936462282c7168552d30b488216d67b01e00965105",
+  "olean_sha256": "1f9720cd91cb104f420261e096b873e0b86b670a6b931c76b93e71c6f1ba99a4",
+  "finalLibraryAudit": {
+    "sourceSha256": "06686cda0e0d3021f31aebe012881134537b9d2d92eb7e43036c006599c5329e",
+    "oleanSha256": "1f9720cd91cb104f420261e096b873e0b86b670a6b931c76b93e71c6f1ba99a4",
+    "previousOleanSha256": "2bf61f322ea58a0675c24a2ab80f7b221d7718177a29522eb13570a6486336bb",
+    "command": [
+      "bash",
+      "/home/lazyinspirit/Projects/workflow-engines/tools/lean-workflow/compile-with-slot.sh",
+      "/run/user/1000/leanworkflow-2accf0ced4c8a57e.compile.lock",
+      "/home/lazyinspirit/.elan/toolchains/leanprover--lean4---v4.36.0-rc2/bin/lean",
+      "-j1",
+      "/home/lazyinspirit/Projects/foulkes-parabolic-lean/formalization-branching/evidence/final-library-axioms.lean"
+    ],
+    "log": "evidence/final-library-axioms.log",
+    "timestamp": "2026-11-30T03:12:17.566Z"
+  }
+}

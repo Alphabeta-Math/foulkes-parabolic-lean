@@ -1,0 +1,41 @@
+{
+  "id": "VandermondeIdentity",
+  "lean": "leanprover/lean4:v4.36.0-rc2",
+  "leanRevision": "b35cb10cf2ced51a2fd1880cfdbf75c71ab7a35a",
+  "mathlib": "048fffa1dbcd080d3058fab41d8c188168595c22",
+  "workspace": "/home/lazyinspirit/Projects/foulkes-parabolic-lean/formalization-branching",
+  "manifestSha256": "dd10737d0eb2f4bcf509fa92ecd8f7dfec59b2ffd32f1b4393a9b1ba9772a970",
+  "imports": [
+    {
+      "module": "Mathlib.Data.Nat.Choose.Vandermonde",
+      "files": [
+        {
+          "file": "/home/lazyinspirit/Projects/.foulkes-cache/package/TauCeti-b2350004c40546f72a9ed4f47921b94b9517174e/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Data/Nat/Choose/Vandermonde.olean",
+          "sha256": "6ede42c875b131ea4e2fd99626741feafd7a709716a32ff7469d38173ddeb6e7"
+        },
+        {
+          "file": "/home/lazyinspirit/Projects/.foulkes-cache/package/TauCeti-b2350004c40546f72a9ed4f47921b94b9517174e/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Data/Nat/Choose/Vandermonde.olean.private",
+          "sha256": "f31e2ba2d00f8d073d66e9788d6432e334205f7be66c714b7b6cfea093b49539"
+        },
+        {
+          "file": "/home/lazyinspirit/Projects/.foulkes-cache/package/TauCeti-b2350004c40546f72a9ed4f47921b94b9517174e/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Data/Nat/Choose/Vandermonde.olean.server",
+          "sha256": "c56572a9380ab53d8d36ee3304f7614f4136e191b41904a03f54848cb690c853"
+        }
+      ]
+    }
+  ],
+  "searchPaths": [],
+  "universes": [],
+  "statementSha256": "d43e05ee318d376949b5734a0b56b22d428ef0034dbe445eaebe92bc1010e524",
+  "sourceSha256": "be202ace8351fb7db0821bb168c295b18115b834cb18a69aba98e21a4a77ac47",
+  "oleanSha256": "371c6778b4ee1a2a3ef917d7a2d7f06c34fdc319310e7e9ece69514bb8181aa2",
+  "build": {
+    "code": 0,
+    "output": ""
+  },
+  "audit": {
+    "code": 0,
+    "output": "'LeanWorkflowCheckedConnection' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+  },
+  "scope": "The exact supplied statement was checked in this workspace. Importability and interpretation in another workspace are separate obligations."
+}

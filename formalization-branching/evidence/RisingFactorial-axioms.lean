@@ -1,0 +1,2 @@
+import FoulkesBranching.RisingFactorial
+#print axioms RisingFactorial

@@ -1,0 +1,44 @@
+import Mathlib.LinearAlgebra.UnitaryGroup
+import TauCeti.RepresentationTheory.ClassicalGroups.Differential.Basic
+import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Transvection
+import TauCeti.RepresentationTheory.ClassicalGroups.Weight.Differential
+import TauCeti.RepresentationTheory.ClassicalGroups.Branching.Canonical
+import TauCeti.RepresentationTheory.ClassicalGroups.Branching.ContravariantForm
+import TauCeti.RepresentationTheory.ClassicalGroups.WeylModule.ContravariantForm
+import TauCeti.RepresentationTheory.ClassicalGroups.GelfandTsetlin.Basis
+import TauCeti.Algebra.Lie.Sl2.Classification
+import TauCeti.Algebra.Lie.Sl2.CompleteReducibility
+
+import FoulkesBranching.WeylRootPowerOverlapTransfer
+import Mathlib.RingTheory.Nilpotent.Exp
+
+
+open TauCeti
+#check IsRationalRep.exists_forall_transvectionUnit_eq_sum_smul
+#check IsRationalRep.nonempty_equiv_of_highestWeightVector
+#check rationalWeylRep_apply_transvectionUnit_eq_self
+#check weightSpace_rationalWeylRep_self_ne_bot
+#check finrank_weightSpace_rationalWeylRep_self
+#check mem_weightSpace_comp_perm_iff
+#check apply_scalar_eq_zpow_smul_of_weightSpace_ne_bot
+#check IsGlHighestWeightVector.weight_eq_of_isIrreducible
+#check weightSpace_eq_span_singleton_of_isGlHighestWeightVector_of_lieSpan_eq_top
+#check LieSubmodule.lieSpan_singleton_eq_top_of_ne_zero
+#check IsRationalRep.differential_comp_glBlockSucc
+#check AdditiveGroup.tangent_ι_pow_eq_zero
+#check Polynomial.funext
+#check Polynomial.coeff_finsetSum
+#check finRotate
+#check coe_finRotate_of_ne_last
+#check finRotate_last
+#check Representation.Equiv.commutative
+#check Representation.Equiv.trans
+#check Representation.Equiv.symm
+#check DFinsupp.single
+#check DirectSum.lof
+#check Submodule.finrank_span_singleton
+#check Fin.cons_le_cons
+#check Fin.cons_zero
+#check Fin.cons_succ
+#check Fin.sum_univ_succ
+#check Fin.sum_univ_castSucc

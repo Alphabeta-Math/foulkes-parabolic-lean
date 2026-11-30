@@ -1,0 +1,1019 @@
+{
+  "role": "prerequisites",
+  "context": {
+    "input": {
+      "title": "Root-string moments and all-rank branching nonvanishing",
+      "request": "Formalize ALL main and important intermediate results of Ian Xiao's four-page reviewed English note A root-string moment proof of branching nonvanishing; local TeX ../english/general-branching-overlap.tex, exact reviewed original and two independent English acceptances ../docs/reviews/general-overlap-english. This is an established PARTIAL result; the full Foulkes positive decomposition remains unresolved. At the owner's explicit ten-minute research cutoff, stop searching for a full solution and formalize strongest proved partials. Preserve actual irreducible polynomial GL_m module, positive U(m)-invariant Hermitian form, adjoint matrix units, first TWO omitted axes only, W actual Weyl operator, normalized unit highest vector, precise interlacing, signs and nonzero factorial overlap. Do not replace the endpoint by a numerical identity assuming the branching norm formula, SL2 decomposition, or unknown representation bridge. Inventory exact norm input, SU2 moment identity, finite-difference evaluation, actual Levi-highest lines and main theorem. Use existing Mathlib and TauCeti proofs faithfully, checking exact types, hypotheses and axioms. TauCeti b2350004c40546f72a9ed4f47921b94b9517174e with Mathlib048fffa1dbcd080d3058fab41d8c188168595c22 is already installed via compatible source/artifact cache; do not mix parent65d artifacts. Promising exact source modules: TauCeti.RepresentationTheory.ClassicalGroups.Branching.Canonical (actual rationalWeylRep branching, finrank_intertwiningMap_rationalWeylRep_comp_glBlockSucc, existsUnique_subrepresentation_rationalWeylRep_comp_glBlockSucc), WeylModule.ContravariantForm (positive Hermitian weylForm and star action), GelfandTsetlin, Algebra.Lie.Sl2. Source existence alone is not verified proof coverage. Inspect /home/lazyinspirit/Projects/.foulkes-cache/tauceti-b235-cache-map.jsonl for exact cached artifacts and fetch minimal matching closure instead of broad upstream rebuilds. No established explicit Mickelsson norm Lean supplier yet located; prove the actual norm bridge if needed, no axioms or conditional endpoint weakening. Existing English proof cites exact Molev math/0211289v2 factors. Own Mackey/string diagram paper explains application only; do not pretend it proves the local GT norm. Use native Steps1-4, one translator plus TWO independent fresh GPT6.1 Sol/high endpoint reviewers, other roles GPT6.2 Sol/high. Model router globally caps native workers at5 across both child packages, one compilation, one proof team for this package. Shared helpers reused, at most5 intermediate results per main chain; ordinary proof decomposition local. Preserve strongest faithful English/Lean endpoints and readable proof. No sorry, no unproved axioms, no Foulkes solution or worldwide novelty claim. No publication/push/PR by workers; defer Step5 closeout; keep Ian Xiao authorship and actual AI disclosure. The sibling three-row-family native workflow is independent; do not alter its state or parent state.",
+      "article": "https://raw.githubusercontent.com/Alphabeta-Math/foulkes-parabolic-lean/28c7b0d0a89b0d789460d0dcf6c90b8c47be669d/english/general-branching-overlap.pdf",
+      "portal": "https://github.com/Alphabeta-Math/foulkes-parabolic-lean/blob/28c7b0d0a89b0d789460d0dcf6c90b8c47be669d/english/general-branching-overlap.tex",
+      "defectReport": "https://raw.githubusercontent.com/Alphabeta-Math/foulkes-parabolic-lean/a8819d7d484444e4914a0736dc3ba8b952523fb8/docs/research/literature-error-ledger.json",
+      "directory": "/home/lazyinspirit/Projects/foulkes-parabolic-lean/formalization-branching",
+      "github": "Alphabeta-Math/foulkes-parabolic-lean",
+      "visibility": "public",
+      "lean": "leanprover/lean4:v4.36.0-rc2",
+      "mathlib": "048fffa1dbcd080d3058fab41d8c188168595c22",
+      "moduleRoot": "FoulkesBranching",
+      "existing": true,
+      "deferCloseout": true,
+      "imports": []
+    },
+    "articleResults": [
+      {
+        "id": "InitialLeviHighestLine",
+        "title": "Existence and uniqueness of the starting Levi-highest line",
+        "article": {
+          "statement": "All indices for $GL_m$ are zero based. Let $\\gamma_0\\ge\\cdots\\ge\n\\gamma_{m-1}\\ge0$ be integers, $m\\ge2$, and let $V=L_\\gamma$ carry a\npositive $U(m)$-invariant Hermitian form, with $E_{ij}^*=E_{ji}$. Put\n$F=E_{10}$, $E=E_{01}$, $H=E_{00}-E_{11}$, and\n\\[\n W=\\exp(F)\\exp(-E)\\exp(F).\n\\]\nOn the first two coordinates $W$ is the unitary matrix\n$\\left(\\begin{smallmatrix}0&-1\\\\1&0\\end{smallmatrix}\\right)$.\nFor an empty product or sum below use one or zero, respectively.\n\nChoose integers $c_j$ for $2\\le j\\le m-1$ with\n\\[\n \\gamma_{j-1}\\ge c_j\\ge\\gamma_j.\n\\]\nDefine\n\\[\n p=\\gamma_0-\\gamma_1,\\quad s_j=c_j-\\gamma_j,\\quad\n S=\\sum_{j=2}^{m-1}s_j,\\quad k=p-S,\\quad\n b_j=\\gamma_1-c_j+j,\\quad a_j=b_j+s_j=\\gamma_1-\\gamma_j+j.\n\\]\nAssume $k\\ge0$. Each $b_j\\ge j\\ge2$.\n\nLet $w$ be a unit vector of weight\n\\[\n (\\gamma_0-S,\\gamma_1,c_2,\\ldots,c_{m-1})\n\\]\nhighest for the Levi on rows $1,\\ldots,m-1$; branching gives a unique\nsuch line. It has $H$-weight $k$.",
+          "locator": "Ian Xiao, A root-string moment proof of branching nonvanishing, p. 1, setup preceding Theorem 1",
+          "url": "https://raw.githubusercontent.com/Alphabeta-Math/foulkes-parabolic-lean/28c7b0d0a89b0d789460d0dcf6c90b8c47be669d/english/general-branching-overlap.pdf#page=1"
+        }
+      },
+      {
+        "id": "RootPowerBranchingNonvanishing",
+        "title": "Theorem 1. Root-power overlap for the two omitted-axis Levis",
+        "article": {
+          "statement": "We give an explicit nonzero root-power pairing between highest-weight lines\nfor the two Levis omitting the first and second axes in an irreducible\npolynomial representation of $\\mathrm{GL}_m$, for arbitrary $m\\ge2$.\n\nAll indices for $GL_m$ are zero based. Let $\\gamma_0\\ge\\cdots\\ge\n\\gamma_{m-1}\\ge0$ be integers, $m\\ge2$, and let $V=L_\\gamma$ carry a\npositive $U(m)$-invariant Hermitian form, with $E_{ij}^*=E_{ji}$. Put\n$F=E_{10}$, $E=E_{01}$, $H=E_{00}-E_{11}$, and\n\\[\n W=\\exp(F)\\exp(-E)\\exp(F).\n\\]\nOn the first two coordinates $W$ is the unitary matrix\n$\\left(\\begin{smallmatrix}0&-1\\\\1&0\\end{smallmatrix}\\right)$.\nFor an empty product or sum below use one or zero, respectively.\n\nChoose integers $c_j$ for $2\\le j\\le m-1$ with\n\\[\n \\gamma_{j-1}\\ge c_j\\ge\\gamma_j.\n\\]\nDefine\n\\[\n p=\\gamma_0-\\gamma_1,\\quad s_j=c_j-\\gamma_j,\\quad\n S=\\sum_{j=2}^{m-1}s_j,\\quad k=p-S,\\quad\n b_j=\\gamma_1-c_j+j,\\quad a_j=b_j+s_j=\\gamma_1-\\gamma_j+j.\n\\]\nAssume $k\\ge0$. Each $b_j\\ge j\\ge2$.\n\nLet $w$ be a unit vector of weight\n\\[\n (\\gamma_0-S,\\gamma_1,c_2,\\ldots,c_{m-1})\n\\]\nhighest for the Levi on rows $1,\\ldots,m-1$; branching gives a unique\nsuch line. It has $H$-weight $k$.\n\nFor integers $b,d\\ge0$ with $b+d\\le k$, put\n\\[\n h=k-b-d,\\qquad v_b=F^bw,\\qquad z_d=WF^dw.\n\\]\nThese are nonzero highest vectors for the Levis omitting row $0$ and\nrow $1$, of respective weights\n\\[\n (\\gamma_0-S-b,\\gamma_1+b,c_2,\\ldots),\\qquad\n (\\gamma_1+d,\\gamma_0-S-d,c_2,\\ldots).\n\\]\nTheir root-power overlap is\n\\[\n \\boxed{\\displaystyle\n \\langle z_d,F^h v_b\\rangle\n =(-1)^{S+d}\\frac{p!}{\\prod_{j=2}^{m-1}(b_j)^{\\overline{s_j}}}\\ne0.}\n\\]\nConsequently every admissible pair of highest lines for these two Levis,\nwith the same tail and a nonnegative power of $F$, has nonzero overlap.",
+          "locator": "Ian Xiao, A root-string moment proof of branching nonvanishing, pp. 1–2, Theorem 1 (main)",
+          "url": "https://raw.githubusercontent.com/Alphabeta-Math/foulkes-parabolic-lean/28c7b0d0a89b0d789460d0dcf6c90b8c47be669d/english/general-branching-overlap.pdf#page=1"
+        }
+      },
+      {
+        "id": "AdmissibleBranchingOverlapNonvanishing",
+        "title": "Nonzero overlap for every admissible pair of highest lines",
+        "article": {
+          "statement": "All indices for $GL_m$ are zero based. Let $\\gamma_0\\ge\\cdots\\ge\n\\gamma_{m-1}\\ge0$ be integers, $m\\ge2$, and let $V=L_\\gamma$ carry a\npositive $U(m)$-invariant Hermitian form, with $E_{ij}^*=E_{ji}$. Put\n$F=E_{10}$, $E=E_{01}$, $H=E_{00}-E_{11}$, and\n\\[\n W=\\exp(F)\\exp(-E)\\exp(F).\n\\]\nOn the first two coordinates $W$ is the unitary matrix\n$\\left(\\begin{smallmatrix}0&-1\\\\1&0\\end{smallmatrix}\\right)$.\nFor an empty product or sum below use one or zero, respectively.\n\nChoose integers $c_j$ for $2\\le j\\le m-1$ with\n\\[\n \\gamma_{j-1}\\ge c_j\\ge\\gamma_j.\n\\]\nDefine\n\\[\n p=\\gamma_0-\\gamma_1,\\quad s_j=c_j-\\gamma_j,\\quad\n S=\\sum_{j=2}^{m-1}s_j,\\quad k=p-S,\\quad\n b_j=\\gamma_1-c_j+j,\\quad a_j=b_j+s_j=\\gamma_1-\\gamma_j+j.\n\\]\nAssume $k\\ge0$. Each $b_j\\ge j\\ge2$.\n\nConsequently every admissible pair of highest lines for these two Levis,\nwith the same tail and a nonnegative power of $F$, has nonzero overlap.\n\nConversely, any admissible source branch\n$(B,c_2,\\ldots)$ and target branch $(D,c_2,\\ldots)$ has\n$b=B-\\gamma_1$, $d=D-\\gamma_1$ and\n$h=p-S-b-d$. Thus $h\\ge0$ is exactly the theorem's inequality.",
+          "locator": "Ian Xiao, A root-string moment proof of branching nonvanishing, p. 2, consequence at the end of Theorem 1 and p. 4, Finish the changed-Levi statement; conventions p. 1",
+          "url": "https://raw.githubusercontent.com/Alphabeta-Math/foulkes-parabolic-lean/28c7b0d0a89b0d789460d0dcf6c90b8c47be669d/english/general-branching-overlap.pdf#page=2"
+        }
+      },
+      {
+        "id": "BranchingRaisingCoefficient",
+        "title": "Exact branching raising coefficient",
+        "article": {
+          "statement": "All indices for $GL_m$ are zero based. Let $\\gamma_0\\ge\\cdots\\ge\n\\gamma_{m-1}\\ge0$ be integers, $m\\ge2$, and let $V=L_\\gamma$ carry a\npositive $U(m)$-invariant Hermitian form, with $E_{ij}^*=E_{ji}$. Put\n$F=E_{10}$, $E=E_{01}$, $H=E_{00}-E_{11}$, and\n\\[\n W=\\exp(F)\\exp(-E)\\exp(F).\n\\]\nOn the first two coordinates $W$ is the unitary matrix\n$\\left(\\begin{smallmatrix}0&-1\\\\1&0\\end{smallmatrix}\\right)$.\nFor an empty product or sum below use one or zero, respectively.\n\nChoose integers $c_j$ for $2\\le j\\le m-1$ with\n\\[\n \\gamma_{j-1}\\ge c_j\\ge\\gamma_j.\n\\]\nDefine\n\\[\n p=\\gamma_0-\\gamma_1,\\quad s_j=c_j-\\gamma_j,\\quad\n S=\\sum_{j=2}^{m-1}s_j,\\quad k=p-S,\\quad\n b_j=\\gamma_1-c_j+j,\\quad a_j=b_j+s_j=\\gamma_1-\\gamma_j+j.\n\\]\nAssume $k\\ge0$. Each $b_j\\ge j\\ge2$.\n\nOrder the coordinates as $1,2,\\ldots,m-1,0$. Then $F$ becomes the\nmatrix unit $E_{1m}$ in one-based notation. Apply Molev's explicit\nbranching construction [1, Theorem 2.1, Lemma 2.6, Theorem 2.7,\nLemma 2.13]. Write $\\xi_B$ for its highest vector of Levi type\n$(B,c_2,\\ldots,c_{m-1})$, where $\\gamma_1\\le B\\le\\gamma_0$.\n\nThe first raising operator is $z_{1m}=E_{1m}$, and Lemma 2.13 gives\n\\[\n F\\xi_B=A_B\\xi_{B+1},\\qquad\n A_B=(\\gamma_0-B)\\prod_{i=1}^{m-1}(B-\\gamma_i+i).\n\\tag{1}\n\\]\nThis formula is used for $B<\\gamma_0$, and $F\\xi_{\\gamma_0}=0$.\nThere is no projection or tensor-factor identification in (1):\n$[E_{ij},F]=0$ for $1\\le i<j\\le m-1$.",
+          "locator": "Ian Xiao, A root-string moment proof of branching nonvanishing, p. 2, Exact branching input and the moment formula, equation (1), citing Molev Lemma 2.13; conventions p. 1",
+          "url": "https://raw.githubusercontent.com/Alphabeta-Math/foulkes-parabolic-lean/28c7b0d0a89b0d789460d0dcf6c90b8c47be669d/english/general-branching-overlap.pdf#page=2"
+        }
+      },
+      {
+        "id": "BranchingSquaredNorm",
+        "title": "Exact branching squared norm",
+        "article": {
+          "statement": "All indices for $GL_m$ are zero based. Let $\\gamma_0\\ge\\cdots\\ge\n\\gamma_{m-1}\\ge0$ be integers, $m\\ge2$, and let $V=L_\\gamma$ carry a\npositive $U(m)$-invariant Hermitian form, with $E_{ij}^*=E_{ji}$. Put\n$F=E_{10}$, $E=E_{01}$, $H=E_{00}-E_{11}$, and\n\\[\n W=\\exp(F)\\exp(-E)\\exp(F).\n\\]\nOn the first two coordinates $W$ is the unitary matrix\n$\\left(\\begin{smallmatrix}0&-1\\\\1&0\\end{smallmatrix}\\right)$.\nFor an empty product or sum below use one or zero, respectively.\n\nChoose integers $c_j$ for $2\\le j\\le m-1$ with\n\\[\n \\gamma_{j-1}\\ge c_j\\ge\\gamma_j.\n\\]\nDefine\n\\[\n p=\\gamma_0-\\gamma_1,\\quad s_j=c_j-\\gamma_j,\\quad\n S=\\sum_{j=2}^{m-1}s_j,\\quad k=p-S,\\quad\n b_j=\\gamma_1-c_j+j,\\quad a_j=b_j+s_j=\\gamma_1-\\gamma_j+j.\n\\]\nAssume $k\\ge0$. Each $b_j\\ge j\\ge2$.\n\nOrder the coordinates as $1,2,\\ldots,m-1,0$. Then $F$ becomes the\nmatrix unit $E_{1m}$ in one-based notation. Apply Molev's explicit\nbranching construction [1, Theorem 2.1, Lemma 2.6, Theorem 2.7,\nLemma 2.13]. Write $\\xi_B$ for its highest vector of Levi type\n$(B,c_2,\\ldots,c_{m-1})$, where $\\gamma_1\\le B\\le\\gamma_0$.\n\nFor completeness, the $B$-dependent factors of the squared norm in\nMolev's Proposition 2.4 are\n\\[\n N_B=\\|\\xi_B\\|^2\n =K\\frac{(\\gamma_0-B)!}\n {\\displaystyle\n  \\prod_{i=1}^{m-1}(B-\\gamma_i+i-1)!\n  \\prod_{j=2}^{m-1}(B-c_j+j-1)!},\n\\tag{2}\n\\]\nwhere $K>0$ is independent of $B$.",
+          "locator": "Ian Xiao, A root-string moment proof of branching nonvanishing, p. 2, Exact branching input and the moment formula, equation (2), citing Molev Proposition 2.4; conventions p. 1",
+          "url": "https://raw.githubusercontent.com/Alphabeta-Math/foulkes-parabolic-lean/28c7b0d0a89b0d789460d0dcf6c90b8c47be669d/english/general-branching-overlap.pdf#page=2"
+        }
+      },
+      {
+        "id": "BranchingStepNormRatio",
+        "title": "Adjacent branching norm ratios and the norm of one root step",
+        "article": {
+          "statement": "All indices for $GL_m$ are zero based. Let $\\gamma_0\\ge\\cdots\\ge\n\\gamma_{m-1}\\ge0$ be integers, $m\\ge2$, and let $V=L_\\gamma$ carry a\npositive $U(m)$-invariant Hermitian form, with $E_{ij}^*=E_{ji}$. Put\n$F=E_{10}$, $E=E_{01}$, $H=E_{00}-E_{11}$, and\n\\[\n W=\\exp(F)\\exp(-E)\\exp(F).\n\\]\nOn the first two coordinates $W$ is the unitary matrix\n$\\left(\\begin{smallmatrix}0&-1\\\\1&0\\end{smallmatrix}\\right)$.\nFor an empty product or sum below use one or zero, respectively.\n\nChoose integers $c_j$ for $2\\le j\\le m-1$ with\n\\[\n \\gamma_{j-1}\\ge c_j\\ge\\gamma_j.\n\\]\nDefine\n\\[\n p=\\gamma_0-\\gamma_1,\\quad s_j=c_j-\\gamma_j,\\quad\n S=\\sum_{j=2}^{m-1}s_j,\\quad k=p-S,\\quad\n b_j=\\gamma_1-c_j+j,\\quad a_j=b_j+s_j=\\gamma_1-\\gamma_j+j.\n\\]\nAssume $k\\ge0$. Each $b_j\\ge j\\ge2$.\n\nOrder the coordinates as $1,2,\\ldots,m-1,0$. Then $F$ becomes the\nmatrix unit $E_{1m}$ in one-based notation. Apply Molev's explicit\nbranching construction [1, Theorem 2.1, Lemma 2.6, Theorem 2.7,\nLemma 2.13]. Write $\\xi_B$ for its highest vector of Levi type\n$(B,c_2,\\ldots,c_{m-1})$, where $\\gamma_1\\le B\\le\\gamma_0$.\n\nThe first raising operator is $z_{1m}=E_{1m}$, and Lemma 2.13 gives\n\\[\n F\\xi_B=A_B\\xi_{B+1},\\qquad\n A_B=(\\gamma_0-B)\\prod_{i=1}^{m-1}(B-\\gamma_i+i).\n\\tag{1}\n\\]\nThis formula is used for $B<\\gamma_0$, and $F\\xi_{\\gamma_0}=0$.\n\nFor completeness, the $B$-dependent factors of the squared norm in\nMolev's Proposition 2.4 are\n\\[\n N_B=\\|\\xi_B\\|^2\n =K\\frac{(\\gamma_0-B)!}\n {\\displaystyle\n  \\prod_{i=1}^{m-1}(B-\\gamma_i+i-1)!\n  \\prod_{j=2}^{m-1}(B-c_j+j-1)!},\n\\tag{2}\n\\]\nwhere $K>0$ is independent of $B$.\n\nThus\n\\[\n \\frac{N_{B+1}}{N_B}\n =\\frac1{A_B\\prod_{j=2}^{m-1}(B-c_j+j)},\n\\]\nand (1) implies\n\\[\n \\frac{\\|F\\xi_B\\|^2}{\\|\\xi_B\\|^2}\n =\\frac{(\\gamma_0-B)\\prod_{i=1}^{m-1}(B-\\gamma_i+i)}\n {\\prod_{j=2}^{m-1}(B-c_j+j)}.\n\\tag{3}\n\\]",
+          "locator": "Ian Xiao, A root-string moment proof of branching nonvanishing, p. 2, Exact branching input and the moment formula, ratio preceding equation (3) and equation (3); conventions p. 1",
+          "url": "https://raw.githubusercontent.com/Alphabeta-Math/foulkes-parabolic-lean/28c7b0d0a89b0d789460d0dcf6c90b8c47be669d/english/general-branching-overlap.pdf#page=2"
+        }
+      },
+      {
+        "id": "RootStringNormMoments",
+        "title": "Root-string squared norms and terminal vanishing",
+        "article": {
+          "statement": "All indices for $GL_m$ are zero based. Let $\\gamma_0\\ge\\cdots\\ge\n\\gamma_{m-1}\\ge0$ be integers, $m\\ge2$, and let $V=L_\\gamma$ carry a\npositive $U(m)$-invariant Hermitian form, with $E_{ij}^*=E_{ji}$. Put\n$F=E_{10}$, $E=E_{01}$, $H=E_{00}-E_{11}$, and\n\\[\n W=\\exp(F)\\exp(-E)\\exp(F).\n\\]\nOn the first two coordinates $W$ is the unitary matrix\n$\\left(\\begin{smallmatrix}0&-1\\\\1&0\\end{smallmatrix}\\right)$.\nFor an empty product or sum below use one or zero, respectively.\n\nChoose integers $c_j$ for $2\\le j\\le m-1$ with\n\\[\n \\gamma_{j-1}\\ge c_j\\ge\\gamma_j.\n\\]\nDefine\n\\[\n p=\\gamma_0-\\gamma_1,\\quad s_j=c_j-\\gamma_j,\\quad\n S=\\sum_{j=2}^{m-1}s_j,\\quad k=p-S,\\quad\n b_j=\\gamma_1-c_j+j,\\quad a_j=b_j+s_j=\\gamma_1-\\gamma_j+j.\n\\]\nAssume $k\\ge0$. Each $b_j\\ge j\\ge2$.\n\nLet $w$ be a unit vector of weight\n\\[\n (\\gamma_0-S,\\gamma_1,c_2,\\ldots,c_{m-1})\n\\]\nhighest for the Levi on rows $1,\\ldots,m-1$; branching gives a unique\nsuch line. It has $H$-weight $k$.\n\nIterating from $B=\\gamma_1$, with $\\|w\\|=1$, gives\n\\[\n n_\\ell:=\\|F^\\ell w\\|^2\n =(p)_{\\underline{\\ell}}\\,\\ell!\n   \\prod_{j=2}^{m-1}\\frac{(a_j)^{\\overline{\\ell}}}{(b_j)^{\\overline{\\ell}}}\n \\quad(0\\le\\ell\\le p),\n \\qquad F^{p+1}w=0.\n\\tag{4}\n\\]\nEvery displayed moment is positive. All factorials in (2) and all\nfactors in (1)--(4) are valid under interlacing. In particular (4)\nproves every $F^bw$ in the theorem is nonzero.",
+          "locator": "Ian Xiao, A root-string moment proof of branching nonvanishing, p. 2, Exact branching input and the moment formula, equation (4) and following paragraph; conventions p. 1",
+          "url": "https://raw.githubusercontent.com/Alphabeta-Math/foulkes-parabolic-lean/28c7b0d0a89b0d789460d0dcf6c90b8c47be669d/english/general-branching-overlap.pdf#page=2"
+        }
+      },
+      {
+        "id": "SuTwoMomentIdentity",
+        "title": "Lemma 2. An SU(2) moment identity",
+        "article": {
+          "statement": "\\[\n W=\\exp(F)\\exp(-E)\\exp(F).\n\\]\n\nIn a finite-dimensional $\\mathfrak{sl}_2(\\mathbb C)$-module equipped with an\n$SU(2)$-invariant positive Hermitian form and $E^*=F$, let $v$ have\nintegral $H$-weight $k\\ge0$. Define the finite\npolynomial\n\\[\n G_v(z)=\\sum_{\\ell\\ge0}\\frac{\\|F^\\ell v\\|^2}{(\\ell!)^2}z^\\ell.\n\\]\nThen\n\\[\n \\langle Wv,F^kv\\rangle=G_v^{(k)}(-1).\n\\]",
+          "locator": "Ian Xiao, A root-string moment proof of branching nonvanishing, p. 3, Lemma 2 (moment); Weyl operator convention p. 1",
+          "url": "https://raw.githubusercontent.com/Alphabeta-Math/foulkes-parabolic-lean/28c7b0d0a89b0d789460d0dcf6c90b8c47be669d/english/general-branching-overlap.pdf#page=3"
+        }
+      },
+      {
+        "id": "IrreducibleSuTwoMomentsAndOverlap",
+        "title": "Squared norms and Weyl overlap in a symmetric-power component",
+        "article": {
+          "statement": "\\[\n W=\\exp(F)\\exp(-E)\\exp(F).\n\\]\n\nIn a finite-dimensional $\\mathfrak{sl}_2(\\mathbb C)$-module equipped with an\n$SU(2)$-invariant positive Hermitian form and $E^*=F$, let $v$ have\nintegral $H$-weight $k\\ge0$.\n\nDecompose orthogonally into irreducible $SU(2)$ modules. A weight-$k$\ncomponent lies in a copy of $\\operatorname{Sym}^{k+2r}\\mathbb C^2$, $r\\ge0$,\nand is a multiple of $u=x_0^{k+r}x_1^r$. Multiplicities cause no change,\nsince the operators act trivially on the multiplicity factors. Directly,\n\\[\n \\frac{\\|F^\\ell u\\|^2}{\\|u\\|^2}\n =(k+r)_{\\underline{\\ell}}\\,(r+1)^{\\overline{\\ell}},\n \\qquad\n \\frac{\\langle Wu,F^ku\\rangle}{\\|u\\|^2}\n =(-1)^r\\frac{(k+r)!}{r!}.\n\\]",
+          "locator": "Ian Xiao, A root-string moment proof of branching nonvanishing, p. 3, proof of Lemma 2, symmetric-power component formulas; Weyl operator convention p. 1",
+          "url": "https://raw.githubusercontent.com/Alphabeta-Math/foulkes-parabolic-lean/28c7b0d0a89b0d789460d0dcf6c90b8c47be669d/english/general-branching-overlap.pdf#page=3"
+        }
+      },
+      {
+        "id": "IrreducibleSuTwoMomentPolynomial",
+        "title": "Binomial expansion of the irreducible moment polynomial",
+        "article": {
+          "statement": "In a finite-dimensional $\\mathfrak{sl}_2(\\mathbb C)$-module equipped with an\n$SU(2)$-invariant positive Hermitian form and $E^*=F$, let $v$ have\nintegral $H$-weight $k\\ge0$.\n\nDecompose orthogonally into irreducible $SU(2)$ modules. A weight-$k$\ncomponent lies in a copy of $\\operatorname{Sym}^{k+2r}\\mathbb C^2$, $r\\ge0$,\nand is a multiple of $u=x_0^{k+r}x_1^r$.\n\nThe normalized moment polynomial is\n\\[\n \\sum_\\ell {k+r\\choose\\ell}{r+\\ell\\choose\\ell}z^\\ell\n =\\sum_{t=0}^r{k+r\\choose t}{r\\choose t}\n                   z^t(1+z)^{k+r-t}.\n\\]\nTo verify the equality, compare the coefficient of $z^\\ell$ and use\n$\\sum_t{\\ell\\choose t}{r\\choose t}={r+\\ell\\choose\\ell}$.",
+          "locator": "Ian Xiao, A root-string moment proof of branching nonvanishing, p. 3, proof of Lemma 2, normalized moment polynomial and coefficient identity",
+          "url": "https://raw.githubusercontent.com/Alphabeta-Math/foulkes-parabolic-lean/28c7b0d0a89b0d789460d0dcf6c90b8c47be669d/english/general-branching-overlap.pdf#page=3"
+        }
+      },
+      {
+        "id": "BranchingMomentDerivative",
+        "title": "Derivative of the branching moment polynomial at minus one",
+        "article": {
+          "statement": "All indices for $GL_m$ are zero based. Let $\\gamma_0\\ge\\cdots\\ge\n\\gamma_{m-1}\\ge0$ be integers, $m\\ge2$, and let $V=L_\\gamma$ carry a\npositive $U(m)$-invariant Hermitian form, with $E_{ij}^*=E_{ji}$. Put\n$F=E_{10}$, $E=E_{01}$, $H=E_{00}-E_{11}$, and\n\\[\n W=\\exp(F)\\exp(-E)\\exp(F).\n\\]\nOn the first two coordinates $W$ is the unitary matrix\n$\\left(\\begin{smallmatrix}0&-1\\\\1&0\\end{smallmatrix}\\right)$.\nFor an empty product or sum below use one or zero, respectively.\n\nChoose integers $c_j$ for $2\\le j\\le m-1$ with\n\\[\n \\gamma_{j-1}\\ge c_j\\ge\\gamma_j.\n\\]\nDefine\n\\[\n p=\\gamma_0-\\gamma_1,\\quad s_j=c_j-\\gamma_j,\\quad\n S=\\sum_{j=2}^{m-1}s_j,\\quad k=p-S,\\quad\n b_j=\\gamma_1-c_j+j,\\quad a_j=b_j+s_j=\\gamma_1-\\gamma_j+j.\n\\]\nAssume $k\\ge0$. Each $b_j\\ge j\\ge2$.\n\nLet $w$ be a unit vector of weight\n\\[\n (\\gamma_0-S,\\gamma_1,c_2,\\ldots,c_{m-1})\n\\]\nhighest for the Levi on rows $1,\\ldots,m-1$; branching gives a unique\nsuch line. It has $H$-weight $k$.\n\n\\[\n G_v(z)=\\sum_{\\ell\\ge0}\\frac{\\|F^\\ell v\\|^2}{(\\ell!)^2}z^\\ell.\n\\]\n\nApply Lemma 2 to $w$ and use (4). Differentiating $k$ times\nand using $p-k=S$ gives\n\\[\n G_w^{(k)}(-1)\n =(p)_{\\underline{k}}\\prod_j\\frac{(a_j)^{\\overline{k}}}{(b_j)^{\\overline{k}}}\n   \\sum_{\\ell=0}^S(-1)^\\ell{S\\choose\\ell}\n         \\prod_j\\frac{(a_j+k)^{\\overline{\\ell}}}{(b_j+k)^{\\overline{\\ell}}}.\n\\tag{5}\n\\]",
+          "locator": "Ian Xiao, A root-string moment proof of branching nonvanishing, p. 3, Endpoint evaluation by a finite difference, equation (5), with Lemma 2 and equation (4) on p. 2; conventions p. 1",
+          "url": "https://raw.githubusercontent.com/Alphabeta-Math/foulkes-parabolic-lean/28c7b0d0a89b0d789460d0dcf6c90b8c47be669d/english/general-branching-overlap.pdf#page=3"
+        }
+      },
+      {
+        "id": "RisingFactorialRatioPolynomial",
+        "title": "Shifted rising-factorial ratio and its product's leading coefficient",
+        "article": {
+          "statement": "Choose integers $c_j$ for $2\\le j\\le m-1$ with\n\\[\n \\gamma_{j-1}\\ge c_j\\ge\\gamma_j.\n\\]\nDefine\n\\[\n p=\\gamma_0-\\gamma_1,\\quad s_j=c_j-\\gamma_j,\\quad\n S=\\sum_{j=2}^{m-1}s_j,\\quad k=p-S,\\quad\n b_j=\\gamma_1-c_j+j,\\quad a_j=b_j+s_j=\\gamma_1-\\gamma_j+j.\n\\]\nAssume $k\\ge0$. Each $b_j\\ge j\\ge2$.\n\nSince $a_j=b_j+s_j$,\n\\[\n \\frac{(a_j+k)^{\\overline{\\ell}}}{(b_j+k)^{\\overline{\\ell}}}\n =\\frac{(b_j+k+\\ell)^{\\overline{s_j}}}{(b_j+k)^{\\overline{s_j}}}.\n\\]\nThe product in (5) is a polynomial in $\\ell$ of degree $S$, with\nleading coefficient $1/\\prod_j(b_j+k)^{\\overline{s_j}}$.",
+          "locator": "Ian Xiao, A root-string moment proof of branching nonvanishing, p. 3, Endpoint evaluation by a finite difference, display and degree statement after equation (5); conventions p. 1",
+          "url": "https://raw.githubusercontent.com/Alphabeta-Math/foulkes-parabolic-lean/28c7b0d0a89b0d789460d0dcf6c90b8c47be669d/english/general-branching-overlap.pdf#page=3"
+        }
+      },
+      {
+        "id": "PolynomialFiniteDifferenceIdentity",
+        "title": "Alternating finite difference of a polynomial of degree at most S",
+        "article": {
+          "statement": "The elementary finite-difference identity\n\\[\n \\sum_{\\ell=0}^S(-1)^\\ell{S\\choose\\ell}Q(\\ell)\n =(-1)^SS![\\ell^S]Q(\\ell)\n \\quad(\\deg Q\\le S)\n\\]\ntherefore evaluates the sum.",
+          "locator": "Ian Xiao, A root-string moment proof of branching nonvanishing, p. 3, Endpoint evaluation by a finite difference, unnumbered finite-difference identity between equations (5) and (6)",
+          "url": "https://raw.githubusercontent.com/Alphabeta-Math/foulkes-parabolic-lean/28c7b0d0a89b0d789460d0dcf6c90b8c47be669d/english/general-branching-overlap.pdf#page=3"
+        }
+      },
+      {
+        "id": "InitialWeylRootPowerOverlap",
+        "title": "Signed nonzero factorial overlap for the starting highest vector",
+        "article": {
+          "statement": "All indices for $GL_m$ are zero based. Let $\\gamma_0\\ge\\cdots\\ge\n\\gamma_{m-1}\\ge0$ be integers, $m\\ge2$, and let $V=L_\\gamma$ carry a\npositive $U(m)$-invariant Hermitian form, with $E_{ij}^*=E_{ji}$. Put\n$F=E_{10}$, $E=E_{01}$, $H=E_{00}-E_{11}$, and\n\\[\n W=\\exp(F)\\exp(-E)\\exp(F).\n\\]\nOn the first two coordinates $W$ is the unitary matrix\n$\\left(\\begin{smallmatrix}0&-1\\\\1&0\\end{smallmatrix}\\right)$.\nFor an empty product or sum below use one or zero, respectively.\n\nChoose integers $c_j$ for $2\\le j\\le m-1$ with\n\\[\n \\gamma_{j-1}\\ge c_j\\ge\\gamma_j.\n\\]\nDefine\n\\[\n p=\\gamma_0-\\gamma_1,\\quad s_j=c_j-\\gamma_j,\\quad\n S=\\sum_{j=2}^{m-1}s_j,\\quad k=p-S,\\quad\n b_j=\\gamma_1-c_j+j,\\quad a_j=b_j+s_j=\\gamma_1-\\gamma_j+j.\n\\]\nAssume $k\\ge0$. Each $b_j\\ge j\\ge2$.\n\nLet $w$ be a unit vector of weight\n\\[\n (\\gamma_0-S,\\gamma_1,c_2,\\ldots,c_{m-1})\n\\]\nhighest for the Levi on rows $1,\\ldots,m-1$; branching gives a unique\nsuch line. It has $H$-weight $k$.\n\n\\[\n \\langle Ww,F^kw\\rangle\n =(-1)^S\\frac{p!}{\\prod_j(b_j)^{\\overline{s_j}}}.\n\\tag{6}\n\\]\nAll denominators are positive, so this is nonzero.",
+          "locator": "Ian Xiao, A root-string moment proof of branching nonvanishing, p. 3, Endpoint evaluation by a finite difference, equation (6) and the sentence following it; conventions p. 1",
+          "url": "https://raw.githubusercontent.com/Alphabeta-Math/foulkes-parabolic-lean/28c7b0d0a89b0d789460d0dcf6c90b8c47be669d/english/general-branching-overlap.pdf#page=3"
+        }
+      },
+      {
+        "id": "RootPowerLeviHighestVectors",
+        "title": "Highest vectors and weights for the two Levis",
+        "article": {
+          "statement": "All indices for $GL_m$ are zero based. Let $\\gamma_0\\ge\\cdots\\ge\n\\gamma_{m-1}\\ge0$ be integers, $m\\ge2$, and let $V=L_\\gamma$ carry a\npositive $U(m)$-invariant Hermitian form, with $E_{ij}^*=E_{ji}$. Put\n$F=E_{10}$, $E=E_{01}$, $H=E_{00}-E_{11}$, and\n\\[\n W=\\exp(F)\\exp(-E)\\exp(F).\n\\]\nOn the first two coordinates $W$ is the unitary matrix\n$\\left(\\begin{smallmatrix}0&-1\\\\1&0\\end{smallmatrix}\\right)$.\nFor an empty product or sum below use one or zero, respectively.\n\nChoose integers $c_j$ for $2\\le j\\le m-1$ with\n\\[\n \\gamma_{j-1}\\ge c_j\\ge\\gamma_j.\n\\]\nDefine\n\\[\n p=\\gamma_0-\\gamma_1,\\quad s_j=c_j-\\gamma_j,\\quad\n S=\\sum_{j=2}^{m-1}s_j,\\quad k=p-S,\\quad\n b_j=\\gamma_1-c_j+j,\\quad a_j=b_j+s_j=\\gamma_1-\\gamma_j+j.\n\\]\nAssume $k\\ge0$. Each $b_j\\ge j\\ge2$.\n\nLet $w$ be a unit vector of weight\n\\[\n (\\gamma_0-S,\\gamma_1,c_2,\\ldots,c_{m-1})\n\\]\nhighest for the Levi on rows $1,\\ldots,m-1$; branching gives a unique\nsuch line. It has $H$-weight $k$.\n\nFor integers $b,d\\ge0$ with $b+d\\le k$, put\n\\[\n h=k-b-d,\\qquad v_b=F^bw,\\qquad z_d=WF^dw.\n\\]\nThese are nonzero highest vectors for the Levis omitting row $0$ and\nrow $1$, of respective weights\n\\[\n (\\gamma_0-S-b,\\gamma_1+b,c_2,\\ldots),\\qquad\n (\\gamma_1+d,\\gamma_0-S-d,c_2,\\ldots).\n\\]\n\n$F$ commutes with all positive root operators of the Levi omitting $0$,\nso each $F^bw$ has the claimed highest property and weight.\n$W$ conjugates this Levi to the one omitting $1$, preserving its highest\nconditions up to harmless root-vector signs, and swaps the first two\nweights. Thus $WF^dw$ is the target highest vector.",
+          "locator": "Ian Xiao, A root-string moment proof of branching nonvanishing, pp. 1–2, highest-vector assertion of Theorem 1 and p. 4, Finish the changed-Levi statement",
+          "url": "https://raw.githubusercontent.com/Alphabeta-Math/foulkes-parabolic-lean/28c7b0d0a89b0d789460d0dcf6c90b8c47be669d/english/general-branching-overlap.pdf#page=4"
+        }
+      },
+      {
+        "id": "WeylRootPowerOverlapTransfer",
+        "title": "Weyl conjugation and signed adjoint transfer of root powers",
+        "article": {
+          "statement": "All indices for $GL_m$ are zero based. Let $\\gamma_0\\ge\\cdots\\ge\n\\gamma_{m-1}\\ge0$ be integers, $m\\ge2$, and let $V=L_\\gamma$ carry a\npositive $U(m)$-invariant Hermitian form, with $E_{ij}^*=E_{ji}$. Put\n$F=E_{10}$, $E=E_{01}$, $H=E_{00}-E_{11}$, and\n\\[\n W=\\exp(F)\\exp(-E)\\exp(F).\n\\]\nOn the first two coordinates $W$ is the unitary matrix\n$\\left(\\begin{smallmatrix}0&-1\\\\1&0\\end{smallmatrix}\\right)$.\nFor an empty product or sum below use one or zero, respectively.\n\nChoose integers $c_j$ for $2\\le j\\le m-1$ with\n\\[\n \\gamma_{j-1}\\ge c_j\\ge\\gamma_j.\n\\]\nDefine\n\\[\n p=\\gamma_0-\\gamma_1,\\quad s_j=c_j-\\gamma_j,\\quad\n S=\\sum_{j=2}^{m-1}s_j,\\quad k=p-S,\\quad\n b_j=\\gamma_1-c_j+j,\\quad a_j=b_j+s_j=\\gamma_1-\\gamma_j+j.\n\\]\nAssume $k\\ge0$. Each $b_j\\ge j\\ge2$.\n\nLet $w$ be a unit vector of weight\n\\[\n (\\gamma_0-S,\\gamma_1,c_2,\\ldots,c_{m-1})\n\\]\nhighest for the Levi on rows $1,\\ldots,m-1$; branching gives a unique\nsuch line. It has $H$-weight $k$.\n\nFor integers $b,d\\ge0$ with $b+d\\le k$, put\n\\[\n h=k-b-d,\\qquad v_b=F^bw,\\qquad z_d=WF^dw.\n\\]\n\nAlso\n$WF^d=(-E)^dW$ and $E^*=F$, whence\n\\[\n \\langle WF^dw,F^{k-d}w\\rangle\n =(-1)^d\\langle Ww,F^kw\\rangle.\n\\]",
+          "locator": "Ian Xiao, A root-string moment proof of branching nonvanishing, p. 4, Finish the changed-Levi statement, unnumbered overlap identity; hypotheses pp. 1–2",
+          "url": "https://raw.githubusercontent.com/Alphabeta-Math/foulkes-parabolic-lean/28c7b0d0a89b0d789460d0dcf6c90b8c47be669d/english/general-branching-overlap.pdf#page=4"
+        }
+      },
+      {
+        "id": "AdmissibleBranchParameters",
+        "title": "Converse parametrization of admissible same-tail branch pairs",
+        "article": {
+          "statement": "All indices for $GL_m$ are zero based. Let $\\gamma_0\\ge\\cdots\\ge\n\\gamma_{m-1}\\ge0$ be integers, $m\\ge2$, and let $V=L_\\gamma$ carry a\npositive $U(m)$-invariant Hermitian form, with $E_{ij}^*=E_{ji}$. Put\n$F=E_{10}$, $E=E_{01}$, $H=E_{00}-E_{11}$, and\n\\[\n W=\\exp(F)\\exp(-E)\\exp(F).\n\\]\nOn the first two coordinates $W$ is the unitary matrix\n$\\left(\\begin{smallmatrix}0&-1\\\\1&0\\end{smallmatrix}\\right)$.\nFor an empty product or sum below use one or zero, respectively.\n\nChoose integers $c_j$ for $2\\le j\\le m-1$ with\n\\[\n \\gamma_{j-1}\\ge c_j\\ge\\gamma_j.\n\\]\nDefine\n\\[\n p=\\gamma_0-\\gamma_1,\\quad s_j=c_j-\\gamma_j,\\quad\n S=\\sum_{j=2}^{m-1}s_j,\\quad k=p-S,\\quad\n b_j=\\gamma_1-c_j+j,\\quad a_j=b_j+s_j=\\gamma_1-\\gamma_j+j.\n\\]\nAssume $k\\ge0$. Each $b_j\\ge j\\ge2$.\n\nOrder the coordinates as $1,2,\\ldots,m-1,0$. Then $F$ becomes the\nmatrix unit $E_{1m}$ in one-based notation. Apply Molev's explicit\nbranching construction [1, Theorem 2.1, Lemma 2.6, Theorem 2.7,\nLemma 2.13]. Write $\\xi_B$ for its highest vector of Levi type\n$(B,c_2,\\ldots,c_{m-1})$, where $\\gamma_1\\le B\\le\\gamma_0$.\n\nConversely, any admissible source branch\n$(B,c_2,\\ldots)$ and target branch $(D,c_2,\\ldots)$ has\n$b=B-\\gamma_1$, $d=D-\\gamma_1$ and\n$h=p-S-b-d$. Thus $h\\ge0$ is exactly the theorem's inequality.",
+          "locator": "Ian Xiao, A root-string moment proof of branching nonvanishing, p. 4, Finish the changed-Levi statement, final paragraph; branching range p. 2 and conventions p. 1",
+          "url": "https://raw.githubusercontent.com/Alphabeta-Math/foulkes-parabolic-lean/28c7b0d0a89b0d789460d0dcf6c90b8c47be669d/english/general-branching-overlap.pdf#page=4"
+        }
+      },
+      {
+        "id": "RankFourUnitVectorOverlap",
+        "title": "Full-flag regression for highest weight (8, 2, 1, 0) and tail (2, 1)",
+        "article": {
+          "statement": "All indices for $GL_m$ are zero based. Let $\\gamma_0\\ge\\cdots\\ge\n\\gamma_{m-1}\\ge0$ be integers, $m\\ge2$, and let $V=L_\\gamma$ carry a\npositive $U(m)$-invariant Hermitian form, with $E_{ij}^*=E_{ji}$. Put\n$F=E_{10}$, $E=E_{01}$, $H=E_{00}-E_{11}$, and\n\\[\n W=\\exp(F)\\exp(-E)\\exp(F).\n\\]\nOn the first two coordinates $W$ is the unitary matrix\n$\\left(\\begin{smallmatrix}0&-1\\\\1&0\\end{smallmatrix}\\right)$.\nFor an empty product or sum below use one or zero, respectively.\n\nChoose integers $c_j$ for $2\\le j\\le m-1$ with\n\\[\n \\gamma_{j-1}\\ge c_j\\ge\\gamma_j.\n\\]\nDefine\n\\[\n p=\\gamma_0-\\gamma_1,\\quad s_j=c_j-\\gamma_j,\\quad\n S=\\sum_{j=2}^{m-1}s_j,\\quad k=p-S,\\quad\n b_j=\\gamma_1-c_j+j,\\quad a_j=b_j+s_j=\\gamma_1-\\gamma_j+j.\n\\]\nAssume $k\\ge0$. Each $b_j\\ge j\\ge2$.\n\nLet $w$ be a unit vector of weight\n\\[\n (\\gamma_0-S,\\gamma_1,c_2,\\ldots,c_{m-1})\n\\]\nhighest for the Levi on rows $1,\\ldots,m-1$; branching gives a unique\nsuch line. It has $H$-weight $k$.\n\nIn the full-flag regression $\\gamma=(8,2,1,0)$ with common tail $(2,1)$,\nwe have $p=6$, $S=2$, $k=4$, $(b_2,b_3)=(2,4)$, and (6) gives\n$\\langle Ww,F^4w\\rangle=90$ for unit $w$.",
+          "locator": "Ian Xiao, A root-string moment proof of branching nonvanishing, p. 4, Scope and regression, unit-vector example using equation (6); conventions p. 1",
+          "url": "https://raw.githubusercontent.com/Alphabeta-Math/foulkes-parabolic-lean/28c7b0d0a89b0d789460d0dcf6c90b8c47be669d/english/general-branching-overlap.pdf#page=4"
+        }
+      }
+    ]
+  },
+  "answer": {
+    "items": [
+      {
+        "id": "RisingFactorial",
+        "title": "Rising factorial",
+        "kind": "definition",
+        "main": false,
+        "article": null,
+        "portal": {
+          "statement": "For an indeterminate $x$ and $n\\in\\mathbb{N}$, the **rising factorial** is\n\n$$x^{\\overline{0}}:=1,\\qquad x^{\\overline{n}}:=x(x+1)\\cdots(x+n-1)\\quad(n\\geq1).$$\n\nThus $x^{\\overline{1}}=x$, $x^{\\overline{2}}=x(x+1)$, and\n$x^{\\overline{n}}$ is the upward analogue of the falling factorial notation\nintroduced in [[def-factorial-and-falling-factorial]].",
+          "locator": "Alphabeta Math Library, def-rising-factorial, lines 32–38",
+          "url": "https://github.com/Alphabeta-Math/alphabetamath/blob/4790dfb4c8e98c6f0239da1ed091f7530d32d465/items/def-rising-factorial.md#L32-L38"
+        },
+        "deps": [],
+        "external": [
+          "RisingFactorialProduct",
+          "PochhammerPolynomial"
+        ]
+      },
+      {
+        "id": "VandermondeIdentity",
+        "title": "Vandermonde identity",
+        "kind": "theorem",
+        "main": false,
+        "article": null,
+        "portal": {
+          "statement": "For all $m, n, k \\in \\mathbb{N}$, in $\\mathbb{N}$,\n\n$$\\binom{m+n}{k} \\;=\\; \\sum_{i<k+1}\\binom{m}{i}\\binom{n}{\\,k-i\\,},$$\n\nthe sum running over $i = 0, 1, \\dots, k$ and $k-i$ being an ordinary difference\nthroughout that range. **No restriction relating $k$ to $m$ and $n$ is needed**:\nthe terms with $i > m$ or $k-i > n$ vanish because the corresponding binomial\ncoefficients are $0$ ([[def-binomial-coefficient]]).",
+          "locator": "Alphabeta Math Library, thm-vandermonde-identity, lines 40–47",
+          "url": "https://github.com/Alphabeta-Math/alphabetamath/blob/4790dfb4c8e98c6f0239da1ed091f7530d32d465/items/thm-vandermonde-identity.md#L40-L47"
+        },
+        "deps": [],
+        "external": [
+          "VandermondeSum"
+        ]
+      },
+      {
+        "id": "FiniteDimensionalSlTwoRepresentations",
+        "title": "Finite-dimensional representations of sl₂",
+        "kind": "theorem",
+        "main": false,
+        "article": null,
+        "portal": {
+          "statement": "Let $\\mathfrak{sl}_2$ be the three-dimensional Lie algebra of\n[[def-special-linear-lie-algebra-sl-two|The special linear Lie algebra $\\mathfrak{sl}_2$]] with its basis $(e,f,h)$, and let\n$V$ be a finite-dimensional module over it\n([[def-representation-of-a-lie-algebra]]).\n\n(i) $V$ is a direct sum of irreducible submodules.\n(ii) If $V\\ne0$ is irreducible, there is an integer $m\\ge0$ with\n$\\dim V=m+1$ and with $h$ acting diagonalisably with eigenvalues\n$m,m-2,\\dots,-m$, each on a one-dimensional subspace.\n(iii) For arbitrary finite-dimensional $V\\ne0$, the operator $h$ acts\ndiagonalisably on $V$ with integer eigenvalues.",
+          "locator": "Alphabeta Math Library, thm-finite-dimensional-representations-of-sl-two, lines 26–36",
+          "url": "https://github.com/Alphabeta-Math/alphabetamath/blob/4790dfb4c8e98c6f0239da1ed091f7530d32d465/items/thm-finite-dimensional-representations-of-sl-two.md#L26-L36"
+        },
+        "deps": [],
+        "external": [
+          "SlTwoDirectSum",
+          "SlTwoStandardClassification",
+          "SlTwoStandardWeights"
+        ]
+      },
+      {
+        "id": "InitialLeviHighestLine",
+        "title": "Existence and uniqueness of the starting Levi-highest line",
+        "article": {
+          "statement": "All indices for $GL_m$ are zero based. Let $\\gamma_0\\ge\\cdots\\ge\n\\gamma_{m-1}\\ge0$ be integers, $m\\ge2$, and let $V=L_\\gamma$ carry a\npositive $U(m)$-invariant Hermitian form, with $E_{ij}^*=E_{ji}$. Put\n$F=E_{10}$, $E=E_{01}$, $H=E_{00}-E_{11}$, and\n\\[\n W=\\exp(F)\\exp(-E)\\exp(F).\n\\]\nOn the first two coordinates $W$ is the unitary matrix\n$\\left(\\begin{smallmatrix}0&-1\\\\1&0\\end{smallmatrix}\\right)$.\nFor an empty product or sum below use one or zero, respectively.\n\nChoose integers $c_j$ for $2\\le j\\le m-1$ with\n\\[\n \\gamma_{j-1}\\ge c_j\\ge\\gamma_j.\n\\]\nDefine\n\\[\n p=\\gamma_0-\\gamma_1,\\quad s_j=c_j-\\gamma_j,\\quad\n S=\\sum_{j=2}^{m-1}s_j,\\quad k=p-S,\\quad\n b_j=\\gamma_1-c_j+j,\\quad a_j=b_j+s_j=\\gamma_1-\\gamma_j+j.\n\\]\nAssume $k\\ge0$. Each $b_j\\ge j\\ge2$.\n\nLet $w$ be a unit vector of weight\n\\[\n (\\gamma_0-S,\\gamma_1,c_2,\\ldots,c_{m-1})\n\\]\nhighest for the Levi on rows $1,\\ldots,m-1$; branching gives a unique\nsuch line. It has $H$-weight $k$.",
+          "locator": "Ian Xiao, A root-string moment proof of branching nonvanishing, p. 1, setup preceding Theorem 1",
+          "url": "https://raw.githubusercontent.com/Alphabeta-Math/foulkes-parabolic-lean/28c7b0d0a89b0d789460d0dcf6c90b8c47be669d/english/general-branching-overlap.pdf#page=1"
+        },
+        "kind": "theorem",
+        "main": true,
+        "portal": null,
+        "deps": [],
+        "external": [
+          "RationalWeylModel",
+          "WeylModelRationality",
+          "PolynomialDeterminantTwist",
+          "WeylTensorTwistEquivalence",
+          "PolynomialityTransport",
+          "HighestWeightEquivalence",
+          "WeylRestrictionDecomposition",
+          "WeylBranchMultiplicity",
+          "InterlacingMembership",
+          "WeylHighestWeightMultiplicity",
+          "WeylHighestTransvection",
+          "WeylWeightDifferential",
+          "WeylDifferential",
+          "BlockRestrictionDifferential",
+          "WeylHermitianForm",
+          "UnitaryRestrictionIrreducible",
+          "ContravariantFormScalar"
+        ]
+      },
+      {
+        "id": "RootPowerBranchingNonvanishing",
+        "title": "Theorem 1. Root-power overlap for the two omitted-axis Levis",
+        "article": {
+          "statement": "We give an explicit nonzero root-power pairing between highest-weight lines\nfor the two Levis omitting the first and second axes in an irreducible\npolynomial representation of $\\mathrm{GL}_m$, for arbitrary $m\\ge2$.\n\nAll indices for $GL_m$ are zero based. Let $\\gamma_0\\ge\\cdots\\ge\n\\gamma_{m-1}\\ge0$ be integers, $m\\ge2$, and let $V=L_\\gamma$ carry a\npositive $U(m)$-invariant Hermitian form, with $E_{ij}^*=E_{ji}$. Put\n$F=E_{10}$, $E=E_{01}$, $H=E_{00}-E_{11}$, and\n\\[\n W=\\exp(F)\\exp(-E)\\exp(F).\n\\]\nOn the first two coordinates $W$ is the unitary matrix\n$\\left(\\begin{smallmatrix}0&-1\\\\1&0\\end{smallmatrix}\\right)$.\nFor an empty product or sum below use one or zero, respectively.\n\nChoose integers $c_j$ for $2\\le j\\le m-1$ with\n\\[\n \\gamma_{j-1}\\ge c_j\\ge\\gamma_j.\n\\]\nDefine\n\\[\n p=\\gamma_0-\\gamma_1,\\quad s_j=c_j-\\gamma_j,\\quad\n S=\\sum_{j=2}^{m-1}s_j,\\quad k=p-S,\\quad\n b_j=\\gamma_1-c_j+j,\\quad a_j=b_j+s_j=\\gamma_1-\\gamma_j+j.\n\\]\nAssume $k\\ge0$. Each $b_j\\ge j\\ge2$.\n\nLet $w$ be a unit vector of weight\n\\[\n (\\gamma_0-S,\\gamma_1,c_2,\\ldots,c_{m-1})\n\\]\nhighest for the Levi on rows $1,\\ldots,m-1$; branching gives a unique\nsuch line. It has $H$-weight $k$.\n\nFor integers $b,d\\ge0$ with $b+d\\le k$, put\n\\[\n h=k-b-d,\\qquad v_b=F^bw,\\qquad z_d=WF^dw.\n\\]\nThese are nonzero highest vectors for the Levis omitting row $0$ and\nrow $1$, of respective weights\n\\[\n (\\gamma_0-S-b,\\gamma_1+b,c_2,\\ldots),\\qquad\n (\\gamma_1+d,\\gamma_0-S-d,c_2,\\ldots).\n\\]\nTheir root-power overlap is\n\\[\n \\boxed{\\displaystyle\n \\langle z_d,F^h v_b\\rangle\n =(-1)^{S+d}\\frac{p!}{\\prod_{j=2}^{m-1}(b_j)^{\\overline{s_j}}}\\ne0.}\n\\]\nConsequently every admissible pair of highest lines for these two Levis,\nwith the same tail and a nonnegative power of $F$, has nonzero overlap.",
+          "locator": "Ian Xiao, A root-string moment proof of branching nonvanishing, pp. 1–2, Theorem 1 (main)",
+          "url": "https://raw.githubusercontent.com/Alphabeta-Math/foulkes-parabolic-lean/28c7b0d0a89b0d789460d0dcf6c90b8c47be669d/english/general-branching-overlap.pdf#page=1"
+        },
+        "kind": "theorem",
+        "main": true,
+        "portal": null,
+        "deps": [
+          "InitialWeylRootPowerOverlap",
+          "RootPowerLeviHighestVectors",
+          "WeylRootPowerOverlapTransfer",
+          "AdmissibleBranchParameters"
+        ],
+        "external": []
+      },
+      {
+        "id": "AdmissibleBranchingOverlapNonvanishing",
+        "title": "Nonzero overlap for every admissible pair of highest lines",
+        "article": {
+          "statement": "All indices for $GL_m$ are zero based. Let $\\gamma_0\\ge\\cdots\\ge\n\\gamma_{m-1}\\ge0$ be integers, $m\\ge2$, and let $V=L_\\gamma$ carry a\npositive $U(m)$-invariant Hermitian form, with $E_{ij}^*=E_{ji}$. Put\n$F=E_{10}$, $E=E_{01}$, $H=E_{00}-E_{11}$, and\n\\[\n W=\\exp(F)\\exp(-E)\\exp(F).\n\\]\nOn the first two coordinates $W$ is the unitary matrix\n$\\left(\\begin{smallmatrix}0&-1\\\\1&0\\end{smallmatrix}\\right)$.\nFor an empty product or sum below use one or zero, respectively.\n\nChoose integers $c_j$ for $2\\le j\\le m-1$ with\n\\[\n \\gamma_{j-1}\\ge c_j\\ge\\gamma_j.\n\\]\nDefine\n\\[\n p=\\gamma_0-\\gamma_1,\\quad s_j=c_j-\\gamma_j,\\quad\n S=\\sum_{j=2}^{m-1}s_j,\\quad k=p-S,\\quad\n b_j=\\gamma_1-c_j+j,\\quad a_j=b_j+s_j=\\gamma_1-\\gamma_j+j.\n\\]\nAssume $k\\ge0$. Each $b_j\\ge j\\ge2$.\n\nConsequently every admissible pair of highest lines for these two Levis,\nwith the same tail and a nonnegative power of $F$, has nonzero overlap.\n\nConversely, any admissible source branch\n$(B,c_2,\\ldots)$ and target branch $(D,c_2,\\ldots)$ has\n$b=B-\\gamma_1$, $d=D-\\gamma_1$ and\n$h=p-S-b-d$. Thus $h\\ge0$ is exactly the theorem's inequality.",
+          "locator": "Ian Xiao, A root-string moment proof of branching nonvanishing, p. 2, consequence at the end of Theorem 1 and p. 4, Finish the changed-Levi statement; conventions p. 1",
+          "url": "https://raw.githubusercontent.com/Alphabeta-Math/foulkes-parabolic-lean/28c7b0d0a89b0d789460d0dcf6c90b8c47be669d/english/general-branching-overlap.pdf#page=2"
+        },
+        "kind": "theorem",
+        "main": true,
+        "portal": null,
+        "deps": [
+          "RootPowerBranchingNonvanishing",
+          "AdmissibleBranchParameters"
+        ],
+        "external": []
+      },
+      {
+        "id": "BranchingRaisingCoefficient",
+        "title": "Exact branching raising coefficient",
+        "article": {
+          "statement": "All indices for $GL_m$ are zero based. Let $\\gamma_0\\ge\\cdots\\ge\n\\gamma_{m-1}\\ge0$ be integers, $m\\ge2$, and let $V=L_\\gamma$ carry a\npositive $U(m)$-invariant Hermitian form, with $E_{ij}^*=E_{ji}$. Put\n$F=E_{10}$, $E=E_{01}$, $H=E_{00}-E_{11}$, and\n\\[\n W=\\exp(F)\\exp(-E)\\exp(F).\n\\]\nOn the first two coordinates $W$ is the unitary matrix\n$\\left(\\begin{smallmatrix}0&-1\\\\1&0\\end{smallmatrix}\\right)$.\nFor an empty product or sum below use one or zero, respectively.\n\nChoose integers $c_j$ for $2\\le j\\le m-1$ with\n\\[\n \\gamma_{j-1}\\ge c_j\\ge\\gamma_j.\n\\]\nDefine\n\\[\n p=\\gamma_0-\\gamma_1,\\quad s_j=c_j-\\gamma_j,\\quad\n S=\\sum_{j=2}^{m-1}s_j,\\quad k=p-S,\\quad\n b_j=\\gamma_1-c_j+j,\\quad a_j=b_j+s_j=\\gamma_1-\\gamma_j+j.\n\\]\nAssume $k\\ge0$. Each $b_j\\ge j\\ge2$.\n\nOrder the coordinates as $1,2,\\ldots,m-1,0$. Then $F$ becomes the\nmatrix unit $E_{1m}$ in one-based notation. Apply Molev's explicit\nbranching construction [1, Theorem 2.1, Lemma 2.6, Theorem 2.7,\nLemma 2.13]. Write $\\xi_B$ for its highest vector of Levi type\n$(B,c_2,\\ldots,c_{m-1})$, where $\\gamma_1\\le B\\le\\gamma_0$.\n\nThe first raising operator is $z_{1m}=E_{1m}$, and Lemma 2.13 gives\n\\[\n F\\xi_B=A_B\\xi_{B+1},\\qquad\n A_B=(\\gamma_0-B)\\prod_{i=1}^{m-1}(B-\\gamma_i+i).\n\\tag{1}\n\\]\nThis formula is used for $B<\\gamma_0$, and $F\\xi_{\\gamma_0}=0$.\nThere is no projection or tensor-factor identification in (1):\n$[E_{ij},F]=0$ for $1\\le i<j\\le m-1$.",
+          "locator": "Ian Xiao, A root-string moment proof of branching nonvanishing, p. 2, Exact branching input and the moment formula, equation (1), citing Molev Lemma 2.13; conventions p. 1",
+          "url": "https://raw.githubusercontent.com/Alphabeta-Math/foulkes-parabolic-lean/28c7b0d0a89b0d789460d0dcf6c90b8c47be669d/english/general-branching-overlap.pdf#page=2"
+        },
+        "kind": "theorem",
+        "main": true,
+        "portal": null,
+        "deps": [],
+        "external": [
+          "GelfandTsetlinLines",
+          "WeylBranchMultiplicity",
+          "InterlacingMembership",
+          "WeylDifferential",
+          "BlockRestrictionDifferential",
+          "MatrixUnitProducts"
+        ]
+      },
+      {
+        "id": "BranchingSquaredNorm",
+        "title": "Exact branching squared norm",
+        "article": {
+          "statement": "All indices for $GL_m$ are zero based. Let $\\gamma_0\\ge\\cdots\\ge\n\\gamma_{m-1}\\ge0$ be integers, $m\\ge2$, and let $V=L_\\gamma$ carry a\npositive $U(m)$-invariant Hermitian form, with $E_{ij}^*=E_{ji}$. Put\n$F=E_{10}$, $E=E_{01}$, $H=E_{00}-E_{11}$, and\n\\[\n W=\\exp(F)\\exp(-E)\\exp(F).\n\\]\nOn the first two coordinates $W$ is the unitary matrix\n$\\left(\\begin{smallmatrix}0&-1\\\\1&0\\end{smallmatrix}\\right)$.\nFor an empty product or sum below use one or zero, respectively.\n\nChoose integers $c_j$ for $2\\le j\\le m-1$ with\n\\[\n \\gamma_{j-1}\\ge c_j\\ge\\gamma_j.\n\\]\nDefine\n\\[\n p=\\gamma_0-\\gamma_1,\\quad s_j=c_j-\\gamma_j,\\quad\n S=\\sum_{j=2}^{m-1}s_j,\\quad k=p-S,\\quad\n b_j=\\gamma_1-c_j+j,\\quad a_j=b_j+s_j=\\gamma_1-\\gamma_j+j.\n\\]\nAssume $k\\ge0$. Each $b_j\\ge j\\ge2$.\n\nOrder the coordinates as $1,2,\\ldots,m-1,0$. Then $F$ becomes the\nmatrix unit $E_{1m}$ in one-based notation. Apply Molev's explicit\nbranching construction [1, Theorem 2.1, Lemma 2.6, Theorem 2.7,\nLemma 2.13]. Write $\\xi_B$ for its highest vector of Levi type\n$(B,c_2,\\ldots,c_{m-1})$, where $\\gamma_1\\le B\\le\\gamma_0$.\n\nFor completeness, the $B$-dependent factors of the squared norm in\nMolev's Proposition 2.4 are\n\\[\n N_B=\\|\\xi_B\\|^2\n =K\\frac{(\\gamma_0-B)!}\n {\\displaystyle\n  \\prod_{i=1}^{m-1}(B-\\gamma_i+i-1)!\n  \\prod_{j=2}^{m-1}(B-c_j+j-1)!},\n\\tag{2}\n\\]\nwhere $K>0$ is independent of $B$.",
+          "locator": "Ian Xiao, A root-string moment proof of branching nonvanishing, p. 2, Exact branching input and the moment formula, equation (2), citing Molev Proposition 2.4; conventions p. 1",
+          "url": "https://raw.githubusercontent.com/Alphabeta-Math/foulkes-parabolic-lean/28c7b0d0a89b0d789460d0dcf6c90b8c47be669d/english/general-branching-overlap.pdf#page=2"
+        },
+        "kind": "theorem",
+        "main": true,
+        "portal": null,
+        "deps": [],
+        "external": [
+          "GelfandTsetlinLines",
+          "GelfandTsetlinUnitBasis",
+          "WeylHermitianForm"
+        ]
+      },
+      {
+        "id": "BranchingStepNormRatio",
+        "title": "Adjacent branching norm ratios and the norm of one root step",
+        "article": {
+          "statement": "All indices for $GL_m$ are zero based. Let $\\gamma_0\\ge\\cdots\\ge\n\\gamma_{m-1}\\ge0$ be integers, $m\\ge2$, and let $V=L_\\gamma$ carry a\npositive $U(m)$-invariant Hermitian form, with $E_{ij}^*=E_{ji}$. Put\n$F=E_{10}$, $E=E_{01}$, $H=E_{00}-E_{11}$, and\n\\[\n W=\\exp(F)\\exp(-E)\\exp(F).\n\\]\nOn the first two coordinates $W$ is the unitary matrix\n$\\left(\\begin{smallmatrix}0&-1\\\\1&0\\end{smallmatrix}\\right)$.\nFor an empty product or sum below use one or zero, respectively.\n\nChoose integers $c_j$ for $2\\le j\\le m-1$ with\n\\[\n \\gamma_{j-1}\\ge c_j\\ge\\gamma_j.\n\\]\nDefine\n\\[\n p=\\gamma_0-\\gamma_1,\\quad s_j=c_j-\\gamma_j,\\quad\n S=\\sum_{j=2}^{m-1}s_j,\\quad k=p-S,\\quad\n b_j=\\gamma_1-c_j+j,\\quad a_j=b_j+s_j=\\gamma_1-\\gamma_j+j.\n\\]\nAssume $k\\ge0$. Each $b_j\\ge j\\ge2$.\n\nOrder the coordinates as $1,2,\\ldots,m-1,0$. Then $F$ becomes the\nmatrix unit $E_{1m}$ in one-based notation. Apply Molev's explicit\nbranching construction [1, Theorem 2.1, Lemma 2.6, Theorem 2.7,\nLemma 2.13]. Write $\\xi_B$ for its highest vector of Levi type\n$(B,c_2,\\ldots,c_{m-1})$, where $\\gamma_1\\le B\\le\\gamma_0$.\n\nThe first raising operator is $z_{1m}=E_{1m}$, and Lemma 2.13 gives\n\\[\n F\\xi_B=A_B\\xi_{B+1},\\qquad\n A_B=(\\gamma_0-B)\\prod_{i=1}^{m-1}(B-\\gamma_i+i).\n\\tag{1}\n\\]\nThis formula is used for $B<\\gamma_0$, and $F\\xi_{\\gamma_0}=0$.\n\nFor completeness, the $B$-dependent factors of the squared norm in\nMolev's Proposition 2.4 are\n\\[\n N_B=\\|\\xi_B\\|^2\n =K\\frac{(\\gamma_0-B)!}\n {\\displaystyle\n  \\prod_{i=1}^{m-1}(B-\\gamma_i+i-1)!\n  \\prod_{j=2}^{m-1}(B-c_j+j-1)!},\n\\tag{2}\n\\]\nwhere $K>0$ is independent of $B$.\n\nThus\n\\[\n \\frac{N_{B+1}}{N_B}\n =\\frac1{A_B\\prod_{j=2}^{m-1}(B-c_j+j)},\n\\]\nand (1) implies\n\\[\n \\frac{\\|F\\xi_B\\|^2}{\\|\\xi_B\\|^2}\n =\\frac{(\\gamma_0-B)\\prod_{i=1}^{m-1}(B-\\gamma_i+i)}\n {\\prod_{j=2}^{m-1}(B-c_j+j)}.\n\\tag{3}\n\\]",
+          "locator": "Ian Xiao, A root-string moment proof of branching nonvanishing, p. 2, Exact branching input and the moment formula, ratio preceding equation (3) and equation (3); conventions p. 1",
+          "url": "https://raw.githubusercontent.com/Alphabeta-Math/foulkes-parabolic-lean/28c7b0d0a89b0d789460d0dcf6c90b8c47be669d/english/general-branching-overlap.pdf#page=2"
+        },
+        "kind": "theorem",
+        "main": true,
+        "portal": null,
+        "deps": [
+          "BranchingRaisingCoefficient",
+          "BranchingSquaredNorm"
+        ],
+        "external": [
+          "FactorialRecursion"
+        ]
+      },
+      {
+        "id": "RootStringNormMoments",
+        "title": "Root-string squared norms and terminal vanishing",
+        "article": {
+          "statement": "All indices for $GL_m$ are zero based. Let $\\gamma_0\\ge\\cdots\\ge\n\\gamma_{m-1}\\ge0$ be integers, $m\\ge2$, and let $V=L_\\gamma$ carry a\npositive $U(m)$-invariant Hermitian form, with $E_{ij}^*=E_{ji}$. Put\n$F=E_{10}$, $E=E_{01}$, $H=E_{00}-E_{11}$, and\n\\[\n W=\\exp(F)\\exp(-E)\\exp(F).\n\\]\nOn the first two coordinates $W$ is the unitary matrix\n$\\left(\\begin{smallmatrix}0&-1\\\\1&0\\end{smallmatrix}\\right)$.\nFor an empty product or sum below use one or zero, respectively.\n\nChoose integers $c_j$ for $2\\le j\\le m-1$ with\n\\[\n \\gamma_{j-1}\\ge c_j\\ge\\gamma_j.\n\\]\nDefine\n\\[\n p=\\gamma_0-\\gamma_1,\\quad s_j=c_j-\\gamma_j,\\quad\n S=\\sum_{j=2}^{m-1}s_j,\\quad k=p-S,\\quad\n b_j=\\gamma_1-c_j+j,\\quad a_j=b_j+s_j=\\gamma_1-\\gamma_j+j.\n\\]\nAssume $k\\ge0$. Each $b_j\\ge j\\ge2$.\n\nLet $w$ be a unit vector of weight\n\\[\n (\\gamma_0-S,\\gamma_1,c_2,\\ldots,c_{m-1})\n\\]\nhighest for the Levi on rows $1,\\ldots,m-1$; branching gives a unique\nsuch line. It has $H$-weight $k$.\n\nIterating from $B=\\gamma_1$, with $\\|w\\|=1$, gives\n\\[\n n_\\ell:=\\|F^\\ell w\\|^2\n =(p)_{\\underline{\\ell}}\\,\\ell!\n   \\prod_{j=2}^{m-1}\\frac{(a_j)^{\\overline{\\ell}}}{(b_j)^{\\overline{\\ell}}}\n \\quad(0\\le\\ell\\le p),\n \\qquad F^{p+1}w=0.\n\\tag{4}\n\\]\nEvery displayed moment is positive. All factorials in (2) and all\nfactors in (1)--(4) are valid under interlacing. In particular (4)\nproves every $F^bw$ in the theorem is nonzero.",
+          "locator": "Ian Xiao, A root-string moment proof of branching nonvanishing, p. 2, Exact branching input and the moment formula, equation (4) and following paragraph; conventions p. 1",
+          "url": "https://raw.githubusercontent.com/Alphabeta-Math/foulkes-parabolic-lean/28c7b0d0a89b0d789460d0dcf6c90b8c47be669d/english/general-branching-overlap.pdf#page=2"
+        },
+        "kind": "theorem",
+        "main": true,
+        "portal": null,
+        "deps": [
+          "InitialLeviHighestLine",
+          "BranchingRaisingCoefficient",
+          "BranchingStepNormRatio",
+          "RisingFactorial"
+        ],
+        "external": [
+          "RootMomentRecursions",
+          "RisingFactorialSplit"
+        ]
+      },
+      {
+        "id": "SuTwoMomentIdentity",
+        "title": "Lemma 2. An SU(2) moment identity",
+        "article": {
+          "statement": "\\[\n W=\\exp(F)\\exp(-E)\\exp(F).\n\\]\n\nIn a finite-dimensional $\\mathfrak{sl}_2(\\mathbb C)$-module equipped with an\n$SU(2)$-invariant positive Hermitian form and $E^*=F$, let $v$ have\nintegral $H$-weight $k\\ge0$. Define the finite\npolynomial\n\\[\n G_v(z)=\\sum_{\\ell\\ge0}\\frac{\\|F^\\ell v\\|^2}{(\\ell!)^2}z^\\ell.\n\\]\nThen\n\\[\n \\langle Wv,F^kv\\rangle=G_v^{(k)}(-1).\n\\]",
+          "locator": "Ian Xiao, A root-string moment proof of branching nonvanishing, p. 3, Lemma 2 (moment); Weyl operator convention p. 1",
+          "url": "https://raw.githubusercontent.com/Alphabeta-Math/foulkes-parabolic-lean/28c7b0d0a89b0d789460d0dcf6c90b8c47be669d/english/general-branching-overlap.pdf#page=3"
+        },
+        "kind": "theorem",
+        "main": true,
+        "portal": null,
+        "deps": [
+          "FiniteDimensionalSlTwoRepresentations",
+          "IrreducibleSuTwoMomentsAndOverlap",
+          "IrreducibleSuTwoMomentPolynomial"
+        ],
+        "external": [
+          "OrthogonalComplement",
+          "PolynomialDerivativeSum",
+          "PolynomialDerivativeLeibniz"
+        ]
+      },
+      {
+        "id": "IrreducibleSuTwoMomentsAndOverlap",
+        "title": "Squared norms and Weyl overlap in a symmetric-power component",
+        "article": {
+          "statement": "\\[\n W=\\exp(F)\\exp(-E)\\exp(F).\n\\]\n\nIn a finite-dimensional $\\mathfrak{sl}_2(\\mathbb C)$-module equipped with an\n$SU(2)$-invariant positive Hermitian form and $E^*=F$, let $v$ have\nintegral $H$-weight $k\\ge0$.\n\nDecompose orthogonally into irreducible $SU(2)$ modules. A weight-$k$\ncomponent lies in a copy of $\\operatorname{Sym}^{k+2r}\\mathbb C^2$, $r\\ge0$,\nand is a multiple of $u=x_0^{k+r}x_1^r$. Multiplicities cause no change,\nsince the operators act trivially on the multiplicity factors. Directly,\n\\[\n \\frac{\\|F^\\ell u\\|^2}{\\|u\\|^2}\n =(k+r)_{\\underline{\\ell}}\\,(r+1)^{\\overline{\\ell}},\n \\qquad\n \\frac{\\langle Wu,F^ku\\rangle}{\\|u\\|^2}\n =(-1)^r\\frac{(k+r)!}{r!}.\n\\]",
+          "locator": "Ian Xiao, A root-string moment proof of branching nonvanishing, p. 3, proof of Lemma 2, symmetric-power component formulas; Weyl operator convention p. 1",
+          "url": "https://raw.githubusercontent.com/Alphabeta-Math/foulkes-parabolic-lean/28c7b0d0a89b0d789460d0dcf6c90b8c47be669d/english/general-branching-overlap.pdf#page=3"
+        },
+        "kind": "theorem",
+        "main": true,
+        "portal": null,
+        "deps": [
+          "FiniteDimensionalSlTwoRepresentations",
+          "RisingFactorial"
+        ],
+        "external": [
+          "SlTwoStandardRootActions",
+          "SlTwoStandardWeyl",
+          "RootMomentRecursions"
+        ]
+      },
+      {
+        "id": "IrreducibleSuTwoMomentPolynomial",
+        "title": "Binomial expansion of the irreducible moment polynomial",
+        "article": {
+          "statement": "In a finite-dimensional $\\mathfrak{sl}_2(\\mathbb C)$-module equipped with an\n$SU(2)$-invariant positive Hermitian form and $E^*=F$, let $v$ have\nintegral $H$-weight $k\\ge0$.\n\nDecompose orthogonally into irreducible $SU(2)$ modules. A weight-$k$\ncomponent lies in a copy of $\\operatorname{Sym}^{k+2r}\\mathbb C^2$, $r\\ge0$,\nand is a multiple of $u=x_0^{k+r}x_1^r$.\n\nThe normalized moment polynomial is\n\\[\n \\sum_\\ell {k+r\\choose\\ell}{r+\\ell\\choose\\ell}z^\\ell\n =\\sum_{t=0}^r{k+r\\choose t}{r\\choose t}\n                   z^t(1+z)^{k+r-t}.\n\\]\nTo verify the equality, compare the coefficient of $z^\\ell$ and use\n$\\sum_t{\\ell\\choose t}{r\\choose t}={r+\\ell\\choose\\ell}$.",
+          "locator": "Ian Xiao, A root-string moment proof of branching nonvanishing, p. 3, proof of Lemma 2, normalized moment polynomial and coefficient identity",
+          "url": "https://raw.githubusercontent.com/Alphabeta-Math/foulkes-parabolic-lean/28c7b0d0a89b0d789460d0dcf6c90b8c47be669d/english/general-branching-overlap.pdf#page=3"
+        },
+        "kind": "theorem",
+        "main": true,
+        "portal": null,
+        "deps": [
+          "VandermondeIdentity"
+        ],
+        "external": []
+      },
+      {
+        "id": "BranchingMomentDerivative",
+        "title": "Derivative of the branching moment polynomial at minus one",
+        "article": {
+          "statement": "All indices for $GL_m$ are zero based. Let $\\gamma_0\\ge\\cdots\\ge\n\\gamma_{m-1}\\ge0$ be integers, $m\\ge2$, and let $V=L_\\gamma$ carry a\npositive $U(m)$-invariant Hermitian form, with $E_{ij}^*=E_{ji}$. Put\n$F=E_{10}$, $E=E_{01}$, $H=E_{00}-E_{11}$, and\n\\[\n W=\\exp(F)\\exp(-E)\\exp(F).\n\\]\nOn the first two coordinates $W$ is the unitary matrix\n$\\left(\\begin{smallmatrix}0&-1\\\\1&0\\end{smallmatrix}\\right)$.\nFor an empty product or sum below use one or zero, respectively.\n\nChoose integers $c_j$ for $2\\le j\\le m-1$ with\n\\[\n \\gamma_{j-1}\\ge c_j\\ge\\gamma_j.\n\\]\nDefine\n\\[\n p=\\gamma_0-\\gamma_1,\\quad s_j=c_j-\\gamma_j,\\quad\n S=\\sum_{j=2}^{m-1}s_j,\\quad k=p-S,\\quad\n b_j=\\gamma_1-c_j+j,\\quad a_j=b_j+s_j=\\gamma_1-\\gamma_j+j.\n\\]\nAssume $k\\ge0$. Each $b_j\\ge j\\ge2$.\n\nLet $w$ be a unit vector of weight\n\\[\n (\\gamma_0-S,\\gamma_1,c_2,\\ldots,c_{m-1})\n\\]\nhighest for the Levi on rows $1,\\ldots,m-1$; branching gives a unique\nsuch line. It has $H$-weight $k$.\n\n\\[\n G_v(z)=\\sum_{\\ell\\ge0}\\frac{\\|F^\\ell v\\|^2}{(\\ell!)^2}z^\\ell.\n\\]\n\nApply Lemma 2 to $w$ and use (4). Differentiating $k$ times\nand using $p-k=S$ gives\n\\[\n G_w^{(k)}(-1)\n =(p)_{\\underline{k}}\\prod_j\\frac{(a_j)^{\\overline{k}}}{(b_j)^{\\overline{k}}}\n   \\sum_{\\ell=0}^S(-1)^\\ell{S\\choose\\ell}\n         \\prod_j\\frac{(a_j+k)^{\\overline{\\ell}}}{(b_j+k)^{\\overline{\\ell}}}.\n\\tag{5}\n\\]",
+          "locator": "Ian Xiao, A root-string moment proof of branching nonvanishing, p. 3, Endpoint evaluation by a finite difference, equation (5), with Lemma 2 and equation (4) on p. 2; conventions p. 1",
+          "url": "https://raw.githubusercontent.com/Alphabeta-Math/foulkes-parabolic-lean/28c7b0d0a89b0d789460d0dcf6c90b8c47be669d/english/general-branching-overlap.pdf#page=3"
+        },
+        "kind": "theorem",
+        "main": true,
+        "portal": null,
+        "deps": [
+          "RootStringNormMoments"
+        ],
+        "external": [
+          "PolynomialDerivativeSum",
+          "RootMomentRecursions",
+          "RisingFactorialSplit"
+        ]
+      },
+      {
+        "id": "RisingFactorialRatioPolynomial",
+        "title": "Shifted rising-factorial ratio and its product's leading coefficient",
+        "article": {
+          "statement": "Choose integers $c_j$ for $2\\le j\\le m-1$ with\n\\[\n \\gamma_{j-1}\\ge c_j\\ge\\gamma_j.\n\\]\nDefine\n\\[\n p=\\gamma_0-\\gamma_1,\\quad s_j=c_j-\\gamma_j,\\quad\n S=\\sum_{j=2}^{m-1}s_j,\\quad k=p-S,\\quad\n b_j=\\gamma_1-c_j+j,\\quad a_j=b_j+s_j=\\gamma_1-\\gamma_j+j.\n\\]\nAssume $k\\ge0$. Each $b_j\\ge j\\ge2$.\n\nSince $a_j=b_j+s_j$,\n\\[\n \\frac{(a_j+k)^{\\overline{\\ell}}}{(b_j+k)^{\\overline{\\ell}}}\n =\\frac{(b_j+k+\\ell)^{\\overline{s_j}}}{(b_j+k)^{\\overline{s_j}}}.\n\\]\nThe product in (5) is a polynomial in $\\ell$ of degree $S$, with\nleading coefficient $1/\\prod_j(b_j+k)^{\\overline{s_j}}$.",
+          "locator": "Ian Xiao, A root-string moment proof of branching nonvanishing, p. 3, Endpoint evaluation by a finite difference, display and degree statement after equation (5); conventions p. 1",
+          "url": "https://raw.githubusercontent.com/Alphabeta-Math/foulkes-parabolic-lean/28c7b0d0a89b0d789460d0dcf6c90b8c47be669d/english/general-branching-overlap.pdf#page=3"
+        },
+        "kind": "theorem",
+        "main": true,
+        "portal": null,
+        "deps": [
+          "RisingFactorial"
+        ],
+        "external": [
+          "RisingFactorialSplit",
+          "PochhammerPolynomial",
+          "PolynomialShiftDegree",
+          "PolynomialMonicShift"
+        ]
+      },
+      {
+        "id": "PolynomialFiniteDifferenceIdentity",
+        "title": "Alternating finite difference of a polynomial of degree at most S",
+        "article": {
+          "statement": "The elementary finite-difference identity\n\\[\n \\sum_{\\ell=0}^S(-1)^\\ell{S\\choose\\ell}Q(\\ell)\n =(-1)^SS![\\ell^S]Q(\\ell)\n \\quad(\\deg Q\\le S)\n\\]\ntherefore evaluates the sum.",
+          "locator": "Ian Xiao, A root-string moment proof of branching nonvanishing, p. 3, Endpoint evaluation by a finite difference, unnumbered finite-difference identity between equations (5) and (6)",
+          "url": "https://raw.githubusercontent.com/Alphabeta-Math/foulkes-parabolic-lean/28c7b0d0a89b0d789460d0dcf6c90b8c47be669d/english/general-branching-overlap.pdf#page=3"
+        },
+        "kind": "theorem",
+        "main": true,
+        "portal": null,
+        "deps": [],
+        "external": [
+          "ForwardDifferenceExpansion"
+        ]
+      },
+      {
+        "id": "InitialWeylRootPowerOverlap",
+        "title": "Signed nonzero factorial overlap for the starting highest vector",
+        "article": {
+          "statement": "All indices for $GL_m$ are zero based. Let $\\gamma_0\\ge\\cdots\\ge\n\\gamma_{m-1}\\ge0$ be integers, $m\\ge2$, and let $V=L_\\gamma$ carry a\npositive $U(m)$-invariant Hermitian form, with $E_{ij}^*=E_{ji}$. Put\n$F=E_{10}$, $E=E_{01}$, $H=E_{00}-E_{11}$, and\n\\[\n W=\\exp(F)\\exp(-E)\\exp(F).\n\\]\nOn the first two coordinates $W$ is the unitary matrix\n$\\left(\\begin{smallmatrix}0&-1\\\\1&0\\end{smallmatrix}\\right)$.\nFor an empty product or sum below use one or zero, respectively.\n\nChoose integers $c_j$ for $2\\le j\\le m-1$ with\n\\[\n \\gamma_{j-1}\\ge c_j\\ge\\gamma_j.\n\\]\nDefine\n\\[\n p=\\gamma_0-\\gamma_1,\\quad s_j=c_j-\\gamma_j,\\quad\n S=\\sum_{j=2}^{m-1}s_j,\\quad k=p-S,\\quad\n b_j=\\gamma_1-c_j+j,\\quad a_j=b_j+s_j=\\gamma_1-\\gamma_j+j.\n\\]\nAssume $k\\ge0$. Each $b_j\\ge j\\ge2$.\n\nLet $w$ be a unit vector of weight\n\\[\n (\\gamma_0-S,\\gamma_1,c_2,\\ldots,c_{m-1})\n\\]\nhighest for the Levi on rows $1,\\ldots,m-1$; branching gives a unique\nsuch line. It has $H$-weight $k$.\n\n\\[\n \\langle Ww,F^kw\\rangle\n =(-1)^S\\frac{p!}{\\prod_j(b_j)^{\\overline{s_j}}}.\n\\tag{6}\n\\]\nAll denominators are positive, so this is nonzero.",
+          "locator": "Ian Xiao, A root-string moment proof of branching nonvanishing, p. 3, Endpoint evaluation by a finite difference, equation (6) and the sentence following it; conventions p. 1",
+          "url": "https://raw.githubusercontent.com/Alphabeta-Math/foulkes-parabolic-lean/28c7b0d0a89b0d789460d0dcf6c90b8c47be669d/english/general-branching-overlap.pdf#page=3"
+        },
+        "kind": "theorem",
+        "main": true,
+        "portal": null,
+        "deps": [
+          "SuTwoMomentIdentity",
+          "BranchingMomentDerivative",
+          "RisingFactorialRatioPolynomial",
+          "PolynomialFiniteDifferenceIdentity"
+        ],
+        "external": [
+          "FallingFactorialCancellation",
+          "RisingFactorialSplit",
+          "FirstAxisWeylWord",
+          "WeylDifferential",
+          "MatrixTangentExponential",
+          "ComoduleOperatorExponential",
+          "ExponentialUnitCoercion"
+        ]
+      },
+      {
+        "id": "RootPowerLeviHighestVectors",
+        "title": "Highest vectors and weights for the two Levis",
+        "article": {
+          "statement": "All indices for $GL_m$ are zero based. Let $\\gamma_0\\ge\\cdots\\ge\n\\gamma_{m-1}\\ge0$ be integers, $m\\ge2$, and let $V=L_\\gamma$ carry a\npositive $U(m)$-invariant Hermitian form, with $E_{ij}^*=E_{ji}$. Put\n$F=E_{10}$, $E=E_{01}$, $H=E_{00}-E_{11}$, and\n\\[\n W=\\exp(F)\\exp(-E)\\exp(F).\n\\]\nOn the first two coordinates $W$ is the unitary matrix\n$\\left(\\begin{smallmatrix}0&-1\\\\1&0\\end{smallmatrix}\\right)$.\nFor an empty product or sum below use one or zero, respectively.\n\nChoose integers $c_j$ for $2\\le j\\le m-1$ with\n\\[\n \\gamma_{j-1}\\ge c_j\\ge\\gamma_j.\n\\]\nDefine\n\\[\n p=\\gamma_0-\\gamma_1,\\quad s_j=c_j-\\gamma_j,\\quad\n S=\\sum_{j=2}^{m-1}s_j,\\quad k=p-S,\\quad\n b_j=\\gamma_1-c_j+j,\\quad a_j=b_j+s_j=\\gamma_1-\\gamma_j+j.\n\\]\nAssume $k\\ge0$. Each $b_j\\ge j\\ge2$.\n\nLet $w$ be a unit vector of weight\n\\[\n (\\gamma_0-S,\\gamma_1,c_2,\\ldots,c_{m-1})\n\\]\nhighest for the Levi on rows $1,\\ldots,m-1$; branching gives a unique\nsuch line. It has $H$-weight $k$.\n\nFor integers $b,d\\ge0$ with $b+d\\le k$, put\n\\[\n h=k-b-d,\\qquad v_b=F^bw,\\qquad z_d=WF^dw.\n\\]\nThese are nonzero highest vectors for the Levis omitting row $0$ and\nrow $1$, of respective weights\n\\[\n (\\gamma_0-S-b,\\gamma_1+b,c_2,\\ldots),\\qquad\n (\\gamma_1+d,\\gamma_0-S-d,c_2,\\ldots).\n\\]\n\n$F$ commutes with all positive root operators of the Levi omitting $0$,\nso each $F^bw$ has the claimed highest property and weight.\n$W$ conjugates this Levi to the one omitting $1$, preserving its highest\nconditions up to harmless root-vector signs, and swaps the first two\nweights. Thus $WF^dw$ is the target highest vector.",
+          "locator": "Ian Xiao, A root-string moment proof of branching nonvanishing, pp. 1–2, highest-vector assertion of Theorem 1 and p. 4, Finish the changed-Levi statement",
+          "url": "https://raw.githubusercontent.com/Alphabeta-Math/foulkes-parabolic-lean/28c7b0d0a89b0d789460d0dcf6c90b8c47be669d/english/general-branching-overlap.pdf#page=4"
+        },
+        "kind": "theorem",
+        "main": true,
+        "portal": null,
+        "deps": [
+          "InitialLeviHighestLine",
+          "RootStringNormMoments"
+        ],
+        "external": [
+          "MatrixUnitProducts",
+          "FirstAxisWeylWord",
+          "WeylTorusSwap",
+          "WeylLeviRootTransport",
+          "WeylWeightDifferential"
+        ]
+      },
+      {
+        "id": "WeylRootPowerOverlapTransfer",
+        "title": "Weyl conjugation and signed adjoint transfer of root powers",
+        "article": {
+          "statement": "All indices for $GL_m$ are zero based. Let $\\gamma_0\\ge\\cdots\\ge\n\\gamma_{m-1}\\ge0$ be integers, $m\\ge2$, and let $V=L_\\gamma$ carry a\npositive $U(m)$-invariant Hermitian form, with $E_{ij}^*=E_{ji}$. Put\n$F=E_{10}$, $E=E_{01}$, $H=E_{00}-E_{11}$, and\n\\[\n W=\\exp(F)\\exp(-E)\\exp(F).\n\\]\nOn the first two coordinates $W$ is the unitary matrix\n$\\left(\\begin{smallmatrix}0&-1\\\\1&0\\end{smallmatrix}\\right)$.\nFor an empty product or sum below use one or zero, respectively.\n\nChoose integers $c_j$ for $2\\le j\\le m-1$ with\n\\[\n \\gamma_{j-1}\\ge c_j\\ge\\gamma_j.\n\\]\nDefine\n\\[\n p=\\gamma_0-\\gamma_1,\\quad s_j=c_j-\\gamma_j,\\quad\n S=\\sum_{j=2}^{m-1}s_j,\\quad k=p-S,\\quad\n b_j=\\gamma_1-c_j+j,\\quad a_j=b_j+s_j=\\gamma_1-\\gamma_j+j.\n\\]\nAssume $k\\ge0$. Each $b_j\\ge j\\ge2$.\n\nLet $w$ be a unit vector of weight\n\\[\n (\\gamma_0-S,\\gamma_1,c_2,\\ldots,c_{m-1})\n\\]\nhighest for the Levi on rows $1,\\ldots,m-1$; branching gives a unique\nsuch line. It has $H$-weight $k$.\n\nFor integers $b,d\\ge0$ with $b+d\\le k$, put\n\\[\n h=k-b-d,\\qquad v_b=F^bw,\\qquad z_d=WF^dw.\n\\]\n\nAlso\n$WF^d=(-E)^dW$ and $E^*=F$, whence\n\\[\n \\langle WF^dw,F^{k-d}w\\rangle\n =(-1)^d\\langle Ww,F^kw\\rangle.\n\\]",
+          "locator": "Ian Xiao, A root-string moment proof of branching nonvanishing, p. 4, Finish the changed-Levi statement, unnumbered overlap identity; hypotheses pp. 1–2",
+          "url": "https://raw.githubusercontent.com/Alphabeta-Math/foulkes-parabolic-lean/28c7b0d0a89b0d789460d0dcf6c90b8c47be669d/english/general-branching-overlap.pdf#page=4"
+        },
+        "kind": "theorem",
+        "main": true,
+        "portal": null,
+        "deps": [],
+        "external": [
+          "SlTwoWeylRootConjugation",
+          "WeylHermitianForm",
+          "MatrixUnitProducts",
+          "FirstAxisWeylWord",
+          "WeylDifferential",
+          "MatrixTangentExponential",
+          "ComoduleOperatorExponential",
+          "ExponentialUnitCoercion"
+        ]
+      },
+      {
+        "id": "AdmissibleBranchParameters",
+        "title": "Converse parametrization of admissible same-tail branch pairs",
+        "article": {
+          "statement": "All indices for $GL_m$ are zero based. Let $\\gamma_0\\ge\\cdots\\ge\n\\gamma_{m-1}\\ge0$ be integers, $m\\ge2$, and let $V=L_\\gamma$ carry a\npositive $U(m)$-invariant Hermitian form, with $E_{ij}^*=E_{ji}$. Put\n$F=E_{10}$, $E=E_{01}$, $H=E_{00}-E_{11}$, and\n\\[\n W=\\exp(F)\\exp(-E)\\exp(F).\n\\]\nOn the first two coordinates $W$ is the unitary matrix\n$\\left(\\begin{smallmatrix}0&-1\\\\1&0\\end{smallmatrix}\\right)$.\nFor an empty product or sum below use one or zero, respectively.\n\nChoose integers $c_j$ for $2\\le j\\le m-1$ with\n\\[\n \\gamma_{j-1}\\ge c_j\\ge\\gamma_j.\n\\]\nDefine\n\\[\n p=\\gamma_0-\\gamma_1,\\quad s_j=c_j-\\gamma_j,\\quad\n S=\\sum_{j=2}^{m-1}s_j,\\quad k=p-S,\\quad\n b_j=\\gamma_1-c_j+j,\\quad a_j=b_j+s_j=\\gamma_1-\\gamma_j+j.\n\\]\nAssume $k\\ge0$. Each $b_j\\ge j\\ge2$.\n\nOrder the coordinates as $1,2,\\ldots,m-1,0$. Then $F$ becomes the\nmatrix unit $E_{1m}$ in one-based notation. Apply Molev's explicit\nbranching construction [1, Theorem 2.1, Lemma 2.6, Theorem 2.7,\nLemma 2.13]. Write $\\xi_B$ for its highest vector of Levi type\n$(B,c_2,\\ldots,c_{m-1})$, where $\\gamma_1\\le B\\le\\gamma_0$.\n\nConversely, any admissible source branch\n$(B,c_2,\\ldots)$ and target branch $(D,c_2,\\ldots)$ has\n$b=B-\\gamma_1$, $d=D-\\gamma_1$ and\n$h=p-S-b-d$. Thus $h\\ge0$ is exactly the theorem's inequality.",
+          "locator": "Ian Xiao, A root-string moment proof of branching nonvanishing, p. 4, Finish the changed-Levi statement, final paragraph; branching range p. 2 and conventions p. 1",
+          "url": "https://raw.githubusercontent.com/Alphabeta-Math/foulkes-parabolic-lean/28c7b0d0a89b0d789460d0dcf6c90b8c47be669d/english/general-branching-overlap.pdf#page=4"
+        },
+        "kind": "theorem",
+        "main": true,
+        "portal": null,
+        "deps": [],
+        "external": [
+          "InterlacingMembership",
+          "WeylRestrictionDecomposition",
+          "WeylTorusSwap"
+        ]
+      },
+      {
+        "id": "RankFourUnitVectorOverlap",
+        "title": "Full-flag regression for highest weight (8, 2, 1, 0) and tail (2, 1)",
+        "article": {
+          "statement": "All indices for $GL_m$ are zero based. Let $\\gamma_0\\ge\\cdots\\ge\n\\gamma_{m-1}\\ge0$ be integers, $m\\ge2$, and let $V=L_\\gamma$ carry a\npositive $U(m)$-invariant Hermitian form, with $E_{ij}^*=E_{ji}$. Put\n$F=E_{10}$, $E=E_{01}$, $H=E_{00}-E_{11}$, and\n\\[\n W=\\exp(F)\\exp(-E)\\exp(F).\n\\]\nOn the first two coordinates $W$ is the unitary matrix\n$\\left(\\begin{smallmatrix}0&-1\\\\1&0\\end{smallmatrix}\\right)$.\nFor an empty product or sum below use one or zero, respectively.\n\nChoose integers $c_j$ for $2\\le j\\le m-1$ with\n\\[\n \\gamma_{j-1}\\ge c_j\\ge\\gamma_j.\n\\]\nDefine\n\\[\n p=\\gamma_0-\\gamma_1,\\quad s_j=c_j-\\gamma_j,\\quad\n S=\\sum_{j=2}^{m-1}s_j,\\quad k=p-S,\\quad\n b_j=\\gamma_1-c_j+j,\\quad a_j=b_j+s_j=\\gamma_1-\\gamma_j+j.\n\\]\nAssume $k\\ge0$. Each $b_j\\ge j\\ge2$.\n\nLet $w$ be a unit vector of weight\n\\[\n (\\gamma_0-S,\\gamma_1,c_2,\\ldots,c_{m-1})\n\\]\nhighest for the Levi on rows $1,\\ldots,m-1$; branching gives a unique\nsuch line. It has $H$-weight $k$.\n\nIn the full-flag regression $\\gamma=(8,2,1,0)$ with common tail $(2,1)$,\nwe have $p=6$, $S=2$, $k=4$, $(b_2,b_3)=(2,4)$, and (6) gives\n$\\langle Ww,F^4w\\rangle=90$ for unit $w$.",
+          "locator": "Ian Xiao, A root-string moment proof of branching nonvanishing, p. 4, Scope and regression, unit-vector example using equation (6); conventions p. 1",
+          "url": "https://raw.githubusercontent.com/Alphabeta-Math/foulkes-parabolic-lean/28c7b0d0a89b0d789460d0dcf6c90b8c47be669d/english/general-branching-overlap.pdf#page=4"
+        },
+        "kind": "theorem",
+        "main": true,
+        "portal": null,
+        "deps": [
+          "InitialWeylRootPowerOverlap"
+        ],
+        "external": []
+      }
+    ],
+    "external": [
+      {
+        "id": "ForwardDifferenceExpansion",
+        "repository": "https://github.com/leanprover-community/mathlib4",
+        "revision": "048fffa1dbcd080d3058fab41d8c188168595c22",
+        "license": "Apache-2.0",
+        "declaration": "fwdDiff_iter_eq_sum_shift; Polynomial.fwdDiff_iter_eq_zero_of_degree_lt; Polynomial.fwdDiff_iter_degree_eq_factorial",
+        "url": "https://github.com/leanprover-community/mathlib4/blob/048fffa1dbcd080d3058fab41d8c188168595c22/Mathlib/Algebra/Group/ForwardDiff.lean#L137-L268",
+        "usage": "Import Mathlib.Algebra.Group.ForwardDiff. Adapt the unit-step expansion at zero to ℂ. The expansion works on an additive commutative monoid with values in an additive commutative group. The two polynomial theorems require a commutative ring and handle natDegree below and equal to the order. Multiply by (-1)^S to obtain the article’s sign and use coeff S in the equal-degree case."
+      },
+      {
+        "id": "VandermondeSum",
+        "repository": "https://github.com/leanprover-community/mathlib4",
+        "revision": "048fffa1dbcd080d3058fab41d8c188168595c22",
+        "license": "Apache-2.0",
+        "declaration": "Nat.add_choose_eq",
+        "url": "https://github.com/leanprover-community/mathlib4/blob/048fffa1dbcd080d3058fab41d8c188168595c22/Mathlib/Data/Nat/Choose/Vandermonde.lean#L28",
+        "usage": "Import Mathlib.Data.Nat.Choose.Vandermonde. Direct Vandermonde over naturals for all m, n, k, expressed on Finset.antidiagonal k. Reindex by i ↦ (i,k-i) for the Alphabeta range statement."
+      },
+      {
+        "id": "RisingFactorialProduct",
+        "repository": "https://github.com/leanprover-community/mathlib4",
+        "revision": "048fffa1dbcd080d3058fab41d8c188168595c22",
+        "license": "Apache-2.0",
+        "declaration": "Nat.ascFactorial_eq_prod_range",
+        "url": "https://github.com/leanprover-community/mathlib4/blob/048fffa1dbcd080d3058fab41d8c188168595c22/Mathlib/Data/Nat/Factorial/BigOperators.lean#L51",
+        "usage": "Import Mathlib.Data.Nat.Factorial.BigOperators. For natural base and length, use the product over range directly. The Alphabeta indeterminate has its polynomial form via ascPochhammer."
+      },
+      {
+        "id": "RisingFactorialSplit",
+        "repository": "https://github.com/leanprover-community/mathlib4",
+        "revision": "048fffa1dbcd080d3058fab41d8c188168595c22",
+        "license": "Apache-2.0",
+        "declaration": "Nat.ascFactorial_mul_ascFactorial; Nat.ascFactorial_pos",
+        "url": "https://github.com/leanprover-community/mathlib4/blob/048fffa1dbcd080d3058fab41d8c188168595c22/Mathlib/Data/Nat/Factorial/Basic.lean#L246-L322",
+        "usage": "Import Mathlib.Data.Nat.Factorial.Basic. Split n.ascFactorial (l+k) at l, and prove positive denominators by writing each positive natural base as n+1. Cast the multiplication identities to ℂ before division."
+      },
+      {
+        "id": "FactorialRecursion",
+        "repository": "https://github.com/leanprover-community/mathlib4",
+        "revision": "048fffa1dbcd080d3058fab41d8c188168595c22",
+        "license": "Apache-2.0",
+        "declaration": "Nat.factorial_succ",
+        "url": "https://github.com/leanprover-community/mathlib4/blob/048fffa1dbcd080d3058fab41d8c188168595c22/Mathlib/Data/Nat/Factorial/Basic.lean#L56",
+        "usage": "Import Mathlib.Data.Nat.Factorial.Basic. Expand consecutive factorials only after the interlacing and B<γ₀ bounds have justified the natural arguments."
+      },
+      {
+        "id": "RootMomentRecursions",
+        "repository": "https://github.com/leanprover-community/mathlib4",
+        "revision": "048fffa1dbcd080d3058fab41d8c188168595c22",
+        "license": "Apache-2.0",
+        "declaration": "Nat.ascFactorial_succ; Nat.descFactorial_succ",
+        "url": "https://github.com/leanprover-community/mathlib4/blob/048fffa1dbcd080d3058fab41d8c188168595c22/Mathlib/Data/Nat/Factorial/Basic.lean#L208-L341",
+        "usage": "Import Mathlib.Data.Nat.Factorial.Basic. Iterate the one-step norm ratio over a symbolic ℓ≤p. The descending recursion uses natural subtraction, justified by the same bound."
+      },
+      {
+        "id": "FallingFactorialCancellation",
+        "repository": "https://github.com/leanprover-community/mathlib4",
+        "revision": "048fffa1dbcd080d3058fab41d8c188168595c22",
+        "license": "Apache-2.0",
+        "declaration": "Nat.factorial_mul_descFactorial",
+        "url": "https://github.com/leanprover-community/mathlib4/blob/048fffa1dbcd080d3058fab41d8c188168595c22/Mathlib/Data/Nat/Factorial/Basic.lean#L402",
+        "usage": "Import Mathlib.Data.Nat.Factorial.Basic. For k≤p, (p-k)! times p.descFactorial k is p!. Use p-k=S before casting and cancel S! in the signed endpoint evaluation."
+      },
+      {
+        "id": "PochhammerPolynomial",
+        "repository": "https://github.com/leanprover-community/mathlib4",
+        "revision": "048fffa1dbcd080d3058fab41d8c188168595c22",
+        "license": "Apache-2.0",
+        "declaration": "monic_ascPochhammer; ascPochhammer_nat_eq_natCast_ascFactorial; ascPochhammer_natDegree",
+        "url": "https://github.com/leanprover-community/mathlib4/blob/048fffa1dbcd080d3058fab41d8c188168595c22/Mathlib/RingTheory/Polynomial/Pochhammer.lean#L66-L176",
+        "usage": "Import Mathlib.RingTheory.Polynomial.Pochhammer. Use the monic rising-factorial polynomial of degree s and its natural evaluation formula. The evaluation needs a semiring, and the monicity and degree theorems need a nontrivial semiring without zero divisors. Instantiate at ℂ."
+      },
+      {
+        "id": "PolynomialShiftDegree",
+        "repository": "https://github.com/leanprover-community/mathlib4",
+        "revision": "048fffa1dbcd080d3058fab41d8c188168595c22",
+        "license": "Apache-2.0",
+        "declaration": "Polynomial.natDegree_comp",
+        "url": "https://github.com/leanprover-community/mathlib4/blob/048fffa1dbcd080d3058fab41d8c188168595c22/Mathlib/Algebra/Polynomial/Degree/Lemmas.lean#L372",
+        "usage": "Import Mathlib.Algebra.Polynomial.Degree.Lemmas. Over a semiring without zero divisors, composition has multiplicative natural degree. Apply to an affine shift of X, which has degree one over ℂ."
+      },
+      {
+        "id": "PolynomialMonicShift",
+        "repository": "https://github.com/leanprover-community/mathlib4",
+        "revision": "048fffa1dbcd080d3058fab41d8c188168595c22",
+        "license": "Apache-2.0",
+        "declaration": "Polynomial.Monic.comp_X_add_C",
+        "url": "https://github.com/leanprover-community/mathlib4/blob/048fffa1dbcd080d3058fab41d8c188168595c22/Mathlib/Algebra/Polynomial/Monic.lean#L128",
+        "usage": "Import Mathlib.Algebra.Polynomial.Monic. Shift a monic polynomial by a scalar without changing its leading coefficient. Apply over ℂ and then form the product and divide by the nonzero constant."
+      },
+      {
+        "id": "PolynomialDerivativeSum",
+        "repository": "https://github.com/leanprover-community/mathlib4",
+        "revision": "048fffa1dbcd080d3058fab41d8c188168595c22",
+        "license": "Apache-2.0",
+        "declaration": "Polynomial.iterate_derivative_sum; Polynomial.iterate_derivative_C_mul; Polynomial.iterate_derivative_X_pow_eq_C_mul",
+        "url": "https://github.com/leanprover-community/mathlib4/blob/048fffa1dbcd080d3058fab41d8c188168595c22/Mathlib/Algebra/Polynomial/Derivative.lean#L135-L519",
+        "usage": "Import Mathlib.Algebra.Polynomial.Derivative. Use these semiring identities on finite symbolic sums and monomials; the kth derivative multiplies by the falling factorial and shifts the power by k."
+      },
+      {
+        "id": "PolynomialDerivativeLeibniz",
+        "repository": "https://github.com/leanprover-community/mathlib4",
+        "revision": "048fffa1dbcd080d3058fab41d8c188168595c22",
+        "license": "Apache-2.0",
+        "declaration": "Polynomial.iterate_derivative_mul; Polynomial.iterate_derivative_X_add_pow",
+        "url": "https://github.com/leanprover-community/mathlib4/blob/048fffa1dbcd080d3058fab41d8c188168595c22/Mathlib/Algebra/Polynomial/Derivative.lean#L306-L534",
+        "usage": "Import Mathlib.Algebra.Polynomial.Derivative. Use iterated Leibniz and derivative of (X+C c)^n on the right side of the irreducible polynomial equality, with c=1 and evaluation at -1. The shifted-power formula is over a commutative semiring."
+      },
+      {
+        "id": "MatrixUnitProducts",
+        "repository": "https://github.com/leanprover-community/mathlib4",
+        "revision": "048fffa1dbcd080d3058fab41d8c188168595c22",
+        "license": "Apache-2.0",
+        "declaration": "Matrix.single_mul_single_same; Matrix.single_mul_single_of_ne",
+        "url": "https://github.com/leanprover-community/mathlib4/blob/048fffa1dbcd080d3058fab41d8c188168595c22/Mathlib/Data/Matrix/Basis.lean#L332-L347",
+        "usage": "Import Mathlib.Data.Matrix.Basis. Direct for Fin m and complex entries. Product requires decidable indices and a finite middle index. Split on equality of middle indices to obtain the exact Lie brackets, Weyl block and square-zero root matrices."
+      },
+      {
+        "id": "OrthogonalComplement",
+        "repository": "https://github.com/leanprover-community/mathlib4",
+        "revision": "048fffa1dbcd080d3058fab41d8c188168595c22",
+        "license": "Apache-2.0",
+        "declaration": "Submodule.isCompl_orthogonal",
+        "url": "https://github.com/leanprover-community/mathlib4/blob/048fffa1dbcd080d3058fab41d8c188168595c22/Mathlib/Analysis/InnerProductSpace/Projection/Basic.lean#L96",
+        "usage": "Import Mathlib.Analysis.InnerProductSpace.Projection.Basic. For a submodule with HasOrthogonalProjection in an inner-product space over RCLike, obtain the actual orthogonal complement. Finite dimension supplies the projection instance. Prove invariance of the complement using E*=F and H*=H, then split inductively."
+      },
+      {
+        "id": "RationalWeylModel",
+        "repository": "https://github.com/TauCetiProject/TauCeti",
+        "revision": "b2350004c40546f72a9ed4f47921b94b9517174e",
+        "license": "Apache-2.0",
+        "declaration": "TauCeti.rationalWeylRep; TauCeti.rationalWeylRep_apply; TauCeti.isIrreducible_rationalWeylRep",
+        "url": "https://github.com/TauCetiProject/TauCeti/blob/b2350004c40546f72a9ed4f47921b94b9517174e/TauCeti/RepresentationTheory/ClassicalGroups/WeylModule/Rational.lean#L94-L187",
+        "usage": "Import TauCeti.RepresentationTheory.ClassicalGroups.WeylModule.Rational. Use the actual determinant-twisted Weyl submodule for the dominant weight. The construction requires a commutative ℚ-algebra and irreducibility is for a field with the stated ℚ-algebra structure. Work over ℂ and retain the nonnegative integral highest weight so the determinant character is polynomial."
+      },
+      {
+        "id": "WeylModelRationality",
+        "repository": "https://github.com/TauCetiProject/TauCeti",
+        "revision": "b2350004c40546f72a9ed4f47921b94b9517174e",
+        "license": "Apache-2.0",
+        "declaration": "TauCeti.isPolynomialRep_weylRepOfShape; TauCeti.isRationalRep_rationalWeylRep",
+        "url": "https://github.com/TauCetiProject/TauCeti/blob/b2350004c40546f72a9ed4f47921b94b9517174e/TauCeti/RepresentationTheory/ClassicalGroups/WeylModule/Rationality.lean#L45-L55",
+        "usage": "Import TauCeti.RepresentationTheory.ClassicalGroups.WeylModule.Rationality. The shape representation is polynomial over ℂ. The determinant-twisted dominant-weight model is rational, giving the actual differential. For polynomiality of the twist use a nonnegative determinant exponent."
+      },
+      {
+        "id": "PolynomialDeterminantTwist",
+        "repository": "https://github.com/TauCetiProject/TauCeti",
+        "revision": "b2350004c40546f72a9ed4f47921b94b9517174e",
+        "license": "Apache-2.0",
+        "declaration": "TauCeti.isPolynomialRep_detPowerRep_of_nonneg; TauCeti.IsPolynomialRep.tprod",
+        "url": "https://github.com/TauCetiProject/TauCeti/blob/b2350004c40546f72a9ed4f47921b94b9517174e/TauCeti/RepresentationTheory/ClassicalGroups/Rational.lean#L356-L381",
+        "usage": "Import TauCeti.RepresentationTheory.ClassicalGroups.Rational. The complex determinant power is polynomial for an integer exponent ≥0. Tensor with the polynomial Weyl shape, then transfer across the equivalence to the character twist."
+      },
+      {
+        "id": "WeylTensorTwistEquivalence",
+        "repository": "https://github.com/TauCetiProject/TauCeti",
+        "revision": "b2350004c40546f72a9ed4f47921b94b9517174e",
+        "license": "Apache-2.0",
+        "declaration": "TauCeti.tprodEquivRationalWeylRep",
+        "url": "https://github.com/TauCetiProject/TauCeti/blob/b2350004c40546f72a9ed4f47921b94b9517174e/TauCeti/RepresentationTheory/ClassicalGroups/WeylModule/Rational.lean#L132",
+        "usage": "Import TauCeti.RepresentationTheory.ClassicalGroups.WeylModule.Rational. The determinant-representation tensor the shape is equivalent to the determinant-twisted Weyl action over a commutative ℚ-algebra. Use this with polynomiality of both factors and surjectivity of the intertwiner."
+      },
+      {
+        "id": "PolynomialityTransport",
+        "repository": "https://github.com/TauCetiProject/TauCeti",
+        "revision": "b2350004c40546f72a9ed4f47921b94b9517174e",
+        "license": "Apache-2.0",
+        "declaration": "TauCeti.IsPolynomialRep.isRationalRep; TauCeti.IsPolynomialRep.of_surjective",
+        "url": "https://github.com/TauCetiProject/TauCeti/blob/b2350004c40546f72a9ed4f47921b94b9517174e/TauCeti/RepresentationTheory/ClassicalGroups/Rational.lean#L218-L226",
+        "usage": "Import TauCeti.RepresentationTheory.ClassicalGroups.Rational. On GL(Fin n) ℂ, use polynomial ⇒ rational for an arbitrary given module and the surjective intertwining map to transfer polynomiality of the canonical tensor model."
+      },
+      {
+        "id": "HighestWeightEquivalence",
+        "repository": "https://github.com/TauCetiProject/TauCeti",
+        "revision": "b2350004c40546f72a9ed4f47921b94b9517174e",
+        "license": "Apache-2.0",
+        "declaration": "TauCeti.IsRationalRep.nonempty_equiv_of_highestWeightVector",
+        "url": "https://github.com/TauCetiProject/TauCeti/blob/b2350004c40546f72a9ed4f47921b94b9517174e/TauCeti/RepresentationTheory/ClassicalGroups/Weight/HighestWeight.lean#L373",
+        "usage": "Import TauCeti.RepresentationTheory.ClassicalGroups.Weight.HighestWeight. Compare an arbitrary given irreducible polynomial GL representation with the canonical one as rational representations. Each form-independent hypothesis is needed: the two modules have nonzero vectors of the same integral torus weight fixed by every upper transvection. If starting with Lie highest vectors, prove fixation via the root exponential comparison."
+      },
+      {
+        "id": "WeylHighestWeightMultiplicity",
+        "repository": "https://github.com/TauCetiProject/TauCeti",
+        "revision": "b2350004c40546f72a9ed4f47921b94b9517174e",
+        "license": "Apache-2.0",
+        "declaration": "TauCeti.finrank_weightSpace_rationalWeylRep_self",
+        "url": "https://github.com/TauCetiProject/TauCeti/blob/b2350004c40546f72a9ed4f47921b94b9517174e/TauCeti/RepresentationTheory/ClassicalGroups/WeylModule/Weight/Multiplicity.lean#L71",
+        "usage": "Import TauCeti.RepresentationTheory.ClassicalGroups.WeylModule.Weight.Multiplicity. Direct one-dimensional torus highest-weight space in the complex rational Weyl module for a dominant weight. Apply to the interlacing summand before taking its image."
+      },
+      {
+        "id": "WeylHighestTransvection",
+        "repository": "https://github.com/TauCetiProject/TauCeti",
+        "revision": "b2350004c40546f72a9ed4f47921b94b9517174e",
+        "license": "Apache-2.0",
+        "declaration": "TauCeti.weightSpace_rationalWeylRep_self_ne_bot; TauCeti.rationalWeylRep_apply_transvectionUnit_eq_self",
+        "url": "https://github.com/TauCetiProject/TauCeti/blob/b2350004c40546f72a9ed4f47921b94b9517174e/TauCeti/RepresentationTheory/ClassicalGroups/WeylModule/Weight/HighestWeight.lean#L82-L112",
+        "usage": "Import TauCeti.RepresentationTheory.ClassicalGroups.WeylModule.Weight.HighestWeight. Take a nonzero vector of the top torus weight. Over ℂ each vector of that weight is fixed by all upper transvections for i<j and c∈ℂ. Differentiate to get matrix-unit highest conditions."
+      },
+      {
+        "id": "WeylRestrictionDecomposition",
+        "repository": "https://github.com/TauCetiProject/TauCeti",
+        "revision": "b2350004c40546f72a9ed4f47921b94b9517174e",
+        "license": "Apache-2.0",
+        "declaration": "TauCeti.nonempty_equiv_rationalWeylRep_comp_glBlockSucc",
+        "url": "https://github.com/TauCetiProject/TauCeti/blob/b2350004c40546f72a9ed4f47921b94b9517174e/TauCeti/RepresentationTheory/ClassicalGroups/Branching/Decomposition.lean#L65",
+        "usage": "Import TauCeti.RepresentationTheory.ClassicalGroups.Branching.Decomposition. For l : DominantWeight (n+1), the actual complex representation restricted to diag(g,1) is equivalent to the direct sum over interlacing weights. Reindex coordinates 1,…,m−1,0. Use exhaustion to identify all admissible highest lines."
+      },
+      {
+        "id": "WeylBranchMultiplicity",
+        "repository": "https://github.com/TauCetiProject/TauCeti",
+        "revision": "b2350004c40546f72a9ed4f47921b94b9517174e",
+        "license": "Apache-2.0",
+        "declaration": "TauCeti.finrank_intertwiningMap_rationalWeylRep_comp_glBlockSucc; TauCeti.existsUnique_subrepresentation_rationalWeylRep_comp_glBlockSucc",
+        "url": "https://github.com/TauCetiProject/TauCeti/blob/b2350004c40546f72a9ed4f47921b94b9517174e/TauCeti/RepresentationTheory/ClassicalGroups/Branching/Canonical.lean#L43-L83",
+        "usage": "Import TauCeti.RepresentationTheory.ClassicalGroups.Branching.Canonical. The complex intertwiner space for dominant l of rank n+1 and μ of rank n has dimension 1 or 0 according to interlacing. Given interlacing, there is a unique isomorphic subrepresentation. Its highest line still comes from the one-dimensional top weight space of the constituent."
+      },
+      {
+        "id": "InterlacingMembership",
+        "repository": "https://github.com/TauCetiProject/TauCeti",
+        "revision": "b2350004c40546f72a9ed4f47921b94b9517174e",
+        "license": "Apache-2.0",
+        "declaration": "TauCeti.mem_interlacingWeights",
+        "url": "https://github.com/TauCetiProject/TauCeti/blob/b2350004c40546f72a9ed4f47921b94b9517174e/TauCeti/RepresentationTheory/ClassicalGroups/GelfandTsetlin/Count.lean#L132",
+        "usage": "Import TauCeti.RepresentationTheory.ClassicalGroups.GelfandTsetlin.Count. Use both directions of the exact membership test for the two dominant weights to match the specified tail and the first component range. Preserve the rank-two empty tail."
+      },
+      {
+        "id": "WeylWeightDifferential",
+        "repository": "https://github.com/TauCetiProject/TauCeti",
+        "revision": "b2350004c40546f72a9ed4f47921b94b9517174e",
+        "license": "Apache-2.0",
+        "declaration": "TauCeti.IsRationalRep.differential_single_apply_eq_zero; TauCeti.IsRationalRep.differential_single_self_apply_of_mem_weightSpace",
+        "url": "https://github.com/TauCetiProject/TauCeti/blob/b2350004c40546f72a9ed4f47921b94b9517174e/TauCeti/RepresentationTheory/ClassicalGroups/Weight/Differential.lean#L92-L114",
+        "usage": "Import TauCeti.RepresentationTheory.ClassicalGroups.Weight.Differential. For a rational action, the off-diagonal unit kills a vector fixed by every transvection on that root. For a vector of integral torus weight l, the diagonal unit acts by l(i). Use for the Levi highest conditions and the H-weight."
+      },
+      {
+        "id": "WeylDifferential",
+        "repository": "https://github.com/TauCetiProject/TauCeti",
+        "revision": "b2350004c40546f72a9ed4f47921b94b9517174e",
+        "license": "Apache-2.0",
+        "declaration": "TauCeti.IsRationalRep.differential; TauCeti.IsRationalRep.differential_apply; TauCeti.IsRationalRep.lieModuleEquivOfEquiv; TauCeti.IsRationalRep.basePointsRepresentation_comodule_eq_pointsMulEquiv",
+        "url": "https://github.com/TauCetiProject/TauCeti/blob/b2350004c40546f72a9ed4f47921b94b9517174e/TauCeti/RepresentationTheory/ClassicalGroups/Differential/Basic.lean#L196-L429",
+        "usage": "Import TauCeti.RepresentationTheory.ClassicalGroups.Differential.Basic. Use the actual differential of a complex rational GL representation on its complex module. It is the comodule differential at the associated tangent matrix. An equivalence of two rational group representations is an equivalence of the differentiated actions, and a comodule point acts by its matching GL matrix."
+      },
+      {
+        "id": "BlockRestrictionDifferential",
+        "repository": "https://github.com/TauCetiProject/TauCeti",
+        "revision": "b2350004c40546f72a9ed4f47921b94b9517174e",
+        "license": "Apache-2.0",
+        "declaration": "TauCeti.IsRationalRep.differential_comp_glBlockSucc",
+        "url": "https://github.com/TauCetiProject/TauCeti/blob/b2350004c40546f72a9ed4f47921b94b9517174e/TauCeti/RepresentationTheory/ClassicalGroups/Branching/Differential.lean#L65",
+        "usage": "Import TauCeti.RepresentationTheory.ClassicalGroups.Branching.Differential. A rational complex action restricted along the standard diag(g,1) differentiates to the upper-left Lie block via Fin.castSuccEmb. Reindex to the Levi omitting row 0."
+      },
+      {
+        "id": "WeylHermitianForm",
+        "repository": "https://github.com/TauCetiProject/TauCeti",
+        "revision": "b2350004c40546f72a9ed4f47921b94b9517174e",
+        "license": "Apache-2.0",
+        "declaration": "TauCeti.weylForm; TauCeti.isSymm_weylForm; TauCeti.weylForm_apply_self_pos; TauCeti.separatingRight_weylForm; TauCeti.weylForm_rationalWeylRep_apply",
+        "url": "https://github.com/TauCetiProject/TauCeti/blob/b2350004c40546f72a9ed4f47921b94b9517174e/TauCeti/RepresentationTheory/ClassicalGroups/WeylModule/ContravariantForm.lean#L46-L73",
+        "usage": "Import TauCeti.RepresentationTheory.ClassicalGroups.WeylModule.ContravariantForm. The form is sesquilinear with conjugate-linear first variable over RCLike and is Hermitian, strictly positive on each nonzero vector, and separating. Its group adjoint is the action of star g. This gives unitary invariance and can be differentiated along real root parameters to obtain dρ(Eij)*=dρ(Eji)."
+      },
+      {
+        "id": "UnitaryRestrictionIrreducible",
+        "repository": "https://github.com/TauCetiProject/TauCeti",
+        "revision": "b2350004c40546f72a9ed4f47921b94b9517174e",
+        "license": "Apache-2.0",
+        "declaration": "TauCeti.IsRationalRep.isIrreducible_comp_toUnits_iff",
+        "url": "https://github.com/TauCetiProject/TauCeti/blob/b2350004c40546f72a9ed4f47921b94b9517174e/TauCeti/RepresentationTheory/ClassicalGroups/UnitaryTrick.lean#L128",
+        "usage": "Import TauCeti.RepresentationTheory.ClassicalGroups.UnitaryTrick. Irreducibility of the actual rational complex GL representation and its restriction to U(n) are equivalent. Apply before comparing two unitary-invariant Hermitian forms."
+      },
+      {
+        "id": "ContravariantFormScalar",
+        "repository": "https://github.com/TauCetiProject/TauCeti",
+        "revision": "b2350004c40546f72a9ed4f47921b94b9517174e",
+        "license": "Apache-2.0",
+        "declaration": "Representation.exists_forall_apply_eq_mul_apply",
+        "url": "https://github.com/TauCetiProject/TauCeti/blob/b2350004c40546f72a9ed4f47921b94b9517174e/TauCeti/RepresentationTheory/ContravariantForm.lean#L82",
+        "usage": "Import TauCeti.RepresentationTheory.ContravariantForm. For a finite-dimensional irreducible representation over an algebraically closed star field with the source’s group and semilinear structure, any contravariant form is a scalar multiple of a separating contravariant one. On U(n), group star is inverse, so the two invariant forms satisfy both adjoint hypotheses. Positive definiteness makes the scalar positive real and unit-normalized pairings cancel it."
+      },
+      {
+        "id": "GelfandTsetlinLines",
+        "repository": "https://github.com/TauCetiProject/TauCeti",
+        "revision": "b2350004c40546f72a9ed4f47921b94b9517174e",
+        "license": "Apache-2.0",
+        "declaration": "TauCeti.gtLine_succ; TauCeti.finrank_gtLine",
+        "url": "https://github.com/TauCetiProject/TauCeti/blob/b2350004c40546f72a9ed4f47921b94b9517174e/TauCeti/RepresentationTheory/ClassicalGroups/GelfandTsetlin/Line.lean#L130-L143",
+        "usage": "Import TauCeti.RepresentationTheory.ClassicalGroups.GelfandTsetlin.Line. For a pattern of the given dominant top weight, the line is obtained through an intertwiner at a successor step and is one dimensional over ℂ. Use prefix patterns inside the interlacing branch to locate the canonical highest-vector family."
+      },
+      {
+        "id": "GelfandTsetlinUnitBasis",
+        "repository": "https://github.com/TauCetiProject/TauCeti",
+        "revision": "b2350004c40546f72a9ed4f47921b94b9517174e",
+        "license": "Apache-2.0",
+        "declaration": "TauCeti.gtBasis_mem_gtLine; TauCeti.weylForm_gtBasis_self",
+        "url": "https://github.com/TauCetiProject/TauCeti/blob/b2350004c40546f72a9ed4f47921b94b9517174e/TauCeti/RepresentationTheory/ClassicalGroups/GelfandTsetlin/Basis.lean#L165-L177",
+        "usage": "Import TauCeti.RepresentationTheory.ClassicalGroups.GelfandTsetlin.Basis. Use the complex GT basis vectors in their stated lines as unit reference vectors to express the norm of an explicitly normalized Molev vector as the squared modulus of its scalar. The scalar itself must be computed from the explicit root operators."
+      },
+      {
+        "id": "FirstAxisWeylWord",
+        "repository": "https://github.com/TauCetiProject/TauCeti",
+        "revision": "b2350004c40546f72a9ed4f47921b94b9517174e",
+        "license": "Apache-2.0",
+        "declaration": "TauCeti.transvectionWeylElement_def; TauCeti.coe_transvectionUnit_eq_one_add_single",
+        "url": "https://github.com/TauCetiProject/TauCeti/blob/b2350004c40546f72a9ed4f47921b94b9517174e/TauCeti/LinearAlgebra/Matrix/GeneralLinearGroup/Transvection.lean#L161-L280",
+        "usage": "Import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Transvection. Use indices i=1, j=0, with distinct indices, over the complex matrices. The word is lower(1) upper(-1) lower(1), with the exact article block through the matrix-unit products."
+      },
+      {
+        "id": "WeylTorusSwap",
+        "repository": "https://github.com/TauCetiProject/TauCeti",
+        "revision": "b2350004c40546f72a9ed4f47921b94b9517174e",
+        "license": "Apache-2.0",
+        "declaration": "TauCeti.transvectionWeylElement_mul_diagGL_mul_inv",
+        "url": "https://github.com/TauCetiProject/TauCeti/blob/b2350004c40546f72a9ed4f47921b94b9517174e/TauCeti/LinearAlgebra/Matrix/GeneralLinearGroup/Transvection.lean#L618",
+        "usage": "Import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Transvection. Given unequal indices i,j : Fin N, conjugation interchanges those entries of a diagonal unit matrix and fixes other entries. Apply the rational group action to swap the first two weight entries."
+      },
+      {
+        "id": "WeylLeviRootTransport",
+        "repository": "https://github.com/TauCetiProject/TauCeti",
+        "revision": "b2350004c40546f72a9ed4f47921b94b9517174e",
+        "license": "Apache-2.0",
+        "declaration": "TauCeti.transvectionWeylElement_mul_transvectionUnit_mul_inv_left; TauCeti.transvectionWeylElement_mul_transvectionUnit_mul_inv_right; TauCeti.transvectionWeylElement_mul_transvectionUnit_mul_inv_of_ne",
+        "url": "https://github.com/TauCetiProject/TauCeti/blob/b2350004c40546f72a9ed4f47921b94b9517174e/TauCeti/LinearAlgebra/Matrix/GeneralLinearGroup/Transvection.lean#L463-L535",
+        "usage": "Import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Transvection. Use the left-index, right-index and disjoint-index conjugation identities under their distinctness hypotheses. With i=1 and j=0 the relevant source positives have indices 1 through m−1, and the resulting target positives have indices 0,2,…,m−1. Differentiate the signed transvection action."
+      },
+      {
+        "id": "MatrixTangentExponential",
+        "repository": "https://github.com/TauCetiProject/TauCeti",
+        "revision": "b2350004c40546f72a9ed4f47921b94b9517174e",
+        "license": "Apache-2.0",
+        "declaration": "TauCeti.GeneralLinear.exists_iterate_leftInvariantDerivation_eq_zero; TauCeti.GeneralLinear.pointsMulEquiv_expPoint",
+        "url": "https://github.com/TauCetiProject/TauCeti/blob/b2350004c40546f72a9ed4f47921b94b9517174e/TauCeti/Algebra/AlgebraicGroup/GeneralLinear/Unipotent/Exponential.lean#L77-L130",
+        "usage": "Import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Unipotent.Exponential. A nilpotent tangent matrix gives a pointwise locally nilpotent invariant derivation. With both base and coordinate algebra carrying the indicated rational structures, pointsMulEquiv sends its Taylor exponential to the actual matrix exponential unit."
+      },
+      {
+        "id": "ComoduleOperatorExponential",
+        "repository": "https://github.com/TauCetiProject/TauCeti",
+        "revision": "b2350004c40546f72a9ed4f47921b94b9517174e",
+        "license": "Apache-2.0",
+        "declaration": "TauCeti.Comodule.isNilpotent_differential_of_finite_of_forall_exists_iterate_leftInvariantDerivation_eq_zero; TauCeti.Comodule.basePointsRepresentation_expPoint",
+        "url": "https://github.com/TauCetiProject/TauCeti/blob/b2350004c40546f72a9ed4f47921b94b9517174e/TauCeti/Algebra/AlgebraicGroup/Tangent/Exponential/Comodule.lean#L132-L214",
+        "usage": "Import TauCeti.Algebra.AlgebraicGroup.Tangent.Exponential.Comodule. For a finitely generated comodule, pointwise-local nilpotence of the invariant derivation implies nilpotence of the differentiated operator. With a Hopf algebra over the commutative base, the rational structures in the types and this nilpotence identify the actual exponential point action with the truncated operator exponential."
+      },
+      {
+        "id": "ExponentialUnitCoercion",
+        "repository": "https://github.com/TauCetiProject/TauCeti",
+        "revision": "b2350004c40546f72a9ed4f47921b94b9517174e",
+        "license": "Apache-2.0",
+        "declaration": "TauCeti.coe_nilpotentExpUnit",
+        "url": "https://github.com/TauCetiProject/TauCeti/blob/b2350004c40546f72a9ed4f47921b94b9517174e/TauCeti/RingTheory/Nilpotent/Exp/Basic.lean#L265",
+        "usage": "Import TauCeti.RingTheory.Nilpotent.Exp.Basic. For a nilpotent element of a ring with a ℚ-algebra structure, the attached unit has value IsNilpotent.exp of the element. Apply via Units.ext when identifying the matrix exponential with the matrix transvection and use the differential exponential for the acted word."
+      },
+      {
+        "id": "SlTwoDirectSum",
+        "repository": "https://github.com/TauCetiProject/TauCeti",
+        "revision": "b2350004c40546f72a9ed4f47921b94b9517174e",
+        "license": "Apache-2.0",
+        "declaration": "TauCeti.Sl2Std.exists_isInternal_lieModuleEquiv",
+        "url": "https://github.com/TauCetiProject/TauCeti/blob/b2350004c40546f72a9ed4f47921b94b9517174e/TauCeti/Algebra/Lie/Sl2/Decomposition.lean#L64",
+        "usage": "Import TauCeti.Algebra.Lie.Sl2.Decomposition. For a finite-dimensional module over matrix sl₂ over an algebraically closed characteristic-zero field, gives a finite internal direct sum of Lie submodules each equivalent to Sl2Std K n. Over ℂ obtain the article’s orthogonal sum by taking invariant orthogonal complements using the given adjoints."
+      },
+      {
+        "id": "SlTwoStandardClassification",
+        "repository": "https://github.com/TauCetiProject/TauCeti",
+        "revision": "b2350004c40546f72a9ed4f47921b94b9517174e",
+        "license": "Apache-2.0",
+        "declaration": "TauCeti.Sl2Std.exists_eq_sub_two_mul_of_hasEigenvalue; TauCeti.Sl2Std.existsUnique_nonempty_lieModuleEquiv",
+        "url": "https://github.com/TauCetiProject/TauCeti/blob/b2350004c40546f72a9ed4f47921b94b9517174e/TauCeti/Algebra/Lie/Sl2/Classification.lean#L186-L213",
+        "usage": "Import TauCeti.Algebra.Lie.Sl2.Classification. Use the finite-dimensional irreducible and triangularizable classification over a characteristic-zero field, with triangularizability available over ℂ. A model eigenvalue is n−2i for i : Fin (n+1), so a nonzero weight-k component has n=k+2r. The eigenvalue lemma assumes an actual Lie-module equivalence and a HasEigenvalue witness."
+      },
+      {
+        "id": "SlTwoStandardWeights",
+        "repository": "https://github.com/TauCetiProject/TauCeti",
+        "revision": "b2350004c40546f72a9ed4f47921b94b9517174e",
+        "license": "Apache-2.0",
+        "declaration": "TauCeti.Sl2Std.finrank_eq; TauCeti.Sl2Std.diag_basis; TauCeti.Sl2Std.finrank_eigenspace_diag",
+        "url": "https://github.com/TauCetiProject/TauCeti/blob/b2350004c40546f72a9ed4f47921b94b9517174e/TauCeti/Algebra/Lie/Sl2/Standard.lean#L417-L889",
+        "usage": "Import TauCeti.Algebra.Lie.Sl2.Standard. Use the dimension, diagonal action and one-dimensional eigenspaces of the actual standard module. Instantiate over ℂ, including the source’s strong rank condition, nontriviality and unique-division hypotheses."
+      },
+      {
+        "id": "SlTwoStandardRootActions",
+        "repository": "https://github.com/TauCetiProject/TauCeti",
+        "revision": "b2350004c40546f72a9ed4f47921b94b9517174e",
+        "license": "Apache-2.0",
+        "declaration": "TauCeti.Sl2Std.raise_basis; TauCeti.Sl2Std.lower_basis; TauCeti.Sl2Std.lower_basis_last",
+        "url": "https://github.com/TauCetiProject/TauCeti/blob/b2350004c40546f72a9ed4f47921b94b9517174e/TauCeti/Algebra/Lie/Sl2/Standard.lean#L424-L498",
+        "usage": "Import TauCeti.Algebra.Lie.Sl2.Standard. Use the coordinate-basis raising and lowering formulas with the exact source bounds and endpoint vanishing. In this basis Fv_i=(n−i)v_(i+1), so the Hermitian adjoint gives the norm recurrence and factorial ratios on the corresponding nonzero actual summand."
+      },
+      {
+        "id": "SlTwoStandardWeyl",
+        "repository": "https://github.com/TauCetiProject/TauCeti",
+        "revision": "b2350004c40546f72a9ed4f47921b94b9517174e",
+        "license": "Apache-2.0",
+        "declaration": "TauCeti.Sl2Std.coe_weylUnit; TauCeti.Sl2Std.weylUnit_apply_basis; TauCeti.Sl2Std.coe_inv_weylUnit",
+        "url": "https://github.com/TauCetiProject/TauCeti/blob/b2350004c40546f72a9ed4f47921b94b9517174e/TauCeti/Algebra/Lie/Sl2/Weyl/Standard.lean#L105-L347",
+        "usage": "Import TauCeti.Algebra.Lie.Sl2.Weyl.Standard. Over a commutative ℚ-algebra, the checked unit is exp(E)exp(−F)exp(E), acting on v_i by (-1)^(n−i) v_(n−i). The article uses its inverse. Use the inverse sign (-1)^n to obtain (-1)^i, including i=r for weight k in degree k+2r."
+      },
+      {
+        "id": "SlTwoWeylRootConjugation",
+        "repository": "https://github.com/TauCetiProject/TauCeti",
+        "revision": "b2350004c40546f72a9ed4f47921b94b9517174e",
+        "license": "Apache-2.0",
+        "declaration": "TauCeti.weylUnit_conj_e",
+        "url": "https://github.com/TauCetiProject/TauCeti/blob/b2350004c40546f72a9ed4f47921b94b9517174e/TauCeti/Algebra/Lie/Sl2/Weyl/Automorphism.lean#L590",
+        "usage": "Import TauCeti.Algebra.Lie.Sl2.Weyl.Automorphism. For a ring with ℚ-algebra structure, a genuine sl₂ triple and nilpotent root operators, apply to the swapped triple (−H,F,E) to obtain W F W⁻¹=−E. Handle the trivial Lie action separately if the definition of IsSl2Triple requires H≠0."
+      }
+    ],
+    "investigation": "Source and scope\n\nThe 18 inventoried main theorems retain their IDs, titles and article sources. I read the four-page pinned PDF and the pinned TeX, then checked the review input and both independent English acceptance records. The PDF and readable TeX match the SHA-256 values 97397e431044d31dac15977fa45d4da763e0307f470616c322602237fc0f008d and 39bdb241d6eea9b5c68675666fddc950cc66f23d03cb45ff328758aad5a8fe22. The receipt records the editorial changes and identifies the reviews as English proof reviews. The byline is Ian Xiao and the note retains its Codex disclosure. The endpoint is the unweighted first-two-omission theorem in every rank m≥2. The general positive Foulkes decomposition remains unresolved. https://github.com/Alphabeta-Math/foulkes-parabolic-lean/tree/28c7b0d0a89b0d789460d0dcf6c90b8c47be669d/docs/reviews/general-overlap-english\n\nI also read the defect report at its supplied revision. Its nine findings supply no replacement statement for these endpoints. The supplied portal URL is the TeX source for the same article. The published Research Portal index and its categorification collection contain no Foulkes or root-string counterpart, and the request names no additional independent portal result. The separate Alphabeta Math Library has the three selected intermediate statements. Their linked public GitHub Markdown blobs match the inspected statements byte for byte. The Research Portal index is available on GitHub, which supplies the source access where the rendered site returned HTTP 403. https://github.com/Alphabeta-Math/alphabetamath/tree/4790dfb4c8e98c6f0239da1ed091f7530d32d465/research-portal https://github.com/Alphabeta-Math/foulkes-parabolic-lean/blob/a8819d7d484444e4914a0736dc3ba8b952523fb8/docs/research/literature-error-ledger.json\n\nExisting repository and Lean evidence\n\nI inspected formalization-branching, its module root, ledger, state, dependencies and built-output directories first. FoulkesBranching.lean is a scaffold with no accepted proof imports. The parent FoulkesParabolic.lean and Proofs.lean are scaffolds for the surrounding research package. I inspected the owner's Mackey repository at e365e037251b6961dd46aad7dd37066d28745dcf. The declaration GeneralizedMackeyDecomposition, available from Proofs.GeneralizedMackeyDecomposition, gives the owner's arbitrary ambient group decomposition with subgroup embeddings, conjugate inclusions and a supplied section of the double-coset quotient. Proofs.OrdinaryMackeyDecomposition has arbitrary ambient group G, K,H≤G and a supplied double-coset section. Their conclusions concern induced and restricted modules and bimodule decompositions. Their scope is the application described by the note. The local GT raising coefficient and norm concern the complex polynomial GL module. https://github.com/Alphabeta-Math/mackey-bimodule-diagrams-lean/blob/e365e037251b6961dd46aad7dd37066d28745dcf/Proofs/GeneralizedMackeyDecomposition.lean#L420 https://github.com/Alphabeta-Math/mackey-bimodule-diagrams-lean/blob/e365e037251b6961dd46aad7dd37066d28745dcf/Proofs/OrdinaryMackeyDecomposition.lean#L372\n\nMathlib4 is the community-maintained Lean library. Tau Ceti is a public integrated downstream library incubated by the Lean FRO and Mathlib Initiative, with a human-controlled roadmap and AI implementation and review. Their pinned source and licenses match Apache-2.0. Tau Ceti b2350004c40546f72a9ed4f47921b94b9517174e specifies the same Mathlib 048fffa1dbcd080d3058fab41d8c188168595c22 and Lean v4.36.0-rc2 as this package. I inspected tauceti-b235-cache-map.jsonl and used a temporary cache overlay with the existing matching outputs. Missing artifacts were restored for named import closures with Lake --no-build. Lean import, #check and #print axioms audits ran through the required shared slot with -j1. The selected declarations depend only on subsets of propext, Classical.choice and Quot.sound. The investigation includes the full Lean signatures below. The two local checks also closed the exact alternating finite difference over ℂ and the equality ρ(exp X) = exp(dρ(X)) for nilpotent complex matrices in a rational representation, with the matrix exponential interpreted as its actual unit. They are checked adaptations of the ledger, available as local proof patterns. The probes used only cached upstream artifacts for the stated pin. https://github.com/leanprover-community/mathlib4/blob/048fffa1dbcd080d3058fab41d8c188168595c22/LICENSE https://github.com/TauCetiProject/TauCeti/blob/b2350004c40546f72a9ed4f47921b94b9517174e/LICENSE https://github.com/TauCetiProject/TauCeti/blob/b2350004c40546f72a9ed4f47921b94b9517174e/README.md\n\nI searched the pinned Mathlib algebraic Lie, binomial, polynomial, factorial, matrix, and inner-product modules, and Tau Ceti's branching, Weyl module, GT, rational differential and classical sl₂ sources. I also inspected Physlib, the Lean community's established physics library (Apache-2.0). Its checked GitHub source at ef0190f1b59a6504b8e4f7815a24fecbcce7f90c includes the real su(n) complexification and its adjoint action, and PhyslibAlpha has angular-momentum representations, normalized basis material and standard J± actions. That revision pins stable Lean v4.36.0 and Mathlib fc4f59e577feb1a4956671bc04ac18aaaf8cd842. The Tau Ceti declarations give the directly checked rank-one route at the requested versions. The bounded GitHub repository search for Lean Gelfand–Tsetlin and Mickelsson projects returned zero matches. GitHub's unauthenticated code-search API returned 401, so the negative Lean supplier finding is limited to the inspected repositories and their sources. https://github.com/leanprover-community/physlib/blob/ef0190f1b59a6504b8e4f7815a24fecbcce7f90c/Physlib/Mathematics/Groups/SpecialUnitary/LieAlgebra/Basic.lean https://github.com/leanprover-community/physlib/blob/ef0190f1b59a6504b8e4f7815a24fecbcce7f90c/PhyslibAlpha/QuantumMechanics/AngularMomentum/Addition.lean#L140 https://github.com/leanprover-community/physlib/blob/ef0190f1b59a6504b8e4f7815a24fecbcce7f90c/lake-manifest.json\n\nDependency coverage\n\nThe plan has 18 main results and three shared intermediates. The maximum count of distinct intermediates reachable from a main result before crossing another main result is two. RisingFactorial supplies the ascending factorial underlying the shifted polynomial and norm products. VandermondeIdentity supplies the binomial coefficient comparison. FiniteDimensionalSlTwoRepresentations supplies the classical complex rank-one module structure. Its source's given section specifies ℂ; its theorem carries general finite-dimensional modules, including the decomposition assertion for the zero module. All analytic, scalar-sign and indexing subarguments can stay within the existing proof endpoints. Every external ledger entry is referenced by an item as a planned proof dependency.\n\nActual GL module and highest lines. Work with the nonnegative dominant integer weight γ on Fin m, the actual irreducible complex Weyl carrier, and the actual rational differential. The checked proof of polynomiality uses the shape and nonnegative determinant twist. To handle an arbitrary presentation of Lγ, apply the checked equivalence for two rational irreducibles with a common highest weight, intertwine the differentials, and compare the two positive invariant forms on U(m) by the checked scalar uniqueness. If using the Lie definition of highest weight, establish the root-transvection condition through the root exponential and the diagonal torus weight through its corresponding integral character. Isolate these transport steps in the existing endpoints. For the source Levi, use the order (1,…,m−1,0) and the multiplicity-one diag(g,1) branching. The one-dimensional constituent top-weight space supplies uniqueness of the highest line. The scalar action of the central torus gives the omitted weight from the total weight minus the branch weight. For B=γ₁ this is γ₀−S. Use the actual Hermitian form to normalize w and get H-weight k. The branch assertions concern all actual Levi-highest lines. Interlacing and the central character determine b=B−γ₁, d=D−γ₁ and h=p−S−b−d, with the two named axes and the same tail.\n\nExact GT input. I read Molev's version 2, Theorem 2.1, Proposition 2.4, Lemma 2.6, Theorem 2.7, equation (2.9) and Lemma 2.13 with (2.28). After the rotation, E₁ₘ is the actual action of F and z₁ₘ has no index product. For i=1 the first signed factor in (2.28) is γ₀−B and the remaining factors are B−γᵢ+i. In Proposition 2.4 the lower prefix rows contribute factors independent of B. In the top-pair products the B-dependent pieces are (γ₀−B)! and the two denominator factorial products from equation (2). The checked Tau Ceti GT lines and basis give a reference line and unit vector, and the authoring work must construct the Molev-normalized ξ_B in that line and prove its exact raising action and squared norm in the actual GL module. In particular, prove the relevant specialization of the ordered lowering-operator construction and its scalar calculation, including B=γ₀ and normalization on the same ξ_B family used in both formulas. The checked Lean coverage ends before the exact raising and norm coefficients. These are the open proof obligations BranchingRaisingCoefficient and BranchingSquaredNorm. BranchingStepNormRatio and RootStringNormMoments use them as proved dependencies. The moment positivity and nilpotence at p+1 follow in that module. https://arxiv.org/pdf/math/0211289v2\n\nRank-one and finite differences. Restrict to the actual first two axes. The standard modules in Tau Ceti arise from a finite-dimensional matrix sl₂ action over ℂ. With the given E*=F, build the invariant orthogonal splitting and apply the checked classification on actual summands. In the component of highest weight k+2r use the weight-k coordinate vector at index r and the Hermitian adjoint for the norm recurrence. Tau Ceti's standard Weyl lift is exp(E)exp(−F)exp(E). Its inverse is the article's exp(F)exp(−E)exp(F), with action (-1)^r on the reflected basis vector. The group-to-operator exponential check supplies the comparison to the matrix Weyl element on the given rational GL module. Vandermonde identifies the irreducible polynomial. Iterated Leibniz and evaluation at −1 leave the t=r term, and orthogonality permits summing components. Equation (5) is the separate derivative calculation on the actual w moments. Use shifted monic Pochhammer factors of degrees s_j and product leading coefficient equal to the reciprocal denominator. Apply the exact alternating difference and cancel S! and the split rising factorials in the complex field. This gives the sign (-1)^S and the positive denominator in equation (6).\n\nFinal Levi transfer. Matrix-unit commutation gives the source highest property under powers of F. The checked Weyl word with i=1,j=0 is the article block and acts by the actual representation. Its root-subgroup and torus conjugations give the target highest conditions and the swapped weight. The Weyl identity for the swapped triple (−H,F,E), together with the adjoint, gives the (-1)^d transfer. Use b+h=k−d and the admissible branch parameter result to assemble Theorem 1 and its arbitrary-line consequence. Keep the full signed factorial equality along with nonvanishing. RankFourUnitVectorOverlap specializes equation (6) at the displayed γ, tail and unit normalization to 90. The article records 1080 separately for its canonical flag normalization and h=3.\n\nPinned Lean #check signatures for the selected declarations\nPolynomial.fwdDiff_iter_degree_eq_factorial.{u_3} {R : Type u_3} [CommRing R] (P : Polynomial R) :\n  ((fwdDiff 1)^[P.natDegree] fun x => Polynomial.eval x P) = P.leadingCoeff • ↑P.natDegree.factorial\nPolynomial.fwdDiff_iter_eq_zero_of_degree_lt.{u_3} {R : Type u_3} [CommRing R] {P : Polynomial R} {n : ℕ}\n  (hP : P.natDegree < n) : ((fwdDiff 1)^[n] fun x => Polynomial.eval x P) = 0\nfwdDiff_iter_eq_sum_shift.{u_1, u_2} {M : Type u_1} {G : Type u_2} [AddCommMonoid M] [AddCommGroup G] (h : M)\n  (f : M → G) (n : ℕ) (y : M) :\n  (fwdDiff h)^[n] f y = ∑ k ∈ Finset.range (n + 1), ((-1) ^ (n - k) * ↑(n.choose k)) • f (y + k • h)\nNat.add_choose_eq (m n k : ℕ) : (m + n).choose k = ∑ ij ∈ Finset.antidiagonal k, m.choose ij.1 * n.choose ij.2\nNat.ascFactorial_eq_prod_range (n k : ℕ) : n.ascFactorial k = ∏ i ∈ Finset.range k, (n + i)\nNat.ascFactorial_mul_ascFactorial (n l k : ℕ) : n.ascFactorial l * (n + l).ascFactorial k = n.ascFactorial (l + k)\nNat.ascFactorial_pos (n k : ℕ) : 0 < (n + 1).ascFactorial k\nNat.ascFactorial_succ {n k : ℕ} : n.ascFactorial k.succ = (n + k) * n.ascFactorial k\nNat.descFactorial_succ (n k : ℕ) : n.descFactorial (k + 1) = (n - k) * n.descFactorial k\nNat.factorial_mul_descFactorial {n k : ℕ} : k ≤ n → (n - k).factorial * n.descFactorial k = n.factorial\nNat.factorial_succ (n : ℕ) : (n + 1).factorial = (n + 1) * n.factorial\nascPochhammer_natDegree.{u} (S : Type u) [Semiring S] (n : ℕ) [NoZeroDivisors S] [Nontrivial S] :\n  (ascPochhammer S n).natDegree = n\nascPochhammer_nat_eq_natCast_ascFactorial.{u_1} (S : Type u_1) [Semiring S] (n k : ℕ) :\n  Polynomial.eval (↑n) (ascPochhammer S k) = ↑(n.ascFactorial k)\nmonic_ascPochhammer.{u} (S : Type u) [Semiring S] (n : ℕ) [Nontrivial S] [NoZeroDivisors S] : (ascPochhammer S n).Monic\nPolynomial.natDegree_comp.{u} {R : Type u} [Semiring R] {p q : Polynomial R} [NoZeroDivisors R] :\n  (p.comp q).natDegree = p.natDegree * q.natDegree\nPolynomial.Monic.comp_X_add_C.{u} {R : Type u} [Semiring R] {p : Polynomial R} (hp : p.Monic) (r : R) :\n  (p.comp (Polynomial.X + Polynomial.C r)).Monic\nPolynomial.iterate_derivative_C_mul.{u} {R : Type u} [Semiring R] (a : R) (p : Polynomial R) (k : ℕ) :\n  (⇑Polynomial.derivative)^[k] (Polynomial.C a * p) = Polynomial.C a * (⇑Polynomial.derivative)^[k] p\nPolynomial.iterate_derivative_X_add_pow.{u} {R : Type u} [CommSemiring R] (n k : ℕ) (c : R) :\n  (⇑Polynomial.derivative)^[k] ((Polynomial.X + Polynomial.C c) ^ n) =\n    n.descFactorial k • (Polynomial.X + Polynomial.C c) ^ (n - k)\nPolynomial.iterate_derivative_X_pow_eq_C_mul.{u} {R : Type u} [CommSemiring R] (n k : ℕ) :\n  (⇑Polynomial.derivative)^[k] (Polynomial.X ^ n) = Polynomial.C ↑(n.descFactorial k) * Polynomial.X ^ (n - k)\nPolynomial.iterate_derivative_mul.{u} {R : Type u} [Semiring R] {n : ℕ} (p q : Polynomial R) :\n  (⇑Polynomial.derivative)^[n] (p * q) =\n    ∑ k ∈ Finset.range n.succ, n.choose k • ((⇑Polynomial.derivative)^[n - k] p * (⇑Polynomial.derivative)^[k] q)\nPolynomial.iterate_derivative_sum.{u, y} {R : Type u} {ι : Type y} [Semiring R] (k : ℕ) (s : Finset ι)\n  (f : ι → Polynomial R) : (⇑Polynomial.derivative)^[k] (∑ b ∈ s, f b) = ∑ b ∈ s, (⇑Polynomial.derivative)^[k] (f b)\nMatrix.single_mul_single_of_ne.{u_1, u_2, u_3, u_7} {l : Type u_1} {m : Type u_2} {n : Type u_3} {α : Type u_7}\n  [DecidableEq l] [DecidableEq m] [DecidableEq n] [Fintype m] [NonUnitalNonAssocSemiring α] (c : α) (i : l) (j k : m)\n  {l✝ : n} (h : j ≠ k) (d : α) : Matrix.single i j c * Matrix.single k l✝ d = 0\nMatrix.single_mul_single_same.{u_1, u_2, u_3, u_7} {l : Type u_1} {m : Type u_2} {n : Type u_3} {α : Type u_7}\n  [DecidableEq l] [DecidableEq m] [DecidableEq n] [Fintype m] [NonUnitalNonAssocSemiring α] (c : α) (i : l) (j : m)\n  (k : n) (d : α) : Matrix.single i j c * Matrix.single j k d = Matrix.single i k (c * d)\nSubmodule.isCompl_orthogonal.{u_1, u_2} {𝕜 : Type u_1} {E : Type u_2} [RCLike 𝕜] [NormedAddCommGroup E]\n  [InnerProductSpace 𝕜 E] (K : Submodule 𝕜 E) [K.HasOrthogonalProjection] : IsCompl K Kᗮ\nTauCeti.isIrreducible_rationalWeylRep.{u} (k : Type u) [Field k] [CharZero k] (n : ℕ) (l : TauCeti.DominantWeight n) :\n  (TauCeti.rationalWeylRep k n l).IsIrreducible\nTauCeti.rationalWeylRep.{u} (k : Type u) [CommRing k] [Algebra ℚ k] (n : ℕ) (l : TauCeti.DominantWeight n) :\n  Representation k (GL (Fin n) k) ↥(TauCeti.weylModuleOfShape k n l.detShiftShape).toSubmodule\nTauCeti.rationalWeylRep_apply.{u} (k : Type u) [CommRing k] [Algebra ℚ k] (n : ℕ) (l : TauCeti.DominantWeight n)\n  (g : GL (Fin n) k) (x : ↥(TauCeti.weylModuleOfShape k n l.detShiftShape).toSubmodule) :\n  ((TauCeti.rationalWeylRep k n l) g) x =\n    ↑(Matrix.GeneralLinearGroup.det g ^ l.detShift) • ((TauCeti.weylRepOfShape k n l.detShiftShape) g) x\nTauCeti.tprodEquivRationalWeylRep.{u} (k : Type u) [CommRing k] [Algebra ℚ k] (n : ℕ) (l : TauCeti.DominantWeight n) :\n  ((TauCeti.detPowerRep k n l.detShift).tprod (TauCeti.weylRepOfShape k n l.detShiftShape)).Equiv\n    (TauCeti.rationalWeylRep k n l)\nTauCeti.isPolynomialRep_weylRepOfShape (n : ℕ) (μ : YoungDiagram) :\n  TauCeti.IsPolynomialRep (TauCeti.weylRepOfShape ℂ n μ)\nTauCeti.isRationalRep_rationalWeylRep (n : ℕ) (l : TauCeti.DominantWeight n) :\n  TauCeti.IsRationalRep (TauCeti.rationalWeylRep ℂ n l)\nTauCeti.IsPolynomialRep.isRationalRep.{v} {n : ℕ} {W : Type v} [AddCommMonoid W] [Module ℂ W]\n  {ρ : Representation ℂ (GL (Fin n) ℂ) W} (h : TauCeti.IsPolynomialRep ρ) : TauCeti.IsRationalRep ρ\nTauCeti.IsPolynomialRep.of_surjective.{v, y} {n : ℕ} {W : Type v} [AddCommMonoid W] [Module ℂ W]\n  {ρ : Representation ℂ (GL (Fin n) ℂ) W} {V : Type y} [AddCommMonoid V] [Module ℂ V]\n  {σ : Representation ℂ (GL (Fin n) ℂ) V} (h : TauCeti.IsPolynomialRep ρ) (f : ρ.IntertwiningMap σ)\n  (hf : Function.Surjective ⇑f) : TauCeti.IsPolynomialRep σ\nTauCeti.IsPolynomialRep.tprod.{v, x} {n : ℕ} {W : Type v} [AddCommMonoid W] [Module ℂ W] {W' : Type x}\n  [AddCommMonoid W'] [Module ℂ W'] {ρ : Representation ℂ (GL (Fin n) ℂ) W} {σ : Representation ℂ (GL (Fin n) ℂ) W'}\n  (hρ : TauCeti.IsPolynomialRep ρ) (hσ : TauCeti.IsPolynomialRep σ) : TauCeti.IsPolynomialRep (ρ.tprod σ)\nTauCeti.isPolynomialRep_detPowerRep_of_nonneg {n : ℕ} {m : ℤ} (hm : 0 ≤ m) :\n  TauCeti.IsPolynomialRep (TauCeti.detPowerRep ℂ n m)\nTauCeti.IsRationalRep.nonempty_equiv_of_highestWeightVector.{u, u_1} {n : ℕ} {W : Type u} [AddCommGroup W] [Module ℂ W]\n  {ρ : Representation ℂ (GL (Fin n) ℂ) W} {V : Type u_1} [AddCommGroup V] [Module ℂ V]\n  {σ : Representation ℂ (GL (Fin n) ℂ) V} (hρ : TauCeti.IsRationalRep ρ) (hσ : TauCeti.IsRationalRep σ)\n  [ρ.IsIrreducible] [σ.IsIrreducible] {l : Fin n → ℤ} {w : W} {v : V} (hw0 : w ≠ 0) (hwl : w ∈ TauCeti.weightSpace ρ l)\n  (hw : ∀ (i j : Fin n) (hij : i < j) (c : ℂ), (ρ (TauCeti.transvectionUnit ⋯ c)) w = w) (hv0 : v ≠ 0)\n  (hvl : v ∈ TauCeti.weightSpace σ l)\n  (hv : ∀ (i j : Fin n) (hij : i < j) (c : ℂ), (σ (TauCeti.transvectionUnit ⋯ c)) v = v) : Nonempty (ρ.Equiv σ)\nTauCeti.finrank_weightSpace_rationalWeylRep_self.{u} (k : Type u) [Field k] [CharZero k] (n : ℕ)\n  (l : TauCeti.DominantWeight n) : Module.finrank k ↥(TauCeti.weightSpace (TauCeti.rationalWeylRep k n l) ↑l) = 1\nTauCeti.rationalWeylRep_apply_transvectionUnit_eq_self {n : ℕ} (l : TauCeti.DominantWeight n) {i j : Fin n}\n  (hij : i < j) {v : ↥(TauCeti.weylModuleOfShape ℂ n l.detShiftShape).toSubmodule}\n  (hv : v ∈ TauCeti.weightSpace (TauCeti.rationalWeylRep ℂ n l) ↑l) (c : ℂ) :\n  ((TauCeti.rationalWeylRep ℂ n l) (TauCeti.transvectionUnit ⋯ c)) v = v\nTauCeti.weightSpace_rationalWeylRep_self_ne_bot.{u} {n : ℕ} (k : Type u) [CommRing k] [Algebra ℚ k] [Nontrivial k]\n  (l : TauCeti.DominantWeight n) : TauCeti.weightSpace (TauCeti.rationalWeylRep k n l) ↑l ≠ ⊥\nTauCeti.nonempty_equiv_rationalWeylRep_comp_glBlockSucc (n : ℕ) (l : TauCeti.DominantWeight (n + 1)) :\n  Nonempty\n    (Representation.Equiv (MonoidHom.comp (TauCeti.rationalWeylRep ℂ (n + 1) l) (TauCeti.glBlockSucc ℂ n))\n      (Representation.directSum fun m => TauCeti.rationalWeylRep ℂ n ↑m))\nTauCeti.existsUnique_subrepresentation_rationalWeylRep_comp_glBlockSucc {n : ℕ} (l : TauCeti.DominantWeight (n + 1))\n  (m : TauCeti.DominantWeight n) (hm : m ∈ TauCeti.interlacingWeights l) :\n  ∃! S, Nonempty ((TauCeti.rationalWeylRep ℂ n m).Equiv S.toRepresentation)\nTauCeti.finrank_intertwiningMap_rationalWeylRep_comp_glBlockSucc {n : ℕ} (l : TauCeti.DominantWeight (n + 1))\n  (m : TauCeti.DominantWeight n) :\n  Module.finrank ℂ\n      ((TauCeti.rationalWeylRep ℂ n m).IntertwiningMap\n        (MonoidHom.comp (TauCeti.rationalWeylRep ℂ (n + 1) l) (TauCeti.glBlockSucc ℂ n))) =\n    if m ∈ TauCeti.interlacingWeights l then 1 else 0\nTauCeti.mem_interlacingWeights {n : ℕ} {l : TauCeti.DominantWeight (n + 1)} {m : TauCeti.DominantWeight n} :\n  m ∈ TauCeti.interlacingWeights l ↔ TauCeti.Interlaces ↑l ↑m\nTauCeti.IsRationalRep.differential_single_apply_eq_zero.{u_1} {n : ℕ} {W : Type u_1} [AddCommGroup W] [Module ℂ W]\n  {ρ : Representation ℂ (GL (Fin n) ℂ) W} (hρ : TauCeti.IsRationalRep ρ) {i j : Fin n} (hij : i ≠ j) {w : W}\n  (hw : ∀ (c : ℂ), (ρ (TauCeti.transvectionUnit hij c)) w = w) : (hρ.differential (Matrix.single i j 1)) w = 0\nTauCeti.IsRationalRep.differential_single_self_apply_of_mem_weightSpace.{u_1} {n : ℕ} {W : Type u_1} [AddCommGroup W]\n  [Module ℂ W] {ρ : Representation ℂ (GL (Fin n) ℂ) W} (hρ : TauCeti.IsRationalRep ρ) {l : Fin n → ℤ} {w : W}\n  (hw : w ∈ TauCeti.weightSpace ρ l) (i : Fin n) : (hρ.differential (Matrix.single i i 1)) w = ↑(l i) • w\nTauCeti.IsRationalRep.basePointsRepresentation_comodule_eq_pointsMulEquiv.{u_1} {n : ℕ} {W : Type u_1} [AddCommGroup W]\n  [Module ℂ W] {ρ : Representation ℂ (GL (Fin n) ℂ) W} (hρ : TauCeti.IsRationalRep ρ)\n  (p : WithConv (↑(TauCeti.GeneralLinear.coordinateHopfAlgebra ℂ n) →ₐ[ℂ] ℂ)) :\n  (TauCeti.Comodule.basePointsRepresentation W) p = ρ ((TauCeti.GeneralLinear.pointsMulEquiv n) p)\nTauCeti.IsRationalRep.differential.{u_1} {n : ℕ} {W : Type u_1} [AddCommGroup W] [Module ℂ W]\n  {ρ : Representation ℂ (GL (Fin n) ℂ) W} (hρ : TauCeti.IsRationalRep ρ) : Matrix (Fin n) (Fin n) ℂ →ₗ⁅ℂ⁆ Module.End ℂ W\nTauCeti.IsRationalRep.differential_apply.{u_1} {n : ℕ} {W : Type u_1} [AddCommGroup W] [Module ℂ W]\n  {ρ : Representation ℂ (GL (Fin n) ℂ) W} (hρ : TauCeti.IsRationalRep ρ) (X : Matrix (Fin n) (Fin n) ℂ) :\n  hρ.differential X = TauCeti.Comodule.differential ((TauCeti.GeneralLinear.tangentLieEquivMatrix n).symm X)\nTauCeti.IsRationalRep.lieModuleEquivOfEquiv.{u_1, u_2} {n : ℕ} {W : Type u_1} [AddCommGroup W] [Module ℂ W]\n  {ρ : Representation ℂ (GL (Fin n) ℂ) W} {V : Type u_2} [AddCommGroup V] [Module ℂ V]\n  {σ : Representation ℂ (GL (Fin n) ℂ) V} (hρ : TauCeti.IsRationalRep ρ) (hσ : TauCeti.IsRationalRep σ)\n  (φ : ρ.Equiv σ) : W ≃ₗ⁅ℂ,Matrix (Fin n) (Fin n) ℂ⁆ V\nTauCeti.IsRationalRep.differential_comp_glBlockSucc.{u_1} {n : ℕ} {W : Type u_1} [AddCommGroup W] [Module ℂ W]\n  {ρ : Representation ℂ (GL (Fin (n + 1)) ℂ) W} (hρ : TauCeti.IsRationalRep ρ) (X : Matrix (Fin n) (Fin n) ℂ) :\n  ⋯.differential X = hρ.differential ((TauCeti.glEmbedding ℂ Fin.castSuccEmb) X)\nTauCeti.isSymm_weylForm.{u_1} {𝕜 : Type u_1} [RCLike 𝕜] {n : ℕ} (μ : YoungDiagram) : (TauCeti.weylForm n μ).IsSymm\nTauCeti.separatingRight_weylForm.{u_1} {𝕜 : Type u_1} [RCLike 𝕜] {n : ℕ} (μ : YoungDiagram) :\n  (TauCeti.weylForm n μ).SeparatingRight\nTauCeti.weylForm.{u_1} {𝕜 : Type u_1} [RCLike 𝕜] (n : ℕ) (μ : YoungDiagram) :\n  ↥(TauCeti.weylModuleOfShape 𝕜 n μ).toSubmodule →ₗ⋆[𝕜] ↥(TauCeti.weylModuleOfShape 𝕜 n μ).toSubmodule →ₗ[𝕜] 𝕜\nTauCeti.weylForm_apply_self_pos.{u_1} {𝕜 : Type u_1} [RCLike 𝕜] {n : ℕ} {μ : YoungDiagram}\n  {x : ↥(TauCeti.weylModuleOfShape 𝕜 n μ).toSubmodule} (hx : x ≠ 0) : 0 < ((TauCeti.weylForm n μ) x) x\nTauCeti.weylForm_rationalWeylRep_apply.{u_1} {𝕜 : Type u_1} [RCLike 𝕜] {n : ℕ} (l : TauCeti.DominantWeight n)\n  (g : GL (Fin n) 𝕜) (x y : ↥(TauCeti.weylModuleOfShape 𝕜 n l.detShiftShape).toSubmodule) :\n  ((TauCeti.weylForm n l.detShiftShape) (((TauCeti.rationalWeylRep 𝕜 n l) g) x)) y =\n    ((TauCeti.weylForm n l.detShiftShape) x) (((TauCeti.rationalWeylRep 𝕜 n l) (star g)) y)\nTauCeti.IsRationalRep.isIrreducible_comp_toUnits_iff.{u_1} {n : ℕ} {W : Type u_1} [AddCommGroup W] [Module ℂ W]\n  {ρ : Representation ℂ (GL (Fin n) ℂ) W} (h : TauCeti.IsRationalRep ρ) :\n  Representation.IsIrreducible (MonoidHom.comp ρ Unitary.toUnits) ↔ ρ.IsIrreducible\nRepresentation.exists_forall_apply_eq_mul_apply.{u_1, u_2, u_4} {𝕜 : Type u_1} {V : Type u_2} [Field 𝕜] [StarRing 𝕜]\n  [AddCommGroup V] [Module 𝕜 V] {G : Type u_4} [Monoid G] [StarMul G] (ρ : Representation 𝕜 G V) [IsAlgClosed 𝕜]\n  [FiniteDimensional 𝕜 V] [ρ.IsIrreducible] {B : V →ₗ⋆[𝕜] V →ₗ[𝕜] 𝕜} (hB : B.SeparatingRight)\n  (hρ : ∀ (g : G) (x y : V), (B ((ρ g) x)) y = (B x) ((ρ (star g)) y)) {S : V →ₗ⋆[𝕜] V →ₗ[𝕜] 𝕜}\n  (hS : ∀ (g : G) (x y : V), (S ((ρ g) x)) y = (S x) ((ρ (star g)) y)) : ∃ c, ∀ (x y : V), (S x) y = c * (B x) y\nTauCeti.finrank_gtLine {n : ℕ} (l : TauCeti.DominantWeight n) (P : { P // P.topWeight = l }) :\n  Module.finrank ℂ ↥(TauCeti.gtLine l P) = 1\nTauCeti.gtLine_succ {n : ℕ} (l : TauCeti.DominantWeight (n + 1)) (P : { P // P.topWeight = l })\n  (f :\n    (TauCeti.rationalWeylRep ℂ n (↑P).truncate.topWeight).IntertwiningMap\n      (MonoidHom.comp (TauCeti.rationalWeylRep ℂ (n + 1) l) (TauCeti.glBlockSucc ℂ n)))\n  (hf : f ≠ 0) :\n  TauCeti.gtLine l P = Submodule.map f.toLinearMap (TauCeti.gtLine (↑P).truncate.topWeight ⟨(↑P).truncate, ⋯⟩)\nTauCeti.gtBasis_mem_gtLine {n : ℕ} (l : TauCeti.DominantWeight n) (P : { P // P.topWeight = l }) :\n  (TauCeti.gtBasis l) P ∈ TauCeti.gtLine l P\nTauCeti.weylForm_gtBasis_self {n : ℕ} (l : TauCeti.DominantWeight n) (P : { P // P.topWeight = l }) :\n  ((TauCeti.weylForm n l.detShiftShape) ((TauCeti.gtBasis l) P)) ((TauCeti.gtBasis l) P) = 1\nTauCeti.coe_transvectionUnit_eq_one_add_single.{u, u_1} {n : Type u_1} [DecidableEq n] {A : Type u} {i j : n}\n  [Fintype n] [Ring A] (hij : i ≠ j) (c : A) : ↑(TauCeti.transvectionUnit hij c) = 1 + Matrix.single i j c\nTauCeti.transvectionWeylElement_def.{u, u_1} {n : Type u_1} [DecidableEq n] {A : Type u} {i j : n} [Fintype n] [Ring A]\n  (hij : i ≠ j) :\n  TauCeti.transvectionWeylElement hij =\n    TauCeti.transvectionUnit hij 1 * TauCeti.transvectionUnit ⋯ (-1) * TauCeti.transvectionUnit hij 1\nTauCeti.transvectionWeylElement_mul_diagGL_mul_inv.{u} {A : Type u} [CommRing A] {N : ℕ} {i j : Fin N} (hij : i ≠ j)\n  (t : Fin N → Aˣ) :\n  TauCeti.transvectionWeylElement hij * TauCeti.diagGL t * TauCeti.transvectionWeylElement ⋯ =\n    TauCeti.diagGL (t ∘ ⇑(Equiv.swap i j))\nTauCeti.transvectionWeylElement_mul_transvectionUnit_mul_inv_left.{u, u_1} {n : Type u_1} [DecidableEq n] {A : Type u}\n  {i j k : n} [CommRing A] [Fintype n] (hij : i ≠ j) (hjk : j ≠ k) (hik : i ≠ k) (c : A) :\n  TauCeti.transvectionWeylElement hij * TauCeti.transvectionUnit hjk c * TauCeti.transvectionWeylElement ⋯ =\n    TauCeti.transvectionUnit hik c\nTauCeti.transvectionWeylElement_mul_transvectionUnit_mul_inv_of_ne.{u, u_1} {n : Type u_1} [DecidableEq n] {A : Type u}\n  {i j k l : n} [CommRing A] [Fintype n] (hij : i ≠ j) (hkl : k ≠ l) (hjk : j ≠ k) (hli : l ≠ i) (hik : i ≠ k)\n  (hlj : l ≠ j) (c : A) :\n  TauCeti.transvectionWeylElement hij * TauCeti.transvectionUnit hkl c * TauCeti.transvectionWeylElement ⋯ =\n    TauCeti.transvectionUnit hkl c\nTauCeti.transvectionWeylElement_mul_transvectionUnit_mul_inv_right.{u, u_1} {n : Type u_1} [DecidableEq n] {A : Type u}\n  {i j k : n} [CommRing A] [Fintype n] (hij : i ≠ j) (hkj : k ≠ j) (hki : k ≠ i) (c : A) :\n  TauCeti.transvectionWeylElement hij * TauCeti.transvectionUnit hkj c * TauCeti.transvectionWeylElement ⋯ =\n    TauCeti.transvectionUnit hki c\nTauCeti.GeneralLinear.exists_iterate_leftInvariantDerivation_eq_zero.{u} {R : Type u} [CommRing R] (n : ℕ)\n  (d :\n    Derivation R (↑(TauCeti.GeneralLinear.coordinateHopfAlgebra R n))\n      (TauCeti.Bialgebra.CounitAlgebra R (↑(TauCeti.GeneralLinear.coordinateHopfAlgebra R n)) R))\n  (hX : IsNilpotent ((TauCeti.GeneralLinear.tangentMatrix n) d))\n  (h : ↑(TauCeti.GeneralLinear.coordinateHopfAlgebra R n)) :\n  ∃ m, (⇑(TauCeti.Bialgebra.leftInvariantDerivation d))^[m] h = 0\nTauCeti.GeneralLinear.pointsMulEquiv_expPoint.{u} {R : Type u} [CommRing R] (n : ℕ)\n  (d :\n    Derivation R (↑(TauCeti.GeneralLinear.coordinateHopfAlgebra R n))\n      (TauCeti.Bialgebra.CounitAlgebra R (↑(TauCeti.GeneralLinear.coordinateHopfAlgebra R n)) R))\n  [Algebra ℚ ↑(TauCeti.GeneralLinear.coordinateHopfAlgebra R n)] [Algebra ℚ R]\n  (hd :\n    ∀ (h : ↑(TauCeti.GeneralLinear.coordinateHopfAlgebra R n)),\n      ∃ m, (⇑(TauCeti.Bialgebra.leftInvariantDerivation d))^[m] h = 0)\n  (hX : IsNilpotent ((TauCeti.GeneralLinear.tangentMatrix n) d)) :\n  (TauCeti.GeneralLinear.pointsMulEquiv n) (WithConv.toConv (TauCeti.Bialgebra.expPoint d hd)) =\n    TauCeti.nilpotentExpUnit hX\nTauCeti.Comodule.basePointsRepresentation_expPoint.{u_1, u_2, u_3} {R : Type u_1} {H : Type u_2} {M : Type u_3}\n  [CommRing R] [CommRing H] [HopfAlgebra R H] [Algebra ℚ H] [AddCommGroup M] [Module R M] [Module ℚ M]\n  [TauCeti.Comodule R H M] {d : Derivation R H (TauCeti.Bialgebra.CounitAlgebra R H R)}\n  (hd : ∀ (h : H), ∃ n, (⇑(TauCeti.Bialgebra.leftInvariantDerivation d))^[n] h = 0)\n  (hM : IsNilpotent (TauCeti.Comodule.differential d)) :\n  (TauCeti.Comodule.basePointsRepresentation M) (WithConv.toConv (TauCeti.Bialgebra.expPoint d hd)) =\n    IsNilpotent.exp (TauCeti.Comodule.differential d)\nTauCeti.Comodule.isNilpotent_differential_of_finite_of_forall_exists_iterate_leftInvariantDerivation_eq_zero.{u_1, u_2,\n    u_3}\n  {R : Type u_1} {H : Type u_2} {M : Type u_3} [CommRing R] [CommRing H] [Bialgebra R H] [AddCommGroup M] [Module R M]\n  [TauCeti.Comodule R H M] [Module.Finite R M] {d : Derivation R H (TauCeti.Bialgebra.CounitAlgebra R H R)}\n  (hd : ∀ (h : H), ∃ n, (⇑(TauCeti.Bialgebra.leftInvariantDerivation d))^[n] h = 0) :\n  IsNilpotent (TauCeti.Comodule.differential d)\nTauCeti.coe_nilpotentExpUnit.{u_1} {A : Type u_1} [Ring A] [Algebra ℚ A] {x : A} (hx : IsNilpotent x) :\n  ↑(TauCeti.nilpotentExpUnit hx) = IsNilpotent.exp x\nTauCeti.Sl2Std.exists_isInternal_lieModuleEquiv.{u_1, u_2} (K : Type u_1) [Field K] [CharZero K] [IsAlgClosed K]\n  (M : Type u_2) [AddCommGroup M] [Module K M] [LieRingModule (↥(LieAlgebra.SpecialLinear.sl (Fin 2) K)) M]\n  [LieModule K (↥(LieAlgebra.SpecialLinear.sl (Fin 2) K)) M] [FiniteDimensional K M] :\n  ∃ k N n,\n    (DirectSum.IsInternal fun i => ↑(N i)) ∧\n      ∀ (i : Fin k), Nonempty (↥(N i) ≃ₗ⁅K,↥(LieAlgebra.SpecialLinear.sl (Fin 2) K)⁆ TauCeti.Sl2Std K (n i))\nTauCeti.Sl2Std.existsUnique_nonempty_lieModuleEquiv.{u_1, u_2} {K : Type u_1} [Field K] (M : Type u_2) [AddCommGroup M]\n  [Module K M] [LieRingModule (↥(LieAlgebra.SpecialLinear.sl (Fin 2) K)) M]\n  [LieModule K (↥(LieAlgebra.SpecialLinear.sl (Fin 2) K)) M] [CharZero K] [FiniteDimensional K M]\n  [LieModule.IsTriangularizable K (↥(LieAlgebra.SpecialLinear.sl (Fin 2) K)) M]\n  [LieModule.IsIrreducible K (↥(LieAlgebra.SpecialLinear.sl (Fin 2) K)) M] :\n  ∃! n, Nonempty (M ≃ₗ⁅K,↥(LieAlgebra.SpecialLinear.sl (Fin 2) K)⁆ TauCeti.Sl2Std K n)\nTauCeti.Sl2Std.exists_eq_sub_two_mul_of_hasEigenvalue.{u_1, u_2} {K : Type u_1} [Field K] {M : Type u_2}\n  [AddCommGroup M] [Module K M] [LieRingModule (↥(LieAlgebra.SpecialLinear.sl (Fin 2) K)) M]\n  [LieModule K (↥(LieAlgebra.SpecialLinear.sl (Fin 2) K)) M] {n : ℕ}\n  (φ : M ≃ₗ⁅K,↥(LieAlgebra.SpecialLinear.sl (Fin 2) K)⁆ TauCeti.Sl2Std K n) {μ : K}\n  (hμ :\n    ((LieModule.toEnd K (↥(LieAlgebra.SpecialLinear.sl (Fin 2) K)) M) ((TauCeti.slFinTwoBasis K) 2)).HasEigenvalue μ) :\n  ∃ i, μ = ↑n - 2 * ↑↑i\nTauCeti.Sl2Std.diag_basis.{u_1} {K : Type u_1} [CommRing K] {n : ℕ} (i : Fin (n + 1)) :\n  (TauCeti.Sl2Std.diag K n) ((TauCeti.Sl2Std.basis K n) i) = (↑n - 2 * ↑↑i) • (TauCeti.Sl2Std.basis K n) i\nTauCeti.Sl2Std.finrank_eigenspace_diag.{u_1} {K : Type u_1} [CommRing K] {n : ℕ} [Nontrivial K] [HasUniqueDiv K]\n  (i : Fin (n + 1)) : Module.finrank K ↥((TauCeti.Sl2Std.diag K n).eigenspace (↑n - 2 * ↑↑i)) = 1\nTauCeti.Sl2Std.finrank_eq.{u_1} {K : Type u_1} [CommRing K] {n : ℕ} [StrongRankCondition K] :\n  Module.finrank K (TauCeti.Sl2Std K n) = n + 1\nTauCeti.Sl2Std.lower_basis.{u_1} {K : Type u_1} [CommRing K] {n : ℕ} (i : Fin (n + 1)) (h : ↑i < n) :\n  (TauCeti.Sl2Std.lower K n) ((TauCeti.Sl2Std.basis K n) i) = (↑n - ↑↑i) • (TauCeti.Sl2Std.basis K n) ⟨↑i + 1, ⋯⟩\nTauCeti.Sl2Std.lower_basis_last.{u_1} {K : Type u_1} [CommRing K] {n : ℕ} :\n  (TauCeti.Sl2Std.lower K n) ((TauCeti.Sl2Std.basis K n) (Fin.last n)) = 0\nTauCeti.Sl2Std.raise_basis.{u_1} {K : Type u_1} [CommRing K] {n : ℕ} (i : Fin (n + 1)) :\n  (TauCeti.Sl2Std.raise K n) ((TauCeti.Sl2Std.basis K n) i) = ↑↑i • (TauCeti.Sl2Std.basis K n) ⟨↑i - 1, ⋯⟩\nTauCeti.Sl2Std.coe_inv_weylUnit.{u_1} (K : Type u_1) [CommRing K] [Algebra ℚ K] (n : ℕ) :\n  ↑(TauCeti.Sl2Std.weylUnit K n)⁻¹ = (-1) ^ n • ↑(TauCeti.Sl2Std.weylUnit K n)\nTauCeti.Sl2Std.coe_weylUnit.{u_1} (K : Type u_1) [CommRing K] [Algebra ℚ K] (n : ℕ) :\n  ↑(TauCeti.Sl2Std.weylUnit K n) =\n    IsNilpotent.exp (TauCeti.Sl2Std.raise K n) * IsNilpotent.exp (-TauCeti.Sl2Std.lower K n) *\n      IsNilpotent.exp (TauCeti.Sl2Std.raise K n)\nTauCeti.Sl2Std.weylUnit_apply_basis.{u_1} (K : Type u_1) [CommRing K] [Algebra ℚ K] (n : ℕ) (i : Fin (n + 1)) :\n  ↑(TauCeti.Sl2Std.weylUnit K n) ((TauCeti.Sl2Std.basis K n) i) = (-1) ^ (n - ↑i) • (TauCeti.Sl2Std.basis K n) i.rev\nTauCeti.weylUnit_conj_e.{u_1} {A : Type u_1} [Ring A] [Algebra ℚ A] {H E F : A} (t : IsSl2Triple H E F)\n  (hE : IsNilpotent E) (hF : IsNilpotent F) :\n  IsNilpotent.exp E * IsNilpotent.exp (-F) * IsNilpotent.exp E * E *\n      (IsNilpotent.exp (-E) * IsNilpotent.exp F * IsNilpotent.exp (-E)) =\n    -F"
+  }
+}
