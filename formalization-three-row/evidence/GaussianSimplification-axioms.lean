@@ -1,0 +1,2 @@
+import FoulkesThreeRow.GaussianSimplification
+#print axioms GaussianSimplification

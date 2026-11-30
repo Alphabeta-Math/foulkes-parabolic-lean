@@ -1,0 +1,18 @@
+{
+  "accepted": false,
+  "request": {
+    "endpoint": "c11670b4da83ba08db975f5e8efe20a70f75f0172ebcf544b5afd6a6150a2d11",
+    "decision": {
+      "id": "QIntegerProductDecomposition",
+      "reason": "Root-authored exact reviewed Rat polynomial endpoint compiled successfully against the pinned child workspace. Proof uses only geometric-sum identities and induction on both lengths, with all local intermediates inside the proof. Please accept through native compilation and axiom checking, preserving all endpoint reviews.",
+      "proof": "by\n  let q : Polynomial Rat := Polynomial.X\n  let Q : Nat → Polynomial Rat := fun s => ∑ j ∈ Finset.range s, q ^ j\n  change ∀ L M, Q (L + 1) * Q (M + 1) =\n    ∑ i ∈ Finset.Icc 0 (min L M), q ^ i * Q (L + M - 2 * i + 1)\n  have hgeom (s : Nat) : Q s * (1 - q) = 1 - q ^ s := geom_sum_mul_neg q s\n  have ht : (1 - q) ^ 2 ≠ 0 := by\n    apply pow_ne_zero\n    intro h\n    have hc := congrArg (fun P : Polynomial Rat => P.coeff 1) h\n    norm_num [q, Polynomial.coeff_one, Polynomial.coeff_X] at hc\n  have hrec (L M : Nat) : Q (L + 2) * Q (M + 2) =\n      Q (L + M + 3) + q * (Q (L + 1) * Q (M + 1)) := by\n    apply mul_right_cancel₀ ht\n    calc\n      Q (L + 2) * Q (M + 2) * (1 - q)^2 =\n          (Q (L + 2) * (1-q)) * (Q (M + 2) * (1-q)) := by ring\n      _ = (1-q^(L+2))*(1-q^(M+2)) := by rw [hgeom, hgeom]\n      _ = (1-q^(L+M+3))*(1-q) + q*(1-q^(L+1))*(1-q^(M+1)) := by\n        simp only [pow_add, pow_succ]\n        ring\n      _ = (Q (L+M+3) + q*(Q (L+1)*Q (M+1)))*(1-q)^2 := by\n        rw [← hgeom, ← hgeom, ← hgeom]\n        ring\n  have hQone : Q 1 = 1 := by simp [Q]\n  intro L\n  induction L with\n  | zero => intro M; simp [hQone]\n  | succ L ih =>\n    intro M\n    cases M with\n    | zero => simp [hQone]\n    | succ M =>\n      rw [show L+1+1=L+2 by omega, show M+1+1=M+2 by omega, hrec]\n      rw [show min (L+1) (M+1) = min L M + 1 by omega]\n      rw [← Nat.range_succ_eq_Icc_zero, Finset.sum_range_succ']\n      simp only [pow_zero, Nat.mul_zero, Nat.sub_zero, one_mul]\n      have he : L + 1 + (M + 1) + 1 = L+M+3 := by omega\n      rw [he, add_comm (∑ k ∈ Finset.range (min L M + 1), _) _]\n      congr 1\n      rw [ih M, ← Nat.range_succ_eq_Icc_zero, Finset.mul_sum]\n      apply Finset.sum_congr rfl\n      intro i hi\n      have hb : i ≤ min L M := by simpa using Finset.mem_range.mp hi\n      have he : L+1+(M+1)-2*(i+1)+1 = L+M-2*i+1 := by omega\n      rw [he, pow_succ]\n      ring\n",
+      "mathlibImports": [
+        "Mathlib.Algebra.Ring.GeomSum",
+        "Mathlib.Algebra.Polynomial.Basic",
+        "Mathlib.Order.Interval.Finset.Nat",
+        "Mathlib.Tactic"
+      ]
+    }
+  },
+  "reason": "Error: A connection to an existing unchecked endpoint and its provenance are required"
+}

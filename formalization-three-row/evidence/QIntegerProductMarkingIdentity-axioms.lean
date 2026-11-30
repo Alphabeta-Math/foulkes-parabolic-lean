@@ -1,0 +1,2 @@
+import FoulkesThreeRow.QIntegerProductMarkingIdentity
+#print axioms QIntegerProductMarkingIdentity

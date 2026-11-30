@@ -1,0 +1,2 @@
+import FoulkesThreeRow.FoulkesFrobeniusCharacteristic
+#print axioms FoulkesFrobeniusCharacteristic

@@ -1,0 +1,2 @@
+import FoulkesThreeRow.MarkedKohTreePairs
+#print axioms MarkedKohTreePairs

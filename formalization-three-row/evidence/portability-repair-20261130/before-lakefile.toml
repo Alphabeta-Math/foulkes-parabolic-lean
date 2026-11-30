@@ -1,0 +1,24 @@
+name = "foulkes_three_row_replanned"
+version = "0.1.0"
+defaultTargets = ["FoulkesThreeRow"]
+
+[[require]]
+name = "mathlib"
+git = "https://github.com/leanprover-community/mathlib4"
+rev = "048fffa1dbcd080d3058fab41d8c188168595c22"
+
+[[require]]
+name = "TauCeti"
+git = "https://github.com/TauCetiProject/TauCeti"
+rev = "b2350004c40546f72a9ed4f47921b94b9517174e"
+
+[[require]]
+name = "foulkes_parabolic"
+path = ".."
+
+[[require]]
+name = "formal_proofs"
+path = "/home/lazyinspirit/Projects/.foulkes-cache/owner-e365-source"
+
+[[lean_lib]]
+name = "FoulkesThreeRow"

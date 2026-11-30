@@ -1,0 +1,2 @@
+import FoulkesThreeRow.QIntegerProductDecomposition
+#print axioms QIntegerProductDecomposition

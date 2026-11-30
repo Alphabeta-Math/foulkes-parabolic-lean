@@ -1,0 +1,2 @@
+import FoulkesThreeRow.ComplexSpechtModule
+#print axioms ComplexSpechtModule

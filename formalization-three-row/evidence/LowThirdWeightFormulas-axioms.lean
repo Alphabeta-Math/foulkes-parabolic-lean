@@ -1,0 +1,2 @@
+import FoulkesThreeRow.LowThirdWeightFormulas
+#print axioms LowThirdWeightFormulas

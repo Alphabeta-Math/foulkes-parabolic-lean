@@ -1,0 +1,2 @@
+import FoulkesThreeRow.ThreeVariableSchurSpecialization
+#print axioms ThreeVariableSchurSpecialization

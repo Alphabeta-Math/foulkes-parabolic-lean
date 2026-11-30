@@ -1,0 +1,2 @@
+import FoulkesThreeRow.UnorderedCoordinatePairGeneratingFunction
+#print axioms UnorderedCoordinatePairGeneratingFunction

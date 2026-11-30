@@ -1,0 +1,6 @@
+{
+  "type": "let qInteger : Nat → Polynomial Rat :=\n  fun s => Finset.sum (Finset.range s) (fun j => (Polynomial.X : Polynomial Rat) ^ j)\n∀ L M : Nat,\n  qInteger (L + 1) * qInteger (M + 1) =\n    Finset.sum (Finset.Icc 0 (Nat.min L M))\n      (fun i => (Polynomial.X : Polynomial Rat) ^ i * qInteger (L + M - 2 * i + 1))",
+  "value": null,
+  "source": "article",
+  "sourceReason": "Ian Xiao, p. 4, §4, the displayed q-integer product identity in the proof of Corollary 6. The pinned defect report lists no defect for this identity. The local geometric sum uses the article’s §1 convention with q represented by Polynomial.X over ℚ, as requested. L and M are nonnegative integers, and the sum includes both endpoints. https://raw.githubusercontent.com/Alphabeta-Math/foulkes-parabolic-lean/a8819d7d484444e4914a0736dc3ba8b952523fb8/english/three-row-two.pdf https://raw.githubusercontent.com/Alphabeta-Math/foulkes-parabolic-lean/a8819d7d484444e4914a0736dc3ba8b952523fb8/docs/research/literature-error-ledger.json"
+}

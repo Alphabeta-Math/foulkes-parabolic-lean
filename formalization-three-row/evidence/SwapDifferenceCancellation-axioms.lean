@@ -1,0 +1,2 @@
+import FoulkesThreeRow.SwapDifferenceCancellation
+#print axioms SwapDifferenceCancellation

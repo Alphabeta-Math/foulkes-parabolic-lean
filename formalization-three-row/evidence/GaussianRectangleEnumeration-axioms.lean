@@ -1,0 +1,2 @@
+import FoulkesThreeRow.GaussianRectangleEnumeration
+#print axioms GaussianRectangleEnumeration

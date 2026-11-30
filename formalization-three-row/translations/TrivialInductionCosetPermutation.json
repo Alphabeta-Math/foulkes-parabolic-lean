@@ -1,0 +1,10 @@
+{
+  "type": "∀ (G : Type*) [Group G] [Finite G] (H : Subgroup G),\n  Nonempty (CategoryTheory.Iso\n    (TauCeti.indFDRep (S := H) (FDRep.of (Representation.trivial Complex ↥H Complex)))\n    (FDRep.ofShrink (Representation.ofMulAction Complex G (HasQuotient.Quotient G H))))",
+  "value": null,
+  "source": "portal",
+  "sourceReason": "The plan selects the Alphabeta Math Library statement at lines 29–31 because this endpoint has no article statement. The owner’s clarification in input.request calls for actual complex representations. The translation states an equivariant isomorphism between induction of the one-dimensional trivial module and the permutation module on left cosets gH, with G acting by left multiplication. For finite G, the induced module realizes the portal’s covariant-function convention up to equivariant isomorphism. The pinned defect report has no finding for this endpoint. Its repeated-weight correction concerns formulas in the inspected Dörfler–Ikenmeyer–Panova preprints. The English article records that the publisher PDF was inaccessible. https://github.com/Alphabeta-Math/alphabetamath/blob/4790dfb4c8e98c6f0239da1ed091f7530d32d465/items/thm-induction-of-the-trivial-representation-is-the-permutation-representation-on-left-cosets.md#L29-L31",
+  "artifacts": [
+    "/home/lazyinspirit/Projects/foulkes-parabolic-lean/formalization-three-row/evidence/agent-work/translator-6d5f803e-7c59-4809-8add-a7c9ef596c9d/Check.lean",
+    "/home/lazyinspirit/Projects/foulkes-parabolic-lean/formalization-three-row/evidence/agent-work/translator-6d5f803e-7c59-4809-8add-a7c9ef596c9d/defect-report.json"
+  ]
+}

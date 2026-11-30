@@ -1,0 +1,11 @@
+{
+  "type": "∀ (n d : Nat) (_hThree : 3 ≤ d) (hDegree : n ≤ d)\n    (p : TauCeti.symmetricHomogeneousSubmodule (Fin d) Complex n),\n  ∃ q : TauCeti.symmetricHomogeneousSubmodule (Fin 3) Complex n,\n    (q : MvPolynomial (Fin 3) Complex) =\n      MvPolynomial.aeval\n        (fun i : Fin d =>\n          if hi : i.val < 3 then MvPolynomial.X (⟨i.val, hi⟩ : Fin 3) else 0)\n        (p : MvPolynomial (Fin d) Complex) ∧\n    ∀ μ : {ν : Nat.Partition n // Multiset.card (Nat.Partition.parts ν) ≤ Fintype.card (Fin 3)},\n      (TauCeti.schurPolyBasis (Fin 3) Complex n).repr q μ =\n        (TauCeti.schurPolyBasis (Fin d) Complex n).repr p\n          ⟨μ.val, by simpa only [Fintype.card_fin] using\n            Nat.le_trans (Nat.Partition.card_parts_le μ.val) hDegree⟩",
+  "value": null,
+  "source": "article",
+  "sourceReason": "Ian Xiao, Positive counts for three-row Foulkes constituents with last part two, p. 2, §2, final sentence of the proof of Lemma 3. The pinned defect report has no finding for this endpoint. In the complex coefficient ring of the Frobenius characteristic, a finite alphabet of size d ≥ max(3, n) represents the stable degree-n Schur expansion. Specialization retains x₁, x₂ and x₃ and sets the remaining variables to zero. The conclusion equates the Schur basis coordinates at every partition with at most three parts. The Foulkes application takes n = ab. https://raw.githubusercontent.com/Alphabeta-Math/foulkes-parabolic-lean/a8819d7d484444e4914a0736dc3ba8b952523fb8/english/three-row-two.pdf https://raw.githubusercontent.com/Alphabeta-Math/foulkes-parabolic-lean/a8819d7d484444e4914a0736dc3ba8b952523fb8/docs/research/literature-error-ledger.json",
+  "artifacts": [
+    "/home/lazyinspirit/Projects/foulkes-parabolic-lean/formalization-three-row/evidence/agent-work/translator-37ba6b0a-401d-46b7-b144-505f67110d1b/Check.lean",
+    "/home/lazyinspirit/Projects/foulkes-parabolic-lean/formalization-three-row/evidence/agent-work/translator-37ba6b0a-401d-46b7-b144-505f67110d1b/ledger.json",
+    "/home/lazyinspirit/Projects/foulkes-parabolic-lean/formalization-three-row/evidence/agent-work/translator-37ba6b0a-401d-46b7-b144-505f67110d1b/proposal.json"
+  ]
+}

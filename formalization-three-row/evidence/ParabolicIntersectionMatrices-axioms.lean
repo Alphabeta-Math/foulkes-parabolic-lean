@@ -1,0 +1,2 @@
+import FoulkesThreeRow.ParabolicIntersectionMatrices
+#print axioms ParabolicIntersectionMatrices

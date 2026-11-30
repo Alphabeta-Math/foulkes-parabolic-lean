@@ -1,0 +1,2 @@
+import FoulkesThreeRow.RepeatedThirdWeightCorrection
+#print axioms RepeatedThirdWeightCorrection

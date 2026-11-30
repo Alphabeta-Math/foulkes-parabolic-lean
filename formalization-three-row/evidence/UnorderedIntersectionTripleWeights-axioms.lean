@@ -1,0 +1,2 @@
+import FoulkesThreeRow.UnorderedIntersectionTripleWeights
+#print axioms UnorderedIntersectionTripleWeights

@@ -1,0 +1,1232 @@
+{
+  "routes": [
+    {
+      "id": "TrivialInductionCosetPermutation",
+      "deps": [],
+      "available": [
+        {
+          "module": "TauCeti.RepresentationTheory.Induction.FiniteDimensional.Basic",
+          "declaration": "TauCeti.indFDRepForgetEquiv",
+          "revision": "b2350004c40546f72a9ed4f47921b94b9517174e",
+          "url": "https://github.com/TauCetiProject/TauCeti/blob/b2350004c40546f72a9ed4f47921b94b9517174e/TauCeti/RepresentationTheory/Induction/FiniteDimensional/Basic.lean#L366",
+          "use": "With finite subgroup index, identifies the induced small-carrier FDRep with Mathlib induction after forgetting finite dimensionality."
+        },
+        {
+          "module": "TauCeti.RepresentationTheory.Induction.Permutation",
+          "declaration": "TauCeti.indTrivialEquiv",
+          "revision": "b2350004c40546f72a9ed4f47921b94b9517174e",
+          "url": "https://github.com/TauCetiProject/TauCeti/blob/b2350004c40546f72a9ed4f47921b94b9517174e/TauCeti/RepresentationTheory/Induction/Permutation.lean#L142",
+          "use": "Over a commutative ring, an equivariant linear equivalence from induced trivial to the left translation representation on G ⧸ H."
+        },
+        {
+          "module": "TauCeti.RepresentationTheory.FDRep.Basic",
+          "declaration": "FDRep.ofShrinkEquiv",
+          "revision": "b2350004c40546f72a9ed4f47921b94b9517174e",
+          "url": "https://github.com/TauCetiProject/TauCeti/blob/b2350004c40546f72a9ed4f47921b94b9517174e/TauCeti/RepresentationTheory/FDRep/Basic.lean#L332",
+          "use": "Compares the shrunken FDRep carrier equivariantly with the given finite representation, including universe-polymorphic carriers."
+        },
+        {
+          "module": "TauCeti.RepresentationTheory.FDRep.Basic",
+          "declaration": "LinearEquiv.toFDRepIso",
+          "revision": "b2350004c40546f72a9ed4f47921b94b9517174e",
+          "url": "https://github.com/TauCetiProject/TauCeti/blob/b2350004c40546f72a9ed4f47921b94b9517174e/TauCeti/RepresentationTheory/FDRep/Basic.lean#L548",
+          "use": "Packages a linear equivalence between FDRep carriers with a pointwise intertwining proof as a categorical isomorphism."
+        }
+      ],
+      "approach": "Compose indFDRepForgetEquiv on the rank-one trivial FDRep, indTrivialEquiv, and the inverse of ofShrinkEquiv for the quotient permutation representation. Finite G supplies finite index and finite-dimensionality of the coset representation. Convert the resulting intertwining linear equivalence using toFDRepIso and wrap in Nonempty. Keep the reviewed ofShrink target for universe-polymorphic G."
+    },
+    {
+      "id": "ComplexSpechtModule",
+      "deps": [],
+      "available": [
+        {
+          "module": "TauCeti.RepresentationTheory.Symmetric.Specht.Module",
+          "declaration": "TauCeti.spechtModule",
+          "revision": "b2350004c40546f72a9ed4f47921b94b9517174e",
+          "url": "https://github.com/TauCetiProject/TauCeti/blob/b2350004c40546f72a9ed4f47921b94b9517174e/TauCeti/RepresentationTheory/Symmetric/Specht/Module.lean#L390-L401",
+          "use": "With R := ℂ supplies the concrete FDRep witness whose reindexed action is on the polytabloid span."
+        },
+        {
+          "module": "TauCeti.RepresentationTheory.Symmetric.Specht.Module",
+          "declaration": "TauCeti.spechtSubrepresentation_toSubmodule",
+          "revision": "b2350004c40546f72a9ed4f47921b94b9517174e",
+          "url": "https://github.com/TauCetiProject/TauCeti/blob/b2350004c40546f72a9ed4f47921b94b9517174e/TauCeti/RepresentationTheory/Symmetric/Specht/Module.lean#L327",
+          "use": "Identifies the underlying submodule with the span of the range of polytabloids."
+        },
+        {
+          "module": "TauCeti.RepresentationTheory.Symmetric.Specht.Module",
+          "declaration": "TauCeti.YoungTableau.polytabloid_def",
+          "revision": "b2350004c40546f72a9ed4f47921b94b9517174e",
+          "url": "https://github.com/TauCetiProject/TauCeti/blob/b2350004c40546f72a9ed4f47921b94b9517174e/TauCeti/RepresentationTheory/Symmetric/Specht/Module.lean#L182",
+          "use": "Expresses the polytabloid as the column antisymmetrizer acting on its tabloid basis vector."
+        },
+        {
+          "module": "TauCeti.RepresentationTheory.Symmetric.Specht.Module",
+          "declaration": "TauCeti.YoungTableau.polytabloid_coeff_tabloid",
+          "revision": "b2350004c40546f72a9ed4f47921b94b9517174e",
+          "url": "https://github.com/TauCetiProject/TauCeti/blob/b2350004c40546f72a9ed4f47921b94b9517174e/TauCeti/RepresentationTheory/Symmetric/Specht/Module.lean#L255",
+          "use": "The original tabloid has coefficient one over ℂ."
+        },
+        {
+          "module": "TauCeti.RepresentationTheory.Symmetric.Specht.Module",
+          "declaration": "TauCeti.YoungTableau.smul_tabloid_injective",
+          "revision": "b2350004c40546f72a9ed4f47921b94b9517174e",
+          "url": "https://github.com/TauCetiProject/TauCeti/blob/b2350004c40546f72a9ed4f47921b94b9517174e/TauCeti/RepresentationTheory/Symmetric/Specht/Module.lean#L159",
+          "use": "Distinct column-subgroup elements give distinct translates of the fixed tabloid."
+        },
+        {
+          "module": "Mathlib.GroupTheory.Perm.Fin",
+          "declaration": "Equiv.Perm.sign_eq_prod_prod_Ioi",
+          "revision": "048fffa1dbcd080d3058fab41d8c188168595c22",
+          "url": "https://github.com/leanprover-community/mathlib4/blob/048fffa1dbcd080d3058fab41d8c188168595c22/Mathlib/GroupTheory/Perm/Fin.lean#L509",
+          "use": "Product over ordered pairs on Fin n. Filter for inversions and use sign_permCongr to transport to the interval."
+        },
+        {
+          "module": "Mathlib.GroupTheory.Perm.Sign",
+          "declaration": "Equiv.Perm.sign_permCongr",
+          "revision": "048fffa1dbcd080d3058fab41d8c188168595c22",
+          "url": "https://github.com/leanprover-community/mathlib4/blob/048fffa1dbcd080d3058fab41d8c188168595c22/Mathlib/GroupTheory/Perm/Sign.lean#L551",
+          "use": "Sign is invariant under transporting a finite permutation along an equivalence."
+        }
+      ],
+      "approach": "Reuse the exact reviewed definition value. The retained source matches the reviewed type and value exactly, and a fresh shared-slot check reports propext, Classical.choice and Quot.sound. Package the value with the reviewed type. It constructs the direct complex polytabloid-span model, with the interval-to-Fin order isomorphism, inversion-sign transport, and the n = 0 one-dimensional case. The consumer multiplicity statements explicitly name spechtModuleℂ, TauCeti's rational-to-complex model, so use that declared model there. Retained source SHA-256 b9b9e75f0732782213ffd776b39c3d3157545dcc735be17aa33ae70cc82cef51. file:///home/lazyinspirit/Projects/foulkes-parabolic-lean/formalization-three-row/evidence/agent-work/translator-123b04ee-777b-424c-9bf6-070a2d167e25/Check.lean"
+    },
+    {
+      "id": "GaussianRectangleEnumeration",
+      "deps": [],
+      "available": [
+        {
+          "module": "QBinomialTrace.solution",
+          "declaration": "qbinom",
+          "revision": "78101ae7e977d8c415c05bf7c3aafd548120ca8f",
+          "url": "https://github.com/AxiomMath/QBinomialTrace/blob/78101ae7e977d8c415c05bf7c3aafd548120ca8f/QBinomialTrace/solution.lean#L47-L57",
+          "use": "Exact ℤ[X] q-Pascal equations agree with the reviewed Nat.rec after induction on the top index."
+        },
+        {
+          "module": "QBinomialTrace.solution",
+          "declaration": "qqPochhammer",
+          "revision": "78101ae7e977d8c415c05bf7c3aafd548120ca8f",
+          "url": "https://github.com/AxiomMath/QBinomialTrace/blob/78101ae7e977d8c415c05bf7c3aafd548120ca8f/QBinomialTrace/solution.lean#L60-L62",
+          "use": "Product of 1-X^(i+1) over range n, to be split and reindexed."
+        },
+        {
+          "module": "QBinomialTrace.solution",
+          "declaration": "qbinom_mul_qqPochhammer",
+          "revision": "78101ae7e977d8c415c05bf7c3aafd548120ca8f",
+          "url": "https://github.com/AxiomMath/QBinomialTrace/blob/78101ae7e977d8c415c05bf7c3aafd548120ca8f/QBinomialTrace/solution.lean#L189-L249",
+          "use": "For s ≤ k, the exact ℤ[X] identity qbinom k s * (qqPochhammer s * qqPochhammer (k-s)) = qqPochhammer k. Native upstream uses Lean 4.36.0 and Mathlib fc4f59e577feb1a4956671bc04ac18aaaf8cd842. The selected source slice rechecked with only standard axioms on the current pin using Mathlib.Algebra.Polynomial.Coeff, Mathlib.Tactic.IntervalCases and Mathlib.Tactic.LinearCombination. Reuse the MIT source slice with its notice and connect the reviewed Nat.rec by its equations."
+        },
+        {
+          "module": "Mathlib.Combinatorics.Enumerative.Partition.Basic",
+          "declaration": "Nat.Partition.restricted",
+          "revision": "048fffa1dbcd080d3058fab41d8c188168595c22",
+          "url": "https://github.com/leanprover-community/mathlib4/blob/048fffa1dbcd080d3058fab41d8c188168595c22/Mathlib/Combinatorics/Enumerative/Partition/Basic.lean#L205",
+          "use": "Finset of partitions satisfying a predicate on each part. Use with the endpoint's separate length filter."
+        },
+        {
+          "module": "Mathlib.Combinatorics.Enumerative.Partition.Basic",
+          "declaration": "Nat.Partition.ofSums",
+          "revision": "048fffa1dbcd080d3058fab41d8c188168595c22",
+          "url": "https://github.com/leanprover-community/mathlib4/blob/048fffa1dbcd080d3058fab41d8c188168595c22/Mathlib/Combinatorics/Enumerative/Partition/Basic.lean#L87",
+          "use": "Builds a partition from a multiset whose sum is n. Its parts filter out zero, so handle zero padding explicitly."
+        },
+        {
+          "module": "Mathlib.Algebra.Polynomial.Coeff",
+          "declaration": "Polynomial.coeff_X_pow_mul'",
+          "revision": "048fffa1dbcd080d3058fab41d8c188168595c22",
+          "url": "https://github.com/leanprover-community/mathlib4/blob/048fffa1dbcd080d3058fab41d8c188168595c22/Mathlib/Algebra/Polynomial/Coeff.lean#L231",
+          "use": "Reads the coefficient at d of X^s * p using the guard s ≤ d and d - s, including the below-shift zero case."
+        },
+        {
+          "module": "Mathlib.Algebra.Polynomial.Coeff",
+          "declaration": "Polynomial.coeff_X_pow",
+          "revision": "048fffa1dbcd080d3058fab41d8c188168595c22",
+          "url": "https://github.com/leanprover-community/mathlib4/blob/048fffa1dbcd080d3058fab41d8c188168595c22/Mathlib/Algebra/Polynomial/Coeff.lean#L170",
+          "use": "Reads a monomial power's coefficient by a decidable equality of degrees."
+        }
+      ],
+      "approach": "Prove the reviewed Nat.rec has the same zero and successor equations as the rechecked AxiomMath qbinom, by induction on top index and cases on bottom index. Map the cleared Pochhammer formula to ℚ[X] and its fraction field. For i>0 show 1-X^i≠0 using coefficient i, then split the Pochhammer at u-v and reindex the suffix to Icc 1 v. Independently prove rectangle enumeration by induction on a+b. Pad each partition with zeros to b weakly sorted entries. Split into a zero present and all b entries positive. Delete one zero in the first case and subtract one from every entry in the second. The shifts are 0 and b, matching the reviewed q-Pascal recurrence at P(b,a). Verify the a=0 and b=0 bases, the inverse maps, weight transport, and the negative residual size via the coefficient guard. Reflect the rectangle filter back to Nat.Partition.restricted with the part positivity and padding conventions."
+    },
+    {
+      "id": "KohTreeType",
+      "deps": [],
+      "available": [
+        {
+          "module": "Mathlib.Data.W.Basic",
+          "declaration": "WType.elim",
+          "revision": "048fffa1dbcd080d3058fab41d8c188168595c22",
+          "url": "https://github.com/leanprover-community/mathlib4/blob/048fffa1dbcd080d3058fab41d8c188168595c22/Mathlib/Data/W/Basic.lean#L80",
+          "use": "Dependent-label WType fold whose constructor equation applies the algebra to the label and recursively folded children."
+        },
+        {
+          "module": "Mathlib.Data.W.Basic",
+          "declaration": "WType.toSigma",
+          "revision": "048fffa1dbcd080d3058fab41d8c188168595c22",
+          "url": "https://github.com/leanprover-community/mathlib4/blob/048fffa1dbcd080d3058fab41d8c188168595c22/Mathlib/Data/W/Basic.lean#L53",
+          "use": "Returns the root label and original children on WType.mk."
+        }
+      ],
+      "approach": "Introduce the reviewed WType locals with the explicit Branch family. Reduce WType.elim and WType.toSigma on a constructor and close the two equations by definitional reduction. Keep the ordered distinct-part-size witness and the d≥2 nonleaf condition in nodeRule. The defining equations for arbitrary well-typed children are the only target here."
+    },
+    {
+      "id": "ComplexCharacterFrobeniusReciprocity",
+      "deps": [],
+      "available": [
+        {
+          "module": "TauCeti.RepresentationTheory.CharacterTable.Pairing",
+          "declaration": "TauCeti.ClassFunction.characterPairing_ofFDRep_eq_finrank",
+          "revision": "b2350004c40546f72a9ed4f47921b94b9517174e",
+          "url": "https://github.com/TauCetiProject/TauCeti/blob/b2350004c40546f72a9ed4f47921b94b9517174e/TauCeti/RepresentationTheory/CharacterTable/Pairing.lean#L234",
+          "use": "With finite G and invertible group order, pairing(V,W) is the cast of finrank Hom(W,V)."
+        },
+        {
+          "module": "TauCeti.RepresentationTheory.CharacterTable.Pairing",
+          "declaration": "TauCeti.ClassFunction.characterPairing_symm",
+          "revision": "b2350004c40546f72a9ed4f47921b94b9517174e",
+          "url": "https://github.com/TauCetiProject/TauCeti/blob/b2350004c40546f72a9ed4f47921b94b9517174e/TauCeti/RepresentationTheory/CharacterTable/Pairing.lean#L74",
+          "use": "Swaps class-function arguments over ℂ. Use explicitly when aligning the direction of a Hom or moving inversion to a permutation character."
+        },
+        {
+          "module": "TauCeti.RepresentationTheory.Induction.FiniteDimensional.Adjunction",
+          "declaration": "FDRep.indResFDRepHomEquiv",
+          "revision": "b2350004c40546f72a9ed4f47921b94b9517174e",
+          "url": "https://github.com/TauCetiProject/TauCeti/blob/b2350004c40546f72a9ed4f47921b94b9517174e/TauCeti/RepresentationTheory/Induction/FiniteDimensional/Adjunction.lean#L173",
+          "use": "For finite index subgroup H, gives precisely (Ind W ⟶ V) ≃ₗ[ℂ] (W ⟶ H.resFDRep V)."
+        }
+      ],
+      "approach": "Install the invertible complex casts of Nat.card G and Nat.card H via positivity, using the reviewed Fintype H instance. Apply pairing symmetry at each group before evaluating by finrank, obtaining Hom(Ind W,V) and Hom(W,Res V). Use the linear left Frobenius adjunction and cast its finrank equality. Keep the pairings on the actual TauCeti FDReps."
+    },
+    {
+      "id": "ThreeVariableSchurSpecialization",
+      "deps": [],
+      "available": [
+        {
+          "module": "TauCeti.RingTheory.MvPolynomial.Symmetric.Schur.Basic",
+          "declaration": "TauCeti.schurPoly_eq_rename",
+          "revision": "b2350004c40546f72a9ed4f47921b94b9517174e",
+          "url": "https://github.com/TauCetiProject/TauCeti/blob/b2350004c40546f72a9ed4f47921b94b9517174e/TauCeti/RingTheory/MvPolynomial/Symmetric/Schur/Basic.lean#L388",
+          "use": "Exposes partition-indexed Schur as a renamed diagram polynomial. Combine with rename_diagramSchurPoly for Fin alphabets."
+        },
+        {
+          "module": "TauCeti.RingTheory.MvPolynomial.Symmetric.Schur.Symmetric",
+          "declaration": "TauCeti.rename_diagramSchurPoly",
+          "revision": "b2350004c40546f72a9ed4f47921b94b9517174e",
+          "url": "https://github.com/TauCetiProject/TauCeti/blob/b2350004c40546f72a9ed4f47921b94b9517174e/TauCeti/RingTheory/MvPolynomial/Symmetric/Schur/Symmetric.lean#L161",
+          "use": "Any equivalence between two Fin alphabets renames the diagram Schur polynomial to the corresponding polynomial, independent of the chosen enumerations."
+        },
+        {
+          "module": "TauCeti.RingTheory.MvPolynomial.Symmetric.Schur.Basic",
+          "declaration": "TauCeti.schurPoly_eq_zero_of_card_lt",
+          "revision": "b2350004c40546f72a9ed4f47921b94b9517174e",
+          "url": "https://github.com/TauCetiProject/TauCeti/blob/b2350004c40546f72a9ed4f47921b94b9517174e/TauCeti/RingTheory/MvPolynomial/Symmetric/Schur/Basic.lean#L480",
+          "use": "Vanishing for a partition whose number of parts exceeds the alphabet cardinality."
+        },
+        {
+          "module": "TauCeti.RingTheory.MvPolynomial.Symmetric.Schur.Branching",
+          "declaration": "TauCeti.aeval_snoc_zero_diagramSchurPoly",
+          "revision": "b2350004c40546f72a9ed4f47921b94b9517174e",
+          "url": "https://github.com/TauCetiProject/TauCeti/blob/b2350004c40546f72a9ed4f47921b94b9517174e/TauCeti/RingTheory/MvPolynomial/Symmetric/Schur/Branching.lean#L243",
+          "use": "One step sends X on the first n variables and sends the last variable to zero, with no length hypothesis on the Young diagram."
+        },
+        {
+          "module": "TauCeti.RingTheory.MvPolynomial.Symmetric.Schur.Basis",
+          "declaration": "TauCeti.schurPolyBasis_repr_of_coe_eq_sum",
+          "revision": "b2350004c40546f72a9ed4f47921b94b9517174e",
+          "url": "https://github.com/TauCetiProject/TauCeti/blob/b2350004c40546f72a9ed4f47921b94b9517174e/TauCeti/RingTheory/MvPolynomial/Symmetric/Schur/Basis.lean#L356",
+          "use": "Reads coordinates from an expression as a sum of Schur basis elements at the shapes of allowed length."
+        }
+      ],
+      "approach": "Expand p in schurPolyBasis at Fin d. Prove on X generators that the endpoint aeval is the composite of d−3 last-variable-to-zero maps, by induction on d above 3. Rewrite each partition Schur polynomial as its diagram version using renaming, then specialize it. Kill partitions with more than three parts, reindex survivors by the embedding of the restricted shape subtype into the source basis, and construct q as that sum in the target symmetric-homogeneous submodule. Use the basis representation lemma to obtain all coordinate equalities. The given n≤d justifies the source basis index and the endpoint's explicit bound witness."
+    },
+    {
+      "id": "FoulkesPermutationModule",
+      "deps": [
+        "ComplexSpechtModule",
+        "TrivialInductionCosetPermutation"
+      ],
+      "available": [
+        {
+          "module": "TauCeti.GroupTheory.Perm.WreathProduct.Basic",
+          "declaration": "TauCeti.WreathProduct.mem_range_imprimitiveToPerm_iff",
+          "revision": "b2350004c40546f72a9ed4f47921b94b9517174e",
+          "url": "https://github.com/TauCetiProject/TauCeti/blob/b2350004c40546f72a9ed4f47921b94b9517174e/TauCeti/GroupTheory/Perm/WreathProduct/Basic.lean#L425",
+          "use": "A permutation of positions × payload comes from the full symmetric payload wreath exactly when one outer permutation controls its first coordinate."
+        },
+        {
+          "module": "Mathlib.GroupTheory.GroupAction.Quotient",
+          "declaration": "MulAction.orbitEquivQuotientStabilizer",
+          "revision": "048fffa1dbcd080d3058fab41d8c188168595c22",
+          "url": "https://github.com/leanprover-community/mathlib4/blob/048fffa1dbcd080d3058fab41d8c188168595c22/Mathlib/GroupTheory/GroupAction/Quotient.lean#L169",
+          "use": "Gives orbit ≃ G ⧸ stabilizer for the reviewed action. Check equivariance for the inverse using its representative action formula."
+        },
+        {
+          "module": "TauCeti.RepresentationTheory.Rep.OfMulAction",
+          "declaration": "TauCeti.ofMulActionEquivCongr",
+          "revision": "b2350004c40546f72a9ed4f47921b94b9517174e",
+          "url": "https://github.com/TauCetiProject/TauCeti/blob/b2350004c40546f72a9ed4f47921b94b9517174e/TauCeti/RepresentationTheory/Rep/OfMulAction.lean#L156",
+          "use": "Linearizes an equivariant bijection of G-sets."
+        },
+        {
+          "module": "TauCeti.RepresentationTheory.FDRep.Basic",
+          "declaration": "FDRep.ofShrinkEquiv",
+          "revision": "b2350004c40546f72a9ed4f47921b94b9517174e",
+          "url": "https://github.com/TauCetiProject/TauCeti/blob/b2350004c40546f72a9ed4f47921b94b9517174e/TauCeti/RepresentationTheory/FDRep/Basic.lean#L332",
+          "use": "Connects the coset FDRep produced by the planned trivial-induction endpoint to the ordinary permutation carrier."
+        },
+        {
+          "module": "Mathlib.CategoryTheory.Linear.Basic",
+          "declaration": "CategoryTheory.Linear.homCongr",
+          "revision": "048fffa1dbcd080d3058fab41d8c188168595c22",
+          "url": "https://github.com/leanprover-community/mathlib4/blob/048fffa1dbcd080d3058fab41d8c188168595c22/Mathlib/CategoryTheory/Linear/Basic.lean#L173",
+          "use": "A pair of object isomorphisms induces an ℂ-linear isomorphism on Hom spaces. Fix the source by the identity isomorphism."
+        },
+        {
+          "module": "TauCeti.RepresentationTheory.Symmetric.Specht.Complex",
+          "declaration": "TauCeti.spechtModuleℂ",
+          "revision": "b2350004c40546f72a9ed4f47921b94b9517174e",
+          "url": "https://github.com/TauCetiProject/TauCeti/blob/b2350004c40546f72a9ed4f47921b94b9517174e/TauCeti/RepresentationTheory/Symmetric/Specht/Complex.lean#L92",
+          "use": "The actual source of each reviewed Hom, constructed by complexifying the rational polytabloid representation."
+        },
+        {
+          "module": "TauCeti.RepresentationTheory.FDRep.Basic",
+          "declaration": "LinearEquiv.toFDRepIso",
+          "revision": "b2350004c40546f72a9ed4f47921b94b9517174e",
+          "url": "https://github.com/TauCetiProject/TauCeti/blob/b2350004c40546f72a9ed4f47921b94b9517174e/TauCeti/RepresentationTheory/FDRep/Basic.lean#L548",
+          "use": "Packages a linear equivalence between FDRep carriers with a pointwise intertwining proof as a categorical isomorphism."
+        }
+      ],
+      "approach": "Take the standard partition from the reindexed fibres {j}×Fin a. Build transitivity by enumerating the b blocks of a target partition and choosing a bijection from Fin a onto each block. Disjointness and coverage assemble those maps into a permutation. Identify the stabilizer with H. Preserving the unordered partition induces a permutation on its b distinct nonempty blocks, and the wreath range criterion gives the converse and the range witness. Turn the orbit quotient equivalence into an equivariant bijection using the orbit map gH↦g•standard. Linearize it and combine it with TrivialInductionCosetPermutation, removing shrink by the carrier equivalence for this small coset type. Finally postcompose with the FDRep isomorphism to get equal Hom finranks for the actual spechtModuleℂ."
+    },
+    {
+      "id": "FoulkesFrobeniusCharacteristic",
+      "deps": [
+        "FoulkesPermutationModule"
+      ],
+      "available": [
+        {
+          "module": "TauCeti.RepresentationTheory.Symmetric.FrobeniusCharacteristic",
+          "declaration": "TauCeti.sum_characterPairing_smul_schurPoly",
+          "revision": "b2350004c40546f72a9ed4f47921b94b9517174e",
+          "url": "https://github.com/TauCetiProject/TauCeti/blob/b2350004c40546f72a9ed4f47921b94b9517174e/TauCeti/RepresentationTheory/Symmetric/FrobeniusCharacteristic.lean#L227",
+          "use": "The Schur pairing sum equals the cycle-type average on every finite alphabet, including Fin 3 and alphabets smaller than the degree."
+        },
+        {
+          "module": "TauCeti.RingTheory.MvPolynomial.Symmetric.PowerSum.Basic",
+          "declaration": "TauCeti.coeff_psumPart_partition",
+          "revision": "b2350004c40546f72a9ed4f47921b94b9517174e",
+          "url": "https://github.com/TauCetiProject/TauCeti/blob/b2350004c40546f72a9ed4f47921b94b9517174e/TauCeti/RingTheory/MvPolynomial/Symmetric/PowerSum/Basic.lean#L173",
+          "use": "The exponent-d coefficient counts colourings f fixed by precomposition with the permutation and with fibre sizes d."
+        },
+        {
+          "module": "Mathlib.RepresentationTheory.Character",
+          "declaration": "FDRep.char_iso",
+          "revision": "048fffa1dbcd080d3058fab41d8c188168595c22",
+          "url": "https://github.com/leanprover-community/mathlib4/blob/048fffa1dbcd080d3058fab41d8c188168595c22/Mathlib/RepresentationTheory/Character.lean#L184",
+          "use": "An isomorphism of finite-dimensional representations identifies their characters."
+        },
+        {
+          "module": "TauCeti.RepresentationTheory.Induction.Permutation",
+          "declaration": "TauCeti.char_ofMulAction",
+          "revision": "b2350004c40546f72a9ed4f47921b94b9517174e",
+          "url": "https://github.com/TauCetiProject/TauCeti/blob/b2350004c40546f72a9ed4f47921b94b9517174e/TauCeti/RepresentationTheory/Induction/Permutation.lean#L422",
+          "use": "For finite X, the character of the permutation representation is the cast of Nat.card of its g-fixed subtype."
+        },
+        {
+          "module": "Mathlib.GroupTheory.GroupAction.Quotient",
+          "declaration": "MulAction.sum_card_fixedBy_eq_card_orbits_mul_card_group",
+          "revision": "048fffa1dbcd080d3058fab41d8c188168595c22",
+          "url": "https://github.com/leanprover-community/mathlib4/blob/048fffa1dbcd080d3058fab41d8c188168595c22/Mathlib/GroupTheory/GroupAction/Quotient.lean#L267",
+          "use": "For finite G, with finite fixed sets and orbit quotient, the sum of fixed cardinalities is orbit count times group order."
+        },
+        {
+          "module": "TauCeti.GroupTheory.Perm.WreathProduct.Basic",
+          "declaration": "TauCeti.WreathProduct.mem_range_imprimitiveToPerm_iff",
+          "revision": "b2350004c40546f72a9ed4f47921b94b9517174e",
+          "url": "https://github.com/TauCetiProject/TauCeti/blob/b2350004c40546f72a9ed4f47921b94b9517174e/TauCeti/GroupTheory/Perm/WreathProduct/Basic.lean#L425",
+          "use": "A permutation of positions × payload comes from the full symmetric payload wreath exactly when one outer permutation controls its first coordinate."
+        },
+        {
+          "module": "Mathlib.Data.Fintype.Perm",
+          "declaration": "Fintype.card_perm",
+          "revision": "048fffa1dbcd080d3058fab41d8c188168595c22",
+          "url": "https://github.com/leanprover-community/mathlib4/blob/048fffa1dbcd080d3058fab41d8c188168595c22/Mathlib/Data/Fintype/Perm.lean#L155",
+          "use": "Identifies the finite symmetric-group cardinality with N!, as required by the cycle average."
+        },
+        {
+          "module": "Mathlib.RingTheory.MvPolynomial.Symmetric.Defs",
+          "declaration": "MvPolynomial.hsymm",
+          "revision": "048fffa1dbcd080d3058fab41d8c188168595c22",
+          "url": "https://github.com/leanprover-community/mathlib4/blob/048fffa1dbcd080d3058fab41d8c188168595c22/Mathlib/RingTheory/MvPolynomial/Symmetric/Defs.lean#L311",
+          "use": "Defines hsymm as a sum over the symmetric power of products of variables, giving the outer Sym (Sym σ a) b index."
+        },
+        {
+          "module": "Mathlib.Algebra.MvPolynomial.Basic",
+          "declaration": "MvPolynomial.prod_X_pow_eq_monomial",
+          "revision": "048fffa1dbcd080d3058fab41d8c188168595c22",
+          "url": "https://github.com/leanprover-community/mathlib4/blob/048fffa1dbcd080d3058fab41d8c188168595c22/Mathlib/Algebra/MvPolynomial/Basic.lean#L307",
+          "use": "Identifies the product of powers with the monomial of the assembled exponent."
+        }
+      ],
+      "approach": "Rewrite the left side with the exact all-alphabet Frobenius cycle average, and use FoulkesPermutationModule plus character invariance to make χ the fixed-block-partition count. Work coefficientwise at an arbitrary exponent d. The power-sum coefficient counts fixed colourings of content d. Their product is the fixed count on pairs (block partition, colouring of content d) for the diagonal action, using inverse precomposition on colourings. Burnside and |Perm(Fin N)|=N! give the orbit count. Move the partition component to the standard blocks. Its stabilizer acts by independent permutations within each block and by arbitrary block permutations. Classify the resulting orbits by Sym (Sym σ a) b, with the coordinatewise total content constraint. Prove both directions by enumerating the inner and outer multisets and matching equal contents via finite fibre bijections. Unfold hsymm and eval₂ on the other side, and group each product of variable monomials by the same exponent d. This proves the exact nested evaluation for every finite σ. The fixed-colouring and orbit-to-nested-multiset connections are local."
+    },
+    {
+      "id": "MackeyDoubleCosetMultiplicity",
+      "deps": [
+        "FoulkesPermutationModule",
+        "ComplexCharacterFrobeniusReciprocity",
+        "TrivialInductionCosetPermutation"
+      ],
+      "available": [
+        {
+          "module": "TauCeti.RepresentationTheory.CharacterTable.Pairing",
+          "declaration": "TauCeti.ClassFunction.characterPairing_ofFDRep",
+          "revision": "b2350004c40546f72a9ed4f47921b94b9517174e",
+          "url": "https://github.com/TauCetiProject/TauCeti/blob/b2350004c40546f72a9ed4f47921b94b9517174e/TauCeti/RepresentationTheory/CharacterTable/Pairing.lean#L163",
+          "use": "Normalized sum of V.character g times W.character g⁻¹ for a finite group over a field."
+        },
+        {
+          "module": "TauCeti.RepresentationTheory.Induction.Permutation",
+          "declaration": "TauCeti.char_ofMulAction",
+          "revision": "b2350004c40546f72a9ed4f47921b94b9517174e",
+          "url": "https://github.com/TauCetiProject/TauCeti/blob/b2350004c40546f72a9ed4f47921b94b9517174e/TauCeti/RepresentationTheory/Induction/Permutation.lean#L422",
+          "use": "For finite X, the character of the permutation representation is the cast of Nat.card of its g-fixed subtype."
+        },
+        {
+          "module": "Mathlib.GroupTheory.GroupAction.Quotient",
+          "declaration": "MulAction.sum_card_fixedBy_eq_card_orbits_mul_card_group",
+          "revision": "048fffa1dbcd080d3058fab41d8c188168595c22",
+          "url": "https://github.com/leanprover-community/mathlib4/blob/048fffa1dbcd080d3058fab41d8c188168595c22/Mathlib/GroupTheory/GroupAction/Quotient.lean#L267",
+          "use": "For finite G, with finite fixed sets and orbit quotient, the sum of fixed cardinalities is orbit count times group order."
+        },
+        {
+          "module": "Mathlib.GroupTheory.DoubleCoset",
+          "declaration": "DoubleCoset.eq",
+          "revision": "048fffa1dbcd080d3058fab41d8c188168595c22",
+          "url": "https://github.com/leanprover-community/mathlib4/blob/048fffa1dbcd080d3058fab41d8c188168595c22/Mathlib/GroupTheory/DoubleCoset.lean#L124",
+          "use": "Equality of two double quotient representatives is equivalent to a left times representative times right multiplication witness."
+        },
+        {
+          "module": "Mathlib.RepresentationTheory.Character",
+          "declaration": "FDRep.char_iso",
+          "revision": "048fffa1dbcd080d3058fab41d8c188168595c22",
+          "url": "https://github.com/leanprover-community/mathlib4/blob/048fffa1dbcd080d3058fab41d8c188168595c22/Mathlib/RepresentationTheory/Character.lean#L184",
+          "use": "An isomorphism of finite-dimensional representations identifies their characters."
+        },
+        {
+          "module": "Mathlib.GroupTheory.GroupAction.FixedPoints",
+          "declaration": "MulAction.fixedBy_inv",
+          "revision": "048fffa1dbcd080d3058fab41d8c188168595c22",
+          "url": "https://github.com/leanprover-community/mathlib4/blob/048fffa1dbcd080d3058fab41d8c188168595c22/Mathlib/GroupTheory/GroupAction/FixedPoints.lean#L67",
+          "use": "Fixed subsets for a group element and its inverse agree."
+        },
+        {
+          "module": "Proofs.OrdinaryMackeyDecomposition",
+          "declaration": "OrdinaryMackeyDecomposition",
+          "revision": "e365e037251b6961dd46aad7dd37066d28745dcf",
+          "url": "https://github.com/Alphabeta-Math/mackey-bimodule-diagrams-lean/blob/e365e037251b6961dd46aad7dd37066d28745dcf/Proofs/OrdinaryMackeyDecomposition.lean#L372-L433",
+          "use": "Verified at Lean 4.36.0-rc2 with Mathlib 65d730f7150f21fdfa32f3e73a3f549c1f96a0e9, with standard axioms. Requires representatives σ and a section proof for K∖G/H. Produces an induction–restriction coproduct iso of Complex group-algebra module functors and its regular-module comparison. Specialization to the trivial module and transport to FDRep still stand between it and the endpoint. Earlier artifacts use the prior Mathlib pin."
+        }
+      ],
+      "approach": "Use the planned TrivialInductionCosetPermutation at H and identify the shrunk representation's character with that of the ordinary coset action by the carrier intertwiner. Expand the normalized FDRep pairing using its actual inversion convention. Fixed sets of g and g⁻¹ coincide. Burnside for the diagonal action on G/K × G/H counts its orbits. The local orbit map sends (xK,yH) to DoubleCoset.mk K H (x⁻¹*y) and the inverse uses (1K,gH). Use the quotient relation to prove both directions, then cancel nonzero |G| in ℂ. TauCeti's exact two-coset pairing theorem is present as source in TauCeti.RepresentationTheory.Induction.DoubleCosetPairing (TauCeti.characterPairing_ofMulAction_quotient_eq_card_doubleCosetQuotient, lines 123–130 at the same pin) but its module and some imports lack cached artifacts. The cached Burnside route closes locally. The owner's earlier checked OrdinaryMackeyDecomposition explains the decomposition into K-orbits and can supply the longer adjunction route if a compatible isolated connection becomes available. https://github.com/TauCetiProject/TauCeti/blob/b2350004c40546f72a9ed4f47921b94b9517174e/TauCeti/RepresentationTheory/Induction/DoubleCosetPairing.lean#L123-L130"
+    },
+    {
+      "id": "ParabolicIntersectionMatrices",
+      "deps": [
+        "FoulkesPermutationModule"
+      ],
+      "available": [
+        {
+          "module": "Proofs.ParabolicDoubleCosetRepresentatives",
+          "declaration": "ParabolicDoubleCosetRepresentatives",
+          "revision": "e365e037251b6961dd46aad7dd37066d28745dcf",
+          "url": "https://github.com/Alphabeta-Math/mackey-bimodule-diagrams-lean/blob/e365e037251b6961dd46aad7dd37066d28745dcf/Proofs/ParabolicDoubleCosetRepresentatives.lean#L349-L377",
+          "use": "Exact ordered classification on a finite Nat subtype with two disjoint covering families of nonempty blocks. Gives fixed margins and the intersection-card formula for every representative. The owner artifact is on Mathlib 65d730. The self-contained import-only source port passed its standard-axiom check under Mathlib 048fffa."
+        },
+        {
+          "module": "TauCeti.GroupTheory.Perm.WreathProduct.Basic",
+          "declaration": "TauCeti.WreathProduct.mem_range_imprimitiveToPerm_iff",
+          "revision": "b2350004c40546f72a9ed4f47921b94b9517174e",
+          "url": "https://github.com/TauCetiProject/TauCeti/blob/b2350004c40546f72a9ed4f47921b94b9517174e/TauCeti/GroupTheory/Perm/WreathProduct/Basic.lean#L425",
+          "use": "A permutation of positions × payload comes from the full symmetric payload wreath exactly when one outer permutation controls its first coordinate."
+        },
+        {
+          "module": "TauCeti.GroupTheory.Perm.FiberSubgroup",
+          "declaration": "TauCeti.mem_fiberSubgroup",
+          "revision": "b2350004c40546f72a9ed4f47921b94b9517174e",
+          "url": "https://github.com/TauCetiProject/TauCeti/blob/b2350004c40546f72a9ed4f47921b94b9517174e/TauCeti/GroupTheory/Perm/FiberSubgroup.lean#L73",
+          "use": "Membership means preserving the chosen colour of each letter, including when some colours have empty fibres."
+        },
+        {
+          "module": "Mathlib.GroupTheory.DoubleCoset",
+          "declaration": "DoubleCoset.eq",
+          "revision": "048fffa1dbcd080d3058fab41d8c188168595c22",
+          "url": "https://github.com/leanprover-community/mathlib4/blob/048fffa1dbcd080d3058fab41d8c188168595c22/Mathlib/GroupTheory/DoubleCoset.lean#L124",
+          "use": "Equality of two double quotient representatives is equivalent to a left times representative times right multiplication witness."
+        },
+        {
+          "module": "TauCeti.GroupTheory.Perm.FiberSubgroup",
+          "declaration": "TauCeti.fiberSubgroupMulEquivPiPerm",
+          "revision": "b2350004c40546f72a9ed4f47921b94b9517174e",
+          "url": "https://github.com/TauCetiProject/TauCeti/blob/b2350004c40546f72a9ed4f47921b94b9517174e/TauCeti/GroupTheory/Perm/FiberSubgroup.lean#L241",
+          "use": "Decomposes a colour-preserving permutation into permutations of its fibres, to identify the ordered base with its block-group supremum."
+        }
+      ],
+      "approach": "Use the isolated unchanged-body port of ParabolicDoubleCosetRepresentatives, rechecked on the native pin by replacing its two project imports with ClosureSwap, ViaEmbedding, BigOperators.Fin and Order.Interval.Finset.Fin. Transport Fin N to the subtype of range N and index the occupied colour rows by Fin(card occupied). Their disjointness and cover and the b nonempty standard fibres satisfy the supplier hypotheses. Identify its suprema of individual block groups with the two fibre groups, using fibrewise permutation extensions. Reinsert the omitted rows as zero using the prescribed margins. For the second equivalence, derive the homomorphism H→Perm(Fin b) from the wreath range and prove its kernel is P and it is onto via (identity base, τ). Right multiplication relabels columns by τ. Conversely, lift a column permutation to H, then use ordered injectivity to obtain equality of the original K–H double cosets. Prove both representative formulas. If using the source directly, compile only its isolated port with the same body and verify the transport in the consumer workspace."
+    },
+    {
+      "id": "ThirdWeightPolynomials",
+      "deps": [
+        "FoulkesFrobeniusCharacteristic"
+      ],
+      "available": [
+        {
+          "module": "Mathlib.Algebra.Polynomial.Basic",
+          "declaration": "Polynomial.coeff_monomial_apply",
+          "revision": "048fffa1dbcd080d3058fab41d8c188168595c22",
+          "url": "https://github.com/leanprover-community/mathlib4/blob/048fffa1dbcd080d3058fab41d8c188168595c22/Mathlib/Algebra/Polynomial/Basic.lean#L500",
+          "use": "Reads the coefficient of Polynomial.monomial with an equality guard on the degree."
+        }
+      ],
+      "approach": "Apply FoulkesFrobeniusCharacteristic at each finite alphabet for the first conjunct. For the second, isolate a named lemma for the coefficient of the finite sum of monomials: at s.toNat only the summand at that index contributes if it lies in range (N+1). Split first on the signed test 0≤s. For s≥0 but outside the range, use the fact that nonnegative c would make N−s−c negative and negative c already kills the weight. Keep the guard before converting any signed exponent."
+    },
+    {
+      "id": "SixTermWeylExpansion",
+      "deps": [
+        "FoulkesPermutationModule",
+        "ThirdWeightPolynomials",
+        "ThreeVariableSchurSpecialization"
+      ],
+      "available": [
+        {
+          "module": "TauCeti.RepresentationTheory.CharacterTable.Pairing",
+          "declaration": "TauCeti.ClassFunction.characterPairing_ofFDRep_eq_finrank",
+          "revision": "b2350004c40546f72a9ed4f47921b94b9517174e",
+          "url": "https://github.com/TauCetiProject/TauCeti/blob/b2350004c40546f72a9ed4f47921b94b9517174e/TauCeti/RepresentationTheory/CharacterTable/Pairing.lean#L234",
+          "use": "With finite G and invertible group order, pairing(V,W) is the cast of finrank Hom(W,V)."
+        },
+        {
+          "module": "TauCeti.RepresentationTheory.CharacterTable.Pairing",
+          "declaration": "TauCeti.ClassFunction.characterPairing_symm",
+          "revision": "b2350004c40546f72a9ed4f47921b94b9517174e",
+          "url": "https://github.com/TauCetiProject/TauCeti/blob/b2350004c40546f72a9ed4f47921b94b9517174e/TauCeti/RepresentationTheory/CharacterTable/Pairing.lean#L74",
+          "use": "Swaps class-function arguments over ℂ. Use explicitly when aligning the direction of a Hom or moving inversion to a permutation character."
+        },
+        {
+          "module": "TauCeti.RingTheory.MvPolynomial.Symmetric.Schur.Basic",
+          "declaration": "TauCeti.schurPoly_eq_rename",
+          "revision": "b2350004c40546f72a9ed4f47921b94b9517174e",
+          "url": "https://github.com/TauCetiProject/TauCeti/blob/b2350004c40546f72a9ed4f47921b94b9517174e/TauCeti/RingTheory/MvPolynomial/Symmetric/Schur/Basic.lean#L388",
+          "use": "Exposes partition-indexed Schur as a renamed diagram polynomial. Combine with rename_diagramSchurPoly for Fin alphabets."
+        },
+        {
+          "module": "TauCeti.RingTheory.MvPolynomial.Symmetric.Schur.Symmetric",
+          "declaration": "TauCeti.rename_diagramSchurPoly",
+          "revision": "b2350004c40546f72a9ed4f47921b94b9517174e",
+          "url": "https://github.com/TauCetiProject/TauCeti/blob/b2350004c40546f72a9ed4f47921b94b9517174e/TauCeti/RingTheory/MvPolynomial/Symmetric/Schur/Symmetric.lean#L161",
+          "use": "Any equivalence between two Fin alphabets renames the diagram Schur polynomial to the corresponding polynomial, independent of the chosen enumerations."
+        },
+        {
+          "module": "TauCeti.RingTheory.MvPolynomial.Symmetric.Schur.Basic",
+          "declaration": "TauCeti.schurPoly_eq_zero_of_card_lt",
+          "revision": "b2350004c40546f72a9ed4f47921b94b9517174e",
+          "url": "https://github.com/TauCetiProject/TauCeti/blob/b2350004c40546f72a9ed4f47921b94b9517174e/TauCeti/RingTheory/MvPolynomial/Symmetric/Schur/Basic.lean#L480",
+          "use": "Vanishing for a partition whose number of parts exceeds the alphabet cardinality."
+        },
+        {
+          "module": "Mathlib.Combinatorics.Enumerative.Partition.Basic",
+          "declaration": "Nat.Partition.ofSums",
+          "revision": "048fffa1dbcd080d3058fab41d8c188168595c22",
+          "url": "https://github.com/leanprover-community/mathlib4/blob/048fffa1dbcd080d3058fab41d8c188168595c22/Mathlib/Combinatorics/Enumerative/Partition/Basic.lean#L87",
+          "use": "Builds a partition from a multiset whose sum is n. Its parts filter out zero, so handle zero padding explicitly."
+        },
+        {
+          "module": "TauCeti.RingTheory.MvPolynomial.Symmetric.Schur.Bialternant",
+          "declaration": "TauCeti.diagramSchurPoly_mul_alternant",
+          "revision": "b2350004c40546f72a9ed4f47921b94b9517174e",
+          "url": "https://github.com/TauCetiProject/TauCeti/blob/b2350004c40546f72a9ed4f47921b94b9517174e/TauCeti/RingTheory/MvPolynomial/Symmetric/Schur/Bialternant.lean#L273",
+          "use": "For colLen 0 ≤ 3, multiplies a literal Fin 3 diagram Schur by alternant(2,1,0), without a hidden alphabet enumeration."
+        },
+        {
+          "module": "TauCeti.Combinatorics.Young.Partitions",
+          "declaration": "YoungDiagram.colLen_zero_ofPartition",
+          "revision": "b2350004c40546f72a9ed4f47921b94b9517174e",
+          "url": "https://github.com/TauCetiProject/TauCeti/blob/b2350004c40546f72a9ed4f47921b94b9517174e/TauCeti/Combinatorics/Young/Partitions.lean#L55",
+          "use": "Identifies the height of a partition diagram with its number of parts."
+        },
+        {
+          "module": "TauCeti.Combinatorics.Young.Partitions",
+          "declaration": "YoungDiagram.rowLen_ofPartition",
+          "revision": "b2350004c40546f72a9ed4f47921b94b9517174e",
+          "url": "https://github.com/TauCetiProject/TauCeti/blob/b2350004c40546f72a9ed4f47921b94b9517174e/TauCeti/Combinatorics/Young/Partitions.lean#L48",
+          "use": "Reads each row length from the descending list of partition parts."
+        },
+        {
+          "module": "TauCeti.Combinatorics.Young.BetaNumbers",
+          "declaration": "YoungDiagram.strictAnti_betaNumber",
+          "revision": "b2350004c40546f72a9ed4f47921b94b9517174e",
+          "url": "https://github.com/TauCetiProject/TauCeti/blob/b2350004c40546f72a9ed4f47921b94b9517174e/TauCeti/Combinatorics/Young/BetaNumbers.lean#L110",
+          "use": "Beta numbers decrease strictly on the finite alphabet."
+        },
+        {
+          "module": "TauCeti.Combinatorics.Young.BetaNumbers",
+          "declaration": "YoungDiagram.eq_of_betaNumber_eq",
+          "revision": "b2350004c40546f72a9ed4f47921b94b9517174e",
+          "url": "https://github.com/TauCetiProject/TauCeti/blob/b2350004c40546f72a9ed4f47921b94b9517174e/TauCeti/Combinatorics/Young/BetaNumbers.lean#L99",
+          "use": "For both heights ≤3, equality of the three beta numbers implies equality of the diagrams."
+        },
+        {
+          "module": "TauCeti.RingTheory.MvPolynomial.Symmetric.Alternant",
+          "declaration": "TauCeti.coeff_alternant",
+          "revision": "b2350004c40546f72a9ed4f47921b94b9517174e",
+          "url": "https://github.com/TauCetiProject/TauCeti/blob/b2350004c40546f72a9ed4f47921b94b9517174e/TauCeti/RingTheory/MvPolynomial/Symmetric/Alternant.lean#L114",
+          "use": "Coefficient is a sum of permuted signs subject to matching the exponent vector."
+        },
+        {
+          "module": "TauCeti.RingTheory.MvPolynomial.Symmetric.Alternant",
+          "declaration": "TauCeti.alternant",
+          "revision": "b2350004c40546f72a9ed4f47921b94b9517174e",
+          "url": "https://github.com/TauCetiProject/TauCeti/blob/b2350004c40546f72a9ed4f47921b94b9517174e/TauCeti/RingTheory/MvPolynomial/Symmetric/Alternant.lean#L96",
+          "use": "Its monomial expansion sums signed terms over the permutations of the finite alphabet."
+        },
+        {
+          "module": "Mathlib.Algebra.MvPolynomial.Basic",
+          "declaration": "MvPolynomial.coeff_mul_monomial'",
+          "revision": "048fffa1dbcd080d3058fab41d8c188168595c22",
+          "url": "https://github.com/leanprover-community/mathlib4/blob/048fffa1dbcd080d3058fab41d8c188168595c22/Mathlib/Algebra/MvPolynomial/Basic.lean#L717",
+          "use": "In a commutative semiring, subtracts the monomial exponent precisely when the target exponent dominates it. Else the coefficient is zero."
+        }
+      ],
+      "approach": "Keep the actual induced-module Hom multiplicity. Use characterPairing_symm then characterPairing_ofFDRep_eq_finrank with the Foulkes module first. Normalize partition Schurs on Fin 3 to diagram Schurs via schurPoly_eq_rename and rename_diagramSchurPoly, so the staircase alternant is in the endpoint's literal variable order. Kill shapes of length >3. Multiply the sum by the alternant and use the Fin-indexed bialternant. Prove the chosen shape's row lengths are (first,r,2) using the sorted multiset, first≥r≥2, including equality cases. Its beta numbers are strictly decreasing even when parts coincide. A nonzero coefficient in another alternant requires equality up to permutation of these decreasing triples, hence equality of the triples in order and of the Young diagrams. The surviving coefficient has sign +1. For the other conjuncts expand the six permutation monomials, use coeff_mul_monomial' with its exponent guard, and prove the displayed signed weight shifts and the N-s-c first coordinate. Use a small explicit enumeration of Perm(Fin 3) only. The planned specialization is compatible with this direct Fin 3 Schur sum."
+    },
+    {
+      "id": "WeylAlternation",
+      "deps": [
+        "SixTermWeylExpansion",
+        "ThirdWeightPolynomials"
+      ],
+      "available": [
+        {
+          "module": "Mathlib.Algebra.Polynomial.Basic",
+          "declaration": "Polynomial.coeff_sub",
+          "revision": "048fffa1dbcd080d3058fab41d8c188168595c22",
+          "url": "https://github.com/leanprover-community/mathlib4/blob/048fffa1dbcd080d3058fab41d8c188168595c22/Mathlib/Algebra/Polynomial/Basic.lean#L984",
+          "use": "Expands a polynomial coefficient of a difference over a ring."
+        },
+        {
+          "module": "Mathlib.Algebra.Polynomial.Coeff",
+          "declaration": "Polynomial.coeff_X_mul",
+          "revision": "048fffa1dbcd080d3058fab41d8c188168595c22",
+          "url": "https://github.com/leanprover-community/mathlib4/blob/048fffa1dbcd080d3058fab41d8c188168595c22/Mathlib/Algebra/Polynomial/Coeff.lean#L240",
+          "use": "Reads the coefficient at d+1 of X * p as the coefficient at d of p. Supply the successor index explicitly."
+        },
+        {
+          "module": "Mathlib.Algebra.Polynomial.Coeff",
+          "declaration": "Polynomial.coeff_X_pow_mul'",
+          "revision": "048fffa1dbcd080d3058fab41d8c188168595c22",
+          "url": "https://github.com/leanprover-community/mathlib4/blob/048fffa1dbcd080d3058fab41d8c188168595c22/Mathlib/Algebra/Polynomial/Coeff.lean#L231",
+          "use": "Reads the coefficient at d of X^s * p using the guard s ≤ d and d - s, including the below-shift zero case."
+        }
+      ],
+      "approach": "Use the final conjunct of SixTermWeylExpansion. Use ThirdWeightPolynomials for the guarded coefficient readout on the definitionally matching M. Show r−1, r and r+1 are nonnegative and lie in the required range from the reviewed bounds. Expand the polynomial with (1−X) as X*M₂−X²*M₂−M₁+X²*M₁+M₀−X*M₀ and read at r+1. The cancellations and shifts give the signed six terms. Keep c and the internal weight symbolic while proving the coefficient identities."
+    },
+    {
+      "id": "UnorderedIntersectionTripleWeights",
+      "deps": [
+        "ThirdWeightPolynomials",
+        "MackeyDoubleCosetMultiplicity",
+        "ParabolicIntersectionMatrices"
+      ],
+      "available": [
+        {
+          "module": "TauCeti.RepresentationTheory.Symmetric.FrobeniusCharacteristic",
+          "declaration": "TauCeti.sum_characterPairing_smul_schurPoly",
+          "revision": "b2350004c40546f72a9ed4f47921b94b9517174e",
+          "url": "https://github.com/TauCetiProject/TauCeti/blob/b2350004c40546f72a9ed4f47921b94b9517174e/TauCeti/RepresentationTheory/Symmetric/FrobeniusCharacteristic.lean#L227",
+          "use": "The Schur pairing sum equals the cycle-type average on every finite alphabet, including Fin 3 and alphabets smaller than the degree."
+        },
+        {
+          "module": "TauCeti.RingTheory.MvPolynomial.Symmetric.PowerSum.Basic",
+          "declaration": "TauCeti.coeff_psumPart_partition",
+          "revision": "b2350004c40546f72a9ed4f47921b94b9517174e",
+          "url": "https://github.com/TauCetiProject/TauCeti/blob/b2350004c40546f72a9ed4f47921b94b9517174e/TauCeti/RingTheory/MvPolynomial/Symmetric/PowerSum/Basic.lean#L173",
+          "use": "The exponent-d coefficient counts colourings f fixed by precomposition with the permutation and with fibre sizes d."
+        },
+        {
+          "module": "TauCeti.RepresentationTheory.CharacterTable.Pairing",
+          "declaration": "TauCeti.ClassFunction.characterPairing_ofFDRep",
+          "revision": "b2350004c40546f72a9ed4f47921b94b9517174e",
+          "url": "https://github.com/TauCetiProject/TauCeti/blob/b2350004c40546f72a9ed4f47921b94b9517174e/TauCeti/RepresentationTheory/CharacterTable/Pairing.lean#L163",
+          "use": "Normalized sum of V.character g times W.character g⁻¹ for a finite group over a field."
+        },
+        {
+          "module": "TauCeti.RepresentationTheory.CharacterTable.Pairing",
+          "declaration": "TauCeti.ClassFunction.characterPairing_symm",
+          "revision": "b2350004c40546f72a9ed4f47921b94b9517174e",
+          "url": "https://github.com/TauCetiProject/TauCeti/blob/b2350004c40546f72a9ed4f47921b94b9517174e/TauCeti/RepresentationTheory/CharacterTable/Pairing.lean#L74",
+          "use": "Swaps class-function arguments over ℂ. Use explicitly when aligning the direction of a Hom or moving inversion to a permutation character."
+        },
+        {
+          "module": "TauCeti.RepresentationTheory.Induction.Permutation",
+          "declaration": "TauCeti.char_ofMulAction",
+          "revision": "b2350004c40546f72a9ed4f47921b94b9517174e",
+          "url": "https://github.com/TauCetiProject/TauCeti/blob/b2350004c40546f72a9ed4f47921b94b9517174e/TauCeti/RepresentationTheory/Induction/Permutation.lean#L422",
+          "use": "For finite X, the character of the permutation representation is the cast of Nat.card of its g-fixed subtype."
+        },
+        {
+          "module": "TauCeti.GroupTheory.Perm.FiberSubgroup",
+          "declaration": "TauCeti.exists_forall_card_filter_eq",
+          "revision": "b2350004c40546f72a9ed4f47921b94b9517174e",
+          "url": "https://github.com/TauCetiProject/TauCeti/blob/b2350004c40546f72a9ed4f47921b94b9517174e/TauCeti/GroupTheory/Perm/FiberSubgroup.lean#L399",
+          "use": "Constructs a colour map with arbitrary prescribed fibre sizes whose sum is the carrier cardinality, including zero-size fibres."
+        },
+        {
+          "module": "TauCeti.GroupTheory.Perm.FiberSubgroup",
+          "declaration": "TauCeti.card_fixedPoints_quotient_fiberSubgroup",
+          "revision": "b2350004c40546f72a9ed4f47921b94b9517174e",
+          "url": "https://github.com/TauCetiProject/TauCeti/blob/b2350004c40546f72a9ed4f47921b94b9517174e/TauCeti/GroupTheory/Perm/FiberSubgroup.lean#L364",
+          "use": "Identifies the fixed cosets of the chosen colour subgroup with invariant colourings having the specified ordered fibre sizes."
+        },
+        {
+          "module": "Mathlib.Data.Fintype.Card",
+          "declaration": "Fintype.card_congr",
+          "revision": "048fffa1dbcd080d3058fab41d8c188168595c22",
+          "url": "https://github.com/leanprover-community/mathlib4/blob/048fffa1dbcd080d3058fab41d8c188168595c22/Mathlib/Data/Fintype/Card.lean#L66",
+          "use": "Transports finite cardinality along the constructed equivalence."
+        }
+      ],
+      "approach": "For an admissible signed pair (c,s), form the Fin 3 exponent d=(N−s−c,s,c), show that its sum is N, and choose a colouring with those exact fibre sizes. Apply the exact all-alphabet cycle sum to the reviewed characteristic, take coeff d, and rewrite invariant colourings as fixed cosets of K. Invert the group variable or use pairing symmetry to match the K-coset-first normalized pairing. Apply MackeyDoubleCosetMultiplicity and the unordered equivalence of ParabolicIntersectionMatrices. Map each column to the bounded Triple and take the multiset of b columns. Two arrays have the same column multiset iff a permutation of Fin b matches them, proved by matching equal-value fibres. For surjectivity enumerate the multiset and recover the first row margin from total ab and the other two margins. For an invalid signed pair the target fibre is empty, since both coordinate sums are nonnegative and all three sum to ab. Handle zero rows using the actual empty-fibre-capable endpoint."
+    },
+    {
+      "id": "UnorderedCoordinatePairGeneratingFunction",
+      "deps": [
+        "GaussianRectangleEnumeration",
+        "UnorderedIntersectionTripleWeights"
+      ],
+      "available": [
+        {
+          "module": "Mathlib.Data.Sym.Basic",
+          "declaration": "Sym.card_coe",
+          "revision": "048fffa1dbcd080d3058fab41d8c188168595c22",
+          "url": "https://github.com/leanprover-community/mathlib4/blob/048fffa1dbcd080d3058fab41d8c188168595c22/Mathlib/Data/Sym/Basic.lean#L146",
+          "use": "A symmetric power element is a multiset with the exact specified total card."
+        },
+        {
+          "module": "Mathlib.Data.Sym.Basic",
+          "declaration": "Sym.equivCongr",
+          "revision": "048fffa1dbcd080d3058fab41d8c188168595c22",
+          "url": "https://github.com/leanprover-community/mathlib4/blob/048fffa1dbcd080d3058fab41d8c188168595c22/Mathlib/Data/Sym/Basic.lean#L392",
+          "use": "Transports symmetric powers through the bijection between a fixed third-coordinate triple and its second coordinate."
+        },
+        {
+          "module": "Mathlib.Data.Multiset.Filter",
+          "declaration": "Multiset.filter_add_not",
+          "revision": "048fffa1dbcd080d3058fab41d8c188168595c22",
+          "url": "https://github.com/leanprover-community/mathlib4/blob/048fffa1dbcd080d3058fab41d8c188168595c22/Mathlib/Data/Multiset/Filter.lean#L148",
+          "use": "Splits the whole multiset into the chosen entries and their complement."
+        },
+        {
+          "module": "Mathlib.Algebra.BigOperators.Group.Finset.Defs",
+          "declaration": "Finset.sum_bij",
+          "revision": "048fffa1dbcd080d3058fab41d8c188168595c22",
+          "url": "https://github.com/leanprover-community/mathlib4/blob/048fffa1dbcd080d3058fab41d8c188168595c22/Mathlib/Algebra/BigOperators/Group/Finset/Defs.lean#L453-L469",
+          "use": "Reindexes a finite sum using membership, injectivity, surjectivity and a term identity. The declaration is the additive form of prod_bij."
+        },
+        {
+          "module": "Mathlib.Algebra.Polynomial.Coeff",
+          "declaration": "Polynomial.coeff_X_pow",
+          "revision": "048fffa1dbcd080d3058fab41d8c188168595c22",
+          "url": "https://github.com/leanprover-community/mathlib4/blob/048fffa1dbcd080d3058fab41d8c188168595c22/Mathlib/Algebra/Polynomial/Coeff.lean#L170",
+          "use": "Reads a monomial power's coefficient by a decidable equality of degrees."
+        },
+        {
+          "module": "Mathlib.Combinatorics.Enumerative.Partition.Basic",
+          "declaration": "Nat.Partition.ofSums",
+          "revision": "048fffa1dbcd080d3058fab41d8c188168595c22",
+          "url": "https://github.com/leanprover-community/mathlib4/blob/048fffa1dbcd080d3058fab41d8c188168595c22/Mathlib/Combinatorics/Enumerative/Partition/Basic.lean#L87",
+          "use": "Builds a partition from a multiset whose sum is n. Its parts filter out zero, so handle zero padding explicitly."
+        }
+      ],
+      "approach": "Use the total third sum 2 to classify the multiset by its positive third-coordinate entries. A multiset split by a decidable predicate and its complement gives an actual bijection between each pattern and its pieces. For oneTwo the distinguished entry is specified by a second coordinate 0..a−2. For twoOnes sort the two second coordinates into a weak pair in Fin a × Fin a, keeping the diagonal, and recover the two triples by their coordinates. The rest is a Sym of the zero-third entries. Prove generically that zero-third triples correspond to choices of an integer 0..a and that their Sym n generates P n a by erasing and restoring zero padding in GaussianRectangleEnumeration. Use the same rectangle count for the two-entry weak pair bounded by a−1, giving G(a+1,2). Reindex finite weighted sums by the product bijections and keep the diagonal term X^(2*j). The reviewed statement mentions only triples and the Gaussian, so the orbit proof is needed downstream when converting actual weights."
+    },
+    {
+      "id": "LowThirdWeightFormulas",
+      "deps": [
+        "UnorderedIntersectionTripleWeights",
+        "GaussianRectangleEnumeration",
+        "UnorderedCoordinatePairGeneratingFunction"
+      ],
+      "available": [
+        {
+          "module": "Mathlib.Algebra.Polynomial.Basic",
+          "declaration": "Polynomial.coeff_monomial_apply",
+          "revision": "048fffa1dbcd080d3058fab41d8c188168595c22",
+          "url": "https://github.com/leanprover-community/mathlib4/blob/048fffa1dbcd080d3058fab41d8c188168595c22/Mathlib/Algebra/Polynomial/Basic.lean#L500",
+          "use": "Reads the coefficient of Polynomial.monomial with an equality guard on the degree."
+        },
+        {
+          "module": "Mathlib.Algebra.Polynomial.Eval.Coeff",
+          "declaration": "Polynomial.coeff_map",
+          "revision": "048fffa1dbcd080d3058fab41d8c188168595c22",
+          "url": "https://github.com/leanprover-community/mathlib4/blob/048fffa1dbcd080d3058fab41d8c188168595c22/Mathlib/Algebra/Polynomial/Eval/Coeff.lean#L81",
+          "use": "Moves the coefficient through the given coefficient-ring homomorphism, in particular ℤ→ℚ or ℚ→ℂ."
+        },
+        {
+          "module": "Mathlib.Algebra.BigOperators.Group.Finset.Defs",
+          "declaration": "Finset.sum_bij",
+          "revision": "048fffa1dbcd080d3058fab41d8c188168595c22",
+          "url": "https://github.com/leanprover-community/mathlib4/blob/048fffa1dbcd080d3058fab41d8c188168595c22/Mathlib/Algebra/BigOperators/Group/Finset/Defs.lean#L453-L469",
+          "use": "Reindexes a finite sum using membership, injectivity, surjectivity and a term identity. The declaration is the additive form of prod_bij."
+        },
+        {
+          "module": "Mathlib.Data.Sym.Basic",
+          "declaration": "Sym.card_coe",
+          "revision": "048fffa1dbcd080d3058fab41d8c188168595c22",
+          "url": "https://github.com/leanprover-community/mathlib4/blob/048fffa1dbcd080d3058fab41d8c188168595c22/Mathlib/Data/Sym/Basic.lean#L146",
+          "use": "Used to reconcile the number of residual entries with the appropriate rectangle bound."
+        }
+      ],
+      "approach": "Apply UnorderedIntersectionTripleWeights to each admissible coefficient to equate the weight polynomial with the weighted sum over the corresponding third-coordinate fibre. Reindex by the second sum, using that it lies in range (ab+1), and commute the ℚ→ℂ map with the finite sums and powers. For c=0 use the padded-rectangle correspondence and GaussianRectangleEnumeration. For c=1 extract the unique third-one entry, whose second coordinate ranges from 0 to a−1, and pair it with Sym (b−1) zero-third entries. For c=2 combine the oneTwo and twoOnes equalities in UnorderedCoordinatePairGeneratingFunction and add the two disjoint sums. Preserve the real diagonal contribution supplied there."
+    },
+    {
+      "id": "GaussianRationalIdentities",
+      "deps": [
+        "LowThirdWeightFormulas",
+        "GaussianRectangleEnumeration"
+      ],
+      "available": [
+        {
+          "module": "Mathlib.RingTheory.Localization.FractionRing",
+          "declaration": "IsFractionRing.injective",
+          "revision": "048fffa1dbcd080d3058fab41d8c188168595c22",
+          "url": "https://github.com/leanprover-community/mathlib4/blob/048fffa1dbcd080d3058fab41d8c188168595c22/Mathlib/RingTheory/Localization/FractionRing.lean#L144",
+          "use": "The algebra map from the domain ℚ[X] into its fraction ring is injective."
+        },
+        {
+          "module": "Mathlib.Algebra.Ring.GeomSum",
+          "declaration": "geom_sum_mul_neg",
+          "revision": "048fffa1dbcd080d3058fab41d8c188168595c22",
+          "url": "https://github.com/leanprover-community/mathlib4/blob/048fffa1dbcd080d3058fab41d8c188168595c22/Mathlib/Algebra/Ring/GeomSum.lean#L241",
+          "use": "For any ring element x, (∑ i ∈ range n, x^i) * (1-x) = 1-x^n."
+        },
+        {
+          "module": "Mathlib.Algebra.Polynomial.Coeff",
+          "declaration": "Polynomial.coeff_X_pow",
+          "revision": "048fffa1dbcd080d3058fab41d8c188168595c22",
+          "url": "https://github.com/leanprover-community/mathlib4/blob/048fffa1dbcd080d3058fab41d8c188168595c22/Mathlib/Algebra/Polynomial/Coeff.lean#L170",
+          "use": "Reads a monomial power's coefficient by a decidable equality of degrees."
+        }
+      ],
+      "approach": "Work in FractionRing (ℚ[X]) with q the image of X. Use the GaussianRectangleEnumeration product clause and isolate a lemma for nonzero 1−q^i for i>0 by taking its preimage polynomial's coefficient at i. Take B=P(b−2,a), x=q^a, y=q^b. Factor P(b−1,a) and P(b,a) as B times the successive ratios (q−xy)/(q−y) and (q−xy)(1−xy)/((q−y)(1−y)). Use (1−q)[m]_q=1−q^m and the article's numerator identity −(1−xy/q)(1−q²)+(1−qx)(1−y)=q²(1−x/q)(1−y/q²). Match the remaining factor to G(b−1,2)*G(a+b−2,b) via the same products, with factorization equalities before any cancellation. Prove the index-subtraction and denominator side conditions symbolically. The endpoint already uses the concrete three low-weight expressions, so this field argument can work entirely over ℚ[X]'s fraction ring."
+    },
+    {
+      "id": "GaussianSimplification",
+      "deps": [
+        "GaussianRationalIdentities",
+        "LowThirdWeightFormulas"
+      ],
+      "available": [
+        {
+          "module": "Mathlib.RingTheory.Localization.FractionRing",
+          "declaration": "IsFractionRing.injective",
+          "revision": "048fffa1dbcd080d3058fab41d8c188168595c22",
+          "url": "https://github.com/leanprover-community/mathlib4/blob/048fffa1dbcd080d3058fab41d8c188168595c22/Mathlib/RingTheory/Localization/FractionRing.lean#L144",
+          "use": "The algebra map from the domain ℚ[X] into its fraction ring is injective."
+        }
+      ],
+      "approach": "Instantiate the rational identity and multiply by q in the fraction field, using q≠0 to cancel q⁻¹. Express both sides as images of actual ℚ[X] polynomials and use injectivity to descend. Apply Polynomial.map along ℚ→ℂ, preserving X, and rewrite the three actual weight polynomials using LowThirdWeightFormulas. Normalize the resulting polynomial operations with symbolic Gaussian factors."
+    },
+    {
+      "id": "GaussianProductMultiplicity",
+      "deps": [
+        "WeylAlternation",
+        "GaussianSimplification"
+      ],
+      "available": [
+        {
+          "module": "Mathlib.Algebra.Polynomial.Coeff",
+          "declaration": "Polynomial.coeff_X_pow_mul'",
+          "revision": "048fffa1dbcd080d3058fab41d8c188168595c22",
+          "url": "https://github.com/leanprover-community/mathlib4/blob/048fffa1dbcd080d3058fab41d8c188168595c22/Mathlib/Algebra/Polynomial/Coeff.lean#L231",
+          "use": "Reads the coefficient at d of X^s * p using the guard s ≤ d and d - s, including the below-shift zero case."
+        }
+      ],
+      "approach": "Specialize WeylAlternation and GaussianSimplification at the same reviewed parameters and identify their third-weight definitions by definitional reduction. Move X³ outside the remaining product and take its coefficient at r+1. Since 3≤r+1 and (r+1)−3=r−2, the exact coefficient shift yields the endpoint. Preserve the existing Hom-based multiplicity throughout."
+    },
+    {
+      "id": "QIntegerProductDecomposition",
+      "deps": [
+        "GaussianRectangleEnumeration"
+      ],
+      "available": [
+        {
+          "module": "Mathlib.Algebra.Ring.GeomSum",
+          "declaration": "geom_sum_mul_neg",
+          "revision": "048fffa1dbcd080d3058fab41d8c188168595c22",
+          "url": "https://github.com/leanprover-community/mathlib4/blob/048fffa1dbcd080d3058fab41d8c188168595c22/Mathlib/Algebra/Ring/GeomSum.lean#L241",
+          "use": "For any ring element x, (∑ i ∈ range n, x^i) * (1-x) = 1-x^n."
+        },
+        {
+          "module": "Mathlib.Algebra.BigOperators.Group.Finset.Defs",
+          "declaration": "Finset.sum_bij",
+          "revision": "048fffa1dbcd080d3058fab41d8c188168595c22",
+          "url": "https://github.com/leanprover-community/mathlib4/blob/048fffa1dbcd080d3058fab41d8c188168595c22/Mathlib/Algebra/BigOperators/Group/Finset/Defs.lean#L453-L469",
+          "use": "Reindexes a finite sum using membership, injectivity, surjectivity and a term identity. The declaration is the additive form of prod_bij."
+        },
+        {
+          "module": "Mathlib.Order.Interval.Finset.Defs",
+          "declaration": "Finset.mem_Icc",
+          "revision": "048fffa1dbcd080d3058fab41d8c188168595c22",
+          "url": "https://github.com/leanprover-community/mathlib4/blob/048fffa1dbcd080d3058fab41d8c188168595c22/Mathlib/Order/Interval/Finset/Defs.lean#L294",
+          "use": "Membership is the pair of endpoint inequalities, used symbolically in the interval reindexing."
+        }
+      ],
+      "approach": "Use symmetry to take L≤M, and develop the elementary identity over ℚ[X]. Multiply both sides by 1−X. Each right summand becomes X^i−X^(L+M+1−i). Reindex the second interval by i↦L−i, giving (1−X^(M+1))*[L+1]_X. Apply the same geometric identity to the left and cancel nonzero 1−X. Prove the Nat exponent subtraction under the interval membership and switch the two parameters for the other order case. This polynomial calculation is standalone. Retain the existing Gaussian scheduling edge."
+    },
+    {
+      "id": "TwoRowRectangleChainDecomposition",
+      "deps": [
+        "GaussianRectangleEnumeration"
+      ],
+      "available": [
+        {
+          "module": "Mathlib.Order.Interval.Finset.Defs",
+          "declaration": "Finset.mem_Icc",
+          "revision": "048fffa1dbcd080d3058fab41d8c188168595c22",
+          "url": "https://github.com/leanprover-community/mathlib4/blob/048fffa1dbcd080d3058fab41d8c188168595c22/Mathlib/Order/Interval/Finset/Defs.lean#L294",
+          "use": "Turns Icc membership into two inequalities before using Nat arithmetic."
+        },
+        {
+          "module": "Mathlib.Order.Interval.Finset.Defs",
+          "declaration": "Finset.mem_Ioc",
+          "revision": "048fffa1dbcd080d3058fab41d8c188168595c22",
+          "url": "https://github.com/leanprover-community/mathlib4/blob/048fffa1dbcd080d3058fab41d8c188168595c22/Mathlib/Order/Interval/Finset/Defs.lean#L302",
+          "use": "Turns Ioc membership into a strict lower and weak upper bound."
+        },
+        {
+          "module": "Mathlib.Algebra.BigOperators.Group.Finset.Defs",
+          "declaration": "Finset.sum_bij",
+          "revision": "048fffa1dbcd080d3058fab41d8c188168595c22",
+          "url": "https://github.com/leanprover-community/mathlib4/blob/048fffa1dbcd080d3058fab41d8c188168595c22/Mathlib/Algebra/BigOperators/Group/Finset/Defs.lean#L453-L469",
+          "use": "Reindexes a finite sum using membership, injectivity, surjectivity and a term identity. The declaration is the additive form of prod_bij."
+        },
+        {
+          "module": "Mathlib.Algebra.Polynomial.Coeff",
+          "declaration": "Polynomial.coeff_X_pow",
+          "revision": "048fffa1dbcd080d3058fab41d8c188168595c22",
+          "url": "https://github.com/leanprover-community/mathlib4/blob/048fffa1dbcd080d3058fab41d8c188168595c22/Mathlib/Algebra/Polynomial/Coeff.lean#L170",
+          "use": "Reads a monomial power's coefficient by a decidable equality of degrees."
+        },
+        {
+          "module": "Mathlib.Combinatorics.Enumerative.Partition.Basic",
+          "declaration": "Nat.Partition.ofSums",
+          "revision": "048fffa1dbcd080d3058fab41d8c188168595c22",
+          "url": "https://github.com/leanprover-community/mathlib4/blob/048fffa1dbcd080d3058fab41d8c188168595c22/Mathlib/Combinatorics/Enumerative/Partition/Basic.lean#L87",
+          "use": "Builds a partition from a multiset whose sum is n. Its parts filter out zero, so handle zero padding explicitly."
+        }
+      ],
+      "approach": "Keep rectangle, chain and indices as symbolic finsets with separate membership lemmas. Prove each point in the two legs is in the rectangle and has j=min(y,c−x). Split the converse on which value realizes that minimum. Compare points within each leg and across the common bend to prove IsChain. The legs are disjoint by the Ioc lower end. Reindex the union by rank above 2*j. The first leg covers [0,c−2*j] and the second covers (c−2*j,2*c−4*j], with an inverse on each interval. This yields the q-integer term. Use the padded two-entry rectangle correspondence and GaussianRectangleEnumeration for the total sum, then partition by the unique index. Keep c=0 and singleton chains in the same symbolic interval lemmas."
+    },
+    {
+      "id": "BlockSizeFourPairCount",
+      "deps": [
+        "GaussianProductMultiplicity",
+        "TwoRowRectangleChainDecomposition",
+        "QIntegerProductDecomposition",
+        "GaussianRectangleEnumeration"
+      ],
+      "available": [
+        {
+          "module": "Mathlib.RingTheory.Localization.FractionRing",
+          "declaration": "IsFractionRing.injective",
+          "revision": "048fffa1dbcd080d3058fab41d8c188168595c22",
+          "url": "https://github.com/leanprover-community/mathlib4/blob/048fffa1dbcd080d3058fab41d8c188168595c22/Mathlib/RingTheory/Localization/FractionRing.lean#L144",
+          "use": "The algebra map from the domain ℚ[X] into its fraction ring is injective."
+        },
+        {
+          "module": "Mathlib.Algebra.Ring.GeomSum",
+          "declaration": "geom_sum_mul_neg",
+          "revision": "048fffa1dbcd080d3058fab41d8c188168595c22",
+          "url": "https://github.com/leanprover-community/mathlib4/blob/048fffa1dbcd080d3058fab41d8c188168595c22/Mathlib/Algebra/Ring/GeomSum.lean#L241",
+          "use": "For any ring element x, (∑ i ∈ range n, x^i) * (1-x) = 1-x^n."
+        },
+        {
+          "module": "Mathlib.Algebra.Polynomial.Coeff",
+          "declaration": "Polynomial.coeff_X_pow_mul'",
+          "revision": "048fffa1dbcd080d3058fab41d8c188168595c22",
+          "url": "https://github.com/leanprover-community/mathlib4/blob/048fffa1dbcd080d3058fab41d8c188168595c22/Mathlib/Algebra/Polynomial/Coeff.lean#L231",
+          "use": "Reads the coefficient at d of X^s * p using the guard s ≤ d and d - s, including the below-shift zero case."
+        },
+        {
+          "module": "Mathlib.Algebra.Polynomial.Coeff",
+          "declaration": "Polynomial.coeff_X_pow",
+          "revision": "048fffa1dbcd080d3058fab41d8c188168595c22",
+          "url": "https://github.com/leanprover-community/mathlib4/blob/048fffa1dbcd080d3058fab41d8c188168595c22/Mathlib/Algebra/Polynomial/Coeff.lean#L170",
+          "use": "Reads a monomial power's coefficient by a decidable equality of degrees."
+        },
+        {
+          "module": "Mathlib.Algebra.Polynomial.Eval.Coeff",
+          "declaration": "Polynomial.coeff_map",
+          "revision": "048fffa1dbcd080d3058fab41d8c188168595c22",
+          "url": "https://github.com/leanprover-community/mathlib4/blob/048fffa1dbcd080d3058fab41d8c188168595c22/Mathlib/Algebra/Polynomial/Eval/Coeff.lean#L81",
+          "use": "Moves the coefficient through the given coefficient-ring homomorphism, in particular ℤ→ℚ or ℚ→ℂ."
+        }
+      ],
+      "approach": "Specialize GaussianProductMultiplicity to a=4. Use the fraction-field product clause of GaussianRectangleEnumeration to prove the bottom-index symmetry G(b+2,b)=G(b+2,2) by the symmetric cleared Pochhammer quotient, then descend by injectivity. Apply TwoRowRectangleChainDecomposition at c=b−3 and c=b. Keep the two ranges and reviewed filtered product symbolic. At j,k the shift is 2*j+2*k and the lengths are L=2*(b−3)−4*j and M=2*b−4*k, nonnegative from range membership. Apply QIntegerProductDecomposition and telescope (1−X) times each resulting shifted q-integer. Every summand has center 2*b−3 and the endpoint's degree r−2 is at most that center, so the end-plus-one coefficient is absent. The starting index equals r−2 exactly when the unique possible i=(r−2)−2*j−2*k lies in [0,min L M]. Translate this to the reviewed Int test before any truncation, then sum indicators and use cast injectivity."
+    },
+    {
+      "id": "RepeatedThirdWeightCorrection",
+      "deps": [
+        "UnorderedCoordinatePairGeneratingFunction",
+        "LowThirdWeightFormulas",
+        "SixTermWeylExpansion",
+        "GaussianRectangleEnumeration",
+        "WeylAlternation"
+      ],
+      "available": [
+        {
+          "module": "Mathlib.Algebra.Polynomial.Basic",
+          "declaration": "Polynomial.coeff_sub",
+          "revision": "048fffa1dbcd080d3058fab41d8c188168595c22",
+          "url": "https://github.com/leanprover-community/mathlib4/blob/048fffa1dbcd080d3058fab41d8c188168595c22/Mathlib/Algebra/Polynomial/Basic.lean#L984",
+          "use": "Expands a polynomial coefficient of a difference over a ring."
+        },
+        {
+          "module": "Mathlib.Algebra.Polynomial.Coeff",
+          "declaration": "Polynomial.coeff_X_mul",
+          "revision": "048fffa1dbcd080d3058fab41d8c188168595c22",
+          "url": "https://github.com/leanprover-community/mathlib4/blob/048fffa1dbcd080d3058fab41d8c188168595c22/Mathlib/Algebra/Polynomial/Coeff.lean#L240",
+          "use": "Reads the coefficient at d+1 of X * p as the coefficient at d of p. Supply the successor index explicitly."
+        },
+        {
+          "module": "Mathlib.Algebra.Polynomial.Eval.Coeff",
+          "declaration": "Polynomial.coeff_map",
+          "revision": "048fffa1dbcd080d3058fab41d8c188168595c22",
+          "url": "https://github.com/leanprover-community/mathlib4/blob/048fffa1dbcd080d3058fab41d8c188168595c22/Mathlib/Algebra/Polynomial/Eval/Coeff.lean#L81",
+          "use": "Moves the coefficient through the given coefficient-ring homomorphism, in particular ℤ→ℚ or ℚ→ℂ."
+        },
+        {
+          "module": "Mathlib.Algebra.BigOperators.Group.Finset.Defs",
+          "declaration": "Finset.sum_bij",
+          "revision": "048fffa1dbcd080d3058fab41d8c188168595c22",
+          "url": "https://github.com/leanprover-community/mathlib4/blob/048fffa1dbcd080d3058fab41d8c188168595c22/Mathlib/Algebra/BigOperators/Group/Finset/Defs.lean#L453-L469",
+          "use": "Reindexes a finite sum using membership, injectivity, surjectivity and a term identity. The declaration is the additive form of prod_bij."
+        }
+      ],
+      "approach": "Use UnorderedCoordinatePairGeneratingFunction's weak-pair enumeration and split diagonal versus strict pairs. The diagonal gives X^(j+j)=(X²)^j. For a strict pair j<k, the map (j,k)↦(j,k−1) gives a weak pair in [0,a−2] with one less weight. The two-row rectangle clause of GaussianRectangleEnumeration gives X*G(a,2). Insert this polynomial decomposition into LowThirdWeightFormulas to derive printedThirdWeightTwo−M₂=the mapped error. Expand WeylAlternation at degree r+1 using LowThirdWeightFormulas on M₀ and M₁. Subtract from the printed expression, factor X(1−X), and read the coefficient at r using the successor shift. Keep the printed and corrected polynomial definitions aligned under the same coefficient map."
+    },
+    {
+      "id": "RepeatedWeightCounterexample",
+      "deps": [
+        "RepeatedThirdWeightCorrection",
+        "LowThirdWeightFormulas",
+        "SixTermWeylExpansion",
+        "UnorderedIntersectionTripleWeights"
+      ],
+      "available": [
+        {
+          "module": "Mathlib.Algebra.Polynomial.Eval.Coeff",
+          "declaration": "Polynomial.coeff_map",
+          "revision": "048fffa1dbcd080d3058fab41d8c188168595c22",
+          "url": "https://github.com/leanprover-community/mathlib4/blob/048fffa1dbcd080d3058fab41d8c188168595c22/Mathlib/Algebra/Polynomial/Eval/Coeff.lean#L81",
+          "use": "Moves the coefficient through the given coefficient-ring homomorphism, in particular ℤ→ℚ or ℚ→ℂ."
+        },
+        {
+          "module": "Mathlib.Algebra.Polynomial.Coeff",
+          "declaration": "Polynomial.coeff_X_pow",
+          "revision": "048fffa1dbcd080d3058fab41d8c188168595c22",
+          "url": "https://github.com/leanprover-community/mathlib4/blob/048fffa1dbcd080d3058fab41d8c188168595c22/Mathlib/Algebra/Polynomial/Coeff.lean#L170",
+          "use": "Reads a monomial power's coefficient by a decidable equality of degrees."
+        },
+        {
+          "module": "Mathlib.Algebra.Polynomial.Coeff",
+          "declaration": "Polynomial.coeff_X_mul",
+          "revision": "048fffa1dbcd080d3058fab41d8c188168595c22",
+          "url": "https://github.com/leanprover-community/mathlib4/blob/048fffa1dbcd080d3058fab41d8c188168595c22/Mathlib/Algebra/Polynomial/Coeff.lean#L240",
+          "use": "Reads the coefficient at d+1 of X * p as the coefficient at d of p. Supply the successor index explicitly."
+        },
+        {
+          "module": "Mathlib.Algebra.Polynomial.Basic",
+          "declaration": "Polynomial.coeff_sub",
+          "revision": "048fffa1dbcd080d3058fab41d8c188168595c22",
+          "url": "https://github.com/leanprover-community/mathlib4/blob/048fffa1dbcd080d3058fab41d8c188168595c22/Mathlib/Algebra/Polynomial/Basic.lean#L984",
+          "use": "Expands a polynomial coefficient of a difference over a ring."
+        }
+      ],
+      "approach": "Instantiate UnorderedIntersectionTripleWeights at the six explicitly listed (c,s) to identify the complete list of actual complex weights with the cast of the actual finite counts. Evaluate those six counts via LowThirdWeightFormulas and poly-map injectivity, using small exact integer coefficient recurrences on the symbolic bases and specializing to 4,4 only at the last step. Use SixTermWeylExpansion at r=3, identify the reviewed shape as (11,3,2), and use the signed sum and cast injectivity to get multiplicity 1. Evaluate both displayed rational polynomials separately at degree 4, using the reviewed expression for the printed polynomial, or prove its degree-4 equality with the RepeatedThirdWeightCorrection printed form. Values must be 3 and 1. Keep computation to the required truncated q-Pascal coefficient table and finite scalar sums, with the representation data kept symbolic."
+    },
+    {
+      "id": "SwapDifferenceCancellation",
+      "deps": [
+        "RepeatedThirdWeightCorrection",
+        "GaussianRectangleEnumeration"
+      ],
+      "available": [
+        {
+          "module": "Mathlib.RingTheory.Localization.FractionRing",
+          "declaration": "IsFractionRing.injective",
+          "revision": "048fffa1dbcd080d3058fab41d8c188168595c22",
+          "url": "https://github.com/leanprover-community/mathlib4/blob/048fffa1dbcd080d3058fab41d8c188168595c22/Mathlib/RingTheory/Localization/FractionRing.lean#L144",
+          "use": "The algebra map from the domain ℚ[X] into its fraction ring is injective."
+        },
+        {
+          "module": "Mathlib.Algebra.Ring.GeomSum",
+          "declaration": "geom_sum_mul_neg",
+          "revision": "048fffa1dbcd080d3058fab41d8c188168595c22",
+          "url": "https://github.com/leanprover-community/mathlib4/blob/048fffa1dbcd080d3058fab41d8c188168595c22/Mathlib/Algebra/Ring/GeomSum.lean#L241",
+          "use": "For any ring element x, (∑ i ∈ range n, x^i) * (1-x) = 1-x^n."
+        },
+        {
+          "module": "Mathlib.Algebra.Polynomial.Basic",
+          "declaration": "Polynomial.coeff_sub",
+          "revision": "048fffa1dbcd080d3058fab41d8c188168595c22",
+          "url": "https://github.com/leanprover-community/mathlib4/blob/048fffa1dbcd080d3058fab41d8c188168595c22/Mathlib/Algebra/Polynomial/Basic.lean#L984",
+          "use": "Expands a polynomial coefficient of a difference over a ring."
+        },
+        {
+          "module": "Mathlib.Algebra.Polynomial.Eval.Coeff",
+          "declaration": "Polynomial.coeff_map",
+          "revision": "048fffa1dbcd080d3058fab41d8c188168595c22",
+          "url": "https://github.com/leanprover-community/mathlib4/blob/048fffa1dbcd080d3058fab41d8c188168595c22/Mathlib/Algebra/Polynomial/Eval/Coeff.lean#L81",
+          "use": "Moves the coefficient through the given coefficient-ring homomorphism, in particular ℤ→ℚ or ℚ→ℂ."
+        }
+      ],
+      "approach": "For x=q^c in the fraction field, use (1−q)[c]_q=1−x and (1−q²)[c]_(q²)=1−x². The error then equals q*(1−q)/(1−q²) times (1−q^c)*(1−q^(c−1))*G(c+n−2,n−2). Use the GaussianRectangleEnumeration product clause in cleared Pochhammer form. The last two factors cancel the top two factors of the c-side denominator, leaving numerator (q;q)_(c+n−2) over (q;q)_(c−2)*(q;q)_(n−2) times the common prefactor. Discharge all denominators and arithmetic truncations from c,n≥4 and descend by injectivity. Apply RepeatedThirdWeightCorrection in both orientations of a,b at the same r, using the transported product bound. Subtract the exact complex error coefficients and cancel by polynomial equality."
+    },
+    {
+      "id": "KohTreeExpansion",
+      "deps": [
+        "KohTreeType",
+        "GaussianRectangleEnumeration"
+      ],
+      "available": [
+        {
+          "module": "Mathlib.Data.W.Basic",
+          "declaration": "WType.equivSigma",
+          "revision": "048fffa1dbcd080d3058fab41d8c188168595c22",
+          "url": "https://github.com/leanprover-community/mathlib4/blob/048fffa1dbcd080d3058fab41d8c188168595c22/Mathlib/Data/W/Basic.lean#L73",
+          "use": "Exposes the label and dependent family of children and reconstructs the tree."
+        },
+        {
+          "module": "Mathlib.Data.Finset.Sort",
+          "declaration": "Finset.image_orderEmbOfFin_univ",
+          "revision": "048fffa1dbcd080d3058fab41d8c188168595c22",
+          "url": "https://github.com/leanprover-community/mathlib4/blob/048fffa1dbcd080d3058fab41d8c188168595c22/Mathlib/Data/Finset/Sort.lean#L225",
+          "use": "The ordered enumeration of distinct part sizes lists precisely the original finset."
+        },
+        {
+          "module": "Mathlib.Algebra.BigOperators.Group.Finset.Basic",
+          "declaration": "Multiset.toFinset_sum_count_nsmul_eq",
+          "revision": "048fffa1dbcd080d3058fab41d8c188168595c22",
+          "url": "https://github.com/leanprover-community/mathlib4/blob/048fffa1dbcd080d3058fab41d8c188168595c22/Mathlib/Algebra/BigOperators/Group/Finset/Basic.lean#L1127",
+          "use": "Rewrites a multiset sum as a sum over distinct members weighted by their multiplicities."
+        },
+        {
+          "module": "Mathlib.Algebra.BigOperators.Group.Finset.Defs",
+          "declaration": "Finset.sum_bij",
+          "revision": "048fffa1dbcd080d3058fab41d8c188168595c22",
+          "url": "https://github.com/leanprover-community/mathlib4/blob/048fffa1dbcd080d3058fab41d8c188168595c22/Mathlib/Algebra/BigOperators/Group/Finset/Defs.lean#L453-L469",
+          "use": "Reindexes a finite sum using membership, injectivity, surjectivity and a term identity. The declaration is the additive form of prod_bij."
+        }
+      ],
+      "approach": "Prove the one-step KOH identity inside this endpoint. Use the rank-preserving part of the O’Hara structure bijection in Zeilberger's §§6–7 expository proof and the exact recurrence in §4 of his original KOH paper. A concrete decomposition works with weakly increasing padded tuples U(B,A), spread given by the maximum of p_i−p_(i−2) with 0/B sentinels, and degree from maximal runs of maximizing indices. For fixed spread m and degree d, repeatedly delete the rightmost maximal pair, subtract m on the tail, and record the reinsertion coordinate from the formula in §7. Prove inverse insertion by its unique half-open interval, the decrease of degree, and the shift 2*B*d−m*d*(d+1). Use named local lemmas for these obligations and omit order-preservation, which the polynomial count does not need. In the bounded-spread recurrence descend from m=k with B=k,A=n, using GaussianRectangleEnumeration and transposition to count U(k,n). At stage m choose multiplicity d_m, including 0, and update (B,A) to (B−m*d_m,A−2*d_m). The states give B=∑_{h≤m} h*d_h and A=n−2∑_{h>m} d_h, so the current Gaussian factor has width m*(A+2)−2*B=(n+2)*m−2∑_{h≤m} μ'_h. The shift terms sum to ∑_h μ'_h*(μ'_h−1). Make zero remaining width the terminal case, handle the degenerate length −1 empty remainder in the full-deletion case, and prove negative child widths contribute zero using signed bounds before Nat conversion. These checks yield exactly the finite sum over root partitions. For the tree iteration, induct lexicographically on (k,n). Equality of a child multiplicity with k forces all parts equal to 1, then its width decreases by 2*(k−1). Build each finite root fibre by dependent products of the already finite child sets and order distinct sizes by orderEmbOfFin. Verify exact membership in the reviewed WType predicate. The local identity n*k−∑ childWidth*childMultiplicity=2∑_h μ'_h*(μ'_h−1) gives the nonnegative natural shifts and telescopes after distributing the product of child sums. For k=1 the tree is the unique leaf. At n=0 only the one-row root is valid when k≥2, and its child is a zero-width leaf. The one-step bijection remains the substantial formal gap. Mathematical sources are https://sites.math.rutgers.edu/~zeilberg/mamarim/mamarimTeX/ohara.tex, https://sites.math.rutgers.edu/~zeilberg/mamarimY/Zeilberger_p67.pdf and https://arxiv.org/pdf/2511.02312v3#page=5."
+    },
+    {
+      "id": "MarkedKohTreePairs",
+      "deps": [
+        "KohTreeType",
+        "KohTreeExpansion"
+      ],
+      "available": [
+        {
+          "module": "Mathlib.Data.W.Basic",
+          "declaration": "WType.elim",
+          "revision": "048fffa1dbcd080d3058fab41d8c188168595c22",
+          "url": "https://github.com/leanprover-community/mathlib4/blob/048fffa1dbcd080d3058fab41d8c188168595c22/Mathlib/Data/W/Basic.lean#L80",
+          "use": "Computes depth-first leaf labels by folding with the chosen algebra."
+        },
+        {
+          "module": "Mathlib.Algebra.BigOperators.Group.Finset.Sigma",
+          "declaration": "Finset.card_sigma",
+          "revision": "048fffa1dbcd080d3058fab41d8c188168595c22",
+          "url": "https://github.com/leanprover-community/mathlib4/blob/048fffa1dbcd080d3058fab41d8c188168595c22/Mathlib/Algebra/BigOperators/Group/Finset/Sigma.lean#L133",
+          "use": "Cardinality of a finset of dependent pairs is the sum of fibre cardinalities. Useful when sharing the bounded enumeration with PositiveCountingRule."
+        }
+      ],
+      "approach": "Apply KohTreeExpansion's membership clauses for the two root types and form their finite product. For each pair let ℓ be the actual depth-first leaf list length. If marks are admissible, the head is 0 and consecutive entries are weakly increasing. Their last entry is t−shift with shift≥0, so all entries lie in [0,t]. Enumerate lists via Fin ℓ → Fin (t.toNat+1), map to List Int in order, and filter by the reviewed predicate. Establish the converse by composing the coordinate-to-list equivalence and the filter. Collect the fibres over the finite tree-pair product and prove the three-coordinate membership equivalence, including the zero-mark-fibre case."
+    },
+    {
+      "id": "QIntegerProductMarkingIdentity",
+      "deps": [
+        "MarkedKohTreePairs",
+        "QIntegerProductDecomposition",
+        "KohTreeExpansion"
+      ],
+      "available": [
+        {
+          "module": "Mathlib.Algebra.Ring.GeomSum",
+          "declaration": "geom_sum_mul_neg",
+          "revision": "048fffa1dbcd080d3058fab41d8c188168595c22",
+          "url": "https://github.com/leanprover-community/mathlib4/blob/048fffa1dbcd080d3058fab41d8c188168595c22/Mathlib/Algebra/Ring/GeomSum.lean#L241",
+          "use": "For any ring element x, (∑ i ∈ range n, x^i) * (1-x) = 1-x^n."
+        },
+        {
+          "module": "Mathlib.Algebra.Polynomial.Basic",
+          "declaration": "Polynomial.coeff_sub",
+          "revision": "048fffa1dbcd080d3058fab41d8c188168595c22",
+          "url": "https://github.com/leanprover-community/mathlib4/blob/048fffa1dbcd080d3058fab41d8c188168595c22/Mathlib/Algebra/Polynomial/Basic.lean#L984",
+          "use": "Expands a polynomial coefficient of a difference over a ring."
+        },
+        {
+          "module": "Mathlib.Algebra.Polynomial.Coeff",
+          "declaration": "Polynomial.coeff_X_pow_mul'",
+          "revision": "048fffa1dbcd080d3058fab41d8c188168595c22",
+          "url": "https://github.com/leanprover-community/mathlib4/blob/048fffa1dbcd080d3058fab41d8c188168595c22/Mathlib/Algebra/Polynomial/Coeff.lean#L231",
+          "use": "Reads the coefficient at d of X^s * p using the guard s ≤ d and d - s, including the below-shift zero case."
+        },
+        {
+          "module": "Mathlib.Algebra.Polynomial.Coeff",
+          "declaration": "Polynomial.coeff_X_pow",
+          "revision": "048fffa1dbcd080d3058fab41d8c188168595c22",
+          "url": "https://github.com/leanprover-community/mathlib4/blob/048fffa1dbcd080d3058fab41d8c188168595c22/Mathlib/Algebra/Polynomial/Coeff.lean#L170",
+          "use": "Reads a monomial power's coefficient by a decidable equality of degrees."
+        }
+      ],
+      "approach": "Recover each tree's natural shift from KohTreeExpansion and compare its multiset fold with the multiset of the depth-first list by structural induction. The sum is the unique shift for D=ab−6. Show the combined leaf list is nonempty by induction on a valid tree. Establish a local generic polynomial expansion for a nonempty list of labels by induction appending one label. Each prefix marking ending at k contributes X^k*[prefixSum−2*k+1]_X. QIntegerProductDecomposition for that length and the next label appends k+i, with 0≤i≤min(prefixSum−2*k,nextLabel). Use finite products or dependent sums of these bounded choices and show they enumerate the exact integer list predicate with head 0. Every resulting summand is centered at total label sum/2. With t≤D/2, a shifted first difference can contribute only its start and never its end plus one. For negative t−shift the marking fibre is empty by monotonicity. For nonnegative t−shift, filter markings by the unique last value and count these starts. This connects the reviewed coefficient including its negative-degree guard."
+    },
+    {
+      "id": "PositiveCountingRule",
+      "deps": [
+        "GaussianProductMultiplicity",
+        "KohTreeExpansion",
+        "MarkedKohTreePairs",
+        "QIntegerProductMarkingIdentity"
+      ],
+      "available": [
+        {
+          "module": "Mathlib.Algebra.Polynomial.Coeff",
+          "declaration": "Polynomial.coeff_X_pow_mul'",
+          "revision": "048fffa1dbcd080d3058fab41d8c188168595c22",
+          "url": "https://github.com/leanprover-community/mathlib4/blob/048fffa1dbcd080d3058fab41d8c188168595c22/Mathlib/Algebra/Polynomial/Coeff.lean#L231",
+          "use": "Reads the coefficient at d of X^s * p using the guard s ≤ d and d - s, including the below-shift zero case."
+        },
+        {
+          "module": "Mathlib.Algebra.Polynomial.Eval.Coeff",
+          "declaration": "Polynomial.coeff_map",
+          "revision": "048fffa1dbcd080d3058fab41d8c188168595c22",
+          "url": "https://github.com/leanprover-community/mathlib4/blob/048fffa1dbcd080d3058fab41d8c188168595c22/Mathlib/Algebra/Polynomial/Eval/Coeff.lean#L81",
+          "use": "Moves the coefficient through the given coefficient-ring homomorphism, in particular ℤ→ℚ or ℚ→ℂ."
+        },
+        {
+          "module": "Mathlib.Algebra.BigOperators.Group.Finset.Sigma",
+          "declaration": "Finset.card_sigma",
+          "revision": "048fffa1dbcd080d3058fab41d8c188168595c22",
+          "url": "https://github.com/leanprover-community/mathlib4/blob/048fffa1dbcd080d3058fab41d8c188168595c22/Mathlib/Algebra/BigOperators/Group/Finset/Sigma.lean#L133",
+          "use": "Sums cardinalities of finite marking fibres over the finite tree-pair base."
+        }
+      ],
+      "approach": "Take the exact marked finset from MarkedKohTreePairs. Expand the two Gaussian factors by KohTreeExpansion at (b−3,2) and (a−2,b), using the arithmetic identity 2*(b−3)+(a−2)*b=ab−6. Compare the multiset and list folds of leaf labels and commute finite products to the list order of the endpoint. Add the two natural shifts and use uniqueness in 2*shift+sum(labels)=D. Distribute the product over the two finite tree indices and move 1−X into each term. Evaluate the coefficient at t using the power-shift guard. Apply QIntegerProductMarkingIdentity to each pair, then count the disjoint fibre union by the exact membership of MarkedKohTreePairs. Combine with GaussianProductMultiplicity, moving coefficients across ℚ→ℂ and applying injectivity of Nat casts."
+    }
+  ],
+  "repairs": [],
+  "holds": []
+}

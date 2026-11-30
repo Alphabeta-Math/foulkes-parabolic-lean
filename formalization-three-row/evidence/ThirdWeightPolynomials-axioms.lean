@@ -1,0 +1,2 @@
+import FoulkesThreeRow.ThirdWeightPolynomials
+#print axioms ThirdWeightPolynomials

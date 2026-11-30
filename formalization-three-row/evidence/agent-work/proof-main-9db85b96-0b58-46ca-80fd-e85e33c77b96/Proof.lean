@@ -1,0 +1,1 @@
+FoulkesRepeatedWeightCounterexampleProof.counterexample_of_sizes 4 4 rfl rfl

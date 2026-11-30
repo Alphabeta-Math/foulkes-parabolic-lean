@@ -1,0 +1,2 @@
+import FoulkesThreeRow.PositiveCountingRule
+#print axioms PositiveCountingRule

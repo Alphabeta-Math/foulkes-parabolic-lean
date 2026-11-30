@@ -1,0 +1,2 @@
+import FoulkesThreeRow.ComplexCharacterFrobeniusReciprocity
+#print axioms ComplexCharacterFrobeniusReciprocity

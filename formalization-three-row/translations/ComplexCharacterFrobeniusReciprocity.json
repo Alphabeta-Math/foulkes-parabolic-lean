@@ -1,0 +1,10 @@
+{
+  "type": "∀ (G : Type*) [Group G] [Fintype G] (H : Subgroup G),\n  letI : Fintype H := Fintype.ofFinite H\n  ∀ (W : FDRep Complex H) (V : FDRep Complex G),\n    TauCeti.ClassFunction.characterPairing\n        (TauCeti.ClassFunction.ofFDRep (TauCeti.indFDRep W))\n        (TauCeti.ClassFunction.ofFDRep V) =\n      TauCeti.ClassFunction.characterPairing\n        (TauCeti.ClassFunction.ofFDRep W)\n        (TauCeti.ClassFunction.ofFDRep (Subgroup.resFDRep H V))",
+  "value": null,
+  "source": "portal",
+  "sourceReason": "The selected item supplies its statement in the Alphabeta Math Library. W and V range over the finite-dimensional complex representations affording the two characters. On these characters, FDRep.conj_char identifies TauCeti’s inversion-based pairing with the portal’s normalized Hermitian pairing, with conjugation in the second argument. The owner clarifies that characterPairing_ofFDRep_eq_finrank returns Hom(second, first), so pairing symmetry is needed when using it to compute Hom(first, second). This convention leaves the portal equality intact. The pinned defect report was read and has no finding for this endpoint. [Alphabeta Math Library, cor-frobenius-reciprocity-for-complex-characters, Statement](https://github.com/Alphabeta-Math/alphabetamath/blob/4790dfb4c8e98c6f0239da1ed091f7530d32d465/items/cor-frobenius-reciprocity-for-complex-characters.md#L28-L31)",
+  "artifacts": [
+    "/home/lazyinspirit/Projects/foulkes-parabolic-lean/formalization-three-row/evidence/agent-work/translator-caf2bf12-4f83-4e76-90ec-ca80214f7199/Check.lean",
+    "/home/lazyinspirit/Projects/foulkes-parabolic-lean/formalization-three-row/evidence/agent-work/translator-caf2bf12-4f83-4e76-90ec-ca80214f7199/defect-report.json"
+  ]
+}

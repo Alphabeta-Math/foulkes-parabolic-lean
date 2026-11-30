@@ -1,0 +1,126 @@
+{
+  "date": "2026-11-30",
+  "task": "Focused prior-art check of positive formulas for third-row-two Foulkes constituents.",
+  "assessment": "No matching whole-family positive rule or exact Gaussian-product formula located in the bounded primary-source search. This is not a worldwide novelty certificate. The corrected product identity is independently proved algebraically here, and supports a complete positive rule via known Gaussian chain machinery. The general uniform Specht decomposition remains unsolved.",
+  "source_scope": {
+    "DIK_2020": {
+      "authors": "Julian Dörfler, Christian Ikenmeyer, Greta Panova",
+      "title": "On geometric complexity theory: Multiplicity obstructions are stronger than occurrence obstructions",
+      "url": "https://par.nsf.gov/servlets/purl/10173796",
+      "local_pdf": "/tmp/lts-next-problem-20261130/gct.pdf",
+      "date_on_pdf": "March18,2020",
+      "scope": "§4: for arbitrary positive outer d and inner n, and λ=(L,k,2)⊢dn, Prop4.5 gives weight generating functions; Prop4.8 gives a signed formula for the individual multiplicity; Prop4.9 gives swapped-parameter difference; Cor4.10 gives nonnegativity/strictness for d=n+1. No positive individual multiplicity rule appears in the read §4.",
+      "locators": "Prop4.5 p10; Prop4.8 p12; Prop4.9 pp12–13; Cor4.10 pp13–14."
+    },
+    "DIK_2019": {
+      "url": "https://arxiv.org/pdf/1901.04576",
+      "mirror": "https://pure.mpg.de/rest/items/item_3060687_2/component/file_3060688/content",
+      "local_pdf": "/tmp/lts-next-problem-20261130/gct-arxiv.pdf",
+      "scope": "Same repeated-weight error persists in Prop4.5 p9 and individual coefficient Prop4.6 p11. ArXiv/MPG PDFs are byte-identical here. This earlier version has24pages and different numbering than the26page2020 PDF."
+    },
+    "published_access_limit": "SIAM DOI10.1137/19M1287638 publication landing page was read; publisher PDF returned403. Do not attribute the exact defective passage to the version of record without inspecting it.",
+    "erratum_search": "Queried title/author with erratum/correction/error, and inspected Panova research page entry plus search for errat. No matching erratum located. Absence is bounded search evidence only.",
+    "other_exclusions": [
+      "PPS2026 theorem concerns output length≤2; its Lemma4.1 is a general product-difference tool and does apply after our new reduction.",
+      "Sarkar2026 stable range for tail(r,2) is a≥r,b≥r+1; positive width≤4 stable rule only covers r≤4. It does not settle whole varying r family.",
+      "Langley–Remmel near-hook output shapes (c,b,1^s) or (c,2^s,1^t) do not contain (L,r,2) for r≥3,L≥r except the separate r=2 boundary; their explicit inner special cases also do not give this whole family.",
+      "Known h4[h_b] formulas have outer degree4. The desired a=4 variable b family is h_b[h4]; reversing the parameters is not generally valid."
+    ]
+  },
+  "confirmed_source_error": {
+    "status": "confirmed_in_two_public_preprints",
+    "exact_passage": "In the first case we have b_i α^i_3=2 – either b_i=2",
+    "display_locator": "2020 p10 Prop4.5 first term [n choose1]_q [n+d−2 choose n]_q; same erroneous term in repeated-monomial paragraph near bottom of p10.",
+    "visual_evidence": "/tmp/lts-next-problem-20261130/gct-prop45-verify.png",
+    "mathematical_issue": "When a degree-n monomial has third exponent1 and multiplicity2, its middle exponent r contributes q^{2r}, not q^r. Thus the repeated-monomial term must be [n]_{q²}P_(d−2,n). The distinct pair term q[n choose2]_q is correct; their sum is [n+1 choose2]_q P_(d−2,n).",
+    "counterexamples": [
+      {
+        "a": 4,
+        "b": 4,
+        "lambda": [
+          11,
+          3,
+          2
+        ],
+        "six_weight_counts": [
+          14,
+          10,
+          9,
+          5,
+          4,
+          3
+        ],
+        "true_multiplicity": 1,
+        "printed_DIK": 3,
+        "correct_product": 1
+      },
+      {
+        "a": 4,
+        "b": 4,
+        "lambda": [
+          10,
+          4,
+          2
+        ],
+        "six_weight_counts": [
+          22,
+          13,
+          14,
+          5,
+          7,
+          5
+        ],
+        "true_multiplicity": 2,
+        "printed_DIK": 1,
+        "correct_product": 2
+      },
+      {
+        "a": 2,
+        "b": 4,
+        "lambda": [
+          3,
+          3,
+          2
+        ],
+        "six_weight_counts": [
+          6,
+          4,
+          6,
+          3,
+          3,
+          2
+        ],
+        "true_multiplicity": 0,
+        "printed_DIK": 1,
+        "correct_product": 0
+      }
+    ],
+    "counterexample_hand_check": "For n=d=4, weight(11,3,2): one z² monomial contributes6; two z¹ monomials contribute8 (unordered middle exponents (0,0),(0,1),(0,2),(0,3),(1,1),(1,2) contribute2,2,1,1,1,1). Total14. Printed expression contributes17. The six Jacobi–Trudi weight counts14,10,9,5,4,3 give1, while the printed individual Specht formula gives3. All hypotheses hold: λ=(11,3,2)⊢16 and inner/outer4>3.",
+    "independent_small_counterexample": "n=2,d=4,λ=(3,3,2): printed individual formula gives1; true coefficient is0 by Thrall even-row decomposition of h4[h2]. Direct independent weight counts6,4,6,3,3,2 also give0.",
+    "script": "/tmp/foulkes-thirdrow-check.py",
+    "affected_scope": "Prop4.5 third-weight2 and Prop4.8 individual coefficient are false as printed (2019 Prop4.6 is the latter). The defect alone does not refute the swapped comparison or Cor4.10: their errors cancel.",
+    "symmetric_error_cancellation": "Printed−correct individual generating expression E_ab=(1−q)([a]_q−[a]_{q²})Gaussian(a+b−2,a)=q(q;q)_(a+b−2)/((1−q²)(q;q)_(a−2)(q;q)_(b−2)), symmetric in a,b. Hence Prop4.9 and its comparison corollary survive this repair at the identity level.",
+    "correction": "Use M0=P_(b,a),M1=[a]_q P_(b−1,a),M2=[a−1]_q P_(b−1,a)+Gaussian(a+1,2)P_(b−2,a); then apply the same six-term determinant."
+  },
+  "corrected_product_identity": {
+    "provenance": "Product simplification proposed by root during this session; independently checked here by exact rational algebra, not merely finite samples.",
+    "notation": "P_(u,v)=Gaussian(u+v,u)_q, [s]_q=(1−q^s)/(1−q). Assume a≥2,b≥3 and2≤r≤floor((ab−2)/2).",
+    "statement": "<h_b[h_a],s_(ab−r−2,r,2)>=[q^(r−2)](1−q)Gaussian(b−1,2)_q Gaussian(a+b−2,b)_q.",
+    "algebra": [
+      "The determinant yields [q^r](1−q)K, where K=q^(−1)(P_(b,a)−[a+1]_q P_(b−1,a))+Gaussian(a+1,2)_q P_(b−2,a).",
+      "Put x=q^a,y=q^b,B=P_(b−2,a). Ratios are P_(b,a)/B=(q−xy)(1−xy)/((q−y)(1−y)) and P_(b−1,a)/B=(q−xy)/(q−y).",
+      "(1−xy)/(1−y)−(1−qx)/(1−q)=−(1−x)(q−y)/((1−y)(1−q)).",
+      "Therefore K/B=(1−x)/((1−q)(1−q²)(1−y)) times {−(1−xy/q)(1−q²)+(1−qx)(1−y)}. The braces factor q²(1−x/q)(1−y/q²).",
+      "Gaussian factorial ratios identify this with q²Gaussian(b−1,2)Gaussian(a+b−2,b)/B, proving K equals the asserted shifted product."
+    ],
+    "positivity_range": "The unshifted product degree is2(b−3)+b(a−2)=ab−6, and r−2≤(ab−6)/2 is exactly the partition inequality ab−r−2≥r. Thus PPS Lemma4.1 applies throughout the complete valid family, including a=4 all b,r.",
+    "what_is_newly_needed": "Before simplification one would require a weight-preserving injection/sign-reversing involution cancelling all negative determinant terms. The product identity removes that need: known positive Gaussian consecutive-difference rules plus PPS Lemma4.1 give explicit objects. New mathematical content to present is the corrected third-weight2 extraction and its product factorization/application; KOH trees and product fusion themselves are existing results."
+  },
+  "positive_objects": {
+    "whole_family": "Put D1=2b−6,D2=b(a−2),k=r−2. Count j≥0 with2j≤b−3, a marked KOH tree T of type(a−2,b,s) (PPS Def4.4), and an integer t=k−2j−s satisfying0≤t≤min(D1−4j,D2−2s). This is finite and positive; s ranges0≤s≤floor(D2/2). PPS Thm4.5 counts the successive differences of Gaussian(a+b−2,b); the first Gaussian has difference1 exactly at even indices2j≤b−3.",
+    "a4_exact_lattice_rule": "For a=4,b≥3,2≤r≤2b−1, multiplicity equals the number of pairs(j,k)∈Z≥0² such that2j≤b−3,2k≤b,and0≤r−2−2j−2k≤min(2b−6−4j,2b−4k).",
+    "elementary_a4_proof": "Gaussian(N,2)=Σ_{j=0}^{floor((N−2)/2)}q^{2j}[2N−3−4j]_q (by low-half coefficient differences for partitions with≤2parts). At a4 the two factors have N=b−1 and N=b+2. Multiply their centered chain expansions; [L]_q[M]_q=Σ_{t=0}^{min(L,M)−1}q^t[L+M−1−2t]_q. All chains have common center(ab−6)/2; in its low half multiplying by1−q selects exactly chain starts. Solve t=r−2−2j−2k to get the stated inequalities.",
+    "status": "Complete English derivation, bounded computational consistency checks retained, no Lean formalization or claim of worldwide novelty."
+  },
+  "prior_art_conclusion": "The read DIK source does not already prove the corrected positive rule; it contains the identified false individual formula and a valid comparison identity whose symmetric errors cancel. The searched primary sources did not supply the exact product identity or full-family marked-object rule. Report as a candidate contribution with independently proved correctness and unconfirmed global novelty, never as a resolution of the original uniform problem."
+}

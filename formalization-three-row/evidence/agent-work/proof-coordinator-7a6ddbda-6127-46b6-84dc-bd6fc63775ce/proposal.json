@@ -1,0 +1,167 @@
+{
+  "routes": [
+    {
+      "id": "TwoRowRectangleChainDecomposition",
+      "deps": [
+        "GaussianRectangleEnumeration"
+      ],
+      "available": [
+        {
+          "module": "FullTwoRowEndpoint",
+          "declaration": "FullTwoRowEndpoint",
+          "revision": "source-sha256:6f7c6d504cd357010b675e6421d9ce76ffe9c42a50858c777129ae54f534b9fd",
+          "url": "file:///home/lazyinspirit/Projects/foulkes-parabolic-lean/docs/research/two-row-support/FullTwoRowEndpoint.lean#L201-L244",
+          "use": "Exact reviewed statement, universally in c, including both chain clauses and the Gaussian sum. The source receipt audits the declaration on the native pin. The queued proof/support matches this source and is submitted for native registration."
+        },
+        {
+          "module": "FullTwoRowEndpoint",
+          "declaration": "FoulkesTwoRowSupport.chain_partition",
+          "revision": "source-sha256:6f7c6d504cd357010b675e6421d9ce76ffe9c42a50858c777129ae54f534b9fd",
+          "url": "file:///home/lazyinspirit/Projects/foulkes-parabolic-lean/docs/research/two-row-support/FullTwoRowEndpoint.lean#L17-L40",
+          "use": "Exact chain index equivalence for all c,p,j, with bound encoded by membership in range(c/2+1)."
+        },
+        {
+          "module": "FullTwoRowEndpoint",
+          "declaration": "FoulkesTwoRowSupport.chain_isChain",
+          "revision": "source-sha256:6f7c6d504cd357010b675e6421d9ce76ffe9c42a50858c777129ae54f534b9fd",
+          "url": "file:///home/lazyinspirit/Projects/foulkes-parabolic-lean/docs/research/two-row-support/FullTwoRowEndpoint.lean#L43-L51",
+          "use": "Exact coordinatewise IsChain over the same chain for every c,j."
+        },
+        {
+          "module": "FullTwoRowEndpoint",
+          "declaration": "FoulkesTwoRowSupport.chain_sum",
+          "revision": "source-sha256:6f7c6d504cd357010b675e6421d9ce76ffe9c42a50858c777129ae54f534b9fd",
+          "url": "file:///home/lazyinspirit/Projects/foulkes-parabolic-lean/docs/research/two-row-support/FullTwoRowEndpoint.lean#L54-L86",
+          "use": "Exact rank polynomial with hypothesis 2*j≤c, supplied by membership in range(c/2+1)."
+        },
+        {
+          "module": "FullTwoRowEndpoint",
+          "declaration": "FoulkesTwoRowSupport.rectangle_rank_sum_succ",
+          "revision": "source-sha256:6f7c6d504cd357010b675e6421d9ce76ffe9c42a50858c777129ae54f534b9fd",
+          "url": "file:///home/lazyinspirit/Projects/foulkes-parabolic-lean/docs/research/two-row-support/FullTwoRowEndpoint.lean#L106-L132",
+          "use": "Splits the rank sum at c+1 into the y=0 row and X² times the rank sum at c."
+        },
+        {
+          "module": "FullTwoRowEndpoint",
+          "declaration": "FoulkesTwoRowSupport.gaussian_rectangle",
+          "revision": "source-sha256:6f7c6d504cd357010b675e6421d9ce76ffe9c42a50858c777129ae54f534b9fd",
+          "url": "file:///home/lazyinspirit/Projects/foulkes-parabolic-lean/docs/research/two-row-support/FullTwoRowEndpoint.lean#L155-L164",
+          "use": "Connects the literal integer q-Pascal recursion mapped to ℚ with the rank sum on the same rectangle, by induction on c."
+        },
+        {
+          "module": "FullTwoRowEndpoint",
+          "declaration": "FoulkesTwoRowSupport.gaussian_chain_sum",
+          "revision": "source-sha256:6f7c6d504cd357010b675e6421d9ce76ffe9c42a50858c777129ae54f534b9fd",
+          "url": "file:///home/lazyinspirit/Projects/foulkes-parabolic-lean/docs/research/two-row-support/FullTwoRowEndpoint.lean#L167-L195",
+          "use": "For every c, groups the rectangle by the unique chain index and obtains the final Gaussian equality."
+        },
+        {
+          "module": "Mathlib.Algebra.BigOperators.Group.Finset.Basic",
+          "declaration": "Finset.sum_fiberwise_of_maps_to",
+          "revision": "048fffa1dbcd080d3058fab41d8c188168595c22",
+          "url": "https://github.com/leanprover-community/mathlib4/blob/048fffa1dbcd080d3058fab41d8c188168595c22/Mathlib/Algebra/BigOperators/Group/Finset/Basic.lean#L262-L268",
+          "use": "Groups the rectangle sum using the index map into the reviewed range. The additive declaration is generated from prod_fiberwise_of_maps_to."
+        },
+        {
+          "module": "Mathlib.Algebra.Ring.GeomSum",
+          "declaration": "geom_sum_succ",
+          "revision": "048fffa1dbcd080d3058fab41d8c188168595c22",
+          "url": "https://github.com/leanprover-community/mathlib4/blob/048fffa1dbcd080d3058fab41d8c188168595c22/Mathlib/Algebra/Ring/GeomSum.lean#L36-L38",
+          "use": "The successor geometric sum is X times the preceding sum plus one, matching the bottom-index-one q-Pascal recurrence."
+        }
+      ],
+      "approach": "Use the submitted connection for native intake when the active attempt releases this item. The queue request and workflow packet match the reviewed type, support namespace and proof in the receipt-bound FullTwoRowEndpoint source. The compilation log reports propext, Classical.choice and Quot.sound for the full declaration. Carry forward chain_partition, chain_isChain and chain_sum together with rectangle_rank_sum_succ, gaussian_rectangle and gaussian_chain_sum. The literal Gaussian recursion splits the rank sum into the y=0 row and the shift by X² of the smaller rectangle. The chain fibre sum completes the third conjunct. The final proof supplies 2*j≤c for chain_sum from the index range. Keep the existing GaussianRectangleEnumeration scheduling edge for queue identity. The queued proof proves its Gaussian equality directly by recursion. The remaining action is normal intake and compilation with the native statement and audit. A native success from the active attempt can satisfy the same endpoint first. Use the native registration as the dependency signal and avoid duplicate authoring while this connection is pending."
+    },
+    {
+      "id": "BlockSizeFourPairCount",
+      "deps": [
+        "GaussianProductMultiplicity",
+        "TwoRowRectangleChainDecomposition",
+        "QIntegerProductDecomposition",
+        "GaussianRectangleEnumeration"
+      ],
+      "available": [
+        {
+          "module": "FullTwoRowEndpoint",
+          "declaration": "FullTwoRowEndpoint",
+          "revision": "source-sha256:6f7c6d504cd357010b675e6421d9ce76ffe9c42a50858c777129ae54f534b9fd",
+          "url": "file:///home/lazyinspirit/Projects/foulkes-parabolic-lean/docs/research/two-row-support/FullTwoRowEndpoint.lean#L201-L244",
+          "use": "Source-bound check of the exact two-row Gaussian sum for all c. After native registration, use the final conjunct of TwoRowRectangleChainDecomposition from FoulkesThreeRow.TwoRowRectangleChainDecomposition at c=b−3 and c=b."
+        },
+        {
+          "module": "FoulkesThreeRow.GaussianRectangleEnumeration",
+          "declaration": "GaussianRectangleEnumeration",
+          "revision": "source-sha256:51a28d87196fcefb04d6725c5a0978f0be9aa1db9420f6a9324561ef0bd7cd5c",
+          "url": "file:///home/lazyinspirit/Projects/foulkes-parabolic-lean/formalization-three-row/FoulkesThreeRow/GaussianRectangleEnumeration.lean#L478-L503",
+          "use": "The first conjunct applies to v=b and v=2 at u=b+2 and gives the exact fraction-field products for the reviewed Nat.rec Gaussian."
+        },
+        {
+          "module": "FoulkesThreeRow.QIntegerProductDecomposition",
+          "declaration": "QIntegerProductDecomposition",
+          "revision": "source-sha256:7c873d27ab1910159d12e2f12bde15cb3758cc48a4071c0fe820f1e937ee1564",
+          "url": "file:///home/lazyinspirit/Projects/foulkes-parabolic-lean/formalization-three-row/FoulkesThreeRow/QIntegerProductDecomposition.lean#L10-L19",
+          "use": "For all natural L,M the product of the finite geometric sums of lengths L+1,M+1 is the sum over Icc 0 (min L M) of the shifted q-integers of length L+M−2i+1."
+        },
+        {
+          "module": "Mathlib.RingTheory.Localization.FractionRing",
+          "declaration": "IsFractionRing.injective",
+          "revision": "048fffa1dbcd080d3058fab41d8c188168595c22",
+          "url": "https://github.com/leanprover-community/mathlib4/blob/048fffa1dbcd080d3058fab41d8c188168595c22/Mathlib/RingTheory/Localization/FractionRing.lean#L144",
+          "use": "The algebra map from the domain ℚ[X] into its fraction ring is injective."
+        },
+        {
+          "module": "Mathlib.Algebra.Ring.GeomSum",
+          "declaration": "geom_sum_mul_neg",
+          "revision": "048fffa1dbcd080d3058fab41d8c188168595c22",
+          "url": "https://github.com/leanprover-community/mathlib4/blob/048fffa1dbcd080d3058fab41d8c188168595c22/Mathlib/Algebra/Ring/GeomSum.lean#L241",
+          "use": "For any ring element x, (∑ i ∈ range n, x^i) * (1-x) = 1-x^n."
+        },
+        {
+          "module": "Mathlib.Algebra.Polynomial.Coeff",
+          "declaration": "Polynomial.coeff_X_pow_mul'",
+          "revision": "048fffa1dbcd080d3058fab41d8c188168595c22",
+          "url": "https://github.com/leanprover-community/mathlib4/blob/048fffa1dbcd080d3058fab41d8c188168595c22/Mathlib/Algebra/Polynomial/Coeff.lean#L231",
+          "use": "Reads the coefficient at d of X^s * p using the guard s ≤ d and d - s, including the below-shift zero case."
+        },
+        {
+          "module": "Mathlib.Algebra.Polynomial.Coeff",
+          "declaration": "Polynomial.coeff_X_pow",
+          "revision": "048fffa1dbcd080d3058fab41d8c188168595c22",
+          "url": "https://github.com/leanprover-community/mathlib4/blob/048fffa1dbcd080d3058fab41d8c188168595c22/Mathlib/Algebra/Polynomial/Coeff.lean#L170",
+          "use": "Reads a monomial power's coefficient by a decidable equality of degrees."
+        },
+        {
+          "module": "Mathlib.Algebra.Polynomial.Eval.Coeff",
+          "declaration": "Polynomial.coeff_map",
+          "revision": "048fffa1dbcd080d3058fab41d8c188168595c22",
+          "url": "https://github.com/leanprover-community/mathlib4/blob/048fffa1dbcd080d3058fab41d8c188168595c22/Mathlib/Algebra/Polynomial/Eval/Coeff.lean#L81",
+          "use": "Moves the coefficient through the given coefficient-ring homomorphism, in particular ℤ→ℚ or ℚ→ℂ."
+        },
+        {
+          "module": "Mathlib.Algebra.BigOperators.Group.Finset.Basic",
+          "declaration": "Finset.prod_range_add",
+          "revision": "048fffa1dbcd080d3058fab41d8c188168595c22",
+          "url": "https://github.com/leanprover-community/mathlib4/blob/048fffa1dbcd080d3058fab41d8c188168595c22/Mathlib/Algebra/BigOperators/Group/Finset/Basic.lean#L580-L584",
+          "use": "Splits a Pochhammer product at either b or 2 when the index is b+2."
+        },
+        {
+          "module": "Mathlib.Algebra.Polynomial.Coeff",
+          "declaration": "Polynomial.finsetSum_coeff",
+          "revision": "048fffa1dbcd080d3058fab41d8c188168595c22",
+          "url": "https://github.com/leanprover-community/mathlib4/blob/048fffa1dbcd080d3058fab41d8c188168595c22/Mathlib/Algebra/Polynomial/Coeff.lean#L79-L83",
+          "use": "Moves coefficient extraction inside a finite sum of polynomials."
+        },
+        {
+          "module": "Mathlib.Algebra.BigOperators.Ring.Finset",
+          "declaration": "Finset.sum_boole",
+          "revision": "048fffa1dbcd080d3058fab41d8c188168595c22",
+          "url": "https://github.com/leanprover-community/mathlib4/blob/048fffa1dbcd080d3058fab41d8c188168595c22/Mathlib/Algebra/BigOperators/Ring/Finset.lean#L47-L50",
+          "use": "A sum of zero-one membership indicators equals the cast of the filtered finset cardinality."
+        }
+      ],
+      "approach": "The exact TwoRowRectangleChainDecomposition is compiled in the receipt-bound FullTwoRowEndpoint source and submitted for native intake. Once the engine registers it, import FoulkesThreeRow.TwoRowRectangleChainDecomposition and take the final Gaussian-sum conjunct at c=b−3 and c=b. The standalone source serves as proof evidence during intake. Keep GaussianProductMultiplicity as the other pending proof dependency. Specialize GaussianProductMultiplicity at a=4 and derive its bound 2*r+2≤4*b from the reviewed r upper bound. From GaussianRectangleEnumeration.1 at u=b+2 and v=b,2, prove G(b+2,b)=G(b+2,2). Reindex each Icc product to range, split ∏_{h<b+2}(1−q^(h+1)) after b and after 2, and express each image as that numerator over the same two denominator products. For h+1>0, show the factors are nonzero by polynomial coefficient extraction at h+1 and fraction-field injectivity. After applying the two chain expansions, work in ℚ[X] and map only the final coefficient to ℂ. For a symbolic (j,k) from the two ranges, isolate one local coefficient lemma with s=2*j+2*k, L=2*(b−3)−4*j, M=2*b−4*k and n=r−2. Range membership gives nontruncated lengths and 2*s+L+M=4*b−6. Use the compiled QIntegerProductDecomposition at (L,M), followed by the geometric telescoping identity for each summand. For i∈Icc 0 (min L M), the shifted first difference is X^(s+i)−X^(s+L+M−i+1). Its second degree is strictly greater than 2*b−3, hence greater than n. The first coefficient contributes exactly once if the integer residual n−s lies between 0 and min L M. Establish that inequality equivalence before Nat subtraction, with witness i=(n−s).toNat. Sum the resulting indicators over the symbolic product, use sum_boole to recover exactly the reviewed filter, then extract the equality of natural numbers by injectivity of the complex natural cast. Keep the Specht/Hom model and the actual finite product symbolic throughout."
+    }
+  ],
+  "repairs": [],
+  "holds": []
+}

@@ -1,0 +1,2 @@
+import FoulkesThreeRow.GaussianRationalIdentities
+#print axioms GaussianRationalIdentities

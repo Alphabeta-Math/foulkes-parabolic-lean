@@ -1,0 +1,11 @@
+{
+  "type": "let qInteger : Nat → Polynomial Rat :=\n  fun s => Finset.sum (Finset.range s) (fun j => (Polynomial.X : Polynomial Rat) ^ j)\n∀ L M : Nat,\n  qInteger (L + 1) * qInteger (M + 1) =\n    Finset.sum (Finset.Icc 0 (Nat.min L M))\n      (fun i => (Polynomial.X : Polynomial Rat) ^ i * qInteger (L + M - 2 * i + 1))",
+  "value": null,
+  "source": "article",
+  "sourceReason": "Ian Xiao, p. 4, §4, the displayed q-integer product identity in the proof of Corollary 6. The pinned defect report lists no defect for this identity. The local geometric sum follows the article’s §1 convention in ℚ[X], as requested. The interval includes both endpoints and ensures 2i ≤ L + M, so natural subtraction preserves the displayed index. https://raw.githubusercontent.com/Alphabeta-Math/foulkes-parabolic-lean/a8819d7d484444e4914a0736dc3ba8b952523fb8/english/three-row-two.pdf https://raw.githubusercontent.com/Alphabeta-Math/foulkes-parabolic-lean/a8819d7d484444e4914a0736dc3ba8b952523fb8/docs/research/literature-error-ledger.json",
+  "artifacts": [
+    "/home/lazyinspirit/Projects/foulkes-parabolic-lean/formalization-three-row/evidence/agent-work/translator-56cc0e25-4d70-4b78-9339-f1ec3eb604ff/Check.lean",
+    "/home/lazyinspirit/Projects/foulkes-parabolic-lean/formalization-three-row/evidence/agent-work/translator-56cc0e25-4d70-4b78-9339-f1ec3eb604ff/candidate.json",
+    "/home/lazyinspirit/Projects/foulkes-parabolic-lean/formalization-three-row/evidence/agent-work/translator-56cc0e25-4d70-4b78-9339-f1ec3eb604ff/ledger.json"
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "status": "Exact reuse of genuine original native Step1 inventory; unchanged article source and all26 main statements. No new Step1 reading or translation/proof acceptance claimed.",
+  "sourceState": "/home/lazyinspirit/Projects/foulkes-parabolic-lean/formalization/state.json",
+  "article": "https://raw.githubusercontent.com/Alphabeta-Math/foulkes-parabolic-lean/a8819d7d484444e4914a0736dc3ba8b952523fb8/english/three-row-two.pdf",
+  "originalEvidence": "/home/lazyinspirit/Projects/foulkes-parabolic-lean/formalization/evidence/article-results-58cb23b2-67f2-42ae-a670-693c3c55a1d9.json",
+  "prerequisiteReplanningReason": "Optional constructive portal helper is stronger than needed for article and incompatible with pinned complex implementation; previous obligation remains unproved, source promise unchanged."
+}

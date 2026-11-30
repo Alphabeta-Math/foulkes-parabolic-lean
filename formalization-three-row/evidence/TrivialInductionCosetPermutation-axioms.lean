@@ -1,0 +1,2 @@
+import FoulkesThreeRow.TrivialInductionCosetPermutation
+#print axioms TrivialInductionCosetPermutation

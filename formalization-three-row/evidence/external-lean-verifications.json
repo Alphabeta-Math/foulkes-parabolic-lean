@@ -1,0 +1,7 @@
+{
+  "TwoRowRectangleChainDecomposition": {
+    "status": "Exact full endpoint compiled with standard axioms; queued through native intake, no manual proof credit",
+    "localIntegration": "The exact full reviewed type and proof are in /home/lazyinspirit/Projects/foulkes-parabolic-lean/docs/research/two-row-support/FullTwoRowEndpoint.lean, with source/log hashes in receipt.json. The Gaussian connection is now proved by the literal q-Pascal recursion and summing unique chain fibers. Root queued the full support and proof through workflow/two-row-connection.json; let native intake/compilation/axiom checking register it, not a duplicate authoring call. Original source endpoint and translations remain unchanged.",
+    "sources": []
+  }
+}

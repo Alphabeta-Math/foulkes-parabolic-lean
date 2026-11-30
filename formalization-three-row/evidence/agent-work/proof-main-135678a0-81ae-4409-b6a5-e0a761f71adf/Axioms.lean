@@ -1,0 +1,3 @@
+import FoulkesPermutationModule
+
+#print axioms FoulkesPermutationModule

@@ -1,0 +1,264 @@
+✔ [7663/7664] Built FoulkesThreeRow.GaussianRectangleEnumeration (2.7s)
+Build completed successfully (7664 jobs).
+
+✔ [7663/7664] Built FoulkesThreeRow.ThreeVariableSchurSpecialization (1.9s)
+Build completed successfully (7664 jobs).
+
+✔ [7663/7664] Built FoulkesThreeRow.KohTreeType (1.5s)
+Build completed successfully (7664 jobs).
+
+✔ [7663/7664] Built FoulkesThreeRow.ComplexSpechtModule (2.7s)
+Build completed successfully (7664 jobs).
+
+✔ [7663/7664] Built FoulkesThreeRow.TrivialInductionCosetPermutation (1.6s)
+Build completed successfully (7664 jobs).
+
+✔ [7663/7664] Built FoulkesThreeRow.ComplexCharacterFrobeniusReciprocity (1.6s)
+Build completed successfully (7664 jobs).
+
+✔ [7667/7668] Built FoulkesThreeRow.FoulkesPermutationModule (1.8s)
+Build completed successfully (7668 jobs).
+
+✔ [7667/7668] Built FoulkesThreeRow.KohTreeExpansion (5.8s)
+Build completed successfully (7668 jobs).
+
+✔ [7665/7666] Built FoulkesThreeRow.TwoRowRectangleChainDecomposition (1.9s)
+Build completed successfully (7666 jobs).
+
+✔ [7665/7666] Built FoulkesThreeRow.QIntegerProductDecomposition (1.5s)
+Build completed successfully (7666 jobs).
+
+✔ [7669/7670] Built FoulkesThreeRow.FoulkesFrobeniusCharacteristic (2.3s)
+Build completed successfully (7670 jobs).
+
+⚠ [7673/7674] Built FoulkesThreeRow.MackeyDoubleCosetMultiplicity (1.6s)
+warning: FoulkesThreeRow/MackeyDoubleCosetMultiplicity.lean: imports `Mathlib.GroupTheory.DoubleCoset` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [7674/7674] Ran FoulkesThreeRow.MackeyDoubleCosetMultiplicity:irArts
+warning: FoulkesThreeRow/MackeyDoubleCosetMultiplicity.lean: imports `Mathlib.GroupTheory.DoubleCoset` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+Build completed successfully (7674 jobs).
+
+⚠ [7673/7674] Built FoulkesThreeRow.ParabolicIntersectionMatrices (2.0s)
+warning: FoulkesThreeRow/ParabolicIntersectionMatrices.lean: imports `Mathlib.GroupTheory.DoubleCoset` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: FoulkesThreeRow/ParabolicIntersectionMatrices.lean: imports `Mathlib.GroupTheory.Perm.ClosureSwap` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [7674/7674] Ran FoulkesThreeRow.ParabolicIntersectionMatrices:irArts
+warning: FoulkesThreeRow/ParabolicIntersectionMatrices.lean: imports `Mathlib.GroupTheory.DoubleCoset` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: FoulkesThreeRow/ParabolicIntersectionMatrices.lean: imports `Mathlib.GroupTheory.Perm.ClosureSwap` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+Build completed successfully (7674 jobs).
+
+✔ [7669/7670] Built FoulkesThreeRow.MarkedKohTreePairs (1.9s)
+Build completed successfully (7670 jobs).
+
+✔ [7671/7672] Built FoulkesThreeRow.ThirdWeightPolynomials (1.7s)
+Build completed successfully (7672 jobs).
+
+✔ [7673/7674] Built FoulkesThreeRow.QIntegerProductMarkingIdentity (1.8s)
+Build completed successfully (7674 jobs).
+
+⚠ [7677/7684] Replayed FoulkesThreeRow.MackeyDoubleCosetMultiplicity
+warning: FoulkesThreeRow/MackeyDoubleCosetMultiplicity.lean: imports `Mathlib.GroupTheory.DoubleCoset` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [7678/7684] Ran FoulkesThreeRow.MackeyDoubleCosetMultiplicity:irArts
+warning: FoulkesThreeRow/MackeyDoubleCosetMultiplicity.lean: imports `Mathlib.GroupTheory.DoubleCoset` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [7681/7684] Replayed FoulkesThreeRow.ParabolicIntersectionMatrices
+warning: FoulkesThreeRow/ParabolicIntersectionMatrices.lean: imports `Mathlib.GroupTheory.DoubleCoset` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: FoulkesThreeRow/ParabolicIntersectionMatrices.lean: imports `Mathlib.GroupTheory.Perm.ClosureSwap` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [7682/7684] Ran FoulkesThreeRow.ParabolicIntersectionMatrices:irArts
+warning: FoulkesThreeRow/ParabolicIntersectionMatrices.lean: imports `Mathlib.GroupTheory.DoubleCoset` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: FoulkesThreeRow/ParabolicIntersectionMatrices.lean: imports `Mathlib.GroupTheory.Perm.ClosureSwap` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [7683/7684] Built FoulkesThreeRow.UnorderedIntersectionTripleWeights (4.1s)
+warning: FoulkesThreeRow/UnorderedIntersectionTripleWeights.lean: imports `Mathlib.Data.Finset.Sort` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [7684/7684] Ran FoulkesThreeRow.UnorderedIntersectionTripleWeights:irArts
+warning: FoulkesThreeRow/UnorderedIntersectionTripleWeights.lean: imports `Mathlib.Data.Finset.Sort` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+Build completed successfully (7684 jobs).
+
+✔ [7675/7676] Built FoulkesThreeRow.SixTermWeylExpansion (2.6s)
+Build completed successfully (7676 jobs).
+
+⚠ [7679/7688] Replayed FoulkesThreeRow.MackeyDoubleCosetMultiplicity
+warning: FoulkesThreeRow/MackeyDoubleCosetMultiplicity.lean: imports `Mathlib.GroupTheory.DoubleCoset` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [7680/7688] Ran FoulkesThreeRow.MackeyDoubleCosetMultiplicity:irArts
+warning: FoulkesThreeRow/MackeyDoubleCosetMultiplicity.lean: imports `Mathlib.GroupTheory.DoubleCoset` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [7683/7688] Replayed FoulkesThreeRow.ParabolicIntersectionMatrices
+warning: FoulkesThreeRow/ParabolicIntersectionMatrices.lean: imports `Mathlib.GroupTheory.DoubleCoset` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: FoulkesThreeRow/ParabolicIntersectionMatrices.lean: imports `Mathlib.GroupTheory.Perm.ClosureSwap` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [7684/7688] Ran FoulkesThreeRow.ParabolicIntersectionMatrices:irArts
+warning: FoulkesThreeRow/ParabolicIntersectionMatrices.lean: imports `Mathlib.GroupTheory.DoubleCoset` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: FoulkesThreeRow/ParabolicIntersectionMatrices.lean: imports `Mathlib.GroupTheory.Perm.ClosureSwap` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [7685/7688] Replayed FoulkesThreeRow.UnorderedIntersectionTripleWeights
+warning: FoulkesThreeRow/UnorderedIntersectionTripleWeights.lean: imports `Mathlib.Data.Finset.Sort` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [7686/7688] Ran FoulkesThreeRow.UnorderedIntersectionTripleWeights:irArts
+warning: FoulkesThreeRow/UnorderedIntersectionTripleWeights.lean: imports `Mathlib.Data.Finset.Sort` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+✔ [7687/7688] Built FoulkesThreeRow.UnorderedCoordinatePairGeneratingFunction (3.6s)
+Build completed successfully (7688 jobs).
+
+✔ [7677/7678] Built FoulkesThreeRow.WeylAlternation (6.7s)
+Build completed successfully (7678 jobs).
+
+⚠ [7677/7690] Replayed FoulkesThreeRow.MackeyDoubleCosetMultiplicity
+warning: FoulkesThreeRow/MackeyDoubleCosetMultiplicity.lean: imports `Mathlib.GroupTheory.DoubleCoset` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [7678/7690] Ran FoulkesThreeRow.MackeyDoubleCosetMultiplicity:irArts
+warning: FoulkesThreeRow/MackeyDoubleCosetMultiplicity.lean: imports `Mathlib.GroupTheory.DoubleCoset` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [7681/7690] Replayed FoulkesThreeRow.ParabolicIntersectionMatrices
+warning: FoulkesThreeRow/ParabolicIntersectionMatrices.lean: imports `Mathlib.GroupTheory.DoubleCoset` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: FoulkesThreeRow/ParabolicIntersectionMatrices.lean: imports `Mathlib.GroupTheory.Perm.ClosureSwap` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [7682/7690] Ran FoulkesThreeRow.ParabolicIntersectionMatrices:irArts
+warning: FoulkesThreeRow/ParabolicIntersectionMatrices.lean: imports `Mathlib.GroupTheory.DoubleCoset` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: FoulkesThreeRow/ParabolicIntersectionMatrices.lean: imports `Mathlib.GroupTheory.Perm.ClosureSwap` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [7683/7690] Replayed FoulkesThreeRow.UnorderedIntersectionTripleWeights
+warning: FoulkesThreeRow/UnorderedIntersectionTripleWeights.lean: imports `Mathlib.Data.Finset.Sort` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [7684/7690] Ran FoulkesThreeRow.UnorderedIntersectionTripleWeights:irArts
+warning: FoulkesThreeRow/UnorderedIntersectionTripleWeights.lean: imports `Mathlib.Data.Finset.Sort` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+✔ [7689/7690] Built FoulkesThreeRow.LowThirdWeightFormulas (1.9s)
+Build completed successfully (7690 jobs).
+
+⚠ [7677/7692] Replayed FoulkesThreeRow.MackeyDoubleCosetMultiplicity
+warning: FoulkesThreeRow/MackeyDoubleCosetMultiplicity.lean: imports `Mathlib.GroupTheory.DoubleCoset` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [7678/7692] Ran FoulkesThreeRow.MackeyDoubleCosetMultiplicity:irArts
+warning: FoulkesThreeRow/MackeyDoubleCosetMultiplicity.lean: imports `Mathlib.GroupTheory.DoubleCoset` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [7681/7692] Replayed FoulkesThreeRow.ParabolicIntersectionMatrices
+warning: FoulkesThreeRow/ParabolicIntersectionMatrices.lean: imports `Mathlib.GroupTheory.DoubleCoset` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: FoulkesThreeRow/ParabolicIntersectionMatrices.lean: imports `Mathlib.GroupTheory.Perm.ClosureSwap` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [7682/7692] Ran FoulkesThreeRow.ParabolicIntersectionMatrices:irArts
+warning: FoulkesThreeRow/ParabolicIntersectionMatrices.lean: imports `Mathlib.GroupTheory.DoubleCoset` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: FoulkesThreeRow/ParabolicIntersectionMatrices.lean: imports `Mathlib.GroupTheory.Perm.ClosureSwap` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [7683/7692] Replayed FoulkesThreeRow.UnorderedIntersectionTripleWeights
+warning: FoulkesThreeRow/UnorderedIntersectionTripleWeights.lean: imports `Mathlib.Data.Finset.Sort` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [7684/7692] Ran FoulkesThreeRow.UnorderedIntersectionTripleWeights:irArts
+warning: FoulkesThreeRow/UnorderedIntersectionTripleWeights.lean: imports `Mathlib.Data.Finset.Sort` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+✔ [7691/7692] Built FoulkesThreeRow.GaussianRationalIdentities (3.1s)
+Build completed successfully (7692 jobs).
+
+⚠ [7679/7698] Replayed FoulkesThreeRow.MackeyDoubleCosetMultiplicity
+warning: FoulkesThreeRow/MackeyDoubleCosetMultiplicity.lean: imports `Mathlib.GroupTheory.DoubleCoset` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [7680/7698] Ran FoulkesThreeRow.MackeyDoubleCosetMultiplicity:irArts
+warning: FoulkesThreeRow/MackeyDoubleCosetMultiplicity.lean: imports `Mathlib.GroupTheory.DoubleCoset` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [7683/7698] Replayed FoulkesThreeRow.ParabolicIntersectionMatrices
+warning: FoulkesThreeRow/ParabolicIntersectionMatrices.lean: imports `Mathlib.GroupTheory.DoubleCoset` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: FoulkesThreeRow/ParabolicIntersectionMatrices.lean: imports `Mathlib.GroupTheory.Perm.ClosureSwap` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [7684/7698] Ran FoulkesThreeRow.ParabolicIntersectionMatrices:irArts
+warning: FoulkesThreeRow/ParabolicIntersectionMatrices.lean: imports `Mathlib.GroupTheory.DoubleCoset` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: FoulkesThreeRow/ParabolicIntersectionMatrices.lean: imports `Mathlib.GroupTheory.Perm.ClosureSwap` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [7685/7698] Replayed FoulkesThreeRow.UnorderedIntersectionTripleWeights
+warning: FoulkesThreeRow/UnorderedIntersectionTripleWeights.lean: imports `Mathlib.Data.Finset.Sort` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [7686/7698] Ran FoulkesThreeRow.UnorderedIntersectionTripleWeights:irArts
+warning: FoulkesThreeRow/UnorderedIntersectionTripleWeights.lean: imports `Mathlib.Data.Finset.Sort` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+✔ [7697/7698] Built FoulkesThreeRow.RepeatedThirdWeightCorrection (4.7s)
+Build completed successfully (7698 jobs).
+
+⚠ [7677/7694] Replayed FoulkesThreeRow.MackeyDoubleCosetMultiplicity
+warning: FoulkesThreeRow/MackeyDoubleCosetMultiplicity.lean: imports `Mathlib.GroupTheory.DoubleCoset` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [7678/7694] Ran FoulkesThreeRow.MackeyDoubleCosetMultiplicity:irArts
+warning: FoulkesThreeRow/MackeyDoubleCosetMultiplicity.lean: imports `Mathlib.GroupTheory.DoubleCoset` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [7681/7694] Replayed FoulkesThreeRow.ParabolicIntersectionMatrices
+warning: FoulkesThreeRow/ParabolicIntersectionMatrices.lean: imports `Mathlib.GroupTheory.DoubleCoset` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: FoulkesThreeRow/ParabolicIntersectionMatrices.lean: imports `Mathlib.GroupTheory.Perm.ClosureSwap` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [7682/7694] Ran FoulkesThreeRow.ParabolicIntersectionMatrices:irArts
+warning: FoulkesThreeRow/ParabolicIntersectionMatrices.lean: imports `Mathlib.GroupTheory.DoubleCoset` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: FoulkesThreeRow/ParabolicIntersectionMatrices.lean: imports `Mathlib.GroupTheory.Perm.ClosureSwap` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [7683/7694] Replayed FoulkesThreeRow.UnorderedIntersectionTripleWeights
+warning: FoulkesThreeRow/UnorderedIntersectionTripleWeights.lean: imports `Mathlib.Data.Finset.Sort` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [7684/7694] Ran FoulkesThreeRow.UnorderedIntersectionTripleWeights:irArts
+warning: FoulkesThreeRow/UnorderedIntersectionTripleWeights.lean: imports `Mathlib.Data.Finset.Sort` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+✔ [7693/7694] Built FoulkesThreeRow.GaussianSimplification (4.1s)
+Build completed successfully (7694 jobs).
+
+⚠ [7679/7700] Replayed FoulkesThreeRow.MackeyDoubleCosetMultiplicity
+warning: FoulkesThreeRow/MackeyDoubleCosetMultiplicity.lean: imports `Mathlib.GroupTheory.DoubleCoset` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [7680/7700] Ran FoulkesThreeRow.MackeyDoubleCosetMultiplicity:irArts
+warning: FoulkesThreeRow/MackeyDoubleCosetMultiplicity.lean: imports `Mathlib.GroupTheory.DoubleCoset` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [7683/7700] Replayed FoulkesThreeRow.ParabolicIntersectionMatrices
+warning: FoulkesThreeRow/ParabolicIntersectionMatrices.lean: imports `Mathlib.GroupTheory.DoubleCoset` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: FoulkesThreeRow/ParabolicIntersectionMatrices.lean: imports `Mathlib.GroupTheory.Perm.ClosureSwap` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [7684/7700] Ran FoulkesThreeRow.ParabolicIntersectionMatrices:irArts
+warning: FoulkesThreeRow/ParabolicIntersectionMatrices.lean: imports `Mathlib.GroupTheory.DoubleCoset` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: FoulkesThreeRow/ParabolicIntersectionMatrices.lean: imports `Mathlib.GroupTheory.Perm.ClosureSwap` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [7685/7700] Replayed FoulkesThreeRow.UnorderedIntersectionTripleWeights
+warning: FoulkesThreeRow/UnorderedIntersectionTripleWeights.lean: imports `Mathlib.Data.Finset.Sort` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [7686/7700] Ran FoulkesThreeRow.UnorderedIntersectionTripleWeights:irArts
+warning: FoulkesThreeRow/UnorderedIntersectionTripleWeights.lean: imports `Mathlib.Data.Finset.Sort` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+✔ [7699/7700] Built FoulkesThreeRow.RepeatedWeightCounterexample (8.0s)
+Build completed successfully (7700 jobs).
+
+⚠ [7679/7700] Replayed FoulkesThreeRow.MackeyDoubleCosetMultiplicity
+warning: FoulkesThreeRow/MackeyDoubleCosetMultiplicity.lean: imports `Mathlib.GroupTheory.DoubleCoset` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [7680/7700] Ran FoulkesThreeRow.MackeyDoubleCosetMultiplicity:irArts
+warning: FoulkesThreeRow/MackeyDoubleCosetMultiplicity.lean: imports `Mathlib.GroupTheory.DoubleCoset` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [7683/7700] Replayed FoulkesThreeRow.ParabolicIntersectionMatrices
+warning: FoulkesThreeRow/ParabolicIntersectionMatrices.lean: imports `Mathlib.GroupTheory.DoubleCoset` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: FoulkesThreeRow/ParabolicIntersectionMatrices.lean: imports `Mathlib.GroupTheory.Perm.ClosureSwap` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [7684/7700] Ran FoulkesThreeRow.ParabolicIntersectionMatrices:irArts
+warning: FoulkesThreeRow/ParabolicIntersectionMatrices.lean: imports `Mathlib.GroupTheory.DoubleCoset` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: FoulkesThreeRow/ParabolicIntersectionMatrices.lean: imports `Mathlib.GroupTheory.Perm.ClosureSwap` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [7685/7700] Replayed FoulkesThreeRow.UnorderedIntersectionTripleWeights
+warning: FoulkesThreeRow/UnorderedIntersectionTripleWeights.lean: imports `Mathlib.Data.Finset.Sort` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [7686/7700] Ran FoulkesThreeRow.UnorderedIntersectionTripleWeights:irArts
+warning: FoulkesThreeRow/UnorderedIntersectionTripleWeights.lean: imports `Mathlib.Data.Finset.Sort` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+✔ [7699/7700] Built FoulkesThreeRow.SwapDifferenceCancellation (2.0s)
+Build completed successfully (7700 jobs).
+
+⚠ [7683/7702] Replayed FoulkesThreeRow.MackeyDoubleCosetMultiplicity
+warning: FoulkesThreeRow/MackeyDoubleCosetMultiplicity.lean: imports `Mathlib.GroupTheory.DoubleCoset` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [7684/7702] Ran FoulkesThreeRow.MackeyDoubleCosetMultiplicity:irArts
+warning: FoulkesThreeRow/MackeyDoubleCosetMultiplicity.lean: imports `Mathlib.GroupTheory.DoubleCoset` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [7687/7702] Replayed FoulkesThreeRow.ParabolicIntersectionMatrices
+warning: FoulkesThreeRow/ParabolicIntersectionMatrices.lean: imports `Mathlib.GroupTheory.DoubleCoset` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: FoulkesThreeRow/ParabolicIntersectionMatrices.lean: imports `Mathlib.GroupTheory.Perm.ClosureSwap` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [7688/7702] Ran FoulkesThreeRow.ParabolicIntersectionMatrices:irArts
+warning: FoulkesThreeRow/ParabolicIntersectionMatrices.lean: imports `Mathlib.GroupTheory.DoubleCoset` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: FoulkesThreeRow/ParabolicIntersectionMatrices.lean: imports `Mathlib.GroupTheory.Perm.ClosureSwap` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [7689/7702] Replayed FoulkesThreeRow.UnorderedIntersectionTripleWeights
+warning: FoulkesThreeRow/UnorderedIntersectionTripleWeights.lean: imports `Mathlib.Data.Finset.Sort` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [7690/7702] Ran FoulkesThreeRow.UnorderedIntersectionTripleWeights:irArts
+warning: FoulkesThreeRow/UnorderedIntersectionTripleWeights.lean: imports `Mathlib.Data.Finset.Sort` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+✔ [7701/7702] Built FoulkesThreeRow.GaussianProductMultiplicity (4.4s)
+Build completed successfully (7702 jobs).
+
+⚠ [7683/7714] Replayed FoulkesThreeRow.MackeyDoubleCosetMultiplicity
+warning: FoulkesThreeRow/MackeyDoubleCosetMultiplicity.lean: imports `Mathlib.GroupTheory.DoubleCoset` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [7684/7714] Ran FoulkesThreeRow.MackeyDoubleCosetMultiplicity:irArts
+warning: FoulkesThreeRow/MackeyDoubleCosetMultiplicity.lean: imports `Mathlib.GroupTheory.DoubleCoset` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [7687/7714] Replayed FoulkesThreeRow.ParabolicIntersectionMatrices
+warning: FoulkesThreeRow/ParabolicIntersectionMatrices.lean: imports `Mathlib.GroupTheory.DoubleCoset` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: FoulkesThreeRow/ParabolicIntersectionMatrices.lean: imports `Mathlib.GroupTheory.Perm.ClosureSwap` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [7688/7714] Ran FoulkesThreeRow.ParabolicIntersectionMatrices:irArts
+warning: FoulkesThreeRow/ParabolicIntersectionMatrices.lean: imports `Mathlib.GroupTheory.DoubleCoset` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: FoulkesThreeRow/ParabolicIntersectionMatrices.lean: imports `Mathlib.GroupTheory.Perm.ClosureSwap` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [7689/7714] Replayed FoulkesThreeRow.UnorderedIntersectionTripleWeights
+warning: FoulkesThreeRow/UnorderedIntersectionTripleWeights.lean: imports `Mathlib.Data.Finset.Sort` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [7690/7714] Ran FoulkesThreeRow.UnorderedIntersectionTripleWeights:irArts
+warning: FoulkesThreeRow/UnorderedIntersectionTripleWeights.lean: imports `Mathlib.Data.Finset.Sort` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+✔ [7713/7714] Built FoulkesThreeRow.PositiveCountingRule (2.4s)
+Build completed successfully (7714 jobs).
+
+⚠ [7683/7708] Replayed FoulkesThreeRow.MackeyDoubleCosetMultiplicity
+warning: FoulkesThreeRow/MackeyDoubleCosetMultiplicity.lean: imports `Mathlib.GroupTheory.DoubleCoset` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [7684/7708] Ran FoulkesThreeRow.MackeyDoubleCosetMultiplicity:irArts
+warning: FoulkesThreeRow/MackeyDoubleCosetMultiplicity.lean: imports `Mathlib.GroupTheory.DoubleCoset` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [7687/7708] Replayed FoulkesThreeRow.ParabolicIntersectionMatrices
+warning: FoulkesThreeRow/ParabolicIntersectionMatrices.lean: imports `Mathlib.GroupTheory.DoubleCoset` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: FoulkesThreeRow/ParabolicIntersectionMatrices.lean: imports `Mathlib.GroupTheory.Perm.ClosureSwap` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [7688/7708] Ran FoulkesThreeRow.ParabolicIntersectionMatrices:irArts
+warning: FoulkesThreeRow/ParabolicIntersectionMatrices.lean: imports `Mathlib.GroupTheory.DoubleCoset` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: FoulkesThreeRow/ParabolicIntersectionMatrices.lean: imports `Mathlib.GroupTheory.Perm.ClosureSwap` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [7689/7708] Replayed FoulkesThreeRow.UnorderedIntersectionTripleWeights
+warning: FoulkesThreeRow/UnorderedIntersectionTripleWeights.lean: imports `Mathlib.Data.Finset.Sort` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [7690/7708] Ran FoulkesThreeRow.UnorderedIntersectionTripleWeights:irArts
+warning: FoulkesThreeRow/UnorderedIntersectionTripleWeights.lean: imports `Mathlib.Data.Finset.Sort` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+✔ [7707/7708] Built FoulkesThreeRow.BlockSizeFourPairCount (2.1s)
+Build completed successfully (7708 jobs).
+
+⚠ [7685/7727] Replayed FoulkesThreeRow.MackeyDoubleCosetMultiplicity
+warning: FoulkesThreeRow/MackeyDoubleCosetMultiplicity.lean: imports `Mathlib.GroupTheory.DoubleCoset` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [7686/7727] Ran FoulkesThreeRow.MackeyDoubleCosetMultiplicity:irArts
+warning: FoulkesThreeRow/MackeyDoubleCosetMultiplicity.lean: imports `Mathlib.GroupTheory.DoubleCoset` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [7689/7727] Replayed FoulkesThreeRow.ParabolicIntersectionMatrices
+warning: FoulkesThreeRow/ParabolicIntersectionMatrices.lean: imports `Mathlib.GroupTheory.DoubleCoset` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: FoulkesThreeRow/ParabolicIntersectionMatrices.lean: imports `Mathlib.GroupTheory.Perm.ClosureSwap` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [7690/7727] Ran FoulkesThreeRow.ParabolicIntersectionMatrices:irArts
+warning: FoulkesThreeRow/ParabolicIntersectionMatrices.lean: imports `Mathlib.GroupTheory.DoubleCoset` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: FoulkesThreeRow/ParabolicIntersectionMatrices.lean: imports `Mathlib.GroupTheory.Perm.ClosureSwap` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [7691/7727] Replayed FoulkesThreeRow.UnorderedIntersectionTripleWeights
+warning: FoulkesThreeRow/UnorderedIntersectionTripleWeights.lean: imports `Mathlib.Data.Finset.Sort` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [7692/7727] Ran FoulkesThreeRow.UnorderedIntersectionTripleWeights:irArts
+warning: FoulkesThreeRow/UnorderedIntersectionTripleWeights.lean: imports `Mathlib.Data.Finset.Sort` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+✔ [7725/7727] Built FoulkesThreeRow (1.4s)
+Build completed successfully (7727 jobs).

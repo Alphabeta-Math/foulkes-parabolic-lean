@@ -1,0 +1,2 @@
+import FoulkesThreeRow.RepeatedWeightCounterexample
+#print axioms RepeatedWeightCounterexample

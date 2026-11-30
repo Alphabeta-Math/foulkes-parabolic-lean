@@ -1,0 +1,49 @@
+{
+  "source_sha256": "51a28d87196fcefb04d6725c5a0978f0be9aa1db9420f6a9324561ef0bd7cd5c",
+  "commands": [
+    [
+      "bash",
+      "/home/lazyinspirit/Projects/workflow-engines/tools/lean-workflow/compile-with-slot.sh",
+      "/run/user/1000/leanworkflow-2accf0ced4c8a57e.compile.lock",
+      "/home/lazyinspirit/.elan/toolchains/leanprover--lean4---v4.36.0-rc2/bin/lean",
+      "-j1",
+      "-o",
+      ".lake/build/lib/lean/FoulkesThreeRow/GaussianRectangleEnumeration.olean",
+      "FoulkesThreeRow/GaussianRectangleEnumeration.lean"
+    ],
+    [
+      "bash",
+      "/home/lazyinspirit/Projects/workflow-engines/tools/lean-workflow/compile-with-slot.sh",
+      "/run/user/1000/leanworkflow-2accf0ced4c8a57e.compile.lock",
+      "/home/lazyinspirit/.elan/toolchains/leanprover--lean4---v4.36.0-rc2/bin/lean",
+      "-j1",
+      "evidence/GaussianRectangleEnumeration-axioms.lean"
+    ]
+  ],
+  "build": {
+    "code": 0,
+    "output": ""
+  },
+  "axioms": {
+    "code": 0,
+    "output": "'FoulkesPermutationModule' depends on axioms: [propext, Classical.choice, Quot.sound]\n'GaussianRectangleEnumeration' depends on axioms: [propext, Classical.choice, Quot.sound]\n'GaussianProductMultiplicity' depends on axioms: [propext, Classical.choice, Quot.sound]\n'FoulkesFrobeniusCharacteristic' depends on axioms: [propext, Classical.choice, Quot.sound]\n'ThirdWeightPolynomials' depends on axioms: [propext, Classical.choice, Quot.sound]\n'MackeyDoubleCosetMultiplicity' depends on axioms: [propext, Classical.choice, Quot.sound]\n'ParabolicIntersectionMatrices' depends on axioms: [propext, Classical.choice, Quot.sound]\n'UnorderedIntersectionTripleWeights' depends on axioms: [propext, Classical.choice, Quot.sound]\n'LowThirdWeightFormulas' depends on axioms: [propext, Classical.choice, Quot.sound]\n'UnorderedCoordinatePairGeneratingFunction' depends on axioms: [propext, Classical.choice, Quot.sound]\n'WeylAlternation' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SixTermWeylExpansion' depends on axioms: [propext, Classical.choice, Quot.sound]\n'ThreeVariableSchurSpecialization' depends on axioms: [propext, Classical.choice, Quot.sound]\n'GaussianSimplification' depends on axioms: [propext, Classical.choice, Quot.sound]\n'GaussianRationalIdentities' depends on axioms: [propext, Classical.choice, Quot.sound]\n'KohTreeType' depends on axioms: [propext, Classical.choice, Quot.sound]\n'KohTreeExpansion' depends on axioms: [propext, Classical.choice, Quot.sound]\n'MarkedKohTreePairs' depends on axioms: [propext, Classical.choice, Quot.sound]\n'PositiveCountingRule' depends on axioms: [propext, Classical.choice, Quot.sound]\n'QIntegerProductMarkingIdentity' depends on axioms: [propext, Classical.choice, Quot.sound]\n'BlockSizeFourPairCount' depends on axioms: [propext, Classical.choice, Quot.sound]\n'TwoRowRectangleChainDecomposition' depends on axioms: [propext, Classical.choice, Quot.sound]\n'QIntegerProductDecomposition' depends on axioms: [propext, Classical.choice, Quot.sound]\n'RepeatedThirdWeightCorrection' depends on axioms: [propext, Classical.choice, Quot.sound]\n'RepeatedWeightCounterexample' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SwapDifferenceCancellation' depends on axioms: [propext, Classical.choice, Quot.sound]\n'ComplexSpechtModule' depends on axioms: [propext, Classical.choice, Quot.sound]\n'TrivialInductionCosetPermutation' depends on axioms: [propext, Classical.choice, Quot.sound]\n'ComplexCharacterFrobeniusReciprocity' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+  },
+  "ok": true,
+  "workspace_sha256": "70621e3a2c6ae4bb0993f69b68d9cda25de0352bed39b2a32971fdae23390c9a",
+  "olean_sha256": "0642e148e8049c6eee85a8c28f94fdfc4d583b1e99fc9476409c4549b69af7e4",
+  "finalLibraryAudit": {
+    "sourceSha256": "51a28d87196fcefb04d6725c5a0978f0be9aa1db9420f6a9324561ef0bd7cd5c",
+    "oleanSha256": "0642e148e8049c6eee85a8c28f94fdfc4d583b1e99fc9476409c4549b69af7e4",
+    "previousOleanSha256": "6154a54149cf1fdac8565f7950b261696f33f5d975c3954c10933768a6723fdc",
+    "command": [
+      "bash",
+      "/home/lazyinspirit/Projects/workflow-engines/tools/lean-workflow/compile-with-slot.sh",
+      "/run/user/1000/leanworkflow-2accf0ced4c8a57e.compile.lock",
+      "/home/lazyinspirit/.elan/toolchains/leanprover--lean4---v4.36.0-rc2/bin/lean",
+      "-j1",
+      "/home/lazyinspirit/Projects/foulkes-parabolic-lean/formalization-three-row/evidence/final-library-axioms.lean"
+    ],
+    "log": "evidence/final-library-axioms.log",
+    "timestamp": "2026-11-30T03:13:05.628Z"
+  }
+}

@@ -1,0 +1,2 @@
+import FoulkesThreeRow.KohTreeExpansion
+#print axioms KohTreeExpansion

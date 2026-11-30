@@ -1,0 +1,215 @@
+{
+  "scope": "Version-bound consulted-literature records. Independent reports preserve reading limits and distinguish confirmed, dismissed and unverified findings.",
+  "findings": [
+    {
+      "status": "confirmed",
+      "source": "arXiv:2110.01055v2, Introduction p.1; published 2025 article p.1304, first displayed decomposition",
+      "claim": "F^a_2 is the sum of every Specht S^lambda with lambda having at most two rows.",
+      "counterexample": "At a=2 the unordered two-block partition module F^2_2 has dimension4!/(2!^2*2!)=3. The displayed sum includes S^(4), S^(3,1), S^(2,2) of dimensions1,3,2, totaling6.",
+      "correction": "Only even-row two-row partitions occur: F^a_2 = sum_{r=0}^{floor(a/2)} S^(2a-2r,2r).",
+      "affectedScope": "Known small-parameter introductory formula, not the general open decomposition problem. Do not import the printed formula."
+    },
+    {
+      "status": "confirmed",
+      "source": "arXiv:2110.01055v2, Introduction p.1; published 2025 article p.1304, paragraph following the first decomposition",
+      "claim": "For a<=b, F^a_b embeds into F^b_a.",
+      "counterexample": "With the paper definition, a=2,b=3 gives dim F^2_3=6!/(2!^3*3!)=15 and dim F^3_2=6!/(3!^2*2!)=10. An injection from the former into the latter cannot exist.",
+      "correction": "The usual Foulkes conjecture in this notation has F^b_a embedding into F^a_b for a<=b. This comparison conjecture is distinct from the selected general decomposition problem.",
+      "affectedScope": "Introductory comparison-conjecture direction; no effect on the module definition or the identified decomposition problem."
+    },
+    {
+      "status": "confirmed",
+      "source": "Langley–Remmel, EJC11(2004)#R11 p2, displayed indicator definition and following basis/Frobenius assertions",
+      "exact_passage": "χ(A)={0 if A is true; 1 if A is false}.",
+      "claim": "Defines 1_λ(σ)=χ(σ∈C_λ), then asserts these form a basis and F(1_λ)=p_λ/z_λ with irreducible characters mapping to Schur functions.",
+      "counterexample": "For n=1 the only class is all S1, hence printed 1_(1) is the zero function. It cannot form a basis, and no linear map sends it to p1≠0. For n=2 the sign character equals printed 1_(2)−1_(1,1), so the printed map gives (p2−p1²)/2=−s_(1,1), contradicting the asserted Frobenius property.",
+      "verification": "Inspected the original PDF page visually, not only extracted text.",
+      "correction": "Swap the0 and1 in the indicator definition.",
+      "affectedScope": "Introductory convention; no inference that the main hook/near-hook formulas are false.",
+      "local_pdf": "/tmp/lts-next-problem-20261130/langley.pdf",
+      "visual_evidence": "/tmp/lts-next-problem-20261130/langley-verify.png"
+    },
+    {
+      "status": "confirmed_minor_clarification_defect",
+      "source": "HM arXivv2 p1 paragraph defining Ω_k",
+      "exact_passage": "all parts are of size less than or equal to a",
+      "claim": "The parenthetical gives this as equivalent to being a subpartition of (a^b), without mentioning length≤b.",
+      "counterexample": "a=b=2,k=3: (1,1,1) has all parts≤2 but is not contained in (2,2) and cannot describe intersections of three marked letters with only two blocks.",
+      "correction": "Require both largest part≤a and length≤b.",
+      "affectedScope": "Keep subpartition as the actual definition. If larger index set is intended, impossible types contribute zero, so this does not by itself invalidate the orbit decomposition."
+    },
+    {
+      "status": "dismissed_as_unverified",
+      "source": "HM arXivv2 p1 sentence attributing decompositions for both F_3^a and F_a^3 to Dent",
+      "claim": "The scope of the claimed full decomposition in both directions may be overstated; familiar Dent–Siemons result proves the Foulkes comparison for parameter3.",
+      "evidence": "Only literature-scope concern, no verified counterexample or direct audit of the full Dent–Siemons paper performed.",
+      "disposition": "Do not report as an established source error. Retain only this internal uncertainty."
+    },
+    {
+      "status": "source_identity_mismatch_not_mathematical_defect",
+      "source": "Search result on hexagonmath.org/pdf/2610.00724v1",
+      "claim": "Search engine labels this q-Foulkes problemIII.",
+      "evidence": "The primary arXiv abstract 2610.00724 is instead Reason in Style: Discovering and Controlling Style in Language Models.",
+      "disposition": "Do not cite this search hit as a mathematical primary source or infer any theorem from it."
+    },
+    {
+      "status": "confirmed_proof_prose_error",
+      "source": "HM arXivv2 p6, proof of Thm1, paragraph after equation(8)",
+      "exact_passage": "we need to find the number of permutations τ and standard tableau t",
+      "claim": "The prose treats the character value as the number of basis terms occurring in their own images, although equation(8) correctly records general coefficients.",
+      "counterexample": "b=2,ν=(1,1),g1=g2=(1,2) after identifying the two factors. The two basis vectors both map to their negatives, so two basis vectors occur in their own images, but χ(g1,g2)=−2. Equivalently |C_S2(g1)|χ^ν(g1)=2·(−1).",
+      "correction": "For each τ satisfying g2τg3^{-1}=τ, sum the diagonal coefficients d_t from equation(8); their sum is χ^ν(g1). Multiply by the number |C_Sb(g1)| of such τ.",
+      "affectedScope": "Only counting wording in the character proof; displayed character formula and theorem remain valid via this immediate weighted-trace repair."
+    },
+    {
+      "status": "confirmed_in_two_public_preprints",
+      "exact_passage": "In the first case we have b_i α^i_3=2 – either b_i=2",
+      "display_locator": "2020 p10 Prop4.5 first term [n choose1]_q [n+d−2 choose n]_q; same erroneous term in repeated-monomial paragraph near bottom of p10.",
+      "visual_evidence": "/tmp/lts-next-problem-20261130/gct-prop45-verify.png",
+      "mathematical_issue": "When a degree-n monomial has third exponent1 and multiplicity2, its middle exponent r contributes q^{2r}, not q^r. Thus the repeated-monomial term must be [n]_{q²}P_(d−2,n). The distinct pair term q[n choose2]_q is correct; their sum is [n+1 choose2]_q P_(d−2,n).",
+      "counterexamples": [
+        {
+          "a": 4,
+          "b": 4,
+          "lambda": [
+            11,
+            3,
+            2
+          ],
+          "six_weight_counts": [
+            14,
+            10,
+            9,
+            5,
+            4,
+            3
+          ],
+          "true_multiplicity": 1,
+          "printed_DIK": 3,
+          "correct_product": 1
+        },
+        {
+          "a": 4,
+          "b": 4,
+          "lambda": [
+            10,
+            4,
+            2
+          ],
+          "six_weight_counts": [
+            22,
+            13,
+            14,
+            5,
+            7,
+            5
+          ],
+          "true_multiplicity": 2,
+          "printed_DIK": 1,
+          "correct_product": 2
+        },
+        {
+          "a": 2,
+          "b": 4,
+          "lambda": [
+            3,
+            3,
+            2
+          ],
+          "six_weight_counts": [
+            6,
+            4,
+            6,
+            3,
+            3,
+            2
+          ],
+          "true_multiplicity": 0,
+          "printed_DIK": 1,
+          "correct_product": 0
+        }
+      ],
+      "counterexample_hand_check": "For n=d=4, weight(11,3,2): one z² monomial contributes6; two z¹ monomials contribute8 (unordered middle exponents (0,0),(0,1),(0,2),(0,3),(1,1),(1,2) contribute2,2,1,1,1,1). Total14. Printed expression contributes17. The six Jacobi–Trudi weight counts14,10,9,5,4,3 give1, while the printed individual Specht formula gives3. All hypotheses hold: λ=(11,3,2)⊢16 and inner/outer4>3.",
+      "independent_small_counterexample": "n=2,d=4,λ=(3,3,2): printed individual formula gives1; true coefficient is0 by Thrall even-row decomposition of h4[h2]. Direct independent weight counts6,4,6,3,3,2 also give0.",
+      "script": "/tmp/foulkes-thirdrow-check.py",
+      "affected_scope": "Prop4.5 third-weight2 and Prop4.8 individual coefficient are false as printed (2019 Prop4.6 is the latter). The defect alone does not refute the swapped comparison or Cor4.10: their errors cancel.",
+      "symmetric_error_cancellation": "Printed−correct individual generating expression E_ab=(1−q)([a]_q−[a]_{q²})Gaussian(a+b−2,a)=q(q;q)_(a+b−2)/((1−q²)(q;q)_(a−2)(q;q)_(b−2)), symmetric in a,b. Hence Prop4.9 and its comparison corollary survive this repair at the identity level.",
+      "correction": "Use M0=P_(b,a),M1=[a]_q P_(b−1,a),M2=[a−1]_q P_(b−1,a)+Gaussian(a+1,2)P_(b−2,a); then apply the same six-term determinant."
+    },
+    {
+      "status": "confirmed_in_two_public_preprints",
+      "exact_passage": "In the first case we have b_i α^i_3=2 – either b_i=2",
+      "display_locator": "2020 p10 Prop4.5 first term [n choose1]_q [n+d−2 choose n]_q; same erroneous term in repeated-monomial paragraph near bottom of p10.",
+      "visual_evidence": "/tmp/lts-next-problem-20261130/gct-prop45-verify.png",
+      "mathematical_issue": "When a degree-n monomial has third exponent1 and multiplicity2, its middle exponent r contributes q^{2r}, not q^r. Thus the repeated-monomial term must be [n]_{q²}P_(d−2,n). The distinct pair term q[n choose2]_q is correct; their sum is [n+1 choose2]_q P_(d−2,n).",
+      "counterexamples": [
+        {
+          "a": 4,
+          "b": 4,
+          "lambda": [
+            11,
+            3,
+            2
+          ],
+          "six_weight_counts": [
+            14,
+            10,
+            9,
+            5,
+            4,
+            3
+          ],
+          "true_multiplicity": 1,
+          "printed_DIK": 3,
+          "correct_product": 1
+        },
+        {
+          "a": 4,
+          "b": 4,
+          "lambda": [
+            10,
+            4,
+            2
+          ],
+          "six_weight_counts": [
+            22,
+            13,
+            14,
+            5,
+            7,
+            5
+          ],
+          "true_multiplicity": 2,
+          "printed_DIK": 1,
+          "correct_product": 2
+        },
+        {
+          "a": 2,
+          "b": 4,
+          "lambda": [
+            3,
+            3,
+            2
+          ],
+          "six_weight_counts": [
+            6,
+            4,
+            6,
+            3,
+            3,
+            2
+          ],
+          "true_multiplicity": 0,
+          "printed_DIK": 1,
+          "correct_product": 0
+        }
+      ],
+      "counterexample_hand_check": "For n=d=4, weight(11,3,2): one z² monomial contributes6; two z¹ monomials contribute8 (unordered middle exponents (0,0),(0,1),(0,2),(0,3),(1,1),(1,2) contribute2,2,1,1,1,1). Total14. Printed expression contributes17. The six Jacobi–Trudi weight counts14,10,9,5,4,3 give1, while the printed individual Specht formula gives3. All hypotheses hold: λ=(11,3,2)⊢16 and inner/outer4>3.",
+      "independent_small_counterexample": "n=2,d=4,λ=(3,3,2): printed individual formula gives1; true coefficient is0 by Thrall even-row decomposition of h4[h2]. Direct independent weight counts6,4,6,3,3,2 also give0.",
+      "script": "/tmp/foulkes-thirdrow-check.py",
+      "affected_scope": "Prop4.5 third-weight2 and Prop4.8 individual coefficient are false as printed (2019 Prop4.6 is the latter). The defect alone does not refute the swapped comparison or Cor4.10: their errors cancel.",
+      "symmetric_error_cancellation": "Printed−correct individual generating expression E_ab=(1−q)([a]_q−[a]_{q²})Gaussian(a+b−2,a)=q(q;q)_(a+b−2)/((1−q²)(q;q)_(a−2)(q;q)_(b−2)), symmetric in a,b. Hence Prop4.9 and its comparison corollary survive this repair at the identity level.",
+      "correction": "Use M0=P_(b,a),M1=[a]_q P_(b−1,a),M2=[a−1]_q P_(b−1,a)+Gaussian(a+1,2)P_(b−2,a); then apply the same six-term determinant."
+    }
+  ]
+}

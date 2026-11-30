@@ -1,0 +1,2 @@
+import FoulkesThreeRow.GaussianProductMultiplicity
+#print axioms GaussianProductMultiplicity

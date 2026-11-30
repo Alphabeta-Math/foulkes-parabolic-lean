@@ -1,0 +1,2 @@
+import FoulkesThreeRow.WeylAlternation
+#print axioms WeylAlternation

@@ -1,0 +1,9 @@
+import TauCeti.RepresentationTheory.Symmetric.FrobeniusCharacteristic
+import TauCeti.RingTheory.MvPolynomial.Symmetric.Schur.Bialternant
+import TauCeti.RepresentationTheory.Induction.Permutation
+import TauCeti.RepresentationTheory.Induction.FiniteDimensional.Adjunction
+import TauCeti.GroupTheory.Perm.WreathProduct.Basic
+import FoulkesThreeRow.RepeatedThirdWeightCorrection
+import FoulkesThreeRow.LowThirdWeightFormulas
+import FoulkesThreeRow.SixTermWeylExpansion
+import FoulkesThreeRow.UnorderedIntersectionTripleWeights

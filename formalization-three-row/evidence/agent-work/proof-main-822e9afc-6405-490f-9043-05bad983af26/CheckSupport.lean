@@ -1,0 +1,160 @@
+import TauCeti.RepresentationTheory.Symmetric.FrobeniusCharacteristic
+import TauCeti.RingTheory.MvPolynomial.Symmetric.Schur.Bialternant
+import TauCeti.RepresentationTheory.Induction.Permutation
+import TauCeti.RepresentationTheory.Induction.FiniteDimensional.Adjunction
+import TauCeti.GroupTheory.Perm.WreathProduct.Basic
+import FoulkesThreeRow.FoulkesPermutationModule
+import FoulkesThreeRow.ThirdWeightPolynomials
+import FoulkesThreeRow.ThreeVariableSchurSpecialization
+private def threeRowWeylExponents (x y z : Nat) : Fin 3 →₀ Nat :=
+  Finsupp.single (0 : Fin 3) x + Finsupp.single (1 : Fin 3) y +
+    Finsupp.single (2 : Fin 3) z
+
+private theorem threeRowWeylExponents_apply (x y z : Nat) (i : Fin 3) :
+    threeRowWeylExponents x y z i = (![x, y, z] : Fin 3 → Nat) i := by
+  fin_cases i <;> simp [threeRowWeylExponents, Finsupp.single_apply] <;> rfl
+
+private theorem threeRowWeylPartition {N x y : Nat} (hy : 2 ≤ y) (hxy : y ≤ x)
+    (hsum : (↑[x, y, 2] : Multiset Nat).sum = N) :
+    let μ := Nat.Partition.ofSums N (↑[x, y, 2] : Multiset Nat) hsum
+    (YoungDiagram.ofPartition μ).colLen 0 ≤ 3 ∧
+      ∀ i : Fin 3, (YoungDiagram.ofPartition μ).betaNumber 3 i =
+        threeRowWeylExponents (x + 2) (y + 1) 2 i := by
+  intro μ
+  have hx : x ≠ 0 := by omega
+  have hy' : y ≠ 0 := by omega
+  have hparts : μ.parts = (↑[x, y, 2] : Multiset Nat) := by
+    change (↑[x, y, 2] : Multiset Nat).filter (fun i => i ≠ 0) = _
+    simp [hx, hy']
+  have hsort : μ.parts.sort (· ≥ ·) = [x, y, 2] := by
+    rw [hparts, Multiset.coe_sort]
+    exact List.mergeSort_eq_self (· ≥ ·) (by simp [hxy, hy, hy.trans hxy])
+  constructor
+  · rw [YoungDiagram.colLen_zero_ofPartition, hparts]
+    decide
+  · intro i
+    rw [YoungDiagram.betaNumber_def, YoungDiagram.rowLen_ofPartition, hsort,
+      threeRowWeylExponents_apply]
+    fin_cases i <;> rfl
+
+private theorem threeRowWeylExtract {N : Nat} (λ : Nat.Partition N)
+    (hλ : (YoungDiagram.ofPartition λ).colLen 0 ≤ 3) (d : Fin 3 →₀ Nat)
+    (hd : ∀ i : Fin 3, (YoungDiagram.ofPartition λ).betaNumber 3 i = d i)
+    (c : Nat.Partition N → Complex) :
+    ((∑ μ : Nat.Partition N, c μ • TauCeti.schurPoly (Fin 3) Complex μ) *
+      TauCeti.alternant (Fin 3) Complex (fun i => 2 - i.val)).coeff d = c λ := by
+  classical
+  have hcoeff (μ : Nat.Partition N) :
+      (TauCeti.schurPoly (Fin 3) Complex μ *
+        TauCeti.alternant (Fin 3) Complex (fun i => 2 - i.val)).coeff d =
+        if μ = λ then 1 else 0 := by
+    by_cases hμ : (YoungDiagram.ofPartition μ).colLen 0 ≤ 3
+    · rw [TauCeti.schurPoly_eq_rename, TauCeti.rename_diagramSchurPoly,
+        TauCeti.diagramSchurPoly_mul_alternant 3 _ hμ, TauCeti.coeff_alternant]
+      have hmatch (σ : Equiv.Perm (Fin 3)) :
+          (⇑d ∘ ⇑σ = fun i : Fin 3 => (YoungDiagram.ofPartition μ).betaNumber 3 i) ↔
+            μ = λ ∧ σ = 1 := by
+        constructor
+        · intro h
+          have hσ : StrictMono (σ : Fin 3 → Fin 3) := by
+            intro i j hij
+            have hlt := (YoungDiagram.ofPartition μ).strictAnti_betaNumber 3 hij
+            rw [← congrFun h i, ← congrFun h j] at hlt
+            exact ((YoungDiagram.ofPartition λ).strictAnti_betaNumber 3).lt_iff_gt.mp
+              (by simpa only [Function.comp_apply, hd] using hlt)
+          have hσ' : σ = 1 := Equiv.ext (congrFun hσ.eq_id)
+          subst σ
+          refine ⟨YoungDiagram.ofPartition_injective
+            (YoungDiagram.eq_of_betaNumber_eq hμ hλ ?_), rfl⟩
+          intro j hj
+          exact (congrFun h (⟨j, hj⟩ : Fin 3)).symm.trans (hd ⟨j, hj⟩).symm
+        · rintro ⟨rfl, rfl⟩
+          exact funext fun i => (hd i).symm
+      simp only [hmatch]
+      split_ifs with heq
+      · simp
+      · simp [heq]
+    · have hcard : Fintype.card (Fin 3) < μ.parts.card := by
+        rw [← YoungDiagram.colLen_zero_ofPartition, Fintype.card_fin]
+        exact Nat.lt_of_not_ge hμ
+      rw [TauCeti.schurPoly_eq_zero_of_card_lt hcard, zero_mul, MvPolynomial.coeff_zero,
+        if_neg (fun h => hμ (h.symm ▸ hλ))]
+  rw [Finset.sum_mul, MvPolynomial.coeff_sum]
+  simp_rw [smul_mul_assoc, MvPolynomial.coeff_smul, hcoeff, smul_eq_mul, mul_ite, mul_one,
+    mul_zero]
+  simp
+
+private def threeRowWeylShift (σ : Equiv.Perm (Fin 3)) (i : Fin 3) : Int :=
+  (σ i).val - (i.val : Int)
+
+private noncomputable def threeRowWeylWeight (p : MvPolynomial (Fin 3) Complex)
+    (i j k : Int) : Complex :=
+  if 0 ≤ i ∧ 0 ≤ j ∧ 0 ≤ k then
+    p.coeff (threeRowWeylExponents i.toNat j.toNat k.toNat)
+  else 0
+
+private theorem threeRowWeylShiftedCoeff (p : MvPolynomial (Fin 3) Complex)
+    {x y : Nat} (hx : 2 ≤ x) (hy : 2 ≤ y) :
+    (p * TauCeti.alternant (Fin 3) Complex (fun i => 2 - i.val)).coeff
+        (threeRowWeylExponents (x + 2) (y + 1) 2) =
+      ∑ σ : Equiv.Perm (Fin 3), ((Equiv.Perm.sign σ : Int) : Complex) *
+        threeRowWeylWeight p ((x : Int) + threeRowWeylShift σ 0)
+          ((y : Int) + threeRowWeylShift σ 1) (2 + threeRowWeylShift σ 2) := by
+  classical
+  rw [TauCeti.alternant_eq_sum, Finset.mul_sum, MvPolynomial.coeff_sum]
+  -- Invert the Leibniz permutation to read its exponent at a fixed variable.
+  rw [← Equiv.sum_comp (Equiv.inv (Equiv.Perm (Fin 3)))
+    (fun σ => (p * (Equiv.Perm.sign σ • ∏ i : Fin 3,
+      (MvPolynomial.X (σ i) : MvPolynomial (Fin 3) Complex) ^ (2 - i.val))).coeff
+      (threeRowWeylExponents (x + 2) (y + 1) 2))]
+  refine Finset.sum_congr rfl fun σ _ => ?_
+  change (p * (Equiv.Perm.sign σ⁻¹ • ∏ i : Fin 3,
+    (MvPolynomial.X (σ⁻¹ i) : MvPolynomial (Fin 3) Complex) ^ (2 - i.val))).coeff
+    (threeRowWeylExponents (x + 2) (y + 1) 2) = _
+  let e : Fin 3 → Nat := fun i => 2 - (σ i).val
+  let s : Fin 3 →₀ Nat := Finsupp.equivFunOnFinite.symm e
+  have hs (i : Fin 3) : s i = e i := by simp [s]
+  have hprod : ∏ i : Fin 3, (MvPolynomial.X (σ⁻¹ i) : MvPolynomial (Fin 3) Complex) ^
+      (2 - i.val) = ∏ i : Fin 3, (MvPolynomial.X i : MvPolynomial (Fin 3) Complex) ^ e i := by
+    rw [← Equiv.prod_comp σ.symm
+      (fun i => (MvPolynomial.X i : MvPolynomial (Fin 3) Complex) ^ e i)]
+    simp [e]
+  have hmono : ∏ i : Fin 3, (MvPolynomial.X i : MvPolynomial (Fin 3) Complex) ^ e i =
+      MvPolynomial.monomial s 1 := by
+    rw [MvPolynomial.prod_X_pow]
+    congr 1
+    ext i
+    simp [hs]
+  rw [hprod, hmono, Units.smul_def, MvPolynomial.smul_monomial, zsmul_one,
+    MvPolynomial.coeff_mul_monomial']
+  have hval (i : Fin 3) : (σ i).val ≤ 2 := by
+    have := (σ i).isLt
+    omega
+  have hguard : s ≤ threeRowWeylExponents (x + 2) (y + 1) 2 := by
+    intro i
+    rw [hs, threeRowWeylExponents_apply]
+    have he : e i ≤ 2 := Nat.sub_le _ _
+    fin_cases i <;> simp at * <;> omega
+  have hnonneg : 0 ≤ (x : Int) + threeRowWeylShift σ 0 ∧
+      0 ≤ (y : Int) + threeRowWeylShift σ 1 ∧ 0 ≤ 2 + threeRowWeylShift σ 2 := by
+    simp only [threeRowWeylShift]
+    change 0 ≤ (x : Int) + ((σ 0).val - 0) ∧
+      0 ≤ (y : Int) + ((σ 1).val - 1) ∧ 0 ≤ 2 + ((σ 2).val - 2)
+    omega
+  rw [if_pos hguard, threeRowWeylWeight, if_pos hnonneg, Equiv.Perm.sign_inv]
+  have hsub : threeRowWeylExponents (x + 2) (y + 1) 2 - s =
+      threeRowWeylExponents ((x : Int) + threeRowWeylShift σ 0).toNat
+        ((y : Int) + threeRowWeylShift σ 1).toNat (2 + threeRowWeylShift σ 2).toNat := by
+    ext i
+    rw [Finsupp.tsub_apply, hs, threeRowWeylExponents_apply, threeRowWeylExponents_apply]
+    fin_cases i
+    · have := hval 0
+      change x + 2 - (2 - (σ 0).val) = ((x : Int) + ((σ 0).val - 0)).toNat
+      omega
+    · have := hval 1
+      change y + 1 - (2 - (σ 1).val) = ((y : Int) + ((σ 1).val - 1)).toNat
+      omega
+    · have := hval 2
+      change 2 - (2 - (σ 2).val) = (2 + ((σ 2).val - (2 : Int))).toNat
+      omega
+  rw [hsub, mul_comm]

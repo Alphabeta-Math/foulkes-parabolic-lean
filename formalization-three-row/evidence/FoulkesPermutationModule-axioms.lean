@@ -1,0 +1,2 @@
+import FoulkesThreeRow.FoulkesPermutationModule
+#print axioms FoulkesPermutationModule

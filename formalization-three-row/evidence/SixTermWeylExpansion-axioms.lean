@@ -1,0 +1,2 @@
+import FoulkesThreeRow.SixTermWeylExpansion
+#print axioms SixTermWeylExpansion

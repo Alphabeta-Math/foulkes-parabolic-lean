@@ -1,0 +1,2387 @@
+{
+  "routes": [
+    {
+      "id": "TrivialInductionCosetPermutation",
+      "deps": [],
+      "available": [
+        {
+          "module": "TauCeti.RepresentationTheory.Induction.Permutation",
+          "declaration": "TauCeti.indTrivialEquiv",
+          "revision": "b2350004c40546f72a9ed4f47921b94b9517174e",
+          "url": "https://github.com/TauCetiProject/TauCeti/blob/b2350004c40546f72a9ed4f47921b94b9517174e/TauCeti/RepresentationTheory/Induction/Permutation.lean#L142",
+          "use": "Proof. Identifies induction of the rank-one trivial representation with the left-coset permutation representation."
+        },
+        {
+          "module": "TauCeti.RepresentationTheory.Induction.FiniteDimensional.Basic",
+          "declaration": "TauCeti.indFDRep",
+          "revision": "b2350004c40546f72a9ed4f47921b94b9517174e",
+          "url": "https://github.com/TauCetiProject/TauCeti/blob/b2350004c40546f72a9ed4f47921b94b9517174e/TauCeti/RepresentationTheory/Induction/FiniteDimensional/Basic.lean#L360-L372",
+          "use": "Statement and proof. The finite-index induction constructor fixes the actual induced object used in the reviewed model."
+        },
+        {
+          "module": "TauCeti.RepresentationTheory.Induction.FiniteDimensional.Basic",
+          "declaration": "TauCeti.indFDRepForgetEquiv",
+          "revision": "b2350004c40546f72a9ed4f47921b94b9517174e",
+          "url": "https://github.com/TauCetiProject/TauCeti/blob/b2350004c40546f72a9ed4f47921b94b9517174e/TauCeti/RepresentationTheory/Induction/FiniteDimensional/Basic.lean#L366",
+          "use": "Proof. Identifies the forgotten small FDRep with the underlying induced representation at finite subgroup index."
+        },
+        {
+          "module": "TauCeti.RepresentationTheory.FDRep.Basic",
+          "declaration": "FDRep.ofShrinkEquiv",
+          "revision": "b2350004c40546f72a9ed4f47921b94b9517174e",
+          "url": "https://github.com/TauCetiProject/TauCeti/blob/b2350004c40546f72a9ed4f47921b94b9517174e/TauCeti/RepresentationTheory/FDRep/Basic.lean#L332",
+          "use": "Proof. Compares the small-carrier FDRep with the original representation of finite carrier dimension."
+        },
+        {
+          "module": "TauCeti.RepresentationTheory.FDRep.Basic",
+          "declaration": "LinearEquiv.toFDRepIso",
+          "revision": "b2350004c40546f72a9ed4f47921b94b9517174e",
+          "url": "https://github.com/TauCetiProject/TauCeti/blob/b2350004c40546f72a9ed4f47921b94b9517174e/TauCeti/RepresentationTheory/FDRep/Basic.lean#L548",
+          "use": "Proof. Packages a linear equivalence with the pointwise intertwining law as an FDRep isomorphism."
+        },
+        {
+          "module": "TauCeti.RepresentationTheory.FDRep.Basic",
+          "declaration": "FDRep.ofShrink",
+          "revision": "b2350004c40546f72a9ed4f47921b94b9517174e",
+          "url": "https://github.com/TauCetiProject/TauCeti/blob/b2350004c40546f72a9ed4f47921b94b9517174e/TauCeti/RepresentationTheory/FDRep/Basic.lean#L326",
+          "use": "Statement and proof. Uses the finite-dimensional small-carrier representation in the coset model."
+        },
+        {
+          "module": "Mathlib.RepresentationTheory.Intertwining",
+          "declaration": "Representation.Equiv.trans",
+          "revision": "048fffa1dbcd080d3058fab41d8c188168595c22",
+          "url": "https://github.com/leanprover-community/mathlib4/blob/048fffa1dbcd080d3058fab41d8c188168595c22/Mathlib/RepresentationTheory/Intertwining.lean#L431",
+          "use": "Proof. Composes the verified equivariant linear equivalences before bundling the isomorphism."
+        }
+      ],
+      "approach": "Uses finite G to get finite index and finite cosets. The proof composes the forgetful induction comparison, the trivial induction equivalence on left cosets, and the inverse shrink comparison, then packages the intertwiner as the reviewed FDRep isomorphism. The source and object hashes match the native compile receipt. The fresh axiom check reports propext, Classical.choice and Quot.sound. file:///home/lazyinspirit/Projects/foulkes-parabolic-lean/formalization-three-row/FoulkesThreeRow/TrivialInductionCosetPermutation.lean#L9 file:///home/lazyinspirit/Projects/foulkes-parabolic-lean/formalization-three-row/evidence/TrivialInductionCosetPermutation-compile.json",
+      "proofHash": "cb19b0042e09d671c970d98409af75bb9d62cbda188c96c4ace5ff72668f454a"
+    },
+    {
+      "id": "ComplexSpechtModule",
+      "deps": [],
+      "available": [
+        {
+          "module": "TauCeti.RepresentationTheory.Symmetric.Specht.Module",
+          "declaration": "TauCeti.spechtSubrepresentation",
+          "revision": "b2350004c40546f72a9ed4f47921b94b9517174e",
+          "url": "https://github.com/TauCetiProject/TauCeti/blob/b2350004c40546f72a9ed4f47921b94b9517174e/TauCeti/RepresentationTheory/Symmetric/Specht/Module.lean#L308-L401",
+          "use": "Proof. Provides the subrepresentation generated by the polytabloids."
+        },
+        {
+          "module": "TauCeti.RepresentationTheory.Symmetric.Specht.Module",
+          "declaration": "TauCeti.spechtSubrepresentation_toSubmodule",
+          "revision": "b2350004c40546f72a9ed4f47921b94b9517174e",
+          "url": "https://github.com/TauCetiProject/TauCeti/blob/b2350004c40546f72a9ed4f47921b94b9517174e/TauCeti/RepresentationTheory/Symmetric/Specht/Module.lean#L327",
+          "use": "Proof. Identifies the underlying submodule with the span of the polytabloid vectors."
+        },
+        {
+          "module": "TauCeti.RepresentationTheory.Symmetric.Specht.Module",
+          "declaration": "TauCeti.spechtModule",
+          "revision": "b2350004c40546f72a9ed4f47921b94b9517174e",
+          "url": "https://github.com/TauCetiProject/TauCeti/blob/b2350004c40546f72a9ed4f47921b94b9517174e/TauCeti/RepresentationTheory/Symmetric/Specht/Module.lean#L390-L401",
+          "use": "Proof. Provides the direct complex polytabloid-span model appearing as the value of the reviewed construction."
+        },
+        {
+          "module": "TauCeti.RepresentationTheory.Symmetric.Specht.Module",
+          "declaration": "TauCeti.YoungTableau.polytabloid_def",
+          "revision": "b2350004c40546f72a9ed4f47921b94b9517174e",
+          "url": "https://github.com/TauCetiProject/TauCeti/blob/b2350004c40546f72a9ed4f47921b94b9517174e/TauCeti/RepresentationTheory/Symmetric/Specht/Module.lean#L182",
+          "use": "Proof. Identifies the polytabloid with the action of the antisymmetrizer on the tabloid basis element."
+        },
+        {
+          "module": "TauCeti.RepresentationTheory.Symmetric.Specht.Module",
+          "declaration": "TauCeti.YoungTableau.polytabloid_coeff_tabloid",
+          "revision": "b2350004c40546f72a9ed4f47921b94b9517174e",
+          "url": "https://github.com/TauCetiProject/TauCeti/blob/b2350004c40546f72a9ed4f47921b94b9517174e/TauCeti/RepresentationTheory/Symmetric/Specht/Module.lean#L255",
+          "use": "Proof. Gives coefficient one on the original tabloid."
+        },
+        {
+          "module": "TauCeti.RepresentationTheory.Symmetric.Specht.Module",
+          "declaration": "TauCeti.YoungTableau.polytabloid_ne_zero",
+          "revision": "b2350004c40546f72a9ed4f47921b94b9517174e",
+          "url": "https://github.com/TauCetiProject/TauCeti/blob/b2350004c40546f72a9ed4f47921b94b9517174e/TauCeti/RepresentationTheory/Symmetric/Specht/Module.lean#L172-L275",
+          "use": "Proof. Provides the nonzero vector spanning the zero-letter module."
+        },
+        {
+          "module": "TauCeti.RepresentationTheory.Symmetric.Specht.Module",
+          "declaration": "TauCeti.YoungTableau.polytabloid",
+          "revision": "b2350004c40546f72a9ed4f47921b94b9517174e",
+          "url": "https://github.com/TauCetiProject/TauCeti/blob/b2350004c40546f72a9ed4f47921b94b9517174e/TauCeti/RepresentationTheory/Symmetric/Specht/Module.lean#L172-L275",
+          "use": "Proof. Defines each generating polytabloid used in the reviewed construction."
+        },
+        {
+          "module": "TauCeti.RepresentationTheory.Symmetric.Specht.Module",
+          "declaration": "TauCeti.YoungTableau.tabloid_relabel",
+          "revision": "b2350004c40546f72a9ed4f47921b94b9517174e",
+          "url": "https://github.com/TauCetiProject/TauCeti/blob/b2350004c40546f72a9ed4f47921b94b9517174e/TauCeti/RepresentationTheory/Symmetric/Specht/Module.lean#L172-L275",
+          "use": "Proof. Supplies the action compatibility of the tableau-to-tabloid map."
+        },
+        {
+          "module": "TauCeti.RepresentationTheory.Symmetric.Specht.Module",
+          "declaration": "TauCeti.YoungTableau.smul_tabloid_injective",
+          "revision": "b2350004c40546f72a9ed4f47921b94b9517174e",
+          "url": "https://github.com/TauCetiProject/TauCeti/blob/b2350004c40546f72a9ed4f47921b94b9517174e/TauCeti/RepresentationTheory/Symmetric/Specht/Module.lean#L159",
+          "use": "Proof. Shows distinct elements of the column subgroup give distinct translates of the tableau's tabloid."
+        },
+        {
+          "module": "TauCeti.RepresentationTheory.Symmetric.Specht.Module",
+          "declaration": "TauCeti.YoungTableau.polytabloid_eq_single_of_colSubgroup_eq_bot",
+          "revision": "b2350004c40546f72a9ed4f47921b94b9517174e",
+          "url": "https://github.com/TauCetiProject/TauCeti/blob/b2350004c40546f72a9ed4f47921b94b9517174e/TauCeti/RepresentationTheory/Symmetric/Specht/Module.lean#L172-L275",
+          "use": "Proof. For trivial column subgroup the polytabloid is the single original tabloid basis element."
+        },
+        {
+          "module": "TauCeti.RepresentationTheory.Symmetric.Symmetrizer",
+          "declaration": "TauCeti.YoungTableau.columnAntisymmetrizer",
+          "revision": "b2350004c40546f72a9ed4f47921b94b9517174e",
+          "url": "https://github.com/TauCetiProject/TauCeti/blob/b2350004c40546f72a9ed4f47921b94b9517174e/TauCeti/RepresentationTheory/Symmetric/Symmetrizer.lean#L100-L127",
+          "use": "Proof. Defines the signed column-subgroup element in the reviewed construction."
+        },
+        {
+          "module": "TauCeti.RepresentationTheory.Symmetric.Symmetrizer",
+          "declaration": "TauCeti.YoungTableau.columnAntisymmetrizer_def",
+          "revision": "b2350004c40546f72a9ed4f47921b94b9517174e",
+          "url": "https://github.com/TauCetiProject/TauCeti/blob/b2350004c40546f72a9ed4f47921b94b9517174e/TauCeti/RepresentationTheory/Symmetric/Symmetrizer.lean#L100-L127",
+          "use": "Proof. Expands the column antisymmetrizer into its signed subgroup sum."
+        },
+        {
+          "module": "TauCeti.RepresentationTheory.Symmetric.Symmetrizer",
+          "declaration": "TauCeti.YoungTableau.columnAntisymmetrizer_eq_one",
+          "revision": "b2350004c40546f72a9ed4f47921b94b9517174e",
+          "url": "https://github.com/TauCetiProject/TauCeti/blob/b2350004c40546f72a9ed4f47921b94b9517174e/TauCeti/RepresentationTheory/Symmetric/Symmetrizer.lean#L100-L127",
+          "use": "Proof. The antisymmetrizer is one for the trivial column subgroup in the zero-letter case."
+        },
+        {
+          "module": "TauCeti.RepresentationTheory.Symmetric.RowColumnSubgroup",
+          "declaration": "TauCeti.YoungTableau.rowSubgroup_inf_colSubgroup_eq_bot",
+          "revision": "b2350004c40546f72a9ed4f47921b94b9517174e",
+          "url": "https://github.com/TauCetiProject/TauCeti/blob/b2350004c40546f72a9ed4f47921b94b9517174e/TauCeti/RepresentationTheory/Symmetric/RowColumnSubgroup.lean#L89-L94",
+          "use": "Proof. Supplies the trivial intersection of row and column subgroups."
+        },
+        {
+          "module": "Mathlib.GroupTheory.Perm.Fin",
+          "declaration": "Equiv.Perm.sign_eq_prod_prod_Ioi",
+          "revision": "048fffa1dbcd080d3058fab41d8c188168595c22",
+          "url": "https://github.com/leanprover-community/mathlib4/blob/048fffa1dbcd080d3058fab41d8c188168595c22/Mathlib/GroupTheory/Perm/Fin.lean#L509",
+          "use": "Proof. Computes sign as the product over ordered pairs of finite indices."
+        },
+        {
+          "module": "TauCeti.Combinatorics.Young.Tableau",
+          "declaration": "TauCeti.YoungTableau.relabel_one",
+          "revision": "b2350004c40546f72a9ed4f47921b94b9517174e",
+          "url": "https://github.com/TauCetiProject/TauCeti/blob/b2350004c40546f72a9ed4f47921b94b9517174e/TauCeti/Combinatorics/Young/Tableau.lean#L433-L521",
+          "use": "Proof. Reduces the identity relabelling in the zero-letter uniqueness argument."
+        },
+        {
+          "module": "TauCeti.Combinatorics.Young.Tableau",
+          "declaration": "TauCeti.YoungTableau.exists_relabel_eq",
+          "revision": "b2350004c40546f72a9ed4f47921b94b9517174e",
+          "url": "https://github.com/TauCetiProject/TauCeti/blob/b2350004c40546f72a9ed4f47921b94b9517174e/TauCeti/Combinatorics/Young/Tableau.lean#L433-L521",
+          "use": "Proof. Supplies a relabelling between tableaux of the same diagram, used for the zero-letter case."
+        },
+        {
+          "module": "TauCeti.Combinatorics.Young.Tableau",
+          "declaration": "TauCeti.YoungTableau.nonempty",
+          "revision": "b2350004c40546f72a9ed4f47921b94b9517174e",
+          "url": "https://github.com/TauCetiProject/TauCeti/blob/b2350004c40546f72a9ed4f47921b94b9517174e/TauCeti/Combinatorics/Young/Tableau.lean#L433-L521",
+          "use": "Proof. Provides a tableau to identify the unique zero-letter tableau."
+        },
+        {
+          "module": "Mathlib.GroupTheory.Perm.Sign",
+          "declaration": "Equiv.Perm.sign_permCongr",
+          "revision": "048fffa1dbcd080d3058fab41d8c188168595c22",
+          "url": "https://github.com/leanprover-community/mathlib4/blob/048fffa1dbcd080d3058fab41d8c188168595c22/Mathlib/GroupTheory/Perm/Sign.lean#L551",
+          "use": "Proof. Transports the sign along the explicit interval-to-Fin equivalence."
+        },
+        {
+          "module": "Mathlib.LinearAlgebra.Span.Basic",
+          "declaration": "LinearEquiv.coord",
+          "revision": "048fffa1dbcd080d3058fab41d8c188168595c22",
+          "url": "https://github.com/leanprover-community/mathlib4/blob/048fffa1dbcd080d3058fab41d8c188168595c22/Mathlib/LinearAlgebra/Span/Basic.lean#L927",
+          "use": "Proof. Identifies the span of the nonzero generator with the scalar field."
+        },
+        {
+          "module": "Mathlib.Combinatorics.Enumerative.Partition.YoungDiagram",
+          "declaration": "YoungDiagram.ofPartition",
+          "revision": "048fffa1dbcd080d3058fab41d8c188168595c22",
+          "url": "https://github.com/leanprover-community/mathlib4/blob/048fffa1dbcd080d3058fab41d8c188168595c22/Mathlib/Combinatorics/Enumerative/Partition/YoungDiagram.lean#L35",
+          "use": "Statement and proof. Constructs the Young diagram of the reviewed partition."
+        },
+        {
+          "module": "TauCeti.RepresentationTheory.Symmetric.PermutationModule.Basic",
+          "declaration": "TauCeti.permutationModule",
+          "revision": "b2350004c40546f72a9ed4f47921b94b9517174e",
+          "url": "https://github.com/TauCetiProject/TauCeti/blob/b2350004c40546f72a9ed4f47921b94b9517174e/TauCeti/RepresentationTheory/Symmetric/PermutationModule/Basic.lean#L56",
+          "use": "Statement and proof. Supplies the tabloid permutation module for the specified shape."
+        },
+        {
+          "module": "Mathlib.RepresentationTheory.Basic",
+          "declaration": "Representation.ofMulAction_single",
+          "revision": "048fffa1dbcd080d3058fab41d8c188168595c22",
+          "url": "https://github.com/leanprover-community/mathlib4/blob/048fffa1dbcd080d3058fab41d8c188168595c22/Mathlib/RepresentationTheory/Basic.lean#L414",
+          "use": "Proof. Gives the permuted tabloid basis vector under the permutation action."
+        }
+      ],
+      "approach": "The reviewed type asks for the polytabloid-span construction over ℂ. The compiled definition uses the direct coefficient-field Specht model, the antisymmetrizer and tabloid coefficient lemmas, and sign transport along the explicit interval order equivalence. For n=0 it shows every tableau agrees and identifies the one-generator span with ℂ. The value matches the reviewed value up to its enclosing parentheses. The source and object hashes match the native compile receipt. The fresh axiom check reports propext, Classical.choice and Quot.sound. file:///home/lazyinspirit/Projects/foulkes-parabolic-lean/formalization-three-row/FoulkesThreeRow/ComplexSpechtModule.lean#L57 file:///home/lazyinspirit/Projects/foulkes-parabolic-lean/formalization-three-row/evidence/ComplexSpechtModule-compile.json",
+      "proofHash": "f51ac2085980c77c6bbd8e1a640a2f0793b96bb7a3e3097bc10d0e8552d31bf6"
+    },
+    {
+      "id": "GaussianRectangleEnumeration",
+      "deps": [],
+      "available": [
+        {
+          "module": "Mathlib.RingTheory.Localization.FractionRing",
+          "declaration": "IsFractionRing.injective",
+          "revision": "048fffa1dbcd080d3058fab41d8c188168595c22",
+          "url": "https://github.com/leanprover-community/mathlib4/blob/048fffa1dbcd080d3058fab41d8c188168595c22/Mathlib/RingTheory/Localization/FractionRing.lean#L144-L147",
+          "use": "Proof. Uses injectivity of ℚ[X] into its fraction ring for cancellation or descent."
+        },
+        {
+          "module": "Mathlib.Combinatorics.Enumerative.Partition.Basic",
+          "declaration": "Nat.Partition.restricted",
+          "revision": "048fffa1dbcd080d3058fab41d8c188168595c22",
+          "url": "https://github.com/leanprover-community/mathlib4/blob/048fffa1dbcd080d3058fab41d8c188168595c22/Mathlib/Combinatorics/Enumerative/Partition/Basic.lean#L205",
+          "use": "Statement and proof. Uses the exact finite filter requiring every positive part to satisfy the rectangle width bound."
+        },
+        {
+          "module": "Mathlib.Combinatorics.Enumerative.Partition.Basic",
+          "declaration": "Nat.Partition.ofSums",
+          "revision": "048fffa1dbcd080d3058fab41d8c188168595c22",
+          "url": "https://github.com/leanprover-community/mathlib4/blob/048fffa1dbcd080d3058fab41d8c188168595c22/Mathlib/Combinatorics/Enumerative/Partition/Basic.lean#L87",
+          "use": "Proof. Constructs the fixed-size partition from the prescribed multiset after filtering zeros."
+        },
+        {
+          "module": "Mathlib.Algebra.Polynomial.Coeff",
+          "declaration": "Polynomial.coeff_X_pow_mul'",
+          "revision": "048fffa1dbcd080d3058fab41d8c188168595c22",
+          "url": "https://github.com/leanprover-community/mathlib4/blob/048fffa1dbcd080d3058fab41d8c188168595c22/Mathlib/Algebra/Polynomial/Coeff.lean#L231",
+          "use": "Proof. Shifts the coefficient by the given natural exponent with the below-shift zero case."
+        },
+        {
+          "module": "Mathlib.Algebra.Polynomial.Coeff",
+          "declaration": "Polynomial.coeff_X_pow",
+          "revision": "048fffa1dbcd080d3058fab41d8c188168595c22",
+          "url": "https://github.com/leanprover-community/mathlib4/blob/048fffa1dbcd080d3058fab41d8c188168595c22/Mathlib/Algebra/Polynomial/Coeff.lean#L170",
+          "use": "Proof. Reads the exact monomial-degree indicator."
+        },
+        {
+          "module": "Mathlib.Algebra.Polynomial.Eval.Coeff",
+          "declaration": "Polynomial.coeff_map",
+          "revision": "048fffa1dbcd080d3058fab41d8c188168595c22",
+          "url": "https://github.com/leanprover-community/mathlib4/blob/048fffa1dbcd080d3058fab41d8c188168595c22/Mathlib/Algebra/Polynomial/Eval/Coeff.lean#L81",
+          "use": "Proof. Commutes coefficient extraction with the coefficient-ring homomorphism."
+        },
+        {
+          "module": "QBinomialTrace.solution",
+          "declaration": "qbinom",
+          "revision": "78101ae7e977d8c415c05bf7c3aafd548120ca8f",
+          "url": "https://github.com/AxiomMath/QBinomialTrace/blob/78101ae7e977d8c415c05bf7c3aafd548120ca8f/QBinomialTrace/solution.lean#L53-L57",
+          "use": "The exact source is retained as GaussianRectangleProof.qbinom and compiled under the current pin. Literal integer q-Pascal Gaussian used through rec_eq_qbinom."
+        },
+        {
+          "module": "QBinomialTrace.solution",
+          "declaration": "qqPochhammer",
+          "revision": "78101ae7e977d8c415c05bf7c3aafd548120ca8f",
+          "url": "https://github.com/AxiomMath/QBinomialTrace/blob/78101ae7e977d8c415c05bf7c3aafd548120ca8f/QBinomialTrace/solution.lean#L61-L62",
+          "use": "The exact source is retained as GaussianRectangleProof.qqPochhammer and compiled under the current pin. The product of the factors 1−X^(i+1) used in the cleared formula."
+        },
+        {
+          "module": "QBinomialTrace.solution",
+          "declaration": "qbinom_eq_zero_of_lt",
+          "revision": "78101ae7e977d8c415c05bf7c3aafd548120ca8f",
+          "url": "https://github.com/AxiomMath/QBinomialTrace/blob/78101ae7e977d8c415c05bf7c3aafd548120ca8f/QBinomialTrace/solution.lean#L155-L169",
+          "use": "The exact source is retained as GaussianRectangleProof.qbinom_eq_zero_of_lt and compiled under the current pin. Supplies the above-top-index zero case used in the boundary recurrences."
+        },
+        {
+          "module": "QBinomialTrace.solution",
+          "declaration": "qqPochhammer_zero",
+          "revision": "78101ae7e977d8c415c05bf7c3aafd548120ca8f",
+          "url": "https://github.com/AxiomMath/QBinomialTrace/blob/78101ae7e977d8c415c05bf7c3aafd548120ca8f/QBinomialTrace/solution.lean#L172-L174",
+          "use": "The exact source is retained as GaussianRectangleProof.qqPochhammer_zero and compiled under the current pin. Supplies the empty-product base."
+        },
+        {
+          "module": "QBinomialTrace.solution",
+          "declaration": "qqPochhammer_succ",
+          "revision": "78101ae7e977d8c415c05bf7c3aafd548120ca8f",
+          "url": "https://github.com/AxiomMath/QBinomialTrace/blob/78101ae7e977d8c415c05bf7c3aafd548120ca8f/QBinomialTrace/solution.lean#L176-L178",
+          "use": "The exact source is retained as GaussianRectangleProof.qqPochhammer_succ and compiled under the current pin. Adds the last factor in the cleared-product proof."
+        },
+        {
+          "module": "QBinomialTrace.solution",
+          "declaration": "qbinom_self",
+          "revision": "78101ae7e977d8c415c05bf7c3aafd548120ca8f",
+          "url": "https://github.com/AxiomMath/QBinomialTrace/blob/78101ae7e977d8c415c05bf7c3aafd548120ca8f/QBinomialTrace/solution.lean#L181-L187",
+          "use": "The exact source is retained as GaussianRectangleProof.qbinom_self and compiled under the current pin. Supplies the diagonal Gaussian value."
+        },
+        {
+          "module": "QBinomialTrace.solution",
+          "declaration": "qbinom_mul_qqPochhammer",
+          "revision": "78101ae7e977d8c415c05bf7c3aafd548120ca8f",
+          "url": "https://github.com/AxiomMath/QBinomialTrace/blob/78101ae7e977d8c415c05bf7c3aafd548120ca8f/QBinomialTrace/solution.lean#L191-L249",
+          "use": "The exact source is retained as GaussianRectangleProof.qbinom_mul_qqPochhammer and compiled under the current pin. Supplies the cleared polynomial product identity for bottom index at most the top index."
+        }
+      ],
+      "approach": "The proof connects the literal Nat.rec Gaussian to the local Axiom Math source slice by rec_eq_qbinom. The cleared Pochhammer equation gives the fraction-field product after establishing nonzero positive-index factors. The independent rectangle-cardinality recurrence splits by full height and lowers every padded part by one, yielding the coefficient clause over ℤ and then over ℚ. The source and object hashes match the native compile receipt. The fresh axiom check reports propext, Classical.choice and Quot.sound. file:///home/lazyinspirit/Projects/foulkes-parabolic-lean/formalization-three-row/FoulkesThreeRow/GaussianRectangleEnumeration.lean#L478 file:///home/lazyinspirit/Projects/foulkes-parabolic-lean/formalization-three-row/evidence/GaussianRectangleEnumeration-compile.json",
+      "proofHash": "51a28d87196fcefb04d6725c5a0978f0be9aa1db9420f6a9324561ef0bd7cd5c"
+    },
+    {
+      "id": "KohTreeType",
+      "deps": [],
+      "available": [
+        {
+          "module": "Mathlib.Data.W.Basic",
+          "declaration": "WType.elim",
+          "revision": "048fffa1dbcd080d3058fab41d8c188168595c22",
+          "url": "https://github.com/leanprover-community/mathlib4/blob/048fffa1dbcd080d3058fab41d8c188168595c22/Mathlib/Data/W/Basic.lean#L80",
+          "use": "Statement and proof. Folds the reviewed dependent tree into the indicated recursive predicate or leaf-label data."
+        },
+        {
+          "module": "Mathlib.Data.W.Basic",
+          "declaration": "WType.toSigma",
+          "revision": "048fffa1dbcd080d3058fab41d8c188168595c22",
+          "url": "https://github.com/leanprover-community/mathlib4/blob/048fffa1dbcd080d3058fab41d8c188168595c22/Mathlib/Data/W/Basic.lean#L53",
+          "use": "Statement and proof. Exposes the root label of the WType constructor for the reviewed leaf-label test."
+        },
+        {
+          "module": "Mathlib.Data.Finset.Sort",
+          "declaration": "Finset.orderEmbOfFin",
+          "revision": "048fffa1dbcd080d3058fab41d8c188168595c22",
+          "url": "https://github.com/leanprover-community/mathlib4/blob/048fffa1dbcd080d3058fab41d8c188168595c22/Mathlib/Data/Finset/Sort.lean#L195",
+          "use": "Statement and proof. Uses the ordered enumeration of the distinct positive part sizes."
+        }
+      ],
+      "approach": "The reviewed tree predicate and leaf label unfold on a WType constructor. The compiled proof closes the recursive equation and the leaf test by definitional reduction, including the ordered distinct-size argument embedded in nodeRule. The source and object hashes match the native compile receipt. The fresh axiom check reports propext, Classical.choice and Quot.sound. file:///home/lazyinspirit/Projects/foulkes-parabolic-lean/formalization-three-row/FoulkesThreeRow/KohTreeType.lean#L9 file:///home/lazyinspirit/Projects/foulkes-parabolic-lean/formalization-three-row/evidence/KohTreeType-compile.json",
+      "proofHash": "da368195285675e0afa68b41a23902a8d8e234ed3f0056e52fcdeda176f53ee4"
+    },
+    {
+      "id": "ComplexCharacterFrobeniusReciprocity",
+      "deps": [],
+      "available": [
+        {
+          "module": "TauCeti.RepresentationTheory.Induction.FiniteDimensional.Adjunction",
+          "declaration": "FDRep.indResFDRepHomEquiv",
+          "revision": "b2350004c40546f72a9ed4f47921b94b9517174e",
+          "url": "https://github.com/TauCetiProject/TauCeti/blob/b2350004c40546f72a9ed4f47921b94b9517174e/TauCeti/RepresentationTheory/Induction/FiniteDimensional/Adjunction.lean#L173",
+          "use": "Proof. The linear induction–restriction Hom equivalence supplies the finrank equality."
+        },
+        {
+          "module": "TauCeti.RepresentationTheory.CharacterTable.Pairing",
+          "declaration": "TauCeti.ClassFunction.characterPairing_ofFDRep_eq_finrank",
+          "revision": "b2350004c40546f72a9ed4f47921b94b9517174e",
+          "url": "https://github.com/TauCetiProject/TauCeti/blob/b2350004c40546f72a9ed4f47921b94b9517174e/TauCeti/RepresentationTheory/CharacterTable/Pairing.lean#L234",
+          "use": "Proof. For finite group with invertible order, evaluates pairing(V,W) as the cast of finrank Hom(W,V)."
+        },
+        {
+          "module": "TauCeti.RepresentationTheory.CharacterTable.Pairing",
+          "declaration": "TauCeti.ClassFunction.characterPairing_symm",
+          "revision": "b2350004c40546f72a9ed4f47921b94b9517174e",
+          "url": "https://github.com/TauCetiProject/TauCeti/blob/b2350004c40546f72a9ed4f47921b94b9517174e/TauCeti/RepresentationTheory/CharacterTable/Pairing.lean#L74",
+          "use": "Proof. Changes the pairing orientation where the proof needs the reversed arguments."
+        },
+        {
+          "module": "TauCeti.RepresentationTheory.Induction.FiniteDimensional.Basic",
+          "declaration": "TauCeti.indFDRep",
+          "revision": "b2350004c40546f72a9ed4f47921b94b9517174e",
+          "url": "https://github.com/TauCetiProject/TauCeti/blob/b2350004c40546f72a9ed4f47921b94b9517174e/TauCeti/RepresentationTheory/Induction/FiniteDimensional/Basic.lean#L360",
+          "use": "Statement and proof. The finite-index induction constructor fixes the actual induced object used in the reviewed model."
+        },
+        {
+          "module": "TauCeti.RepresentationTheory.CharacterTable.ClassFunction",
+          "declaration": "TauCeti.ClassFunction.ofFDRep",
+          "revision": "b2350004c40546f72a9ed4f47921b94b9517174e",
+          "url": "https://github.com/TauCetiProject/TauCeti/blob/b2350004c40546f72a9ed4f47921b94b9517174e/TauCeti/RepresentationTheory/CharacterTable/ClassFunction.lean#L308",
+          "use": "Statement and proof. Uses the character of the actual finite-dimensional representation as a class function."
+        },
+        {
+          "module": "TauCeti.RepresentationTheory.Induction.Restriction",
+          "declaration": "Subgroup.resFDRep",
+          "revision": "b2350004c40546f72a9ed4f47921b94b9517174e",
+          "url": "https://github.com/TauCetiProject/TauCeti/blob/b2350004c40546f72a9ed4f47921b94b9517174e/TauCeti/RepresentationTheory/Induction/Restriction.lean#L110",
+          "use": "Statement and proof. Uses the restriction to the same subgroup as the induction endpoint."
+        },
+        {
+          "module": "TauCeti.RepresentationTheory.CharacterTable.Pairing",
+          "declaration": "TauCeti.ClassFunction.characterPairing",
+          "revision": "b2350004c40546f72a9ed4f47921b94b9517174e",
+          "url": "https://github.com/TauCetiProject/TauCeti/blob/b2350004c40546f72a9ed4f47921b94b9517174e/TauCeti/RepresentationTheory/CharacterTable/Pairing.lean#L48",
+          "use": "Statement and proof. Uses the normalized class-function pairing with inversion in the second argument."
+        }
+      ],
+      "approach": "Character pairing gives the reversed Hom finrank. The proof uses pairing symmetry for the relevant argument order and the linear induction–restriction adjunction, with the complex group-order casts invertible for finite groups. The source and object hashes match the native compile receipt. The fresh axiom check reports propext, Classical.choice and Quot.sound. file:///home/lazyinspirit/Projects/foulkes-parabolic-lean/formalization-three-row/FoulkesThreeRow/ComplexCharacterFrobeniusReciprocity.lean#L9 file:///home/lazyinspirit/Projects/foulkes-parabolic-lean/formalization-three-row/evidence/ComplexCharacterFrobeniusReciprocity-compile.json",
+      "proofHash": "31d0e02c5759fdc13cf318852a0cddee3c5551e7b2e76e74b166d017620ada22"
+    },
+    {
+      "id": "ThreeVariableSchurSpecialization",
+      "deps": [],
+      "available": [
+        {
+          "module": "TauCeti.RingTheory.MvPolynomial.Symmetric.Schur.Basic",
+          "declaration": "TauCeti.schurPoly",
+          "revision": "b2350004c40546f72a9ed4f47921b94b9517174e",
+          "url": "https://github.com/TauCetiProject/TauCeti/blob/b2350004c40546f72a9ed4f47921b94b9517174e/TauCeti/RingTheory/MvPolynomial/Symmetric/Schur/Basic.lean#L380-L483",
+          "use": "Proof. Uses the partition-indexed finite-alphabet Schur polynomial."
+        },
+        {
+          "module": "TauCeti.RingTheory.MvPolynomial.Symmetric.Schur.Basic",
+          "declaration": "TauCeti.schurPoly_eq_rename",
+          "revision": "b2350004c40546f72a9ed4f47921b94b9517174e",
+          "url": "https://github.com/TauCetiProject/TauCeti/blob/b2350004c40546f72a9ed4f47921b94b9517174e/TauCeti/RingTheory/MvPolynomial/Symmetric/Schur/Basic.lean#L388",
+          "use": "Proof. Relates the partition-indexed Schur to the diagram polynomial."
+        },
+        {
+          "module": "TauCeti.RingTheory.MvPolynomial.Symmetric.Schur.Branching",
+          "declaration": "TauCeti.aeval_snoc_zero_diagramSchurPoly",
+          "revision": "b2350004c40546f72a9ed4f47921b94b9517174e",
+          "url": "https://github.com/TauCetiProject/TauCeti/blob/b2350004c40546f72a9ed4f47921b94b9517174e/TauCeti/RingTheory/MvPolynomial/Symmetric/Schur/Branching.lean#L243",
+          "use": "Proof. Specializes the last variable to zero for a diagram Schur polynomial."
+        },
+        {
+          "module": "TauCeti.RingTheory.MvPolynomial.Symmetric.Schur.Symmetric",
+          "declaration": "TauCeti.rename_diagramSchurPoly",
+          "revision": "b2350004c40546f72a9ed4f47921b94b9517174e",
+          "url": "https://github.com/TauCetiProject/TauCeti/blob/b2350004c40546f72a9ed4f47921b94b9517174e/TauCeti/RingTheory/MvPolynomial/Symmetric/Schur/Symmetric.lean#L161",
+          "use": "Proof. Eliminates the choice of equivalence between the finite index alphabets."
+        },
+        {
+          "module": "TauCeti.RingTheory.MvPolynomial.Symmetric.Schur.Basis",
+          "declaration": "TauCeti.schurPolyBasis",
+          "revision": "b2350004c40546f72a9ed4f47921b94b9517174e",
+          "url": "https://github.com/TauCetiProject/TauCeti/blob/b2350004c40546f72a9ed4f47921b94b9517174e/TauCeti/RingTheory/MvPolynomial/Symmetric/Schur/Basis.lean#L329-L367",
+          "use": "Statement and proof. Provides the restricted symmetric homogeneous basis used to read coordinates."
+        },
+        {
+          "module": "TauCeti.RingTheory.MvPolynomial.Symmetric.Schur.Basis",
+          "declaration": "TauCeti.schurPolyBasis_repr_of_coe_eq_sum",
+          "revision": "b2350004c40546f72a9ed4f47921b94b9517174e",
+          "url": "https://github.com/TauCetiProject/TauCeti/blob/b2350004c40546f72a9ed4f47921b94b9517174e/TauCeti/RingTheory/MvPolynomial/Symmetric/Schur/Basis.lean#L356",
+          "use": "Proof. Reads the target basis coordinate from its finite linear combination."
+        },
+        {
+          "module": "TauCeti.RingTheory.MvPolynomial.Symmetric.Schur.Basis",
+          "declaration": "TauCeti.partitionEquivSchurIndex",
+          "revision": "b2350004c40546f72a9ed4f47921b94b9517174e",
+          "url": "https://github.com/TauCetiProject/TauCeti/blob/b2350004c40546f72a9ed4f47921b94b9517174e/TauCeti/RingTheory/MvPolynomial/Symmetric/Schur/Basis.lean#L329-L367",
+          "use": "Proof. Reindexes the complete Schur basis when the source alphabet size bounds the degree."
+        },
+        {
+          "module": "TauCeti.RingTheory.MvPolynomial.Symmetric.Schur.Basis",
+          "declaration": "TauCeti.partitionEquivSchurIndex_apply",
+          "revision": "b2350004c40546f72a9ed4f47921b94b9517174e",
+          "url": "https://github.com/TauCetiProject/TauCeti/blob/b2350004c40546f72a9ed4f47921b94b9517174e/TauCeti/RingTheory/MvPolynomial/Symmetric/Schur/Basis.lean#L329-L367",
+          "use": "Proof. Identifies the underlying partition in the reindexed source basis."
+        },
+        {
+          "module": "TauCeti.RingTheory.MvPolynomial.Symmetric.Schur.Basis",
+          "declaration": "TauCeti.schurPoly_mem_symmetricHomogeneousSubmodule",
+          "revision": "b2350004c40546f72a9ed4f47921b94b9517174e",
+          "url": "https://github.com/TauCetiProject/TauCeti/blob/b2350004c40546f72a9ed4f47921b94b9517174e/TauCeti/RingTheory/MvPolynomial/Symmetric/Schur/Basis.lean#L329-L367",
+          "use": "Proof. Certifies the homogeneous symmetric submodule membership of every specialized Schur summand."
+        },
+        {
+          "module": "TauCeti.RingTheory.MvPolynomial.Symmetric.Schur.Basis",
+          "declaration": "TauCeti.coe_schurPolyBasis",
+          "revision": "b2350004c40546f72a9ed4f47921b94b9517174e",
+          "url": "https://github.com/TauCetiProject/TauCeti/blob/b2350004c40546f72a9ed4f47921b94b9517174e/TauCeti/RingTheory/MvPolynomial/Symmetric/Schur/Basis.lean#L329-L367",
+          "use": "Proof. Identifies the underlying polynomial of a restricted basis entry."
+        }
+      ],
+      "approach": "The proof eliminates one final variable at a time through aeval_snoc_zero_diagramSchurPoly, identifies the literal evaluation on generators, and reads the surviving restricted Schur-basis coordinates. The degree and alphabet bounds are used in the source basis indexing. The source and object hashes match the native compile receipt. The fresh axiom check reports propext, Classical.choice and Quot.sound. file:///home/lazyinspirit/Projects/foulkes-parabolic-lean/formalization-three-row/FoulkesThreeRow/ThreeVariableSchurSpecialization.lean#L9 file:///home/lazyinspirit/Projects/foulkes-parabolic-lean/formalization-three-row/evidence/ThreeVariableSchurSpecialization-compile.json",
+      "proofHash": "4615b4581481b0a86b5f15f3cbf03478d518e8bc45fb0dc6927e7530d6f30333"
+    },
+    {
+      "id": "FoulkesPermutationModule",
+      "deps": [
+        "TrivialInductionCosetPermutation"
+      ],
+      "available": [
+        {
+          "module": "TauCeti.RepresentationTheory.Symmetric.Specht.Complex",
+          "declaration": "TauCeti.spechtModuleℂ",
+          "revision": "b2350004c40546f72a9ed4f47921b94b9517174e",
+          "url": "https://github.com/TauCetiProject/TauCeti/blob/b2350004c40546f72a9ed4f47921b94b9517174e/TauCeti/RepresentationTheory/Symmetric/Specht/Complex.lean#L92",
+          "use": "Statement and proof. Fixes the actual complexification of the rational Specht module as the Specht object for the Hom or character."
+        },
+        {
+          "module": "TauCeti.GroupTheory.Perm.WreathProduct.Basic",
+          "declaration": "TauCeti.WreathProduct.imprimitiveToPerm",
+          "revision": "b2350004c40546f72a9ed4f47921b94b9517174e",
+          "url": "https://github.com/TauCetiProject/TauCeti/blob/b2350004c40546f72a9ed4f47921b94b9517174e/TauCeti/GroupTheory/Perm/WreathProduct/Basic.lean#L383-L445",
+          "use": "Statement and proof. Fixes the imprimitive action on block position and payload, whose transported range is the inducing subgroup."
+        },
+        {
+          "module": "TauCeti.GroupTheory.Perm.WreathProduct.Basic",
+          "declaration": "TauCeti.WreathProduct.mem_range_imprimitiveToPerm_iff",
+          "revision": "b2350004c40546f72a9ed4f47921b94b9517174e",
+          "url": "https://github.com/TauCetiProject/TauCeti/blob/b2350004c40546f72a9ed4f47921b94b9517174e/TauCeti/GroupTheory/Perm/WreathProduct/Basic.lean#L425",
+          "use": "Proof. Identifies membership in the wreath range by a common permutation of the first coordinates."
+        },
+        {
+          "module": "Mathlib.GroupTheory.GroupAction.Quotient",
+          "declaration": "MulAction.orbitEquivQuotientStabilizer",
+          "revision": "048fffa1dbcd080d3058fab41d8c188168595c22",
+          "url": "https://github.com/leanprover-community/mathlib4/blob/048fffa1dbcd080d3058fab41d8c188168595c22/Mathlib/GroupTheory/GroupAction/Quotient.lean#L169",
+          "use": "Proof. Provides the orbit/coset equivalence used for the equal-block action."
+        },
+        {
+          "module": "Mathlib.GroupTheory.GroupAction.Quotient",
+          "declaration": "MulAction.ofQuotientStabilizer_smul",
+          "revision": "048fffa1dbcd080d3058fab41d8c188168595c22",
+          "url": "https://github.com/leanprover-community/mathlib4/blob/048fffa1dbcd080d3058fab41d8c188168595c22/Mathlib/GroupTheory/GroupAction/Quotient.lean#L169-L176",
+          "use": "Proof. Supplies equivariance of the orbit map."
+        },
+        {
+          "module": "TauCeti.RepresentationTheory.FDRep.Basic",
+          "declaration": "FDRep.ofShrinkEquiv",
+          "revision": "b2350004c40546f72a9ed4f47921b94b9517174e",
+          "url": "https://github.com/TauCetiProject/TauCeti/blob/b2350004c40546f72a9ed4f47921b94b9517174e/TauCeti/RepresentationTheory/FDRep/Basic.lean#L332",
+          "use": "Proof. Compares the small-carrier FDRep with the original representation of finite carrier dimension."
+        },
+        {
+          "module": "TauCeti.RepresentationTheory.Rep.OfMulAction",
+          "declaration": "TauCeti.ofMulActionEquivCongr",
+          "revision": "b2350004c40546f72a9ed4f47921b94b9517174e",
+          "url": "https://github.com/TauCetiProject/TauCeti/blob/b2350004c40546f72a9ed4f47921b94b9517174e/TauCeti/RepresentationTheory/Rep/OfMulAction.lean#L156",
+          "use": "Proof. Linearizes the equivariant equivalence of finite G-sets."
+        },
+        {
+          "module": "TauCeti.RepresentationTheory.FDRep.Basic",
+          "declaration": "LinearEquiv.toFDRepIso",
+          "revision": "b2350004c40546f72a9ed4f47921b94b9517174e",
+          "url": "https://github.com/TauCetiProject/TauCeti/blob/b2350004c40546f72a9ed4f47921b94b9517174e/TauCeti/RepresentationTheory/FDRep/Basic.lean#L548",
+          "use": "Proof. Packages a linear equivalence with the pointwise intertwining law as an FDRep isomorphism."
+        },
+        {
+          "module": "Mathlib.CategoryTheory.Linear.Basic",
+          "declaration": "CategoryTheory.Linear.homCongr",
+          "revision": "048fffa1dbcd080d3058fab41d8c188168595c22",
+          "url": "https://github.com/leanprover-community/mathlib4/blob/048fffa1dbcd080d3058fab41d8c188168595c22/Mathlib/CategoryTheory/Linear/Basic.lean#L173",
+          "use": "Proof. Postcomposition on the target with the fixed Specht source gives a linear equivalence of Hom spaces."
+        },
+        {
+          "module": "TauCeti.RepresentationTheory.Induction.FiniteDimensional.Basic",
+          "declaration": "TauCeti.indFDRep",
+          "revision": "b2350004c40546f72a9ed4f47921b94b9517174e",
+          "url": "https://github.com/TauCetiProject/TauCeti/blob/b2350004c40546f72a9ed4f47921b94b9517174e/TauCeti/RepresentationTheory/Induction/FiniteDimensional/Basic.lean#L360",
+          "use": "Statement and proof. The finite-index induction constructor fixes the actual induced object used in the reviewed model."
+        }
+      ],
+      "approach": "The proof constructs the transitive action on equal block partitions, identifies the stabilizer as the wreath range, and transports the planned TrivialInductionCosetPermutation through the equivariant orbit map. Linear.homCongr preserves the two actual Specht Hom finranks. The statement fixes TauCeti.spechtModuleℂ as its common source, so the planned ComplexSpechtModule construction of the direct polytabloid model is unnecessary here. The reviewed statement uses local definitions and upstream model constants. The listed project suppliers occur in the proof. The source and object hashes match the native compile receipt. The fresh axiom check reports propext, Classical.choice and Quot.sound. file:///home/lazyinspirit/Projects/foulkes-parabolic-lean/formalization-three-row/FoulkesThreeRow/FoulkesPermutationModule.lean#L135 file:///home/lazyinspirit/Projects/foulkes-parabolic-lean/formalization-three-row/evidence/FoulkesPermutationModule-compile.json",
+      "proofHash": "11a9507b28b07115ec13876560406a202cecec3d0ccf7e62ad991adb1195867c"
+    },
+    {
+      "id": "QIntegerProductDecomposition",
+      "deps": [],
+      "available": [
+        {
+          "module": "Mathlib.Algebra.Ring.GeomSum",
+          "declaration": "geom_sum_mul_neg",
+          "revision": "048fffa1dbcd080d3058fab41d8c188168595c22",
+          "url": "https://github.com/leanprover-community/mathlib4/blob/048fffa1dbcd080d3058fab41d8c188168595c22/Mathlib/Algebra/Ring/GeomSum.lean#L241",
+          "use": "Proof. Collapses (1−X) times a finite geometric sum to its first and final monomials."
+        },
+        {
+          "module": "Mathlib.Algebra.BigOperators.Group.Finset.Defs",
+          "declaration": "Finset.sum_bij",
+          "revision": "048fffa1dbcd080d3058fab41d8c188168595c22",
+          "url": "https://github.com/leanprover-community/mathlib4/blob/048fffa1dbcd080d3058fab41d8c188168595c22/Mathlib/Algebra/BigOperators/Group/Finset/Defs.lean#L453-L469",
+          "use": "Proof. Transports the finite sum along the explicitly checked map and membership conditions."
+        },
+        {
+          "module": "Mathlib.Order.Interval.Finset.Defs",
+          "declaration": "Finset.mem_Icc",
+          "revision": "048fffa1dbcd080d3058fab41d8c188168595c22",
+          "url": "https://github.com/leanprover-community/mathlib4/blob/048fffa1dbcd080d3058fab41d8c188168595c22/Mathlib/Order/Interval/Finset/Defs.lean#L294",
+          "use": "Proof. Turns closed-interval membership into the needed lower and upper bounds."
+        },
+        {
+          "module": "Mathlib.Algebra.Polynomial.Basic",
+          "declaration": "Polynomial.X_ne_C",
+          "revision": "048fffa1dbcd080d3058fab41d8c188168595c22",
+          "url": "https://github.com/leanprover-community/mathlib4/blob/048fffa1dbcd080d3058fab41d8c188168595c22/Mathlib/Algebra/Polynomial/Basic.lean#L418",
+          "use": "Proof. Establishes that 1−X is nonzero for cancellation."
+        }
+      ],
+      "approach": "The proof multiplies by the nonzero 1−X, uses the geometric-sum identity and reflects the finite interval by i↦A−i. The planned GaussianRectangleEnumeration import is surplus because the resulting identity uses only finite geometric sums and cancellation in ℚ[X]. The reviewed statement uses local definitions and upstream model constants. The proof uses local helpers and upstream declarations. The source and object hashes match the native compile receipt. The fresh axiom check reports propext, Classical.choice and Quot.sound. file:///home/lazyinspirit/Projects/foulkes-parabolic-lean/formalization-three-row/FoulkesThreeRow/QIntegerProductDecomposition.lean#L10 file:///home/lazyinspirit/Projects/foulkes-parabolic-lean/formalization-three-row/evidence/QIntegerProductDecomposition-compile.json",
+      "proofHash": "7c873d27ab1910159d12e2f12bde15cb3758cc48a4071c0fe820f1e937ee1564"
+    },
+    {
+      "id": "MackeyDoubleCosetMultiplicity",
+      "deps": [
+        "TrivialInductionCosetPermutation"
+      ],
+      "available": [
+        {
+          "module": "TauCeti.RepresentationTheory.CharacterTable.Pairing",
+          "declaration": "TauCeti.ClassFunction.characterPairing_ofFDRep",
+          "revision": "b2350004c40546f72a9ed4f47921b94b9517174e",
+          "url": "https://github.com/TauCetiProject/TauCeti/blob/b2350004c40546f72a9ed4f47921b94b9517174e/TauCeti/RepresentationTheory/CharacterTable/Pairing.lean#L163",
+          "use": "Proof. Expands the pairing as the normalized finite character sum."
+        },
+        {
+          "module": "TauCeti.RepresentationTheory.FDRep.Basic",
+          "declaration": "FDRep.character_ofShrink",
+          "revision": "b2350004c40546f72a9ed4f47921b94b9517174e",
+          "url": "https://github.com/TauCetiProject/TauCeti/blob/b2350004c40546f72a9ed4f47921b94b9517174e/TauCeti/RepresentationTheory/FDRep/Basic.lean#L352-L356",
+          "use": "Proof. Reads the ordinary coset character from the shrunken permutation model."
+        },
+        {
+          "module": "TauCeti.RepresentationTheory.Induction.Permutation",
+          "declaration": "TauCeti.char_ofMulAction",
+          "revision": "b2350004c40546f72a9ed4f47921b94b9517174e",
+          "url": "https://github.com/TauCetiProject/TauCeti/blob/b2350004c40546f72a9ed4f47921b94b9517174e/TauCeti/RepresentationTheory/Induction/Permutation.lean#L422",
+          "use": "Proof. For a finite permutation action it identifies the character with the cast of the fixed-subtype cardinality."
+        },
+        {
+          "module": "Mathlib.GroupTheory.GroupAction.Quotient",
+          "declaration": "MulAction.sum_card_fixedBy_eq_card_orbits_mul_card_group",
+          "revision": "048fffa1dbcd080d3058fab41d8c188168595c22",
+          "url": "https://github.com/leanprover-community/mathlib4/blob/048fffa1dbcd080d3058fab41d8c188168595c22/Mathlib/GroupTheory/GroupAction/Quotient.lean#L267",
+          "use": "Proof. With finite fixed sets and orbit quotient, gives orbit cardinality times group order."
+        },
+        {
+          "module": "Mathlib.GroupTheory.DoubleCoset",
+          "declaration": "DoubleCoset.eq",
+          "revision": "048fffa1dbcd080d3058fab41d8c188168595c22",
+          "url": "https://github.com/leanprover-community/mathlib4/blob/048fffa1dbcd080d3058fab41d8c188168595c22/Mathlib/GroupTheory/DoubleCoset.lean#L124",
+          "use": "Proof. Expresses equality of double cosets by left and right subgroup factors."
+        },
+        {
+          "module": "Mathlib.RepresentationTheory.Character",
+          "declaration": "FDRep.char_iso",
+          "revision": "048fffa1dbcd080d3058fab41d8c188168595c22",
+          "url": "https://github.com/leanprover-community/mathlib4/blob/048fffa1dbcd080d3058fab41d8c188168595c22/Mathlib/RepresentationTheory/Character.lean#L184",
+          "use": "Proof. Transfers the character across the compiled FDRep isomorphism."
+        },
+        {
+          "module": "Mathlib.GroupTheory.GroupAction.FixedPoints",
+          "declaration": "MulAction.fixedBy_inv",
+          "revision": "048fffa1dbcd080d3058fab41d8c188168595c22",
+          "url": "https://github.com/leanprover-community/mathlib4/blob/048fffa1dbcd080d3058fab41d8c188168595c22/Mathlib/GroupTheory/GroupAction/FixedPoints.lean#L67",
+          "use": "Proof. Identifies fixed sets for g and g⁻¹ in the normalized coset pairing."
+        },
+        {
+          "module": "TauCeti.RepresentationTheory.Induction.FiniteDimensional.Basic",
+          "declaration": "TauCeti.indFDRep",
+          "revision": "b2350004c40546f72a9ed4f47921b94b9517174e",
+          "url": "https://github.com/TauCetiProject/TauCeti/blob/b2350004c40546f72a9ed4f47921b94b9517174e/TauCeti/RepresentationTheory/Induction/FiniteDimensional/Basic.lean#L360",
+          "use": "Statement and proof. The finite-index induction constructor fixes the actual induced object used in the reviewed model."
+        },
+        {
+          "module": "TauCeti.GroupTheory.Perm.WreathProduct.Basic",
+          "declaration": "TauCeti.WreathProduct.imprimitiveToPerm",
+          "revision": "b2350004c40546f72a9ed4f47921b94b9517174e",
+          "url": "https://github.com/TauCetiProject/TauCeti/blob/b2350004c40546f72a9ed4f47921b94b9517174e/TauCeti/GroupTheory/Perm/WreathProduct/Basic.lean#L383",
+          "use": "Statement and proof. Fixes the imprimitive action on block position and payload, whose transported range is the inducing subgroup."
+        },
+        {
+          "module": "TauCeti.RepresentationTheory.CharacterTable.ClassFunction",
+          "declaration": "TauCeti.ClassFunction.ofFDRep",
+          "revision": "b2350004c40546f72a9ed4f47921b94b9517174e",
+          "url": "https://github.com/TauCetiProject/TauCeti/blob/b2350004c40546f72a9ed4f47921b94b9517174e/TauCeti/RepresentationTheory/CharacterTable/ClassFunction.lean#L308",
+          "use": "Statement and proof. Uses the character of the actual finite-dimensional representation as a class function."
+        },
+        {
+          "module": "TauCeti.RepresentationTheory.CharacterTable.Pairing",
+          "declaration": "TauCeti.ClassFunction.characterPairing",
+          "revision": "b2350004c40546f72a9ed4f47921b94b9517174e",
+          "url": "https://github.com/TauCetiProject/TauCeti/blob/b2350004c40546f72a9ed4f47921b94b9517174e/TauCeti/RepresentationTheory/CharacterTable/Pairing.lean#L48",
+          "use": "Statement and proof. Uses the normalized class-function pairing with inversion in the second argument."
+        },
+        {
+          "module": "TauCeti.GroupTheory.Perm.FiberSubgroup",
+          "declaration": "TauCeti.fiberSubgroup",
+          "revision": "b2350004c40546f72a9ed4f47921b94b9517174e",
+          "url": "https://github.com/TauCetiProject/TauCeti/blob/b2350004c40546f72a9ed4f47921b94b9517174e/TauCeti/GroupTheory/Perm/FiberSubgroup.lean#L64",
+          "use": "Statement and proof. Defines the subgroup preserving the individual fibres of the given map."
+        },
+        {
+          "module": "Mathlib.GroupTheory.DoubleCoset",
+          "declaration": "DoubleCoset.Quotient",
+          "revision": "048fffa1dbcd080d3058fab41d8c188168595c22",
+          "url": "https://github.com/leanprover-community/mathlib4/blob/048fffa1dbcd080d3058fab41d8c188168595c22/Mathlib/GroupTheory/DoubleCoset.lean#L79",
+          "use": "Statement and proof. Defines the quotient by the stated left and right subgroups."
+        },
+        {
+          "module": "TauCeti.GroupTheory.DoubleCoset.Orbits",
+          "declaration": "TauCeti.doubleCosetOrbit_eq_iff",
+          "revision": "b2350004c40546f72a9ed4f47921b94b9517174e",
+          "url": "https://github.com/TauCetiProject/TauCeti/blob/b2350004c40546f72a9ed4f47921b94b9517174e/TauCeti/GroupTheory/DoubleCoset/Orbits.lean#L122-L168",
+          "use": "Source for the compiled slice equivalence in mackey_card_diagonal_orbits. On the slice (K,gH), diagonal orbit equality is equality of the double cosets."
+        },
+        {
+          "module": "TauCeti.GroupTheory.DoubleCoset.Orbits",
+          "declaration": "TauCeti.doubleCosetEquivOrbitQuotient",
+          "revision": "b2350004c40546f72a9ed4f47921b94b9517174e",
+          "url": "https://github.com/TauCetiProject/TauCeti/blob/b2350004c40546f72a9ed4f47921b94b9517174e/TauCeti/GroupTheory/DoubleCoset/Orbits.lean#L122-L168",
+          "use": "Source for the bijection reproduced inside mackey_card_diagonal_orbits. Every diagonal orbit meets the slice."
+        },
+        {
+          "module": "TauCeti.GroupTheory.GroupAction.Burnside",
+          "declaration": "TauCeti.card_fixedBy_prod",
+          "revision": "b2350004c40546f72a9ed4f47921b94b9517174e",
+          "url": "https://github.com/TauCetiProject/TauCeti/blob/b2350004c40546f72a9ed4f47921b94b9517174e/TauCeti/GroupTheory/GroupAction/Burnside.lean#L59-L69",
+          "use": "Source for the reproduced fixed_product argument. The fixed subtype of the diagonal action has the product of the two fixed-subtype cardinalities."
+        },
+        {
+          "module": "TauCeti.RepresentationTheory.Induction.DoubleCosetPairing",
+          "declaration": "TauCeti.characterPairing_ofMulAction_quotient_eq_card_doubleCosetQuotient",
+          "revision": "b2350004c40546f72a9ed4f47921b94b9517174e",
+          "url": "https://github.com/TauCetiProject/TauCeti/blob/b2350004c40546f72a9ed4f47921b94b9517174e/TauCeti/RepresentationTheory/Induction/DoubleCosetPairing.lean#L84-L130",
+          "use": "Source for the argument adapted to the actual FDRep in mackey_coset_character_pairing. The complex group-order cast is nonzero and the proof uses cached Mathlib Burnside."
+        }
+      ],
+      "approach": "TrivialInductionCosetPermutation and the shrink character comparison identify the induced character with the left-coset permutation character. The proof counts diagonal orbits by Burnside and identifies them via the slice (K,gH) with K–H double cosets. The planned FoulkesPermutationModule block model and ComplexCharacterFrobeniusReciprocity adjunction are surplus because this proof stays on the two coset spaces and takes their normalized fixed-point sum. The reviewed statement uses local definitions and upstream model constants. The listed project suppliers occur in the proof. The source and object hashes match the native compile receipt. The fresh axiom check reports propext, Classical.choice and Quot.sound. file:///home/lazyinspirit/Projects/foulkes-parabolic-lean/formalization-three-row/FoulkesThreeRow/MackeyDoubleCosetMultiplicity.lean#L108 file:///home/lazyinspirit/Projects/foulkes-parabolic-lean/formalization-three-row/evidence/MackeyDoubleCosetMultiplicity-compile.json",
+      "proofHash": "89c1368a53df05d21e71277c24eb309fd902ec52cb01f58f79e4034d7049ebd8"
+    },
+    {
+      "id": "ParabolicIntersectionMatrices",
+      "deps": [],
+      "available": [
+        {
+          "module": "TauCeti.GroupTheory.Perm.WreathProduct.Basic",
+          "declaration": "TauCeti.WreathProduct.imprimitiveToPerm",
+          "revision": "b2350004c40546f72a9ed4f47921b94b9517174e",
+          "url": "https://github.com/TauCetiProject/TauCeti/blob/b2350004c40546f72a9ed4f47921b94b9517174e/TauCeti/GroupTheory/Perm/WreathProduct/Basic.lean#L383-L445",
+          "use": "Statement and proof. Fixes the imprimitive action on block position and payload, whose transported range is the inducing subgroup."
+        },
+        {
+          "module": "TauCeti.GroupTheory.Perm.WreathProduct.Basic",
+          "declaration": "TauCeti.WreathProduct.mem_range_imprimitiveToPerm_iff",
+          "revision": "b2350004c40546f72a9ed4f47921b94b9517174e",
+          "url": "https://github.com/TauCetiProject/TauCeti/blob/b2350004c40546f72a9ed4f47921b94b9517174e/TauCeti/GroupTheory/Perm/WreathProduct/Basic.lean#L425",
+          "use": "Proof. Identifies membership in the wreath range by a common permutation of the first coordinates."
+        },
+        {
+          "module": "TauCeti.GroupTheory.Perm.FiberSubgroup",
+          "declaration": "TauCeti.fiberSubgroup",
+          "revision": "b2350004c40546f72a9ed4f47921b94b9517174e",
+          "url": "https://github.com/TauCetiProject/TauCeti/blob/b2350004c40546f72a9ed4f47921b94b9517174e/TauCeti/GroupTheory/Perm/FiberSubgroup.lean#L64-L73",
+          "use": "Statement and proof. Defines the subgroup preserving the individual fibres of the given map."
+        },
+        {
+          "module": "TauCeti.GroupTheory.Perm.FiberSubgroup",
+          "declaration": "TauCeti.mem_fiberSubgroup",
+          "revision": "b2350004c40546f72a9ed4f47921b94b9517174e",
+          "url": "https://github.com/TauCetiProject/TauCeti/blob/b2350004c40546f72a9ed4f47921b94b9517174e/TauCeti/GroupTheory/Perm/FiberSubgroup.lean#L73",
+          "use": "Proof. Tests subgroup membership by fibre preservation."
+        },
+        {
+          "module": "Mathlib.GroupTheory.DoubleCoset",
+          "declaration": "DoubleCoset.eq",
+          "revision": "048fffa1dbcd080d3058fab41d8c188168595c22",
+          "url": "https://github.com/leanprover-community/mathlib4/blob/048fffa1dbcd080d3058fab41d8c188168595c22/Mathlib/GroupTheory/DoubleCoset.lean#L124",
+          "use": "Proof. Expresses equality of double cosets by left and right subgroup factors."
+        },
+        {
+          "module": "Mathlib.Algebra.BigOperators.Group.Finset.Basic",
+          "declaration": "Finset.card_eq_sum_card_fiberwise",
+          "revision": "048fffa1dbcd080d3058fab41d8c188168595c22",
+          "url": "https://github.com/leanprover-community/mathlib4/blob/048fffa1dbcd080d3058fab41d8c188168595c22/Mathlib/Algebra/BigOperators/Group/Finset/Basic.lean#L1017",
+          "use": "Proof. Writes the exact finite cardinality as the sum of fibre cardinalities."
+        },
+        {
+          "module": "Mathlib.GroupTheory.DoubleCoset",
+          "declaration": "DoubleCoset.Quotient",
+          "revision": "048fffa1dbcd080d3058fab41d8c188168595c22",
+          "url": "https://github.com/leanprover-community/mathlib4/blob/048fffa1dbcd080d3058fab41d8c188168595c22/Mathlib/GroupTheory/DoubleCoset.lean#L79",
+          "use": "Statement and proof. Defines the quotient by the stated left and right subgroups."
+        },
+        {
+          "module": "Proofs.ParabolicDoubleCosetRepresentatives",
+          "declaration": "ParabolicDoubleCosetRepresentatives",
+          "revision": "e365e037251b6961dd46aad7dd37066d28745dcf",
+          "url": "https://github.com/Alphabeta-Math/mackey-bimodule-diagrams-lean/blob/e365e037251b6961dd46aad7dd37066d28745dcf/Proofs/ParabolicDoubleCosetRepresentatives.lean#L349-L377",
+          "use": "The theorem body is preserved in the compiled local port. Its original proof used Mathlib 65d730f. The native adapter supplies nonempty disjoint covering families on a finite Nat subtype, then transports the exact margin and representative equations."
+        }
+      ],
+      "approach": "The native proof calls the same-pin local port of the owner’s ordered-double-coset theorem. It supplies nonempty rows by trimming the zero rows, reinserts them via the row margins, identifies the fibre subgroups, and then proves the outer permutation homomorphism is onto with the ordered base as kernel. This supplies the quotient by column permutations and both representative equations. The FoulkesPermutationModule import is surplus because the proof uses the actual wreath range directly. The reviewed statement uses local definitions and upstream model constants. The proof uses local helpers and upstream declarations. The source and object hashes match the native compile receipt. The fresh axiom check reports propext, Classical.choice and Quot.sound. file:///home/lazyinspirit/Projects/foulkes-parabolic-lean/formalization-three-row/FoulkesThreeRow/ParabolicIntersectionMatrices.lean#L708 file:///home/lazyinspirit/Projects/foulkes-parabolic-lean/formalization-three-row/evidence/ParabolicIntersectionMatrices-compile.json",
+      "proofHash": "b91595a2cc6f619b6005f93227099ff2b9870f75528d71a1e840ee3bdb212265"
+    },
+    {
+      "id": "TwoRowRectangleChainDecomposition",
+      "deps": [
+        "GaussianRectangleEnumeration"
+      ],
+      "available": [
+        {
+          "module": "Mathlib.Algebra.BigOperators.Group.Finset.Basic",
+          "declaration": "Finset.sum_fiberwise_of_maps_to",
+          "revision": "048fffa1dbcd080d3058fab41d8c188168595c22",
+          "url": "https://github.com/leanprover-community/mathlib4/blob/048fffa1dbcd080d3058fab41d8c188168595c22/Mathlib/Algebra/BigOperators/Group/Finset/Basic.lean#L262-L268",
+          "use": "Proof. Groups the finite sum by the proved map into the index range."
+        },
+        {
+          "module": "Mathlib.Combinatorics.Enumerative.Partition.Basic",
+          "declaration": "Nat.Partition.ofSums",
+          "revision": "048fffa1dbcd080d3058fab41d8c188168595c22",
+          "url": "https://github.com/leanprover-community/mathlib4/blob/048fffa1dbcd080d3058fab41d8c188168595c22/Mathlib/Combinatorics/Enumerative/Partition/Basic.lean#L87",
+          "use": "Proof. Constructs the fixed-size partition from the prescribed multiset after filtering zeros."
+        },
+        {
+          "module": "Mathlib.Data.Finset.Card",
+          "declaration": "Finset.card_bij",
+          "revision": "048fffa1dbcd080d3058fab41d8c188168595c22",
+          "url": "https://github.com/leanprover-community/mathlib4/blob/048fffa1dbcd080d3058fab41d8c188168595c22/Mathlib/Data/Finset/Card.lean#L356",
+          "use": "Proof. Transfers the cardinality using the explicit injection and surjection on finite fibres."
+        },
+        {
+          "module": "Mathlib.Algebra.Polynomial.Coeff",
+          "declaration": "Polynomial.finsetSum_coeff",
+          "revision": "048fffa1dbcd080d3058fab41d8c188168595c22",
+          "url": "https://github.com/leanprover-community/mathlib4/blob/048fffa1dbcd080d3058fab41d8c188168595c22/Mathlib/Algebra/Polynomial/Coeff.lean#L79",
+          "use": "Proof. Distributes a coefficient over the finite sum."
+        },
+        {
+          "module": "Mathlib.Algebra.Polynomial.Coeff",
+          "declaration": "Polynomial.coeff_X_pow",
+          "revision": "048fffa1dbcd080d3058fab41d8c188168595c22",
+          "url": "https://github.com/leanprover-community/mathlib4/blob/048fffa1dbcd080d3058fab41d8c188168595c22/Mathlib/Algebra/Polynomial/Coeff.lean#L170",
+          "use": "Proof. Reads the exact monomial-degree indicator."
+        },
+        {
+          "module": "Mathlib.Algebra.BigOperators.Ring.Finset",
+          "declaration": "Finset.sum_boole",
+          "revision": "048fffa1dbcd080d3058fab41d8c188168595c22",
+          "url": "https://github.com/leanprover-community/mathlib4/blob/048fffa1dbcd080d3058fab41d8c188168595c22/Mathlib/Algebra/BigOperators/Ring/Finset.lean#L47",
+          "use": "Proof. Reads the sum of zero-one indicators as the cast of the filtered finite cardinality."
+        }
+      ],
+      "approach": "The registered proof uses GaussianRectangleEnumeration.2 at height two. The local rectangle-pair coefficient bijection strips and restores zeros, and chain_partition and chain_sum group its rank sum by min(y,c−x). The separate FullTwoRowEndpoint has the same reviewed type and a standard-axiom proof by the q-Pascal rank recurrence. The native queue receipt rejected that connection after registration of the coefficient-bijection proof. The compiled native proof supplies this route. The reviewed statement uses local definitions and upstream model constants. The listed project suppliers occur in the proof. The source and object hashes match the native compile receipt. The fresh axiom check reports propext, Classical.choice and Quot.sound. file:///home/lazyinspirit/Projects/foulkes-parabolic-lean/formalization-three-row/FoulkesThreeRow/TwoRowRectangleChainDecomposition.lean#L250 file:///home/lazyinspirit/Projects/foulkes-parabolic-lean/formalization-three-row/evidence/TwoRowRectangleChainDecomposition-compile.json file:///home/lazyinspirit/Projects/foulkes-parabolic-lean/docs/research/two-row-support/FullTwoRowEndpoint.lean#L201-L244 file:///home/lazyinspirit/Projects/foulkes-parabolic-lean/formalization-three-row/evidence/connection-request-3775e4d459fdf7e8c863f059cf0a8e2de07bf75600e2b12d080c3196572b0fef.json",
+      "proofHash": "0240ba55e7305008e2f92286eb08be33d733bf90b795ca626854da9241dd5c9e"
+    },
+    {
+      "id": "KohTreeExpansion",
+      "deps": [
+        "KohTreeType"
+      ],
+      "available": [
+        {
+          "module": "Mathlib.Data.W.Basic",
+          "declaration": "WType.equivSigma",
+          "revision": "048fffa1dbcd080d3058fab41d8c188168595c22",
+          "url": "https://github.com/leanprover-community/mathlib4/blob/048fffa1dbcd080d3058fab41d8c188168595c22/Mathlib/Data/W/Basic.lean#L73",
+          "use": "Proof. Identifies a tree with its root label and dependent family of children."
+        },
+        {
+          "module": "Mathlib.Data.Finset.Sort",
+          "declaration": "Finset.image_orderEmbOfFin_univ",
+          "revision": "048fffa1dbcd080d3058fab41d8c188168595c22",
+          "url": "https://github.com/leanprover-community/mathlib4/blob/048fffa1dbcd080d3058fab41d8c188168595c22/Mathlib/Data/Finset/Sort.lean#L225",
+          "use": "Proof. The ordered enumeration lists exactly the finite set of distinct part sizes."
+        },
+        {
+          "module": "Mathlib.Algebra.BigOperators.Group.Finset.Basic",
+          "declaration": "Multiset.toFinset_sum_count_nsmul_eq",
+          "revision": "048fffa1dbcd080d3058fab41d8c188168595c22",
+          "url": "https://github.com/leanprover-community/mathlib4/blob/048fffa1dbcd080d3058fab41d8c188168595c22/Mathlib/Algebra/BigOperators/Group/Finset/Basic.lean#L1127",
+          "use": "Proof. Rewrites the multiset sum using distinct part sizes and their multiplicities."
+        },
+        {
+          "module": "Mathlib.Data.W.Basic",
+          "declaration": "WType.elim",
+          "revision": "048fffa1dbcd080d3058fab41d8c188168595c22",
+          "url": "https://github.com/leanprover-community/mathlib4/blob/048fffa1dbcd080d3058fab41d8c188168595c22/Mathlib/Data/W/Basic.lean#L80",
+          "use": "Statement and proof. Folds the reviewed dependent tree into the indicated recursive predicate or leaf-label data."
+        },
+        {
+          "module": "Mathlib.Data.Finset.Sort",
+          "declaration": "Finset.orderEmbOfFin",
+          "revision": "048fffa1dbcd080d3058fab41d8c188168595c22",
+          "url": "https://github.com/leanprover-community/mathlib4/blob/048fffa1dbcd080d3058fab41d8c188168595c22/Mathlib/Data/Finset/Sort.lean#L195",
+          "use": "Statement and proof. Uses the ordered enumeration of the distinct positive part sizes."
+        },
+        {
+          "module": "Mathlib.Algebra.BigOperators.Ring.Finset",
+          "declaration": "Finset.prod_univ_sum",
+          "revision": "048fffa1dbcd080d3058fab41d8c188168595c22",
+          "url": "https://github.com/leanprover-community/mathlib4/blob/048fffa1dbcd080d3058fab41d8c188168595c22/Mathlib/Algebra/BigOperators/Ring/Finset.lean#L160",
+          "use": "Proof. Expands the finite choices of each child or rigging as a product of sums."
+        },
+        {
+          "module": "Mathlib.Algebra.BigOperators.Group.Finset.Sigma",
+          "declaration": "Finset.sum_sigma'",
+          "revision": "048fffa1dbcd080d3058fab41d8c188168595c22",
+          "url": "https://github.com/leanprover-community/mathlib4/blob/048fffa1dbcd080d3058fab41d8c188168595c22/Mathlib/Algebra/BigOperators/Group/Finset/Sigma.lean",
+          "use": "Proof. Splits the dependent finite sum into a sum over root partitions and over valid rigging tuples."
+        },
+        {
+          "module": "Mathlib.Combinatorics.Enumerative.Partition.Basic",
+          "declaration": "Nat.Partition.ofSums",
+          "revision": "048fffa1dbcd080d3058fab41d8c188168595c22",
+          "url": "https://github.com/leanprover-community/mathlib4/blob/048fffa1dbcd080d3058fab41d8c188168595c22/Mathlib/Combinatorics/Enumerative/Partition/Basic.lean#L87",
+          "use": "Proof. Constructs the fixed-size partition from the prescribed multiset after filtering zeros."
+        }
+      ],
+      "approach": "The compiled proof derives the one-step root identity internally. It defines a capped histogram deletion and reinsertion, proves the code bijections and rank shift, then sums the valid configuration fibres as products of Gaussian riggings. The root identity feeds the lexicographic tree induction with exact tree membership and nonnegative natural shifts. KohTreeType supplies the constructor rule. GaussianRectangleEnumeration is surplus because histogramGaussian is proved from the literal polynomial recurrence inside this module. The reviewed statement uses local definitions and upstream model constants. The listed project suppliers occur in the proof. The source and object hashes match the native compile receipt. The fresh axiom check reports propext, Classical.choice and Quot.sound. file:///home/lazyinspirit/Projects/foulkes-parabolic-lean/formalization-three-row/FoulkesThreeRow/KohTreeExpansion.lean#L2159 file:///home/lazyinspirit/Projects/foulkes-parabolic-lean/formalization-three-row/evidence/KohTreeExpansion-compile.json",
+      "proofHash": "501cb34df23f96c3cc90a661a0f647e7591e1103275ca1f4bb007dc1ba52de41"
+    },
+    {
+      "id": "MarkedKohTreePairs",
+      "deps": [
+        "KohTreeExpansion"
+      ],
+      "available": [
+        {
+          "module": "Mathlib.Data.W.Basic",
+          "declaration": "WType.elim",
+          "revision": "048fffa1dbcd080d3058fab41d8c188168595c22",
+          "url": "https://github.com/leanprover-community/mathlib4/blob/048fffa1dbcd080d3058fab41d8c188168595c22/Mathlib/Data/W/Basic.lean#L80",
+          "use": "Statement and proof. Folds the reviewed dependent tree into the indicated recursive predicate or leaf-label data."
+        },
+        {
+          "module": "Mathlib.Data.Finset.Union",
+          "declaration": "Finset.mem_biUnion",
+          "revision": "048fffa1dbcd080d3058fab41d8c188168595c22",
+          "url": "https://github.com/leanprover-community/mathlib4/blob/048fffa1dbcd080d3058fab41d8c188168595c22/Mathlib/Data/Finset/Union.lean#L202",
+          "use": "Proof. Decomposes membership in the finite union of marking fibres."
+        },
+        {
+          "module": "Mathlib.Data.Finset.Prod",
+          "declaration": "Finset.mem_product",
+          "revision": "048fffa1dbcd080d3058fab41d8c188168595c22",
+          "url": "https://github.com/leanprover-community/mathlib4/blob/048fffa1dbcd080d3058fab41d8c188168595c22/Mathlib/Data/Finset/Prod.lean#L61",
+          "use": "Proof. Reads membership in both components of a finite product."
+        },
+        {
+          "module": "Mathlib.Data.Finset.Image",
+          "declaration": "Finset.mem_image",
+          "revision": "048fffa1dbcd080d3058fab41d8c188168595c22",
+          "url": "https://github.com/leanprover-community/mathlib4/blob/048fffa1dbcd080d3058fab41d8c188168595c22/Mathlib/Data/Finset/Image.lean#L292",
+          "use": "Proof. Recovers the source marking and its tag from the image."
+        }
+      ],
+      "approach": "KohTreeExpansion supplies the two finite tree sets and their shift witnesses. The proof relates the multiset and ordered leaf sums and enumerates bounded integer-list fibres by the reviewed transition rule. KohTreeType is surplus because the proof folds the WType labels locally and obtains tree validity from KohTreeExpansion. The reviewed statement uses local definitions and upstream model constants. The listed project suppliers occur in the proof. The source and object hashes match the native compile receipt. The fresh axiom check reports propext, Classical.choice and Quot.sound. file:///home/lazyinspirit/Projects/foulkes-parabolic-lean/formalization-three-row/FoulkesThreeRow/MarkedKohTreePairs.lean#L99 file:///home/lazyinspirit/Projects/foulkes-parabolic-lean/formalization-three-row/evidence/MarkedKohTreePairs-compile.json",
+      "proofHash": "d8779b14ee92b4ba1c7202e570b18973673cf1d496fa62645578ce4f544ca1fa"
+    },
+    {
+      "id": "QIntegerProductMarkingIdentity",
+      "deps": [
+        "MarkedKohTreePairs",
+        "QIntegerProductDecomposition",
+        "KohTreeExpansion"
+      ],
+      "available": [
+        {
+          "module": "Mathlib.Algebra.Polynomial.Basic",
+          "declaration": "Polynomial.coeff_sub",
+          "revision": "048fffa1dbcd080d3058fab41d8c188168595c22",
+          "url": "https://github.com/leanprover-community/mathlib4/blob/048fffa1dbcd080d3058fab41d8c188168595c22/Mathlib/Algebra/Polynomial/Basic.lean#L984",
+          "use": "Proof. Converts polynomial subtraction into subtraction of coefficients."
+        },
+        {
+          "module": "Mathlib.Algebra.Ring.GeomSum",
+          "declaration": "geom_sum_mul_neg",
+          "revision": "048fffa1dbcd080d3058fab41d8c188168595c22",
+          "url": "https://github.com/leanprover-community/mathlib4/blob/048fffa1dbcd080d3058fab41d8c188168595c22/Mathlib/Algebra/Ring/GeomSum.lean#L241",
+          "use": "Proof. Collapses (1−X) times a finite geometric sum to its first and final monomials."
+        },
+        {
+          "module": "Mathlib.Algebra.Polynomial.Coeff",
+          "declaration": "Polynomial.coeff_X_pow",
+          "revision": "048fffa1dbcd080d3058fab41d8c188168595c22",
+          "url": "https://github.com/leanprover-community/mathlib4/blob/048fffa1dbcd080d3058fab41d8c188168595c22/Mathlib/Algebra/Polynomial/Coeff.lean#L170",
+          "use": "Proof. Reads the exact monomial-degree indicator."
+        },
+        {
+          "module": "Mathlib.Algebra.Polynomial.Coeff",
+          "declaration": "Polynomial.finsetSum_coeff",
+          "revision": "048fffa1dbcd080d3058fab41d8c188168595c22",
+          "url": "https://github.com/leanprover-community/mathlib4/blob/048fffa1dbcd080d3058fab41d8c188168595c22/Mathlib/Algebra/Polynomial/Coeff.lean#L79",
+          "use": "Proof. Distributes a coefficient over the finite sum."
+        },
+        {
+          "module": "Mathlib.Data.W.Basic",
+          "declaration": "WType.elim",
+          "revision": "048fffa1dbcd080d3058fab41d8c188168595c22",
+          "url": "https://github.com/leanprover-community/mathlib4/blob/048fffa1dbcd080d3058fab41d8c188168595c22/Mathlib/Data/W/Basic.lean#L80",
+          "use": "Statement and proof. Folds the reviewed dependent tree into the indicated recursive predicate or leaf-label data."
+        }
+      ],
+      "approach": "The proof obtains the centre shift and finite tree data from KohTreeExpansion and takes the admissible marking fibre from MarkedKohTreePairs. QIntegerProductDecomposition controls each appended mark. The local product expansion and telescoping first difference give the coefficient in the first half, with an explicit negative-degree case. The reviewed statement uses local definitions and upstream model constants. The listed project suppliers occur in the proof. The source and object hashes match the native compile receipt. The fresh axiom check reports propext, Classical.choice and Quot.sound. file:///home/lazyinspirit/Projects/foulkes-parabolic-lean/formalization-three-row/FoulkesThreeRow/QIntegerProductMarkingIdentity.lean#L461 file:///home/lazyinspirit/Projects/foulkes-parabolic-lean/formalization-three-row/evidence/QIntegerProductMarkingIdentity-compile.json",
+      "proofHash": "6653b9d3d6232a72e7148fddbe6d95ce986ea6469e179b30d58549f0d1fb7702"
+    },
+    {
+      "id": "FoulkesFrobeniusCharacteristic",
+      "deps": [],
+      "available": [
+        {
+          "module": "TauCeti.RepresentationTheory.Induction.FiniteDimensional.Basic",
+          "declaration": "TauCeti.indFDRepForgetEquiv",
+          "revision": "b2350004c40546f72a9ed4f47921b94b9517174e",
+          "url": "https://github.com/TauCetiProject/TauCeti/blob/b2350004c40546f72a9ed4f47921b94b9517174e/TauCeti/RepresentationTheory/Induction/FiniteDimensional/Basic.lean#L366",
+          "use": "Proof. With H of finite index in the finite permutation group, applies to FDRep.of of the rank-one trivial complex H-representation and identifies the underlying induced representation with Rep.ind."
+        },
+        {
+          "module": "TauCeti.RepresentationTheory.Induction.Permutation",
+          "declaration": "TauCeti.indTrivialEquiv",
+          "revision": "b2350004c40546f72a9ed4f47921b94b9517174e",
+          "url": "https://github.com/TauCetiProject/TauCeti/blob/b2350004c40546f72a9ed4f47921b94b9517174e/TauCeti/RepresentationTheory/Induction/Permutation.lean#L142",
+          "use": "Proof. For H≤G, the induced trivial representation is equivariantly linearly equivalent to the ordinary permutation representation on left cosets G ⧸ H."
+        },
+        {
+          "module": "Mathlib.RepresentationTheory.Character",
+          "declaration": "Representation.char_iso",
+          "revision": "048fffa1dbcd080d3058fab41d8c188168595c22",
+          "url": "https://github.com/leanprover-community/mathlib4/blob/048fffa1dbcd080d3058fab41d8c188168595c22/Mathlib/RepresentationTheory/Character.lean#L75",
+          "use": "Proof. Apply to the checked composition of the induction comparison and the trivial induction equivalence, then evaluate at the permutation p."
+        },
+        {
+          "module": "TauCeti.RepresentationTheory.FDRep.Basic",
+          "declaration": "FDRep.character_ρ",
+          "revision": "b2350004c40546f72a9ed4f47921b94b9517174e",
+          "url": "https://github.com/TauCetiProject/TauCeti/blob/b2350004c40546f72a9ed4f47921b94b9517174e/TauCeti/RepresentationTheory/FDRep/Basic.lean#L243",
+          "use": "Proof. Identifies the character of the reviewed FDRep with that of its carried representation."
+        },
+        {
+          "module": "TauCeti.RepresentationTheory.Induction.Permutation",
+          "declaration": "TauCeti.char_ofMulAction",
+          "revision": "b2350004c40546f72a9ed4f47921b94b9517174e",
+          "url": "https://github.com/TauCetiProject/TauCeti/blob/b2350004c40546f72a9ed4f47921b94b9517174e/TauCeti/RepresentationTheory/Induction/Permutation.lean#L422",
+          "use": "Proof. For the finite left-coset set, evaluates the ordinary permutation character at p as the complex cast of the p-fixed subtype cardinality."
+        },
+        {
+          "module": "TauCeti.RepresentationTheory.Symmetric.FrobeniusCharacteristic",
+          "declaration": "TauCeti.sum_characterPairing_smul_schurPoly",
+          "revision": "b2350004c40546f72a9ed4f47921b94b9517174e",
+          "url": "https://github.com/TauCetiProject/TauCeti/blob/b2350004c40546f72a9ed4f47921b94b9517174e/TauCeti/RepresentationTheory/Symmetric/FrobeniusCharacteristic.lean#L227",
+          "use": "Proof. Gives the normalized cycle expansion of the Schur sum for the actual finite alphabet."
+        },
+        {
+          "module": "TauCeti.GroupTheory.Perm.WreathProduct.Basic",
+          "declaration": "TauCeti.WreathProduct.imprimitiveToPerm",
+          "revision": "b2350004c40546f72a9ed4f47921b94b9517174e",
+          "url": "https://github.com/TauCetiProject/TauCeti/blob/b2350004c40546f72a9ed4f47921b94b9517174e/TauCeti/GroupTheory/Perm/WreathProduct/Basic.lean#L383-L445",
+          "use": "Statement and proof. Fixes the imprimitive action on block position and payload, whose transported range is the inducing subgroup."
+        },
+        {
+          "module": "TauCeti.GroupTheory.Perm.WreathProduct.Basic",
+          "declaration": "TauCeti.WreathProduct.mem_range_imprimitiveToPerm_iff",
+          "revision": "b2350004c40546f72a9ed4f47921b94b9517174e",
+          "url": "https://github.com/TauCetiProject/TauCeti/blob/b2350004c40546f72a9ed4f47921b94b9517174e/TauCeti/GroupTheory/Perm/WreathProduct/Basic.lean#L425",
+          "use": "Proof. Identifies membership in the wreath range by a common permutation of the first coordinates."
+        },
+        {
+          "module": "Mathlib.RingTheory.MvPolynomial.Symmetric.Defs",
+          "declaration": "MvPolynomial.hsymm",
+          "revision": "048fffa1dbcd080d3058fab41d8c188168595c22",
+          "url": "https://github.com/leanprover-community/mathlib4/blob/048fffa1dbcd080d3058fab41d8c188168595c22/Mathlib/RingTheory/MvPolynomial/Symmetric/Defs.lean#L311",
+          "use": "Statement and proof. The complete homogeneous polynomial is the outer sum over symmetric powers used in the nested evaluation."
+        },
+        {
+          "module": "Mathlib.RingTheory.MvPolynomial.Symmetric.Defs",
+          "declaration": "MvPolynomial.psumPart",
+          "revision": "048fffa1dbcd080d3058fab41d8c188168595c22",
+          "url": "https://github.com/leanprover-community/mathlib4/blob/048fffa1dbcd080d3058fab41d8c188168595c22/Mathlib/RingTheory/MvPolynomial/Symmetric/Defs.lean#L311-L356",
+          "use": "Proof. Provides the cycle-type power-sum product used in the characteristic average."
+        },
+        {
+          "module": "TauCeti.RingTheory.MvPolynomial.Symmetric.PowerSum.Basic",
+          "declaration": "TauCeti.coeff_psumPart_partition",
+          "revision": "b2350004c40546f72a9ed4f47921b94b9517174e",
+          "url": "https://github.com/TauCetiProject/TauCeti/blob/b2350004c40546f72a9ed4f47921b94b9517174e/TauCeti/RingTheory/MvPolynomial/Symmetric/PowerSum/Basic.lean#L173",
+          "use": "Proof. Identifies a cycle-power-sum coefficient with the cardinality of fixed colourings of prescribed content."
+        },
+        {
+          "module": "Mathlib.GroupTheory.GroupAction.Quotient",
+          "declaration": "MulAction.sum_card_fixedBy_eq_card_orbits_mul_card_group",
+          "revision": "048fffa1dbcd080d3058fab41d8c188168595c22",
+          "url": "https://github.com/leanprover-community/mathlib4/blob/048fffa1dbcd080d3058fab41d8c188168595c22/Mathlib/GroupTheory/GroupAction/Quotient.lean#L267",
+          "use": "Proof. With finite fixed sets and orbit quotient, gives orbit cardinality times group order."
+        },
+        {
+          "module": "TauCeti.Algebra.MvPolynomial.Monomial",
+          "declaration": "TauCeti.prod_map_X_eq_monomial",
+          "revision": "b2350004c40546f72a9ed4f47921b94b9517174e",
+          "url": "https://github.com/TauCetiProject/TauCeti/blob/b2350004c40546f72a9ed4f47921b94b9517174e/TauCeti/Algebra/MvPolynomial/Monomial.lean#L50",
+          "use": "Proof. Converts a multiset product of variable monomials to the monomial of its multiplicities."
+        },
+        {
+          "module": "Mathlib.Data.Fintype.Perm",
+          "declaration": "Fintype.card_perm",
+          "revision": "048fffa1dbcd080d3058fab41d8c188168595c22",
+          "url": "https://github.com/leanprover-community/mathlib4/blob/048fffa1dbcd080d3058fab41d8c188168595c22/Mathlib/Data/Fintype/Perm.lean#L155",
+          "use": "Proof. Identifies the permutation-group order with the factorial in the Frobenius normalization."
+        },
+        {
+          "module": "TauCeti.RepresentationTheory.Induction.FiniteDimensional.Basic",
+          "declaration": "TauCeti.indFDRep",
+          "revision": "b2350004c40546f72a9ed4f47921b94b9517174e",
+          "url": "https://github.com/TauCetiProject/TauCeti/blob/b2350004c40546f72a9ed4f47921b94b9517174e/TauCeti/RepresentationTheory/Induction/FiniteDimensional/Basic.lean#L360",
+          "use": "Statement and proof. The finite-index induction constructor fixes the actual induced object used in the reviewed model."
+        },
+        {
+          "module": "TauCeti.RepresentationTheory.Symmetric.Specht.Complex",
+          "declaration": "TauCeti.spechtModuleℂ",
+          "revision": "b2350004c40546f72a9ed4f47921b94b9517174e",
+          "url": "https://github.com/TauCetiProject/TauCeti/blob/b2350004c40546f72a9ed4f47921b94b9517174e/TauCeti/RepresentationTheory/Symmetric/Specht/Complex.lean#L92",
+          "use": "Statement and proof. Fixes the actual complexification of the rational Specht module as the Specht object for the Hom or character."
+        },
+        {
+          "module": "TauCeti.RepresentationTheory.CharacterTable.ClassFunction",
+          "declaration": "TauCeti.ClassFunction.ofFDRep",
+          "revision": "b2350004c40546f72a9ed4f47921b94b9517174e",
+          "url": "https://github.com/TauCetiProject/TauCeti/blob/b2350004c40546f72a9ed4f47921b94b9517174e/TauCeti/RepresentationTheory/CharacterTable/ClassFunction.lean#L308",
+          "use": "Statement and proof. Uses the character of the actual finite-dimensional representation as a class function."
+        },
+        {
+          "module": "TauCeti.RepresentationTheory.CharacterTable.Pairing",
+          "declaration": "TauCeti.ClassFunction.characterPairing",
+          "revision": "b2350004c40546f72a9ed4f47921b94b9517174e",
+          "url": "https://github.com/TauCetiProject/TauCeti/blob/b2350004c40546f72a9ed4f47921b94b9517174e/TauCeti/RepresentationTheory/CharacterTable/Pairing.lean#L48",
+          "use": "Statement and proof. Uses the normalized class-function pairing with inversion in the second argument."
+        },
+        {
+          "module": "TauCeti.RingTheory.MvPolynomial.Symmetric.Schur.Basic",
+          "declaration": "TauCeti.schurPoly",
+          "revision": "b2350004c40546f72a9ed4f47921b94b9517174e",
+          "url": "https://github.com/TauCetiProject/TauCeti/blob/b2350004c40546f72a9ed4f47921b94b9517174e/TauCeti/RingTheory/MvPolynomial/Symmetric/Schur/Basic.lean#L380",
+          "use": "Statement and proof. Uses the partition-indexed finite-alphabet Schur polynomial."
+        },
+        {
+          "module": "TauCeti.Data.Fintype.Fiber",
+          "declaration": "Function.exists_perm_of_map_univ_eq",
+          "revision": "b2350004c40546f72a9ed4f47921b94b9517174e",
+          "url": "https://github.com/TauCetiProject/TauCeti/blob/b2350004c40546f72a9ed4f47921b94b9517174e/TauCeti/Data/Fintype/Fiber.lean#L165-L269",
+          "use": "Source for the compiled local foulkesMultisetPerm. Equality of mapped multisets gives equal-size fibres, hence a matching permutation."
+        },
+        {
+          "module": "TauCeti.Data.Fintype.Fiber",
+          "declaration": "Multiset.exists_map_univ_eq",
+          "revision": "b2350004c40546f72a9ed4f47921b94b9517174e",
+          "url": "https://github.com/TauCetiProject/TauCeti/blob/b2350004c40546f72a9ed4f47921b94b9517174e/TauCeti/Data/Fintype/Fiber.lean#L165-L269",
+          "use": "Source for the compiled local foulkesEnumerateMultiset. A multiset of the correct finite cardinality is enumerated by a function from the index type."
+        },
+        {
+          "module": "Mathlib.RepresentationTheory.Intertwining",
+          "declaration": "Representation.Equiv.trans",
+          "revision": "048fffa1dbcd080d3058fab41d8c188168595c22",
+          "url": "https://github.com/leanprover-community/mathlib4/blob/048fffa1dbcd080d3058fab41d8c188168595c22/Mathlib/RepresentationTheory/Intertwining.lean#L431",
+          "use": "Proof. Composes the finite-index induction comparison with the trivial induction equivalence on left cosets."
+        }
+      ],
+      "approach": "The rebuilt proof resolves the earlier direct dependency mismatch. In hχ, indFDRepForgetEquiv on the rank-one trivial H-object composes with indTrivialEquiv on G ⧸ H. Finite G gives finite index and a finite coset carrier. FDRep.character_ρ identifies the carried character, and Representation.char_iso followed by char_ofMulAction yields the fixed-coset count at each p. The retained cycle-coefficient and Burnside argument then identifies the diagonal coset–colouring orbits with nested multiset content. The statement has no planned endpoint references, and the compiled proof boundary has no project suppliers. FoulkesPermutationModule was a scheduling edge because the earlier route considered transporting the block-partition action. The proof works with the cosets directly. The previous direct call to TrivialInductionCosetPermutation is absent from the rebuilt proof and its reachable local support. The source and object hashes match the native compile receipt. The fresh axiom check reports propext, Classical.choice and Quot.sound. file:///home/lazyinspirit/Projects/foulkes-parabolic-lean/formalization-three-row/FoulkesThreeRow/FoulkesFrobeniusCharacteristic.lean#L353 file:///home/lazyinspirit/Projects/foulkes-parabolic-lean/formalization-three-row/evidence/FoulkesFrobeniusCharacteristic-compile.json",
+      "proofHash": "3aeca3cd38b9b88fd6fb20c137d75949c5062458bcd6a939b1ff8591cac86bde"
+    },
+    {
+      "id": "ThirdWeightPolynomials",
+      "deps": [
+        "FoulkesFrobeniusCharacteristic"
+      ],
+      "available": [
+        {
+          "module": "Mathlib.Algebra.Polynomial.Basic",
+          "declaration": "Polynomial.coeff_monomial_apply",
+          "revision": "048fffa1dbcd080d3058fab41d8c188168595c22",
+          "url": "https://github.com/leanprover-community/mathlib4/blob/048fffa1dbcd080d3058fab41d8c188168595c22/Mathlib/Algebra/Polynomial/Basic.lean#L500",
+          "use": "Proof. Reads the finite summand at its single matching degree."
+        },
+        {
+          "module": "Mathlib.Algebra.Polynomial.Coeff",
+          "declaration": "Polynomial.lcoeff_apply",
+          "revision": "048fffa1dbcd080d3058fab41d8c188168595c22",
+          "url": "https://github.com/leanprover-community/mathlib4/blob/048fffa1dbcd080d3058fab41d8c188168595c22/Mathlib/Algebra/Polynomial/Coeff.lean#L76",
+          "use": "Proof. Identifies application of the linear coefficient map with ordinary coefficient extraction."
+        },
+        {
+          "module": "TauCeti.RepresentationTheory.Induction.FiniteDimensional.Basic",
+          "declaration": "TauCeti.indFDRep",
+          "revision": "b2350004c40546f72a9ed4f47921b94b9517174e",
+          "url": "https://github.com/TauCetiProject/TauCeti/blob/b2350004c40546f72a9ed4f47921b94b9517174e/TauCeti/RepresentationTheory/Induction/FiniteDimensional/Basic.lean#L360",
+          "use": "Statement and proof. The finite-index induction constructor fixes the actual induced object used in the reviewed model."
+        },
+        {
+          "module": "TauCeti.RepresentationTheory.Symmetric.Specht.Complex",
+          "declaration": "TauCeti.spechtModuleℂ",
+          "revision": "b2350004c40546f72a9ed4f47921b94b9517174e",
+          "url": "https://github.com/TauCetiProject/TauCeti/blob/b2350004c40546f72a9ed4f47921b94b9517174e/TauCeti/RepresentationTheory/Symmetric/Specht/Complex.lean#L92",
+          "use": "Statement and proof. Fixes the actual complexification of the rational Specht module as the Specht object for the Hom or character."
+        },
+        {
+          "module": "TauCeti.GroupTheory.Perm.WreathProduct.Basic",
+          "declaration": "TauCeti.WreathProduct.imprimitiveToPerm",
+          "revision": "b2350004c40546f72a9ed4f47921b94b9517174e",
+          "url": "https://github.com/TauCetiProject/TauCeti/blob/b2350004c40546f72a9ed4f47921b94b9517174e/TauCeti/GroupTheory/Perm/WreathProduct/Basic.lean#L383",
+          "use": "Statement and proof. Fixes the imprimitive action on block position and payload, whose transported range is the inducing subgroup."
+        },
+        {
+          "module": "TauCeti.RepresentationTheory.CharacterTable.ClassFunction",
+          "declaration": "TauCeti.ClassFunction.ofFDRep",
+          "revision": "b2350004c40546f72a9ed4f47921b94b9517174e",
+          "url": "https://github.com/TauCetiProject/TauCeti/blob/b2350004c40546f72a9ed4f47921b94b9517174e/TauCeti/RepresentationTheory/CharacterTable/ClassFunction.lean#L308",
+          "use": "Statement and proof. Uses the character of the actual finite-dimensional representation as a class function."
+        },
+        {
+          "module": "TauCeti.RepresentationTheory.CharacterTable.Pairing",
+          "declaration": "TauCeti.ClassFunction.characterPairing",
+          "revision": "b2350004c40546f72a9ed4f47921b94b9517174e",
+          "url": "https://github.com/TauCetiProject/TauCeti/blob/b2350004c40546f72a9ed4f47921b94b9517174e/TauCeti/RepresentationTheory/CharacterTable/Pairing.lean#L48",
+          "use": "Statement and proof. Uses the normalized class-function pairing with inversion in the second argument."
+        },
+        {
+          "module": "TauCeti.RingTheory.MvPolynomial.Symmetric.Schur.Basic",
+          "declaration": "TauCeti.schurPoly",
+          "revision": "b2350004c40546f72a9ed4f47921b94b9517174e",
+          "url": "https://github.com/TauCetiProject/TauCeti/blob/b2350004c40546f72a9ed4f47921b94b9517174e/TauCeti/RingTheory/MvPolynomial/Symmetric/Schur/Basic.lean#L380",
+          "use": "Statement and proof. Uses the partition-indexed finite-alphabet Schur polynomial."
+        },
+        {
+          "module": "Mathlib.RingTheory.MvPolynomial.Symmetric.Defs",
+          "declaration": "MvPolynomial.hsymm",
+          "revision": "048fffa1dbcd080d3058fab41d8c188168595c22",
+          "url": "https://github.com/leanprover-community/mathlib4/blob/048fffa1dbcd080d3058fab41d8c188168595c22/Mathlib/RingTheory/MvPolynomial/Symmetric/Defs.lean#L311",
+          "use": "Statement and proof. The complete homogeneous polynomial is the outer sum over symmetric powers used in the nested evaluation."
+        }
+      ],
+      "approach": "FoulkesFrobeniusCharacteristic supplies the first conjunct for the actual characteristic and nested evaluation. A local finite sum of monomials supplies the guarded coefficient identity, including signed weights outside the degree range. The reviewed statement uses local definitions and upstream model constants. The listed project suppliers occur in the proof. The source and object hashes match the native compile receipt. The fresh axiom check reports propext, Classical.choice and Quot.sound. file:///home/lazyinspirit/Projects/foulkes-parabolic-lean/formalization-three-row/FoulkesThreeRow/ThirdWeightPolynomials.lean#L17 file:///home/lazyinspirit/Projects/foulkes-parabolic-lean/formalization-three-row/evidence/ThirdWeightPolynomials-compile.json",
+      "proofHash": "9b652af9649d157423b98d27385062517f5e1b125dfe50d1380a90e3d270f3a0"
+    },
+    {
+      "id": "UnorderedIntersectionTripleWeights",
+      "deps": [
+        "MackeyDoubleCosetMultiplicity",
+        "ParabolicIntersectionMatrices"
+      ],
+      "available": [
+        {
+          "module": "TauCeti.RingTheory.MvPolynomial.Symmetric.PowerSum.Basic",
+          "declaration": "TauCeti.coeff_psumPart_partition",
+          "revision": "b2350004c40546f72a9ed4f47921b94b9517174e",
+          "url": "https://github.com/TauCetiProject/TauCeti/blob/b2350004c40546f72a9ed4f47921b94b9517174e/TauCeti/RingTheory/MvPolynomial/Symmetric/PowerSum/Basic.lean#L173",
+          "use": "Proof. Identifies a cycle-power-sum coefficient with the cardinality of fixed colourings of prescribed content."
+        },
+        {
+          "module": "TauCeti.GroupTheory.Perm.FiberSubgroup",
+          "declaration": "TauCeti.card_fixedPoints_quotient_fiberSubgroup",
+          "revision": "b2350004c40546f72a9ed4f47921b94b9517174e",
+          "url": "https://github.com/TauCetiProject/TauCeti/blob/b2350004c40546f72a9ed4f47921b94b9517174e/TauCeti/GroupTheory/Perm/FiberSubgroup.lean#L364",
+          "use": "Proof. Identifies fixed colour cosets with invariant colourings having the prescribed ordered sizes."
+        },
+        {
+          "module": "TauCeti.RepresentationTheory.Induction.Permutation",
+          "declaration": "TauCeti.char_ofMulAction",
+          "revision": "b2350004c40546f72a9ed4f47921b94b9517174e",
+          "url": "https://github.com/TauCetiProject/TauCeti/blob/b2350004c40546f72a9ed4f47921b94b9517174e/TauCeti/RepresentationTheory/Induction/Permutation.lean#L422",
+          "use": "Proof. For a finite permutation action it identifies the character with the cast of the fixed-subtype cardinality."
+        },
+        {
+          "module": "TauCeti.RepresentationTheory.CharacterTable.Pairing",
+          "declaration": "TauCeti.ClassFunction.characterPairing_symm",
+          "revision": "b2350004c40546f72a9ed4f47921b94b9517174e",
+          "url": "https://github.com/TauCetiProject/TauCeti/blob/b2350004c40546f72a9ed4f47921b94b9517174e/TauCeti/RepresentationTheory/CharacterTable/Pairing.lean#L74",
+          "use": "Proof. Changes the pairing orientation where the proof needs the reversed arguments."
+        },
+        {
+          "module": "TauCeti.RepresentationTheory.Symmetric.FrobeniusCharacteristic",
+          "declaration": "TauCeti.sum_characterPairing_smul_schurPoly",
+          "revision": "b2350004c40546f72a9ed4f47921b94b9517174e",
+          "url": "https://github.com/TauCetiProject/TauCeti/blob/b2350004c40546f72a9ed4f47921b94b9517174e/TauCeti/RepresentationTheory/Symmetric/FrobeniusCharacteristic.lean#L227",
+          "use": "Proof. Gives the normalized cycle expansion of the Schur sum for the actual finite alphabet."
+        },
+        {
+          "module": "TauCeti.RepresentationTheory.CharacterTable.Pairing",
+          "declaration": "TauCeti.ClassFunction.characterPairing_ofFDRep",
+          "revision": "b2350004c40546f72a9ed4f47921b94b9517174e",
+          "url": "https://github.com/TauCetiProject/TauCeti/blob/b2350004c40546f72a9ed4f47921b94b9517174e/TauCeti/RepresentationTheory/CharacterTable/Pairing.lean#L163",
+          "use": "Proof. Expands the pairing as the normalized finite character sum."
+        },
+        {
+          "module": "TauCeti.GroupTheory.Perm.FiberSubgroup",
+          "declaration": "TauCeti.exists_forall_card_filter_eq",
+          "revision": "b2350004c40546f72a9ed4f47921b94b9517174e",
+          "url": "https://github.com/TauCetiProject/TauCeti/blob/b2350004c40546f72a9ed4f47921b94b9517174e/TauCeti/GroupTheory/Perm/FiberSubgroup.lean#L399",
+          "use": "Proof. Builds a colour map whose prescribed fibre sizes sum to the carrier cardinality."
+        },
+        {
+          "module": "TauCeti.GroupTheory.Perm.Basic",
+          "declaration": "TauCeti.card_filter_comp_perm",
+          "revision": "b2350004c40546f72a9ed4f47921b94b9517174e",
+          "url": "https://github.com/TauCetiProject/TauCeti/blob/b2350004c40546f72a9ed4f47921b94b9517174e/TauCeti/GroupTheory/Perm/Basic.lean#L461-L466",
+          "use": "Proof. Preserves the fibre multiplicities when the column indices are permuted."
+        },
+        {
+          "module": "TauCeti.RepresentationTheory.CharacterTable.ClassFunction",
+          "declaration": "TauCeti.ClassFunction.ofFDRep_eq_ofCharacter",
+          "revision": "b2350004c40546f72a9ed4f47921b94b9517174e",
+          "url": "https://github.com/TauCetiProject/TauCeti/blob/b2350004c40546f72a9ed4f47921b94b9517174e/TauCeti/RepresentationTheory/CharacterTable/ClassFunction.lean#L307-L319",
+          "use": "Proof. Identifies the bundled Specht class function with the one in the cycle formula."
+        },
+        {
+          "module": "TauCeti.RepresentationTheory.CharacterTable.ClassFunction",
+          "declaration": "TauCeti.ClassFunction.ofFDRep_apply",
+          "revision": "b2350004c40546f72a9ed4f47921b94b9517174e",
+          "url": "https://github.com/TauCetiProject/TauCeti/blob/b2350004c40546f72a9ed4f47921b94b9517174e/TauCeti/RepresentationTheory/CharacterTable/ClassFunction.lean#L307-L319",
+          "use": "Proof. Evaluates the class function of the bundled representation at the given permutation."
+        },
+        {
+          "module": "TauCeti.RepresentationTheory.FDRep.Basic",
+          "declaration": "FDRep.character_of",
+          "revision": "b2350004c40546f72a9ed4f47921b94b9517174e",
+          "url": "https://github.com/TauCetiProject/TauCeti/blob/b2350004c40546f72a9ed4f47921b94b9517174e/TauCeti/RepresentationTheory/FDRep/Basic.lean#L248-L252",
+          "use": "Proof. Identifies the character of the bundled permutation representation with its defining character."
+        },
+        {
+          "module": "TauCeti.RepresentationTheory.Induction.FiniteDimensional.Basic",
+          "declaration": "TauCeti.indFDRep",
+          "revision": "b2350004c40546f72a9ed4f47921b94b9517174e",
+          "url": "https://github.com/TauCetiProject/TauCeti/blob/b2350004c40546f72a9ed4f47921b94b9517174e/TauCeti/RepresentationTheory/Induction/FiniteDimensional/Basic.lean#L360",
+          "use": "Statement and proof. The finite-index induction constructor fixes the actual induced object used in the reviewed model."
+        },
+        {
+          "module": "TauCeti.RepresentationTheory.Symmetric.Specht.Complex",
+          "declaration": "TauCeti.spechtModuleℂ",
+          "revision": "b2350004c40546f72a9ed4f47921b94b9517174e",
+          "url": "https://github.com/TauCetiProject/TauCeti/blob/b2350004c40546f72a9ed4f47921b94b9517174e/TauCeti/RepresentationTheory/Symmetric/Specht/Complex.lean#L92",
+          "use": "Statement and proof. Fixes the actual complexification of the rational Specht module as the Specht object for the Hom or character."
+        },
+        {
+          "module": "TauCeti.GroupTheory.Perm.WreathProduct.Basic",
+          "declaration": "TauCeti.WreathProduct.imprimitiveToPerm",
+          "revision": "b2350004c40546f72a9ed4f47921b94b9517174e",
+          "url": "https://github.com/TauCetiProject/TauCeti/blob/b2350004c40546f72a9ed4f47921b94b9517174e/TauCeti/GroupTheory/Perm/WreathProduct/Basic.lean#L383",
+          "use": "Statement and proof. Fixes the imprimitive action on block position and payload, whose transported range is the inducing subgroup."
+        },
+        {
+          "module": "TauCeti.RepresentationTheory.CharacterTable.ClassFunction",
+          "declaration": "TauCeti.ClassFunction.ofFDRep",
+          "revision": "b2350004c40546f72a9ed4f47921b94b9517174e",
+          "url": "https://github.com/TauCetiProject/TauCeti/blob/b2350004c40546f72a9ed4f47921b94b9517174e/TauCeti/RepresentationTheory/CharacterTable/ClassFunction.lean#L308",
+          "use": "Statement and proof. Uses the character of the actual finite-dimensional representation as a class function."
+        },
+        {
+          "module": "TauCeti.RepresentationTheory.CharacterTable.Pairing",
+          "declaration": "TauCeti.ClassFunction.characterPairing",
+          "revision": "b2350004c40546f72a9ed4f47921b94b9517174e",
+          "url": "https://github.com/TauCetiProject/TauCeti/blob/b2350004c40546f72a9ed4f47921b94b9517174e/TauCeti/RepresentationTheory/CharacterTable/Pairing.lean#L48",
+          "use": "Statement and proof. Uses the normalized class-function pairing with inversion in the second argument."
+        },
+        {
+          "module": "TauCeti.RingTheory.MvPolynomial.Symmetric.Schur.Basic",
+          "declaration": "TauCeti.schurPoly",
+          "revision": "b2350004c40546f72a9ed4f47921b94b9517174e",
+          "url": "https://github.com/TauCetiProject/TauCeti/blob/b2350004c40546f72a9ed4f47921b94b9517174e/TauCeti/RingTheory/MvPolynomial/Symmetric/Schur/Basic.lean#L380",
+          "use": "Statement and proof. Uses the partition-indexed finite-alphabet Schur polynomial."
+        },
+        {
+          "module": "TauCeti.GroupTheory.Perm.FiberSubgroup",
+          "declaration": "TauCeti.fiberSubgroup",
+          "revision": "b2350004c40546f72a9ed4f47921b94b9517174e",
+          "url": "https://github.com/TauCetiProject/TauCeti/blob/b2350004c40546f72a9ed4f47921b94b9517174e/TauCeti/GroupTheory/Perm/FiberSubgroup.lean#L64",
+          "use": "Proof. Defines the subgroup preserving the individual fibres of the given map."
+        },
+        {
+          "module": "Mathlib.RingTheory.MvPolynomial.Symmetric.Defs",
+          "declaration": "MvPolynomial.psumPart",
+          "revision": "048fffa1dbcd080d3058fab41d8c188168595c22",
+          "url": "https://github.com/leanprover-community/mathlib4/blob/048fffa1dbcd080d3058fab41d8c188168595c22/Mathlib/RingTheory/MvPolynomial/Symmetric/Defs.lean#L354",
+          "use": "Proof. Provides the cycle-type power-sum product used in the characteristic average."
+        },
+        {
+          "module": "Mathlib.GroupTheory.DoubleCoset",
+          "declaration": "DoubleCoset.Quotient",
+          "revision": "048fffa1dbcd080d3058fab41d8c188168595c22",
+          "url": "https://github.com/leanprover-community/mathlib4/blob/048fffa1dbcd080d3058fab41d8c188168595c22/Mathlib/GroupTheory/DoubleCoset.lean#L79",
+          "use": "Proof. Defines the quotient by the stated left and right subgroups."
+        }
+      ],
+      "approach": "The proof constructs prescribed colour fibres for nonnegative signed exponents, uses the cycle average to obtain the colour-coset character pairing, then calls MackeyDoubleCosetMultiplicity and ParabolicIntersectionMatrices. It identifies unordered ordered-margin matrices with multisets of triples and handles negative exponents by emptiness. ThirdWeightPolynomials is surplus because the cycle average yields the required monomial coefficient directly. The reviewed statement uses local definitions and upstream model constants. The listed project suppliers occur in the proof. The source and object hashes match the native compile receipt. The fresh axiom check reports propext, Classical.choice and Quot.sound. file:///home/lazyinspirit/Projects/foulkes-parabolic-lean/formalization-three-row/FoulkesThreeRow/UnorderedIntersectionTripleWeights.lean#L206 file:///home/lazyinspirit/Projects/foulkes-parabolic-lean/formalization-three-row/evidence/UnorderedIntersectionTripleWeights-compile.json",
+      "proofHash": "1530ee3860a7aeba099e6e0b5632bdec776310c6fdb79b8b8529a68adc91f6d1"
+    },
+    {
+      "id": "SixTermWeylExpansion",
+      "deps": [],
+      "available": [
+        {
+          "module": "TauCeti.RepresentationTheory.CharacterTable.Pairing",
+          "declaration": "TauCeti.ClassFunction.characterPairing_ofFDRep_eq_finrank",
+          "revision": "b2350004c40546f72a9ed4f47921b94b9517174e",
+          "url": "https://github.com/TauCetiProject/TauCeti/blob/b2350004c40546f72a9ed4f47921b94b9517174e/TauCeti/RepresentationTheory/CharacterTable/Pairing.lean#L234",
+          "use": "Proof. For finite group with invertible order, evaluates pairing(V,W) as the cast of finrank Hom(W,V)."
+        },
+        {
+          "module": "TauCeti.RepresentationTheory.CharacterTable.Pairing",
+          "declaration": "TauCeti.ClassFunction.characterPairing_symm",
+          "revision": "b2350004c40546f72a9ed4f47921b94b9517174e",
+          "url": "https://github.com/TauCetiProject/TauCeti/blob/b2350004c40546f72a9ed4f47921b94b9517174e/TauCeti/RepresentationTheory/CharacterTable/Pairing.lean#L74",
+          "use": "Proof. Changes the pairing orientation where the proof needs the reversed arguments."
+        },
+        {
+          "module": "TauCeti.RingTheory.MvPolynomial.Symmetric.Alternant",
+          "declaration": "TauCeti.coeff_alternant",
+          "revision": "b2350004c40546f72a9ed4f47921b94b9517174e",
+          "url": "https://github.com/TauCetiProject/TauCeti/blob/b2350004c40546f72a9ed4f47921b94b9517174e/TauCeti/RingTheory/MvPolynomial/Symmetric/Alternant.lean#L114",
+          "use": "Proof. Reads the signed coefficient of a specified exponent vector in an alternant."
+        },
+        {
+          "module": "TauCeti.Combinatorics.Young.BetaNumbers",
+          "declaration": "YoungDiagram.eq_of_betaNumber_eq",
+          "revision": "b2350004c40546f72a9ed4f47921b94b9517174e",
+          "url": "https://github.com/TauCetiProject/TauCeti/blob/b2350004c40546f72a9ed4f47921b94b9517174e/TauCeti/Combinatorics/Young/BetaNumbers.lean#L99",
+          "use": "Proof. Identifies the only height-bounded diagram matching the extracted exponent vector."
+        },
+        {
+          "module": "TauCeti.Combinatorics.Young.BetaNumbers",
+          "declaration": "YoungDiagram.strictAnti_betaNumber",
+          "revision": "b2350004c40546f72a9ed4f47921b94b9517174e",
+          "url": "https://github.com/TauCetiProject/TauCeti/blob/b2350004c40546f72a9ed4f47921b94b9517174e/TauCeti/Combinatorics/Young/BetaNumbers.lean#L110",
+          "use": "Proof. Makes the dominant beta-number exponent vector strictly decreasing."
+        },
+        {
+          "module": "Mathlib.Combinatorics.Enumerative.Partition.Basic",
+          "declaration": "Nat.Partition.ofSums",
+          "revision": "048fffa1dbcd080d3058fab41d8c188168595c22",
+          "url": "https://github.com/leanprover-community/mathlib4/blob/048fffa1dbcd080d3058fab41d8c188168595c22/Mathlib/Combinatorics/Enumerative/Partition/Basic.lean#L87",
+          "use": "Statement and proof. Constructs the fixed-size partition from the prescribed multiset after filtering zeros."
+        },
+        {
+          "module": "TauCeti.RingTheory.MvPolynomial.Symmetric.Schur.Basic",
+          "declaration": "TauCeti.schurPoly",
+          "revision": "b2350004c40546f72a9ed4f47921b94b9517174e",
+          "url": "https://github.com/TauCetiProject/TauCeti/blob/b2350004c40546f72a9ed4f47921b94b9517174e/TauCeti/RingTheory/MvPolynomial/Symmetric/Schur/Basic.lean#L380-L483",
+          "use": "Statement and proof. Uses the partition-indexed finite-alphabet Schur polynomial."
+        },
+        {
+          "module": "TauCeti.RingTheory.MvPolynomial.Symmetric.Schur.Basic",
+          "declaration": "TauCeti.schurPoly_eq_rename",
+          "revision": "b2350004c40546f72a9ed4f47921b94b9517174e",
+          "url": "https://github.com/TauCetiProject/TauCeti/blob/b2350004c40546f72a9ed4f47921b94b9517174e/TauCeti/RingTheory/MvPolynomial/Symmetric/Schur/Basic.lean#L388",
+          "use": "Proof. Relates the partition-indexed Schur to the diagram polynomial."
+        },
+        {
+          "module": "TauCeti.RingTheory.MvPolynomial.Symmetric.Schur.Basic",
+          "declaration": "TauCeti.schurPoly_eq_zero_of_card_lt",
+          "revision": "b2350004c40546f72a9ed4f47921b94b9517174e",
+          "url": "https://github.com/TauCetiProject/TauCeti/blob/b2350004c40546f72a9ed4f47921b94b9517174e/TauCeti/RingTheory/MvPolynomial/Symmetric/Schur/Basic.lean#L480",
+          "use": "Proof. Kills the Schur polynomials with more parts than variables."
+        },
+        {
+          "module": "TauCeti.RingTheory.MvPolynomial.Symmetric.Schur.Symmetric",
+          "declaration": "TauCeti.rename_diagramSchurPoly",
+          "revision": "b2350004c40546f72a9ed4f47921b94b9517174e",
+          "url": "https://github.com/TauCetiProject/TauCeti/blob/b2350004c40546f72a9ed4f47921b94b9517174e/TauCeti/RingTheory/MvPolynomial/Symmetric/Schur/Symmetric.lean#L161",
+          "use": "Proof. Eliminates the choice of equivalence between the finite index alphabets."
+        },
+        {
+          "module": "TauCeti.RingTheory.MvPolynomial.Symmetric.Schur.Bialternant",
+          "declaration": "TauCeti.diagramSchurPoly_mul_alternant",
+          "revision": "b2350004c40546f72a9ed4f47921b94b9517174e",
+          "url": "https://github.com/TauCetiProject/TauCeti/blob/b2350004c40546f72a9ed4f47921b94b9517174e/TauCeti/RingTheory/MvPolynomial/Symmetric/Schur/Bialternant.lean#L273",
+          "use": "Proof. Under the diagram height bound, converts the Schur times staircase alternant to the beta-number alternant in literal variable order."
+        },
+        {
+          "module": "TauCeti.Combinatorics.Young.Partitions",
+          "declaration": "YoungDiagram.rowLen_ofPartition",
+          "revision": "b2350004c40546f72a9ed4f47921b94b9517174e",
+          "url": "https://github.com/TauCetiProject/TauCeti/blob/b2350004c40546f72a9ed4f47921b94b9517174e/TauCeti/Combinatorics/Young/Partitions.lean#L48",
+          "use": "Proof. Reads the three row lengths from the sorted multiset of parts."
+        },
+        {
+          "module": "TauCeti.Combinatorics.Young.Partitions",
+          "declaration": "YoungDiagram.colLen_zero_ofPartition",
+          "revision": "b2350004c40546f72a9ed4f47921b94b9517174e",
+          "url": "https://github.com/TauCetiProject/TauCeti/blob/b2350004c40546f72a9ed4f47921b94b9517174e/TauCeti/Combinatorics/Young/Partitions.lean#L55",
+          "use": "Proof. Relates the diagram height to the part count."
+        },
+        {
+          "module": "TauCeti.Combinatorics.Young.Partitions",
+          "declaration": "YoungDiagram.ofPartition_injective",
+          "revision": "b2350004c40546f72a9ed4f47921b94b9517174e",
+          "url": "https://github.com/TauCetiProject/TauCeti/blob/b2350004c40546f72a9ed4f47921b94b9517174e/TauCeti/Combinatorics/Young/Partitions.lean#L48-L76",
+          "use": "Proof. Transports equality of the Young diagrams back to equality of partitions of the fixed integer."
+        },
+        {
+          "module": "TauCeti.RingTheory.MvPolynomial.Symmetric.Alternant",
+          "declaration": "TauCeti.alternant_eq_sum",
+          "revision": "b2350004c40546f72a9ed4f47921b94b9517174e",
+          "url": "https://github.com/TauCetiProject/TauCeti/blob/b2350004c40546f72a9ed4f47921b94b9517174e/TauCeti/RingTheory/MvPolynomial/Symmetric/Alternant.lean#L105-L111",
+          "use": "Proof. Expands the signed alternant into permutation monomials."
+        },
+        {
+          "module": "Mathlib.Algebra.MvPolynomial.Basic",
+          "declaration": "MvPolynomial.coeff_mul_monomial'",
+          "revision": "048fffa1dbcd080d3058fab41d8c188168595c22",
+          "url": "https://github.com/leanprover-community/mathlib4/blob/048fffa1dbcd080d3058fab41d8c188168595c22/Mathlib/Algebra/MvPolynomial/Basic.lean#L717",
+          "use": "Proof. Reads the resulting coefficient with a coordinatewise exponent guard and exact subtraction."
+        },
+        {
+          "module": "TauCeti.RingTheory.MvPolynomial.Symmetric.Alternant",
+          "declaration": "TauCeti.alternant",
+          "revision": "b2350004c40546f72a9ed4f47921b94b9517174e",
+          "url": "https://github.com/TauCetiProject/TauCeti/blob/b2350004c40546f72a9ed4f47921b94b9517174e/TauCeti/RingTheory/MvPolynomial/Symmetric/Alternant.lean#L96",
+          "use": "Statement and proof. Fixes the signed alternant associated with the staircase exponent vector."
+        },
+        {
+          "module": "TauCeti.RepresentationTheory.Induction.FiniteDimensional.Basic",
+          "declaration": "TauCeti.indFDRep",
+          "revision": "b2350004c40546f72a9ed4f47921b94b9517174e",
+          "url": "https://github.com/TauCetiProject/TauCeti/blob/b2350004c40546f72a9ed4f47921b94b9517174e/TauCeti/RepresentationTheory/Induction/FiniteDimensional/Basic.lean#L360",
+          "use": "Statement and proof. The finite-index induction constructor fixes the actual induced object used in the reviewed model."
+        },
+        {
+          "module": "TauCeti.RepresentationTheory.Symmetric.Specht.Complex",
+          "declaration": "TauCeti.spechtModuleℂ",
+          "revision": "b2350004c40546f72a9ed4f47921b94b9517174e",
+          "url": "https://github.com/TauCetiProject/TauCeti/blob/b2350004c40546f72a9ed4f47921b94b9517174e/TauCeti/RepresentationTheory/Symmetric/Specht/Complex.lean#L92",
+          "use": "Statement and proof. Fixes the actual complexification of the rational Specht module as the Specht object for the Hom or character."
+        },
+        {
+          "module": "TauCeti.GroupTheory.Perm.WreathProduct.Basic",
+          "declaration": "TauCeti.WreathProduct.imprimitiveToPerm",
+          "revision": "b2350004c40546f72a9ed4f47921b94b9517174e",
+          "url": "https://github.com/TauCetiProject/TauCeti/blob/b2350004c40546f72a9ed4f47921b94b9517174e/TauCeti/GroupTheory/Perm/WreathProduct/Basic.lean#L383",
+          "use": "Statement and proof. Fixes the imprimitive action on block position and payload, whose transported range is the inducing subgroup."
+        },
+        {
+          "module": "TauCeti.RepresentationTheory.CharacterTable.ClassFunction",
+          "declaration": "TauCeti.ClassFunction.ofFDRep",
+          "revision": "b2350004c40546f72a9ed4f47921b94b9517174e",
+          "url": "https://github.com/TauCetiProject/TauCeti/blob/b2350004c40546f72a9ed4f47921b94b9517174e/TauCeti/RepresentationTheory/CharacterTable/ClassFunction.lean#L308",
+          "use": "Statement and proof. Uses the character of the actual finite-dimensional representation as a class function."
+        },
+        {
+          "module": "TauCeti.RepresentationTheory.CharacterTable.Pairing",
+          "declaration": "TauCeti.ClassFunction.characterPairing",
+          "revision": "b2350004c40546f72a9ed4f47921b94b9517174e",
+          "url": "https://github.com/TauCetiProject/TauCeti/blob/b2350004c40546f72a9ed4f47921b94b9517174e/TauCeti/RepresentationTheory/CharacterTable/Pairing.lean#L48",
+          "use": "Statement and proof. Uses the normalized class-function pairing with inversion in the second argument."
+        }
+      ],
+      "approach": "The proof extracts the exact dominant beta-number coefficient from the Fin 3 bialternant using partition row lengths and strict order. It expands the staircase alternant by its signed permutations and evaluates the six terms. Character pairing symmetry and the reverse Hom orientation recover the actual Specht Hom dimension. The compiled proof uses this direct Fin 3 extraction, so FoulkesPermutationModule, ThirdWeightPolynomials and ThreeVariableSchurSpecialization are surplus. The reviewed type already defines the induced representation, weights and characteristic it needs. The reviewed statement uses local definitions and upstream model constants. The proof uses local helpers and upstream declarations. The source and object hashes match the native compile receipt. The fresh axiom check reports propext, Classical.choice and Quot.sound. file:///home/lazyinspirit/Projects/foulkes-parabolic-lean/formalization-three-row/FoulkesThreeRow/SixTermWeylExpansion.lean#L241 file:///home/lazyinspirit/Projects/foulkes-parabolic-lean/formalization-three-row/evidence/SixTermWeylExpansion-compile.json",
+      "proofHash": "43bbc240da7d143890e7067ec4bb0311f229fe641023509fdeaea9202678f102"
+    },
+    {
+      "id": "UnorderedCoordinatePairGeneratingFunction",
+      "deps": [
+        "GaussianRectangleEnumeration"
+      ],
+      "available": [
+        {
+          "module": "Mathlib.Data.Sym.Basic",
+          "declaration": "Sym.card_coe",
+          "revision": "048fffa1dbcd080d3058fab41d8c188168595c22",
+          "url": "https://github.com/leanprover-community/mathlib4/blob/048fffa1dbcd080d3058fab41d8c188168595c22/Mathlib/Data/Sym/Basic.lean#L146",
+          "use": "Proof. The underlying symmetric-power multiset has exactly the specified cardinality."
+        },
+        {
+          "module": "Mathlib.Data.Sym.Basic",
+          "declaration": "Sym.equivCongr",
+          "revision": "048fffa1dbcd080d3058fab41d8c188168595c22",
+          "url": "https://github.com/leanprover-community/mathlib4/blob/048fffa1dbcd080d3058fab41d8c188168595c22/Mathlib/Data/Sym/Basic.lean#L392",
+          "use": "Proof. Transports the symmetric-power multiset along the proved coordinate equivalence."
+        },
+        {
+          "module": "Mathlib.Data.Multiset.Filter",
+          "declaration": "Multiset.filter_add_not",
+          "revision": "048fffa1dbcd080d3058fab41d8c188168595c22",
+          "url": "https://github.com/leanprover-community/mathlib4/blob/048fffa1dbcd080d3058fab41d8c188168595c22/Mathlib/Data/Multiset/Filter.lean#L148",
+          "use": "Proof. Splits a multiset into the selected grade and its complement."
+        },
+        {
+          "module": "Mathlib.Algebra.Polynomial.Coeff",
+          "declaration": "Polynomial.coeff_X_pow",
+          "revision": "048fffa1dbcd080d3058fab41d8c188168595c22",
+          "url": "https://github.com/leanprover-community/mathlib4/blob/048fffa1dbcd080d3058fab41d8c188168595c22/Mathlib/Algebra/Polynomial/Coeff.lean#L170",
+          "use": "Proof. Reads the exact monomial-degree indicator."
+        },
+        {
+          "module": "Mathlib.Combinatorics.Enumerative.Partition.Basic",
+          "declaration": "Nat.Partition.ofSums",
+          "revision": "048fffa1dbcd080d3058fab41d8c188168595c22",
+          "url": "https://github.com/leanprover-community/mathlib4/blob/048fffa1dbcd080d3058fab41d8c188168595c22/Mathlib/Combinatorics/Enumerative/Partition/Basic.lean#L87",
+          "use": "Proof. Constructs the fixed-size partition from the prescribed multiset after filtering zeros."
+        },
+        {
+          "module": "Mathlib.Algebra.Polynomial.Coeff",
+          "declaration": "Polynomial.finsetSum_coeff",
+          "revision": "048fffa1dbcd080d3058fab41d8c188168595c22",
+          "url": "https://github.com/leanprover-community/mathlib4/blob/048fffa1dbcd080d3058fab41d8c188168595c22/Mathlib/Algebra/Polynomial/Coeff.lean#L79",
+          "use": "Proof. Distributes a coefficient over the finite sum."
+        }
+      ],
+      "approach": "GaussianRectangleEnumeration.2 supplies the padded-rectangle weight sums and the weak-pair Gaussian. Local multiset splittings distinguish one grade-two entry from two grade-one entries, identify the unique sorted pair, and preserve the diagonal contribution. UnorderedIntersectionTripleWeights is surplus because this proof computes finite triple sums without a representation-theoretic weight input. The reviewed statement uses local definitions and upstream model constants. The listed project suppliers occur in the proof. The source and object hashes match the native compile receipt. The fresh axiom check reports propext, Classical.choice and Quot.sound. file:///home/lazyinspirit/Projects/foulkes-parabolic-lean/formalization-three-row/FoulkesThreeRow/UnorderedCoordinatePairGeneratingFunction.lean#L630 file:///home/lazyinspirit/Projects/foulkes-parabolic-lean/formalization-three-row/evidence/UnorderedCoordinatePairGeneratingFunction-compile.json",
+      "proofHash": "6e04fccfc86daaf042e912964cfedb74e3476f81da5fadbdbfa4f6ece10c66ad"
+    },
+    {
+      "id": "WeylAlternation",
+      "deps": [
+        "SixTermWeylExpansion",
+        "ThirdWeightPolynomials"
+      ],
+      "available": [
+        {
+          "module": "Mathlib.Algebra.Polynomial.Basic",
+          "declaration": "Polynomial.coeff_sub",
+          "revision": "048fffa1dbcd080d3058fab41d8c188168595c22",
+          "url": "https://github.com/leanprover-community/mathlib4/blob/048fffa1dbcd080d3058fab41d8c188168595c22/Mathlib/Algebra/Polynomial/Basic.lean#L984",
+          "use": "Proof. Converts polynomial subtraction into subtraction of coefficients."
+        },
+        {
+          "module": "Mathlib.Algebra.Polynomial.Coeff",
+          "declaration": "Polynomial.coeff_X_mul",
+          "revision": "048fffa1dbcd080d3058fab41d8c188168595c22",
+          "url": "https://github.com/leanprover-community/mathlib4/blob/048fffa1dbcd080d3058fab41d8c188168595c22/Mathlib/Algebra/Polynomial/Coeff.lean#L240",
+          "use": "Proof. Reads the coefficient at a successor of X times a polynomial."
+        },
+        {
+          "module": "Mathlib.Algebra.Polynomial.Coeff",
+          "declaration": "Polynomial.coeff_X_pow_mul'",
+          "revision": "048fffa1dbcd080d3058fab41d8c188168595c22",
+          "url": "https://github.com/leanprover-community/mathlib4/blob/048fffa1dbcd080d3058fab41d8c188168595c22/Mathlib/Algebra/Polynomial/Coeff.lean#L231",
+          "use": "Proof. Shifts the coefficient by the given natural exponent with the below-shift zero case."
+        },
+        {
+          "module": "TauCeti.RepresentationTheory.Induction.FiniteDimensional.Basic",
+          "declaration": "TauCeti.indFDRep",
+          "revision": "b2350004c40546f72a9ed4f47921b94b9517174e",
+          "url": "https://github.com/TauCetiProject/TauCeti/blob/b2350004c40546f72a9ed4f47921b94b9517174e/TauCeti/RepresentationTheory/Induction/FiniteDimensional/Basic.lean#L360",
+          "use": "Statement and proof. The finite-index induction constructor fixes the actual induced object used in the reviewed model."
+        },
+        {
+          "module": "TauCeti.RepresentationTheory.Symmetric.Specht.Complex",
+          "declaration": "TauCeti.spechtModuleℂ",
+          "revision": "b2350004c40546f72a9ed4f47921b94b9517174e",
+          "url": "https://github.com/TauCetiProject/TauCeti/blob/b2350004c40546f72a9ed4f47921b94b9517174e/TauCeti/RepresentationTheory/Symmetric/Specht/Complex.lean#L92",
+          "use": "Statement and proof. Fixes the actual complexification of the rational Specht module as the Specht object for the Hom or character."
+        },
+        {
+          "module": "TauCeti.GroupTheory.Perm.WreathProduct.Basic",
+          "declaration": "TauCeti.WreathProduct.imprimitiveToPerm",
+          "revision": "b2350004c40546f72a9ed4f47921b94b9517174e",
+          "url": "https://github.com/TauCetiProject/TauCeti/blob/b2350004c40546f72a9ed4f47921b94b9517174e/TauCeti/GroupTheory/Perm/WreathProduct/Basic.lean#L383",
+          "use": "Statement and proof. Fixes the imprimitive action on block position and payload, whose transported range is the inducing subgroup."
+        },
+        {
+          "module": "TauCeti.RepresentationTheory.CharacterTable.ClassFunction",
+          "declaration": "TauCeti.ClassFunction.ofFDRep",
+          "revision": "b2350004c40546f72a9ed4f47921b94b9517174e",
+          "url": "https://github.com/TauCetiProject/TauCeti/blob/b2350004c40546f72a9ed4f47921b94b9517174e/TauCeti/RepresentationTheory/CharacterTable/ClassFunction.lean#L308",
+          "use": "Statement and proof. Uses the character of the actual finite-dimensional representation as a class function."
+        },
+        {
+          "module": "TauCeti.RepresentationTheory.CharacterTable.Pairing",
+          "declaration": "TauCeti.ClassFunction.characterPairing",
+          "revision": "b2350004c40546f72a9ed4f47921b94b9517174e",
+          "url": "https://github.com/TauCetiProject/TauCeti/blob/b2350004c40546f72a9ed4f47921b94b9517174e/TauCeti/RepresentationTheory/CharacterTable/Pairing.lean#L48",
+          "use": "Statement and proof. Uses the normalized class-function pairing with inversion in the second argument."
+        },
+        {
+          "module": "TauCeti.RingTheory.MvPolynomial.Symmetric.Schur.Basic",
+          "declaration": "TauCeti.schurPoly",
+          "revision": "b2350004c40546f72a9ed4f47921b94b9517174e",
+          "url": "https://github.com/TauCetiProject/TauCeti/blob/b2350004c40546f72a9ed4f47921b94b9517174e/TauCeti/RingTheory/MvPolynomial/Symmetric/Schur/Basic.lean#L380",
+          "use": "Statement and proof. Uses the partition-indexed finite-alphabet Schur polynomial."
+        },
+        {
+          "module": "Mathlib.RingTheory.MvPolynomial.Symmetric.Defs",
+          "declaration": "MvPolynomial.hsymm",
+          "revision": "048fffa1dbcd080d3058fab41d8c188168595c22",
+          "url": "https://github.com/leanprover-community/mathlib4/blob/048fffa1dbcd080d3058fab41d8c188168595c22/Mathlib/RingTheory/MvPolynomial/Symmetric/Defs.lean#L311",
+          "use": "Proof. The complete homogeneous polynomial is the outer sum over symmetric powers used in the nested evaluation."
+        },
+        {
+          "module": "Mathlib.Combinatorics.Enumerative.Partition.Basic",
+          "declaration": "Nat.Partition.ofSums",
+          "revision": "048fffa1dbcd080d3058fab41d8c188168595c22",
+          "url": "https://github.com/leanprover-community/mathlib4/blob/048fffa1dbcd080d3058fab41d8c188168595c22/Mathlib/Combinatorics/Enumerative/Partition/Basic.lean#L87",
+          "use": "Statement and proof. Constructs the fixed-size partition from the prescribed multiset after filtering zeros."
+        },
+        {
+          "module": "TauCeti.RingTheory.MvPolynomial.Symmetric.Alternant",
+          "declaration": "TauCeti.alternant",
+          "revision": "b2350004c40546f72a9ed4f47921b94b9517174e",
+          "url": "https://github.com/TauCetiProject/TauCeti/blob/b2350004c40546f72a9ed4f47921b94b9517174e/TauCeti/RingTheory/MvPolynomial/Symmetric/Alternant.lean#L96",
+          "use": "Proof. Fixes the signed alternant associated with the staircase exponent vector."
+        }
+      ],
+      "approach": "SixTermWeylExpansion provides the signed six-term multiplicity and ThirdWeightPolynomials.2 rewrites the queried coefficients as guarded weights. The proof groups them into the displayed polynomial and shifts by one and two powers of X. The reviewed statement uses local definitions and upstream model constants. The listed project suppliers occur in the proof. The source and object hashes match the native compile receipt. The fresh axiom check reports propext, Classical.choice and Quot.sound. file:///home/lazyinspirit/Projects/foulkes-parabolic-lean/formalization-three-row/FoulkesThreeRow/WeylAlternation.lean#L11 file:///home/lazyinspirit/Projects/foulkes-parabolic-lean/formalization-three-row/evidence/WeylAlternation-compile.json",
+      "proofHash": "13dfe10429d2d12a5eaebd986f7ad7d4116b90dfb9fcb0e781972057959ff4bd"
+    },
+    {
+      "id": "LowThirdWeightFormulas",
+      "deps": [
+        "UnorderedIntersectionTripleWeights",
+        "UnorderedCoordinatePairGeneratingFunction"
+      ],
+      "available": [
+        {
+          "module": "Mathlib.Algebra.BigOperators.Group.Finset.Basic",
+          "declaration": "Finset.sum_fiberwise_of_maps_to'",
+          "revision": "048fffa1dbcd080d3058fab41d8c188168595c22",
+          "url": "https://github.com/leanprover-community/mathlib4/blob/048fffa1dbcd080d3058fab41d8c188168595c22/Mathlib/Algebra/BigOperators/Group/Finset/Basic.lean#L272-L277",
+          "use": "Proof. Groups the count polynomial by the bounded second coordinate."
+        },
+        {
+          "module": "Mathlib.Data.Sym.Basic",
+          "declaration": "Sym.card_coe",
+          "revision": "048fffa1dbcd080d3058fab41d8c188168595c22",
+          "url": "https://github.com/leanprover-community/mathlib4/blob/048fffa1dbcd080d3058fab41d8c188168595c22/Mathlib/Data/Sym/Basic.lean#L146",
+          "use": "Proof. The underlying symmetric-power multiset has exactly the specified cardinality."
+        },
+        {
+          "module": "TauCeti.RepresentationTheory.Induction.FiniteDimensional.Basic",
+          "declaration": "TauCeti.indFDRep",
+          "revision": "b2350004c40546f72a9ed4f47921b94b9517174e",
+          "url": "https://github.com/TauCetiProject/TauCeti/blob/b2350004c40546f72a9ed4f47921b94b9517174e/TauCeti/RepresentationTheory/Induction/FiniteDimensional/Basic.lean#L360",
+          "use": "Statement and proof. The finite-index induction constructor fixes the actual induced object used in the reviewed model."
+        },
+        {
+          "module": "TauCeti.RepresentationTheory.Symmetric.Specht.Complex",
+          "declaration": "TauCeti.spechtModuleℂ",
+          "revision": "b2350004c40546f72a9ed4f47921b94b9517174e",
+          "url": "https://github.com/TauCetiProject/TauCeti/blob/b2350004c40546f72a9ed4f47921b94b9517174e/TauCeti/RepresentationTheory/Symmetric/Specht/Complex.lean#L92",
+          "use": "Statement and proof. Fixes the actual complexification of the rational Specht module as the Specht object for the Hom or character."
+        },
+        {
+          "module": "TauCeti.GroupTheory.Perm.WreathProduct.Basic",
+          "declaration": "TauCeti.WreathProduct.imprimitiveToPerm",
+          "revision": "b2350004c40546f72a9ed4f47921b94b9517174e",
+          "url": "https://github.com/TauCetiProject/TauCeti/blob/b2350004c40546f72a9ed4f47921b94b9517174e/TauCeti/GroupTheory/Perm/WreathProduct/Basic.lean#L383",
+          "use": "Statement and proof. Fixes the imprimitive action on block position and payload, whose transported range is the inducing subgroup."
+        },
+        {
+          "module": "TauCeti.RepresentationTheory.CharacterTable.ClassFunction",
+          "declaration": "TauCeti.ClassFunction.ofFDRep",
+          "revision": "b2350004c40546f72a9ed4f47921b94b9517174e",
+          "url": "https://github.com/TauCetiProject/TauCeti/blob/b2350004c40546f72a9ed4f47921b94b9517174e/TauCeti/RepresentationTheory/CharacterTable/ClassFunction.lean#L308",
+          "use": "Statement and proof. Uses the character of the actual finite-dimensional representation as a class function."
+        },
+        {
+          "module": "TauCeti.RepresentationTheory.CharacterTable.Pairing",
+          "declaration": "TauCeti.ClassFunction.characterPairing",
+          "revision": "b2350004c40546f72a9ed4f47921b94b9517174e",
+          "url": "https://github.com/TauCetiProject/TauCeti/blob/b2350004c40546f72a9ed4f47921b94b9517174e/TauCeti/RepresentationTheory/CharacterTable/Pairing.lean#L48",
+          "use": "Statement and proof. Uses the normalized class-function pairing with inversion in the second argument."
+        },
+        {
+          "module": "TauCeti.RingTheory.MvPolynomial.Symmetric.Schur.Basic",
+          "declaration": "TauCeti.schurPoly",
+          "revision": "b2350004c40546f72a9ed4f47921b94b9517174e",
+          "url": "https://github.com/TauCetiProject/TauCeti/blob/b2350004c40546f72a9ed4f47921b94b9517174e/TauCeti/RingTheory/MvPolynomial/Symmetric/Schur/Basic.lean#L380",
+          "use": "Statement and proof. Uses the partition-indexed finite-alphabet Schur polynomial."
+        }
+      ],
+      "approach": "UnorderedIntersectionTripleWeights gives the weight-count coefficients. UnorderedCoordinatePairGeneratingFunction supplies the zero slice and the two grade-two patterns, while the proof extracts the unique grade-one entry for weight one. The direct GaussianRectangleEnumeration edge is surplus because these finite slice and pair sums already package the required Gaussian enumeration. The reviewed statement uses local definitions and upstream model constants. The listed project suppliers occur in the proof. The source and object hashes match the native compile receipt. The fresh axiom check reports propext, Classical.choice and Quot.sound. file:///home/lazyinspirit/Projects/foulkes-parabolic-lean/formalization-three-row/FoulkesThreeRow/LowThirdWeightFormulas.lean#L269 file:///home/lazyinspirit/Projects/foulkes-parabolic-lean/formalization-three-row/evidence/LowThirdWeightFormulas-compile.json",
+      "proofHash": "6fd21f6d16445ea77b28be0ce025d39f760add67be42c679a30f12595a25c4aa"
+    },
+    {
+      "id": "RepeatedThirdWeightCorrection",
+      "deps": [
+        "UnorderedCoordinatePairGeneratingFunction",
+        "LowThirdWeightFormulas",
+        "WeylAlternation"
+      ],
+      "available": [
+        {
+          "module": "Mathlib.Algebra.Polynomial.Coeff",
+          "declaration": "Polynomial.coeff_X_mul",
+          "revision": "048fffa1dbcd080d3058fab41d8c188168595c22",
+          "url": "https://github.com/leanprover-community/mathlib4/blob/048fffa1dbcd080d3058fab41d8c188168595c22/Mathlib/Algebra/Polynomial/Coeff.lean#L240",
+          "use": "Proof. Reads the coefficient at a successor of X times a polynomial."
+        },
+        {
+          "module": "Mathlib.Algebra.Polynomial.Basic",
+          "declaration": "Polynomial.coeff_sub",
+          "revision": "048fffa1dbcd080d3058fab41d8c188168595c22",
+          "url": "https://github.com/leanprover-community/mathlib4/blob/048fffa1dbcd080d3058fab41d8c188168595c22/Mathlib/Algebra/Polynomial/Basic.lean#L984",
+          "use": "Proof. Converts polynomial subtraction into subtraction of coefficients."
+        },
+        {
+          "module": "Mathlib.Algebra.BigOperators.Group.Finset.Defs",
+          "declaration": "Finset.sum_bij",
+          "revision": "048fffa1dbcd080d3058fab41d8c188168595c22",
+          "url": "https://github.com/leanprover-community/mathlib4/blob/048fffa1dbcd080d3058fab41d8c188168595c22/Mathlib/Algebra/BigOperators/Group/Finset/Defs.lean#L453-L469",
+          "use": "Proof. Transports the finite sum along the explicitly checked map and membership conditions."
+        },
+        {
+          "module": "Mathlib.Algebra.Polynomial.Eval.Defs",
+          "declaration": "Polynomial.map_sub",
+          "revision": "048fffa1dbcd080d3058fab41d8c188168595c22",
+          "url": "https://github.com/leanprover-community/mathlib4/blob/048fffa1dbcd080d3058fab41d8c188168595c22/Mathlib/Algebra/Polynomial/Eval/Defs.lean#L733",
+          "use": "Proof. Commutes the polynomial coefficient-ring map with subtraction."
+        },
+        {
+          "module": "TauCeti.RepresentationTheory.Induction.FiniteDimensional.Basic",
+          "declaration": "TauCeti.indFDRep",
+          "revision": "b2350004c40546f72a9ed4f47921b94b9517174e",
+          "url": "https://github.com/TauCetiProject/TauCeti/blob/b2350004c40546f72a9ed4f47921b94b9517174e/TauCeti/RepresentationTheory/Induction/FiniteDimensional/Basic.lean#L360",
+          "use": "Statement and proof. The finite-index induction constructor fixes the actual induced object used in the reviewed model."
+        },
+        {
+          "module": "TauCeti.RepresentationTheory.Symmetric.Specht.Complex",
+          "declaration": "TauCeti.spechtModuleℂ",
+          "revision": "b2350004c40546f72a9ed4f47921b94b9517174e",
+          "url": "https://github.com/TauCetiProject/TauCeti/blob/b2350004c40546f72a9ed4f47921b94b9517174e/TauCeti/RepresentationTheory/Symmetric/Specht/Complex.lean#L92",
+          "use": "Statement and proof. Fixes the actual complexification of the rational Specht module as the Specht object for the Hom or character."
+        },
+        {
+          "module": "TauCeti.GroupTheory.Perm.WreathProduct.Basic",
+          "declaration": "TauCeti.WreathProduct.imprimitiveToPerm",
+          "revision": "b2350004c40546f72a9ed4f47921b94b9517174e",
+          "url": "https://github.com/TauCetiProject/TauCeti/blob/b2350004c40546f72a9ed4f47921b94b9517174e/TauCeti/GroupTheory/Perm/WreathProduct/Basic.lean#L383",
+          "use": "Statement and proof. Fixes the imprimitive action on block position and payload, whose transported range is the inducing subgroup."
+        },
+        {
+          "module": "TauCeti.RepresentationTheory.CharacterTable.ClassFunction",
+          "declaration": "TauCeti.ClassFunction.ofFDRep",
+          "revision": "b2350004c40546f72a9ed4f47921b94b9517174e",
+          "url": "https://github.com/TauCetiProject/TauCeti/blob/b2350004c40546f72a9ed4f47921b94b9517174e/TauCeti/RepresentationTheory/CharacterTable/ClassFunction.lean#L308",
+          "use": "Statement and proof. Uses the character of the actual finite-dimensional representation as a class function."
+        },
+        {
+          "module": "TauCeti.RepresentationTheory.CharacterTable.Pairing",
+          "declaration": "TauCeti.ClassFunction.characterPairing",
+          "revision": "b2350004c40546f72a9ed4f47921b94b9517174e",
+          "url": "https://github.com/TauCetiProject/TauCeti/blob/b2350004c40546f72a9ed4f47921b94b9517174e/TauCeti/RepresentationTheory/CharacterTable/Pairing.lean#L48",
+          "use": "Statement and proof. Uses the normalized class-function pairing with inversion in the second argument."
+        },
+        {
+          "module": "TauCeti.RingTheory.MvPolynomial.Symmetric.Schur.Basic",
+          "declaration": "TauCeti.schurPoly",
+          "revision": "b2350004c40546f72a9ed4f47921b94b9517174e",
+          "url": "https://github.com/TauCetiProject/TauCeti/blob/b2350004c40546f72a9ed4f47921b94b9517174e/TauCeti/RingTheory/MvPolynomial/Symmetric/Schur/Basic.lean#L380",
+          "use": "Statement and proof. Uses the partition-indexed finite-alphabet Schur polynomial."
+        },
+        {
+          "module": "Mathlib.Combinatorics.Enumerative.Partition.Basic",
+          "declaration": "Nat.Partition.ofSums",
+          "revision": "048fffa1dbcd080d3058fab41d8c188168595c22",
+          "url": "https://github.com/leanprover-community/mathlib4/blob/048fffa1dbcd080d3058fab41d8c188168595c22/Mathlib/Combinatorics/Enumerative/Partition/Basic.lean#L87",
+          "use": "Statement and proof. Constructs the fixed-size partition from the prescribed multiset after filtering zeros."
+        }
+      ],
+      "approach": "The proof splits the weak-pair polynomial supplied by UnorderedCoordinatePairGeneratingFunction into the diagonal and the shifted strict pairs. LowThirdWeightFormulas translates the polynomial discrepancy to the actual third weights, and WeylAlternation converts it to the printed-minus-actual coefficient. GaussianRectangleEnumeration is already upstream of the weak-pair result. SixTermWeylExpansion is already upstream of WeylAlternation. The two direct imports are surplus. The reviewed statement uses local definitions and upstream model constants. The listed project suppliers occur in the proof. The source and object hashes match the native compile receipt. The fresh axiom check reports propext, Classical.choice and Quot.sound. file:///home/lazyinspirit/Projects/foulkes-parabolic-lean/formalization-three-row/FoulkesThreeRow/RepeatedThirdWeightCorrection.lean#L132 file:///home/lazyinspirit/Projects/foulkes-parabolic-lean/formalization-three-row/evidence/RepeatedThirdWeightCorrection-compile.json",
+      "proofHash": "a255f42a78d38eaf7633fa611cc04dbd9bf92f718ec381acceb0973437319870"
+    },
+    {
+      "id": "GaussianRationalIdentities",
+      "deps": [
+        "GaussianRectangleEnumeration"
+      ],
+      "available": [
+        {
+          "module": "Mathlib.RingTheory.Localization.FractionRing",
+          "declaration": "IsFractionRing.injective",
+          "revision": "048fffa1dbcd080d3058fab41d8c188168595c22",
+          "url": "https://github.com/leanprover-community/mathlib4/blob/048fffa1dbcd080d3058fab41d8c188168595c22/Mathlib/RingTheory/Localization/FractionRing.lean#L144",
+          "use": "Proof. Uses injectivity of ℚ[X] into its fraction ring for cancellation or descent."
+        },
+        {
+          "module": "Mathlib.Algebra.Ring.GeomSum",
+          "declaration": "geom_sum_mul_neg",
+          "revision": "048fffa1dbcd080d3058fab41d8c188168595c22",
+          "url": "https://github.com/leanprover-community/mathlib4/blob/048fffa1dbcd080d3058fab41d8c188168595c22/Mathlib/Algebra/Ring/GeomSum.lean#L241",
+          "use": "Proof. Collapses (1−X) times a finite geometric sum to its first and final monomials."
+        },
+        {
+          "module": "Mathlib.Algebra.Polynomial.Coeff",
+          "declaration": "Polynomial.coeff_X_pow",
+          "revision": "048fffa1dbcd080d3058fab41d8c188168595c22",
+          "url": "https://github.com/leanprover-community/mathlib4/blob/048fffa1dbcd080d3058fab41d8c188168595c22/Mathlib/Algebra/Polynomial/Coeff.lean#L170",
+          "use": "Proof. Reads the exact monomial-degree indicator."
+        },
+        {
+          "module": "Mathlib.Algebra.BigOperators.Group.Finset.Defs",
+          "declaration": "Finset.prod_div_distrib",
+          "revision": "048fffa1dbcd080d3058fab41d8c188168595c22",
+          "url": "https://github.com/leanprover-community/mathlib4/blob/048fffa1dbcd080d3058fab41d8c188168595c22/Mathlib/Algebra/BigOperators/Group/Finset/Defs.lean#L678",
+          "use": "Proof. Combines termwise ratios into the ratio of finite products."
+        }
+      ],
+      "approach": "GaussianRectangleEnumeration.1 supplies the fraction-field product and the finite Pochhammer ratios. The proof establishes nonzero denominator factors and telescopes the q-integers before the checked symbolic algebra. The type already spells out the low-weight expressions, and the calculation never needs the representation-theoretic LowThirdWeightFormulas. The reviewed statement uses local definitions and upstream model constants. The listed project suppliers occur in the proof. The source and object hashes match the native compile receipt. The fresh axiom check reports propext, Classical.choice and Quot.sound. file:///home/lazyinspirit/Projects/foulkes-parabolic-lean/formalization-three-row/FoulkesThreeRow/GaussianRationalIdentities.lean#L66 file:///home/lazyinspirit/Projects/foulkes-parabolic-lean/formalization-three-row/evidence/GaussianRationalIdentities-compile.json",
+      "proofHash": "3bb5c848e1d1342c7712946fe9092fc55c15528c9f8574254a9d17cebcf69f60"
+    },
+    {
+      "id": "SwapDifferenceCancellation",
+      "deps": [
+        "RepeatedThirdWeightCorrection",
+        "GaussianRectangleEnumeration"
+      ],
+      "available": [
+        {
+          "module": "Mathlib.RingTheory.Localization.FractionRing",
+          "declaration": "IsFractionRing.injective",
+          "revision": "048fffa1dbcd080d3058fab41d8c188168595c22",
+          "url": "https://github.com/leanprover-community/mathlib4/blob/048fffa1dbcd080d3058fab41d8c188168595c22/Mathlib/RingTheory/Localization/FractionRing.lean#L144",
+          "use": "Proof. Uses injectivity of ℚ[X] into its fraction ring for cancellation or descent."
+        },
+        {
+          "module": "Mathlib.Algebra.Ring.GeomSum",
+          "declaration": "geom_sum_mul_neg",
+          "revision": "048fffa1dbcd080d3058fab41d8c188168595c22",
+          "url": "https://github.com/leanprover-community/mathlib4/blob/048fffa1dbcd080d3058fab41d8c188168595c22/Mathlib/Algebra/Ring/GeomSum.lean#L241",
+          "use": "Proof. Collapses (1−X) times a finite geometric sum to its first and final monomials."
+        },
+        {
+          "module": "TauCeti.RepresentationTheory.Induction.FiniteDimensional.Basic",
+          "declaration": "TauCeti.indFDRep",
+          "revision": "b2350004c40546f72a9ed4f47921b94b9517174e",
+          "url": "https://github.com/TauCetiProject/TauCeti/blob/b2350004c40546f72a9ed4f47921b94b9517174e/TauCeti/RepresentationTheory/Induction/FiniteDimensional/Basic.lean#L360",
+          "use": "Statement and proof. The finite-index induction constructor fixes the actual induced object used in the reviewed model."
+        },
+        {
+          "module": "TauCeti.RepresentationTheory.Symmetric.Specht.Complex",
+          "declaration": "TauCeti.spechtModuleℂ",
+          "revision": "b2350004c40546f72a9ed4f47921b94b9517174e",
+          "url": "https://github.com/TauCetiProject/TauCeti/blob/b2350004c40546f72a9ed4f47921b94b9517174e/TauCeti/RepresentationTheory/Symmetric/Specht/Complex.lean#L92",
+          "use": "Statement and proof. Fixes the actual complexification of the rational Specht module as the Specht object for the Hom or character."
+        },
+        {
+          "module": "TauCeti.GroupTheory.Perm.WreathProduct.Basic",
+          "declaration": "TauCeti.WreathProduct.imprimitiveToPerm",
+          "revision": "b2350004c40546f72a9ed4f47921b94b9517174e",
+          "url": "https://github.com/TauCetiProject/TauCeti/blob/b2350004c40546f72a9ed4f47921b94b9517174e/TauCeti/GroupTheory/Perm/WreathProduct/Basic.lean#L383",
+          "use": "Statement and proof. Fixes the imprimitive action on block position and payload, whose transported range is the inducing subgroup."
+        },
+        {
+          "module": "TauCeti.RepresentationTheory.CharacterTable.ClassFunction",
+          "declaration": "TauCeti.ClassFunction.ofFDRep",
+          "revision": "b2350004c40546f72a9ed4f47921b94b9517174e",
+          "url": "https://github.com/TauCetiProject/TauCeti/blob/b2350004c40546f72a9ed4f47921b94b9517174e/TauCeti/RepresentationTheory/CharacterTable/ClassFunction.lean#L308",
+          "use": "Proof. Uses the character of the actual finite-dimensional representation as a class function."
+        },
+        {
+          "module": "TauCeti.RepresentationTheory.CharacterTable.Pairing",
+          "declaration": "TauCeti.ClassFunction.characterPairing",
+          "revision": "b2350004c40546f72a9ed4f47921b94b9517174e",
+          "url": "https://github.com/TauCetiProject/TauCeti/blob/b2350004c40546f72a9ed4f47921b94b9517174e/TauCeti/RepresentationTheory/CharacterTable/Pairing.lean#L48",
+          "use": "Proof. Uses the normalized class-function pairing with inversion in the second argument."
+        },
+        {
+          "module": "TauCeti.RingTheory.MvPolynomial.Symmetric.Schur.Basic",
+          "declaration": "TauCeti.schurPoly",
+          "revision": "b2350004c40546f72a9ed4f47921b94b9517174e",
+          "url": "https://github.com/TauCetiProject/TauCeti/blob/b2350004c40546f72a9ed4f47921b94b9517174e/TauCeti/RingTheory/MvPolynomial/Symmetric/Schur/Basic.lean#L380",
+          "use": "Proof. Uses the partition-indexed finite-alphabet Schur polynomial."
+        },
+        {
+          "module": "Mathlib.Combinatorics.Enumerative.Partition.Basic",
+          "declaration": "Nat.Partition.ofSums",
+          "revision": "048fffa1dbcd080d3058fab41d8c188168595c22",
+          "url": "https://github.com/leanprover-community/mathlib4/blob/048fffa1dbcd080d3058fab41d8c188168595c22/Mathlib/Combinatorics/Enumerative/Partition/Basic.lean#L87",
+          "use": "Statement and proof. Constructs the fixed-size partition from the prescribed multiset after filtering zeros."
+        }
+      ],
+      "approach": "GaussianRectangleEnumeration.1 supplies the symmetric fraction-field product for the error, including the cancelled factors. RepeatedThirdWeightCorrection is applied in both orientations and the common error coefficient cancels. The reviewed statement uses local definitions and upstream model constants. The listed project suppliers occur in the proof. The source and object hashes match the native compile receipt. The fresh axiom check reports propext, Classical.choice and Quot.sound. file:///home/lazyinspirit/Projects/foulkes-parabolic-lean/formalization-three-row/FoulkesThreeRow/SwapDifferenceCancellation.lean#L137 file:///home/lazyinspirit/Projects/foulkes-parabolic-lean/formalization-three-row/evidence/SwapDifferenceCancellation-compile.json",
+      "proofHash": "f396855353a625ce40b8caf62b0e68055be2b287d9c96d5585913967e6812d56"
+    },
+    {
+      "id": "RepeatedWeightCounterexample",
+      "deps": [
+        "LowThirdWeightFormulas",
+        "SixTermWeylExpansion",
+        "UnorderedIntersectionTripleWeights"
+      ],
+      "available": [
+        {
+          "module": "Mathlib.Algebra.Polynomial.Coeff",
+          "declaration": "Polynomial.coeff_X_pow_mul'",
+          "revision": "048fffa1dbcd080d3058fab41d8c188168595c22",
+          "url": "https://github.com/leanprover-community/mathlib4/blob/048fffa1dbcd080d3058fab41d8c188168595c22/Mathlib/Algebra/Polynomial/Coeff.lean#L231-L233",
+          "use": "Proof. Shifts the coefficient by the given natural exponent with the below-shift zero case."
+        },
+        {
+          "module": "Mathlib.Algebra.Polynomial.Eval.Coeff",
+          "declaration": "Polynomial.coeff_map",
+          "revision": "048fffa1dbcd080d3058fab41d8c188168595c22",
+          "url": "https://github.com/leanprover-community/mathlib4/blob/048fffa1dbcd080d3058fab41d8c188168595c22/Mathlib/Algebra/Polynomial/Eval/Coeff.lean#L81",
+          "use": "Proof. Commutes coefficient extraction with the coefficient-ring homomorphism."
+        },
+        {
+          "module": "Mathlib.Algebra.Polynomial.Coeff",
+          "declaration": "Polynomial.coeff_X_pow",
+          "revision": "048fffa1dbcd080d3058fab41d8c188168595c22",
+          "url": "https://github.com/leanprover-community/mathlib4/blob/048fffa1dbcd080d3058fab41d8c188168595c22/Mathlib/Algebra/Polynomial/Coeff.lean#L170",
+          "use": "Proof. Reads the exact monomial-degree indicator."
+        },
+        {
+          "module": "Mathlib.Algebra.Polynomial.Coeff",
+          "declaration": "Polynomial.coeff_X_mul",
+          "revision": "048fffa1dbcd080d3058fab41d8c188168595c22",
+          "url": "https://github.com/leanprover-community/mathlib4/blob/048fffa1dbcd080d3058fab41d8c188168595c22/Mathlib/Algebra/Polynomial/Coeff.lean#L240",
+          "use": "Proof. Reads the coefficient at a successor of X times a polynomial."
+        },
+        {
+          "module": "Mathlib.Algebra.Polynomial.Basic",
+          "declaration": "Polynomial.coeff_sub",
+          "revision": "048fffa1dbcd080d3058fab41d8c188168595c22",
+          "url": "https://github.com/leanprover-community/mathlib4/blob/048fffa1dbcd080d3058fab41d8c188168595c22/Mathlib/Algebra/Polynomial/Basic.lean#L984",
+          "use": "Proof. Converts polynomial subtraction into subtraction of coefficients."
+        },
+        {
+          "module": "Mathlib.Algebra.Polynomial.Coeff",
+          "declaration": "Polynomial.finsetSum_coeff",
+          "revision": "048fffa1dbcd080d3058fab41d8c188168595c22",
+          "url": "https://github.com/leanprover-community/mathlib4/blob/048fffa1dbcd080d3058fab41d8c188168595c22/Mathlib/Algebra/Polynomial/Coeff.lean#L79",
+          "use": "Proof. Distributes a coefficient over the finite sum."
+        },
+        {
+          "module": "Mathlib.Algebra.Polynomial.Coeff",
+          "declaration": "Polynomial.coeff_mul",
+          "revision": "048fffa1dbcd080d3058fab41d8c188168595c22",
+          "url": "https://github.com/leanprover-community/mathlib4/blob/048fffa1dbcd080d3058fab41d8c188168595c22/Mathlib/Algebra/Polynomial/Coeff.lean#L99",
+          "use": "Proof. Reads a low-degree product coefficient using the finite antidiagonal."
+        },
+        {
+          "module": "TauCeti.RepresentationTheory.Induction.FiniteDimensional.Basic",
+          "declaration": "TauCeti.indFDRep",
+          "revision": "b2350004c40546f72a9ed4f47921b94b9517174e",
+          "url": "https://github.com/TauCetiProject/TauCeti/blob/b2350004c40546f72a9ed4f47921b94b9517174e/TauCeti/RepresentationTheory/Induction/FiniteDimensional/Basic.lean#L360",
+          "use": "Statement and proof. The finite-index induction constructor fixes the actual induced object used in the reviewed model."
+        },
+        {
+          "module": "TauCeti.RepresentationTheory.Symmetric.Specht.Complex",
+          "declaration": "TauCeti.spechtModuleℂ",
+          "revision": "b2350004c40546f72a9ed4f47921b94b9517174e",
+          "url": "https://github.com/TauCetiProject/TauCeti/blob/b2350004c40546f72a9ed4f47921b94b9517174e/TauCeti/RepresentationTheory/Symmetric/Specht/Complex.lean#L92",
+          "use": "Statement and proof. Fixes the actual complexification of the rational Specht module as the Specht object for the Hom or character."
+        },
+        {
+          "module": "TauCeti.GroupTheory.Perm.WreathProduct.Basic",
+          "declaration": "TauCeti.WreathProduct.imprimitiveToPerm",
+          "revision": "b2350004c40546f72a9ed4f47921b94b9517174e",
+          "url": "https://github.com/TauCetiProject/TauCeti/blob/b2350004c40546f72a9ed4f47921b94b9517174e/TauCeti/GroupTheory/Perm/WreathProduct/Basic.lean#L383",
+          "use": "Statement and proof. Fixes the imprimitive action on block position and payload, whose transported range is the inducing subgroup."
+        },
+        {
+          "module": "TauCeti.RepresentationTheory.CharacterTable.ClassFunction",
+          "declaration": "TauCeti.ClassFunction.ofFDRep",
+          "revision": "b2350004c40546f72a9ed4f47921b94b9517174e",
+          "url": "https://github.com/TauCetiProject/TauCeti/blob/b2350004c40546f72a9ed4f47921b94b9517174e/TauCeti/RepresentationTheory/CharacterTable/ClassFunction.lean#L308",
+          "use": "Statement and proof. Uses the character of the actual finite-dimensional representation as a class function."
+        },
+        {
+          "module": "TauCeti.RepresentationTheory.CharacterTable.Pairing",
+          "declaration": "TauCeti.ClassFunction.characterPairing",
+          "revision": "b2350004c40546f72a9ed4f47921b94b9517174e",
+          "url": "https://github.com/TauCetiProject/TauCeti/blob/b2350004c40546f72a9ed4f47921b94b9517174e/TauCeti/RepresentationTheory/CharacterTable/Pairing.lean#L48",
+          "use": "Statement and proof. Uses the normalized class-function pairing with inversion in the second argument."
+        },
+        {
+          "module": "TauCeti.RingTheory.MvPolynomial.Symmetric.Schur.Basic",
+          "declaration": "TauCeti.schurPoly",
+          "revision": "b2350004c40546f72a9ed4f47921b94b9517174e",
+          "url": "https://github.com/TauCetiProject/TauCeti/blob/b2350004c40546f72a9ed4f47921b94b9517174e/TauCeti/RingTheory/MvPolynomial/Symmetric/Schur/Basic.lean#L380",
+          "use": "Statement and proof. Uses the partition-indexed finite-alphabet Schur polynomial."
+        },
+        {
+          "module": "Mathlib.Combinatorics.Enumerative.Partition.Basic",
+          "declaration": "Nat.Partition.ofSums",
+          "revision": "048fffa1dbcd080d3058fab41d8c188168595c22",
+          "url": "https://github.com/leanprover-community/mathlib4/blob/048fffa1dbcd080d3058fab41d8c188168595c22/Mathlib/Combinatorics/Enumerative/Partition/Basic.lean#L87",
+          "use": "Statement and proof. Constructs the fixed-size partition from the prescribed multiset after filtering zeros."
+        },
+        {
+          "module": "TauCeti.RingTheory.MvPolynomial.Symmetric.Alternant",
+          "declaration": "TauCeti.alternant",
+          "revision": "b2350004c40546f72a9ed4f47921b94b9517174e",
+          "url": "https://github.com/TauCetiProject/TauCeti/blob/b2350004c40546f72a9ed4f47921b94b9517174e/TauCeti/RingTheory/MvPolynomial/Symmetric/Alternant.lean#L96",
+          "use": "Proof. Fixes the signed alternant associated with the staircase exponent vector."
+        }
+      ],
+      "approach": "The proof applies UnorderedIntersectionTripleWeights to the six actual monomial counts, verifies their values from LowThirdWeightFormulas, and applies SixTermWeylExpansion to get multiplicity one. A small integer coefficient recurrence verifies the printed value three and the corrected value one independently, so RepeatedThirdWeightCorrection is surplus. The reviewed statement uses local definitions and upstream model constants. The listed project suppliers occur in the proof. The source and object hashes match the native compile receipt. The fresh axiom check reports propext, Classical.choice and Quot.sound. file:///home/lazyinspirit/Projects/foulkes-parabolic-lean/formalization-three-row/FoulkesThreeRow/RepeatedWeightCounterexample.lean#L336 file:///home/lazyinspirit/Projects/foulkes-parabolic-lean/formalization-three-row/evidence/RepeatedWeightCounterexample-compile.json",
+      "proofHash": "790e285ba10cde6dd03b5cbaefb23d4bd48120be4a2aafba2ce21bdf7231f4db"
+    },
+    {
+      "id": "GaussianSimplification",
+      "deps": [
+        "GaussianRationalIdentities",
+        "LowThirdWeightFormulas"
+      ],
+      "available": [
+        {
+          "module": "Mathlib.RingTheory.Localization.FractionRing",
+          "declaration": "IsFractionRing.injective",
+          "revision": "048fffa1dbcd080d3058fab41d8c188168595c22",
+          "url": "https://github.com/leanprover-community/mathlib4/blob/048fffa1dbcd080d3058fab41d8c188168595c22/Mathlib/RingTheory/Localization/FractionRing.lean#L144",
+          "use": "Proof. Uses injectivity of ℚ[X] into its fraction ring for cancellation or descent."
+        },
+        {
+          "module": "Mathlib.Algebra.Polynomial.Eval.Defs",
+          "declaration": "Polynomial.map_X",
+          "revision": "048fffa1dbcd080d3058fab41d8c188168595c22",
+          "url": "https://github.com/leanprover-community/mathlib4/blob/048fffa1dbcd080d3058fab41d8c188168595c22/Mathlib/Algebra/Polynomial/Eval/Defs.lean#L499",
+          "use": "Proof. The coefficient-ring map sends X to X."
+        },
+        {
+          "module": "TauCeti.RepresentationTheory.Induction.FiniteDimensional.Basic",
+          "declaration": "TauCeti.indFDRep",
+          "revision": "b2350004c40546f72a9ed4f47921b94b9517174e",
+          "url": "https://github.com/TauCetiProject/TauCeti/blob/b2350004c40546f72a9ed4f47921b94b9517174e/TauCeti/RepresentationTheory/Induction/FiniteDimensional/Basic.lean#L360",
+          "use": "Statement and proof. The finite-index induction constructor fixes the actual induced object used in the reviewed model."
+        },
+        {
+          "module": "TauCeti.RepresentationTheory.Symmetric.Specht.Complex",
+          "declaration": "TauCeti.spechtModuleℂ",
+          "revision": "b2350004c40546f72a9ed4f47921b94b9517174e",
+          "url": "https://github.com/TauCetiProject/TauCeti/blob/b2350004c40546f72a9ed4f47921b94b9517174e/TauCeti/RepresentationTheory/Symmetric/Specht/Complex.lean#L92",
+          "use": "Statement and proof. Fixes the actual complexification of the rational Specht module as the Specht object for the Hom or character."
+        },
+        {
+          "module": "TauCeti.GroupTheory.Perm.WreathProduct.Basic",
+          "declaration": "TauCeti.WreathProduct.imprimitiveToPerm",
+          "revision": "b2350004c40546f72a9ed4f47921b94b9517174e",
+          "url": "https://github.com/TauCetiProject/TauCeti/blob/b2350004c40546f72a9ed4f47921b94b9517174e/TauCeti/GroupTheory/Perm/WreathProduct/Basic.lean#L383",
+          "use": "Statement and proof. Fixes the imprimitive action on block position and payload, whose transported range is the inducing subgroup."
+        },
+        {
+          "module": "TauCeti.RepresentationTheory.CharacterTable.ClassFunction",
+          "declaration": "TauCeti.ClassFunction.ofFDRep",
+          "revision": "b2350004c40546f72a9ed4f47921b94b9517174e",
+          "url": "https://github.com/TauCetiProject/TauCeti/blob/b2350004c40546f72a9ed4f47921b94b9517174e/TauCeti/RepresentationTheory/CharacterTable/ClassFunction.lean#L308",
+          "use": "Statement and proof. Uses the character of the actual finite-dimensional representation as a class function."
+        },
+        {
+          "module": "TauCeti.RepresentationTheory.CharacterTable.Pairing",
+          "declaration": "TauCeti.ClassFunction.characterPairing",
+          "revision": "b2350004c40546f72a9ed4f47921b94b9517174e",
+          "url": "https://github.com/TauCetiProject/TauCeti/blob/b2350004c40546f72a9ed4f47921b94b9517174e/TauCeti/RepresentationTheory/CharacterTable/Pairing.lean#L48",
+          "use": "Statement and proof. Uses the normalized class-function pairing with inversion in the second argument."
+        },
+        {
+          "module": "TauCeti.RingTheory.MvPolynomial.Symmetric.Schur.Basic",
+          "declaration": "TauCeti.schurPoly",
+          "revision": "b2350004c40546f72a9ed4f47921b94b9517174e",
+          "url": "https://github.com/TauCetiProject/TauCeti/blob/b2350004c40546f72a9ed4f47921b94b9517174e/TauCeti/RingTheory/MvPolynomial/Symmetric/Schur/Basic.lean#L380",
+          "use": "Statement and proof. Uses the partition-indexed finite-alphabet Schur polynomial."
+        }
+      ],
+      "approach": "GaussianRationalIdentities gives the equality in the fraction field. The proof multiplies by the image of X, descends to ℚ[X] by injectivity, then maps to ℂ[X] and uses LowThirdWeightFormulas for the actual polynomials. The reviewed statement uses local definitions and upstream model constants. The listed project suppliers occur in the proof. The source and object hashes match the native compile receipt. The fresh axiom check reports propext, Classical.choice and Quot.sound. file:///home/lazyinspirit/Projects/foulkes-parabolic-lean/formalization-three-row/FoulkesThreeRow/GaussianSimplification.lean#L11 file:///home/lazyinspirit/Projects/foulkes-parabolic-lean/formalization-three-row/evidence/GaussianSimplification-compile.json",
+      "proofHash": "967c9744399cc8a8f64d179567f4c628b98c1eb898df88472acd2b39579fa4ff"
+    },
+    {
+      "id": "GaussianProductMultiplicity",
+      "deps": [
+        "WeylAlternation",
+        "GaussianSimplification"
+      ],
+      "available": [
+        {
+          "module": "Mathlib.Algebra.Polynomial.Coeff",
+          "declaration": "Polynomial.coeff_X_pow_mul'",
+          "revision": "048fffa1dbcd080d3058fab41d8c188168595c22",
+          "url": "https://github.com/leanprover-community/mathlib4/blob/048fffa1dbcd080d3058fab41d8c188168595c22/Mathlib/Algebra/Polynomial/Coeff.lean#L231",
+          "use": "Proof. Shifts the coefficient by the given natural exponent with the below-shift zero case."
+        },
+        {
+          "module": "TauCeti.RepresentationTheory.Induction.FiniteDimensional.Basic",
+          "declaration": "TauCeti.indFDRep",
+          "revision": "b2350004c40546f72a9ed4f47921b94b9517174e",
+          "url": "https://github.com/TauCetiProject/TauCeti/blob/b2350004c40546f72a9ed4f47921b94b9517174e/TauCeti/RepresentationTheory/Induction/FiniteDimensional/Basic.lean#L360",
+          "use": "Statement and proof. The finite-index induction constructor fixes the actual induced object used in the reviewed model."
+        },
+        {
+          "module": "TauCeti.RepresentationTheory.Symmetric.Specht.Complex",
+          "declaration": "TauCeti.spechtModuleℂ",
+          "revision": "b2350004c40546f72a9ed4f47921b94b9517174e",
+          "url": "https://github.com/TauCetiProject/TauCeti/blob/b2350004c40546f72a9ed4f47921b94b9517174e/TauCeti/RepresentationTheory/Symmetric/Specht/Complex.lean#L92",
+          "use": "Statement and proof. Fixes the actual complexification of the rational Specht module as the Specht object for the Hom or character."
+        },
+        {
+          "module": "TauCeti.GroupTheory.Perm.WreathProduct.Basic",
+          "declaration": "TauCeti.WreathProduct.imprimitiveToPerm",
+          "revision": "b2350004c40546f72a9ed4f47921b94b9517174e",
+          "url": "https://github.com/TauCetiProject/TauCeti/blob/b2350004c40546f72a9ed4f47921b94b9517174e/TauCeti/GroupTheory/Perm/WreathProduct/Basic.lean#L383",
+          "use": "Statement and proof. Fixes the imprimitive action on block position and payload, whose transported range is the inducing subgroup."
+        },
+        {
+          "module": "TauCeti.RepresentationTheory.CharacterTable.ClassFunction",
+          "declaration": "TauCeti.ClassFunction.ofFDRep",
+          "revision": "b2350004c40546f72a9ed4f47921b94b9517174e",
+          "url": "https://github.com/TauCetiProject/TauCeti/blob/b2350004c40546f72a9ed4f47921b94b9517174e/TauCeti/RepresentationTheory/CharacterTable/ClassFunction.lean#L308",
+          "use": "Proof. Uses the character of the actual finite-dimensional representation as a class function."
+        },
+        {
+          "module": "TauCeti.RepresentationTheory.CharacterTable.Pairing",
+          "declaration": "TauCeti.ClassFunction.characterPairing",
+          "revision": "b2350004c40546f72a9ed4f47921b94b9517174e",
+          "url": "https://github.com/TauCetiProject/TauCeti/blob/b2350004c40546f72a9ed4f47921b94b9517174e/TauCeti/RepresentationTheory/CharacterTable/Pairing.lean#L48",
+          "use": "Proof. Uses the normalized class-function pairing with inversion in the second argument."
+        },
+        {
+          "module": "TauCeti.RingTheory.MvPolynomial.Symmetric.Schur.Basic",
+          "declaration": "TauCeti.schurPoly",
+          "revision": "b2350004c40546f72a9ed4f47921b94b9517174e",
+          "url": "https://github.com/TauCetiProject/TauCeti/blob/b2350004c40546f72a9ed4f47921b94b9517174e/TauCeti/RingTheory/MvPolynomial/Symmetric/Schur/Basic.lean#L380",
+          "use": "Proof. Uses the partition-indexed finite-alphabet Schur polynomial."
+        },
+        {
+          "module": "Mathlib.Combinatorics.Enumerative.Partition.Basic",
+          "declaration": "Nat.Partition.ofSums",
+          "revision": "048fffa1dbcd080d3058fab41d8c188168595c22",
+          "url": "https://github.com/leanprover-community/mathlib4/blob/048fffa1dbcd080d3058fab41d8c188168595c22/Mathlib/Combinatorics/Enumerative/Partition/Basic.lean#L87",
+          "use": "Statement and proof. Constructs the fixed-size partition from the prescribed multiset after filtering zeros."
+        }
+      ],
+      "approach": "WeylAlternation supplies the actual Hom multiplicity coefficient and GaussianSimplification replaces the bracket by X³ times the Gaussian product. The coefficient shift reads r+1−3=r−2. The reviewed statement uses local definitions and upstream model constants. The listed project suppliers occur in the proof. The source and object hashes match the native compile receipt. The fresh axiom check reports propext, Classical.choice and Quot.sound. file:///home/lazyinspirit/Projects/foulkes-parabolic-lean/formalization-three-row/FoulkesThreeRow/GaussianProductMultiplicity.lean#L11 file:///home/lazyinspirit/Projects/foulkes-parabolic-lean/formalization-three-row/evidence/GaussianProductMultiplicity-compile.json",
+      "proofHash": "de5e8c32a2f637ae290cd4f161f96d864e08241cba464d9a339fe731e04bd674"
+    },
+    {
+      "id": "PositiveCountingRule",
+      "deps": [
+        "GaussianProductMultiplicity",
+        "KohTreeExpansion",
+        "MarkedKohTreePairs",
+        "QIntegerProductMarkingIdentity"
+      ],
+      "available": [
+        {
+          "module": "Mathlib.Algebra.Polynomial.Coeff",
+          "declaration": "Polynomial.coeff_X_pow_mul'",
+          "revision": "048fffa1dbcd080d3058fab41d8c188168595c22",
+          "url": "https://github.com/leanprover-community/mathlib4/blob/048fffa1dbcd080d3058fab41d8c188168595c22/Mathlib/Algebra/Polynomial/Coeff.lean#L231",
+          "use": "Proof. Shifts the coefficient by the given natural exponent with the below-shift zero case."
+        },
+        {
+          "module": "Mathlib.Algebra.BigOperators.Group.Finset.Basic",
+          "declaration": "Finset.card_eq_sum_card_fiberwise",
+          "revision": "048fffa1dbcd080d3058fab41d8c188168595c22",
+          "url": "https://github.com/leanprover-community/mathlib4/blob/048fffa1dbcd080d3058fab41d8c188168595c22/Mathlib/Algebra/BigOperators/Group/Finset/Basic.lean#L1017-L1019",
+          "use": "Proof. Writes the exact finite cardinality as the sum of fibre cardinalities."
+        },
+        {
+          "module": "Mathlib.Algebra.Polynomial.Eval.Coeff",
+          "declaration": "Polynomial.coeff_map",
+          "revision": "048fffa1dbcd080d3058fab41d8c188168595c22",
+          "url": "https://github.com/leanprover-community/mathlib4/blob/048fffa1dbcd080d3058fab41d8c188168595c22/Mathlib/Algebra/Polynomial/Eval/Coeff.lean#L81",
+          "use": "Proof. Commutes coefficient extraction with the coefficient-ring homomorphism."
+        },
+        {
+          "module": "TauCeti.RepresentationTheory.Induction.FiniteDimensional.Basic",
+          "declaration": "TauCeti.indFDRep",
+          "revision": "b2350004c40546f72a9ed4f47921b94b9517174e",
+          "url": "https://github.com/TauCetiProject/TauCeti/blob/b2350004c40546f72a9ed4f47921b94b9517174e/TauCeti/RepresentationTheory/Induction/FiniteDimensional/Basic.lean#L360",
+          "use": "Statement and proof. The finite-index induction constructor fixes the actual induced object used in the reviewed model."
+        },
+        {
+          "module": "TauCeti.RepresentationTheory.Symmetric.Specht.Complex",
+          "declaration": "TauCeti.spechtModuleℂ",
+          "revision": "b2350004c40546f72a9ed4f47921b94b9517174e",
+          "url": "https://github.com/TauCetiProject/TauCeti/blob/b2350004c40546f72a9ed4f47921b94b9517174e/TauCeti/RepresentationTheory/Symmetric/Specht/Complex.lean#L92",
+          "use": "Statement and proof. Fixes the actual complexification of the rational Specht module as the Specht object for the Hom or character."
+        },
+        {
+          "module": "TauCeti.GroupTheory.Perm.WreathProduct.Basic",
+          "declaration": "TauCeti.WreathProduct.imprimitiveToPerm",
+          "revision": "b2350004c40546f72a9ed4f47921b94b9517174e",
+          "url": "https://github.com/TauCetiProject/TauCeti/blob/b2350004c40546f72a9ed4f47921b94b9517174e/TauCeti/GroupTheory/Perm/WreathProduct/Basic.lean#L383",
+          "use": "Statement and proof. Fixes the imprimitive action on block position and payload, whose transported range is the inducing subgroup."
+        },
+        {
+          "module": "Mathlib.Combinatorics.Enumerative.Partition.Basic",
+          "declaration": "Nat.Partition.ofSums",
+          "revision": "048fffa1dbcd080d3058fab41d8c188168595c22",
+          "url": "https://github.com/leanprover-community/mathlib4/blob/048fffa1dbcd080d3058fab41d8c188168595c22/Mathlib/Combinatorics/Enumerative/Partition/Basic.lean#L87",
+          "use": "Statement and proof. Constructs the fixed-size partition from the prescribed multiset after filtering zeros."
+        },
+        {
+          "module": "Mathlib.Data.W.Basic",
+          "declaration": "WType.elim",
+          "revision": "048fffa1dbcd080d3058fab41d8c188168595c22",
+          "url": "https://github.com/leanprover-community/mathlib4/blob/048fffa1dbcd080d3058fab41d8c188168595c22/Mathlib/Data/W/Basic.lean#L80",
+          "use": "Statement and proof. Folds the reviewed dependent tree into the indicated recursive predicate or leaf-label data."
+        }
+      ],
+      "approach": "KohTreeExpansion supplies both Gaussian expansions and their shifts. MarkedKohTreePairs supplies the exact finite set of admissible triples, and QIntegerProductMarkingIdentity identifies each fibre cardinality with a shifted first difference. The proof sums the fibres, transports the rational coefficient to ℂ, and applies GaussianProductMultiplicity and injectivity of the natural cast to obtain the reviewed count. The reviewed statement uses local definitions and upstream model constants. The listed project suppliers occur in the proof. The source and object hashes match the native compile receipt. The fresh axiom check reports propext, Classical.choice and Quot.sound. file:///home/lazyinspirit/Projects/foulkes-parabolic-lean/formalization-three-row/FoulkesThreeRow/PositiveCountingRule.lean#L147 file:///home/lazyinspirit/Projects/foulkes-parabolic-lean/formalization-three-row/evidence/PositiveCountingRule-compile.json",
+      "proofHash": "0c9c9d01163c295adc02d758976507fd76dbf098fcb5689cfb400f3a5c872229"
+    },
+    {
+      "id": "BlockSizeFourPairCount",
+      "deps": [
+        "GaussianProductMultiplicity",
+        "TwoRowRectangleChainDecomposition",
+        "QIntegerProductDecomposition",
+        "GaussianRectangleEnumeration"
+      ],
+      "available": [
+        {
+          "module": "Mathlib.Algebra.Polynomial.Basic",
+          "declaration": "Polynomial.coeff_sub",
+          "revision": "048fffa1dbcd080d3058fab41d8c188168595c22",
+          "url": "https://github.com/leanprover-community/mathlib4/blob/048fffa1dbcd080d3058fab41d8c188168595c22/Mathlib/Algebra/Polynomial/Basic.lean#L984-L984",
+          "use": "Proof. Converts polynomial subtraction into subtraction of coefficients."
+        },
+        {
+          "module": "Mathlib.RingTheory.Localization.FractionRing",
+          "declaration": "IsFractionRing.injective",
+          "revision": "048fffa1dbcd080d3058fab41d8c188168595c22",
+          "url": "https://github.com/leanprover-community/mathlib4/blob/048fffa1dbcd080d3058fab41d8c188168595c22/Mathlib/RingTheory/Localization/FractionRing.lean#L144",
+          "use": "Proof. Uses injectivity of ℚ[X] into its fraction ring for cancellation or descent."
+        },
+        {
+          "module": "Mathlib.Algebra.Ring.GeomSum",
+          "declaration": "geom_sum_mul_neg",
+          "revision": "048fffa1dbcd080d3058fab41d8c188168595c22",
+          "url": "https://github.com/leanprover-community/mathlib4/blob/048fffa1dbcd080d3058fab41d8c188168595c22/Mathlib/Algebra/Ring/GeomSum.lean#L241",
+          "use": "Proof. Collapses (1−X) times a finite geometric sum to its first and final monomials."
+        },
+        {
+          "module": "Mathlib.Algebra.Polynomial.Coeff",
+          "declaration": "Polynomial.coeff_X_pow",
+          "revision": "048fffa1dbcd080d3058fab41d8c188168595c22",
+          "url": "https://github.com/leanprover-community/mathlib4/blob/048fffa1dbcd080d3058fab41d8c188168595c22/Mathlib/Algebra/Polynomial/Coeff.lean#L170",
+          "use": "Proof. Reads the exact monomial-degree indicator."
+        },
+        {
+          "module": "Mathlib.Algebra.Polynomial.Eval.Coeff",
+          "declaration": "Polynomial.coeff_map",
+          "revision": "048fffa1dbcd080d3058fab41d8c188168595c22",
+          "url": "https://github.com/leanprover-community/mathlib4/blob/048fffa1dbcd080d3058fab41d8c188168595c22/Mathlib/Algebra/Polynomial/Eval/Coeff.lean#L81",
+          "use": "Proof. Commutes coefficient extraction with the coefficient-ring homomorphism."
+        },
+        {
+          "module": "Mathlib.Algebra.BigOperators.Group.Finset.Basic",
+          "declaration": "Finset.prod_range_add",
+          "revision": "048fffa1dbcd080d3058fab41d8c188168595c22",
+          "url": "https://github.com/leanprover-community/mathlib4/blob/048fffa1dbcd080d3058fab41d8c188168595c22/Mathlib/Algebra/BigOperators/Group/Finset/Basic.lean#L580-L584",
+          "use": "Proof. Splits the product indexed by the combined length at the indicated cut."
+        },
+        {
+          "module": "Mathlib.Algebra.Polynomial.Coeff",
+          "declaration": "Polynomial.finsetSum_coeff",
+          "revision": "048fffa1dbcd080d3058fab41d8c188168595c22",
+          "url": "https://github.com/leanprover-community/mathlib4/blob/048fffa1dbcd080d3058fab41d8c188168595c22/Mathlib/Algebra/Polynomial/Coeff.lean#L79-L83",
+          "use": "Proof. Distributes a coefficient over the finite sum."
+        },
+        {
+          "module": "Mathlib.Algebra.BigOperators.Ring.Finset",
+          "declaration": "Finset.sum_boole",
+          "revision": "048fffa1dbcd080d3058fab41d8c188168595c22",
+          "url": "https://github.com/leanprover-community/mathlib4/blob/048fffa1dbcd080d3058fab41d8c188168595c22/Mathlib/Algebra/BigOperators/Ring/Finset.lean#L47-L50",
+          "use": "Proof. Reads the sum of zero-one indicators as the cast of the filtered finite cardinality."
+        },
+        {
+          "module": "TauCeti.RepresentationTheory.Induction.FiniteDimensional.Basic",
+          "declaration": "TauCeti.indFDRep",
+          "revision": "b2350004c40546f72a9ed4f47921b94b9517174e",
+          "url": "https://github.com/TauCetiProject/TauCeti/blob/b2350004c40546f72a9ed4f47921b94b9517174e/TauCeti/RepresentationTheory/Induction/FiniteDimensional/Basic.lean#L360",
+          "use": "Statement and proof. The finite-index induction constructor fixes the actual induced object used in the reviewed model."
+        },
+        {
+          "module": "TauCeti.RepresentationTheory.Symmetric.Specht.Complex",
+          "declaration": "TauCeti.spechtModuleℂ",
+          "revision": "b2350004c40546f72a9ed4f47921b94b9517174e",
+          "url": "https://github.com/TauCetiProject/TauCeti/blob/b2350004c40546f72a9ed4f47921b94b9517174e/TauCeti/RepresentationTheory/Symmetric/Specht/Complex.lean#L92",
+          "use": "Statement and proof. Fixes the actual complexification of the rational Specht module as the Specht object for the Hom or character."
+        },
+        {
+          "module": "TauCeti.GroupTheory.Perm.WreathProduct.Basic",
+          "declaration": "TauCeti.WreathProduct.imprimitiveToPerm",
+          "revision": "b2350004c40546f72a9ed4f47921b94b9517174e",
+          "url": "https://github.com/TauCetiProject/TauCeti/blob/b2350004c40546f72a9ed4f47921b94b9517174e/TauCeti/GroupTheory/Perm/WreathProduct/Basic.lean#L383",
+          "use": "Statement and proof. Fixes the imprimitive action on block position and payload, whose transported range is the inducing subgroup."
+        },
+        {
+          "module": "Mathlib.Combinatorics.Enumerative.Partition.Basic",
+          "declaration": "Nat.Partition.ofSums",
+          "revision": "048fffa1dbcd080d3058fab41d8c188168595c22",
+          "url": "https://github.com/leanprover-community/mathlib4/blob/048fffa1dbcd080d3058fab41d8c188168595c22/Mathlib/Combinatorics/Enumerative/Partition/Basic.lean#L87",
+          "use": "Statement and proof. Constructs the fixed-size partition from the prescribed multiset after filtering zeros."
+        }
+      ],
+      "approach": "GaussianProductMultiplicity supplies the coefficient at a=4. GaussianRectangleEnumeration.1 proves bottom-index symmetry before TwoRowRectangleChainDecomposition expands both factors. QIntegerProductDecomposition and the first difference give one starting-degree contribution per pair satisfying the reviewed integer filter. The proof bounds the ending degree above the first half and then transfers the rational count to the complex multiplicity. The reviewed statement uses local definitions and upstream model constants. The listed project suppliers occur in the proof. The source and object hashes match the native compile receipt. The fresh axiom check reports propext, Classical.choice and Quot.sound. file:///home/lazyinspirit/Projects/foulkes-parabolic-lean/formalization-three-row/FoulkesThreeRow/BlockSizeFourPairCount.lean#L208 file:///home/lazyinspirit/Projects/foulkes-parabolic-lean/formalization-three-row/evidence/BlockSizeFourPairCount-compile.json",
+      "proofHash": "cadd5a4a806e8c4425ddcafa8fcb64e6f8c8a0479abb61ba46674be99a639e92"
+    }
+  ],
+  "repairs": [],
+  "holds": []
+}

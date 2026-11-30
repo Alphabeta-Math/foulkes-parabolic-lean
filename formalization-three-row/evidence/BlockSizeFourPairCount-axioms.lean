@@ -1,0 +1,2 @@
+import FoulkesThreeRow.BlockSizeFourPairCount
+#print axioms BlockSizeFourPairCount

@@ -1,0 +1,2 @@
+import FoulkesThreeRow.MackeyDoubleCosetMultiplicity
+#print axioms MackeyDoubleCosetMultiplicity

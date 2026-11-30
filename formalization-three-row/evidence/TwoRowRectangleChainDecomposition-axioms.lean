@@ -1,0 +1,2 @@
+import FoulkesThreeRow.TwoRowRectangleChainDecomposition
+#print axioms TwoRowRectangleChainDecomposition
