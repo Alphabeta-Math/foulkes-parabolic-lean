@@ -13,14 +13,17 @@
     "hypotheses": "a,b>=4;2<=r<=floor((ab-2)/2)",
     "englishFormula": "[q^(r-2)](1-q) Gaussian(b-1,2) Gaussian(a+b-2,b)",
     "positiveRule": "Pairs of KOH trees with explicit joint marks; a=4 admits an elementary two-integer count.",
-    "englishDraft": "english/three-row-two.tex",
-    "englishPdf": "english/three-row-two.pdf",
-    "englishSha256": "7bccba330dce016337df26c97cdbc1554e4707c696d3f6d766e45f91fa0ea253",
+    "englishDraft": "english/foulkes-partial-results.tex",
+    "englishPdf": "english/foulkes-partial-results.pdf",
+    "englishSha256": "a33b62524e907c534a6bbc98ca53cd59d22634cf3ad9c05b9ec7e86e5478ae30",
     "englishReview": "Two independent GPT-6.1 Sol/high accept decisions on the repaired input; see docs/reviews/english-three-row-20261130.",
     "leanTranslation": "All29 planned endpoints accepted; original endpoints have two independent reviews; exact final closed-import checks passed.",
     "leanProof": "Complete native29-item package; final dependency, library build and artifact axiom audits passed: formalization-three-row.",
     "novelty": "No matching positive rule located in bounded search; worldwide novelty unconfirmed.",
-    "originalReviewedEnglishSha256": "437502b83ab0999c7b9ac80d5ffcf628af3a7f32c52c09136b92ce41ede1669a"
+    "originalReviewedEnglishSha256": "437502b83ab0999c7b9ac80d5ffcf628af3a7f32c52c09136b92ce41ede1669a",
+    "preConsolidationEnglishSha256": "7bccba330dce016337df26c97cdbc1554e4707c696d3f6d766e45f91fa0ea253",
+    "englishChapter": 1,
+    "sourceNote": "english/source-notes/three-row-two.tex"
   },
   "nativeWorkflow": {
     "command": "plan",
@@ -103,12 +106,14 @@
     "fullProofEstablished": false,
     "newEstablishedReduction": "Explicit insertion-relation presentation; inner-cap-only quotient has a permutation basis of bounded no-singleton set partitions. General finite outer overflow Specht straightening remains unproved.",
     "newEnglishLemma": {
-      "source": "english/gl3-branching-overlap.tex",
-      "pdf": "english/gl3-branching-overlap.pdf",
+      "source": "english/foulkes-partial-results.tex",
+      "pdf": "english/foulkes-partial-results.pdf",
       "result": "Explicit nonzero GL3 changed-Levi root-power overlap, with a positive factorial formula in specified phases",
       "review": "Two independent English acceptances; exact inputs and editorial-only AI disclosure change retained in docs/reviews/gl3-overlap-english",
       "localConsequence": "Closes unweighted nonvanishing in the separately checked GL4 minimal-last-row weighted coupling calculation",
-      "limits": "No general higher-layer cancellation theorem, no uniform positive Specht rule, no Lean proof"
+      "limits": "No general higher-layer cancellation theorem, no uniform positive Specht rule, no Lean proof",
+      "chapter": 4,
+      "sourceNote": "english/source-notes/gl3-branching-overlap.tex"
     },
     "localGapClosed": "The GL3 changed-Levi root-power overlap has an explicit positive factorial pairing. Combined with the independently checked characteristic-resolvent identity, this proves the GL4 minimal-last-row local weighted coupling is nonzero. This does not prove full four-row Q injectivity or the Foulkes decomposition.",
     "remainingExactTargets": [
@@ -117,12 +122,14 @@
       "Uniform Specht-valued straightening for finite outer overflow relations"
     ],
     "generalUnweightedLemma": {
-      "source": "english/general-branching-overlap.tex",
-      "pdf": "english/general-branching-overlap.pdf",
+      "source": "english/foulkes-partial-results.tex",
+      "pdf": "english/foulkes-partial-results.pdf",
       "statement": "Nonzero root-power pairing for the two Levis omitting the first and second axes, arbitrary polynomial GL_m highest weight, all admissible fixed-tail pairs",
       "status": "English proof and native24-item Lean package complete; two-review endpoint coverage and final closed-import checks passed.",
       "proofInputs": "Classical Molev branching norms, explicit SU2 moment identity and finite differences",
-      "limitations": "First two omitted axes only with the stated Borel/admissibility; does not establish weighted global cancellation or the full Foulkes rule."
+      "limitations": "First two omitted axes only with the stated Borel/admissibility; does not establish weighted global cancellation or the full Foulkes rule.",
+      "chapter": 2,
+      "sourceNote": "english/source-notes/general-branching-overlap.tex"
     },
     "routeCounterexample": {
       "coefficientHighestWeight": [
@@ -152,5 +159,25 @@
     "evidence": "docs/closeout-evidence.json",
     "publicRepository": "https://github.com/Alphabeta-Math/foulkes-parabolic-lean",
     "fullTargetSolved": false
+  },
+  "combinedArticle": {
+    "tex": "english/foulkes-partial-results.tex",
+    "pdf": "english/foulkes-partial-results.pdf",
+    "sourceNoteDirectory": "english/source-notes",
+    "receipt": "english/consolidation-receipt.json",
+    "previousStandaloneRevision": "8c2506a670c2ed0d2dbfd2718571ab89700bc887",
+    "formerDocuments": 5,
+    "mathematicalProofsChanged": false,
+    "leanFilesChanged": false,
+    "chapters": {
+      "1": "Third-row-two positive counts",
+      "2": "Arbitrary-rank first-two-omission branching overlap",
+      "3": "Substantial formalization support",
+      "4": "Earlier GL3 harmonic calculation; separate construction not formalized",
+      "5": "Auxiliary transversal formula; separate formalization/prior-art work unfinished"
+    },
+    "pages": 22,
+    "texSha256": "a33b62524e907c534a6bbc98ca53cd59d22634cf3ad9c05b9ec7e86e5478ae30",
+    "pdfSha256": "4892a2777577f25f5bf74f33db0a5c45ff4ee4d5eab50f5a81e875db90ade000"
   }
 }

@@ -4,11 +4,17 @@ Research by **Ian Xiao (Alphabeta-Math)** on [the general Foulkes-module decompo
 
 The full problem remains open: give a uniform positive combinatorial rule for every Specht multiplicity in the permutation module on unordered partitions into b blocks of size a, for arbitrary a,b>3. This repository establishes two partial results with English proofs and Lean formalizations.
 
-| Result | English proof | Lean package |
+**[Read the combined article](english/foulkes-partial-results.pdf)** · [Self-contained LaTeX](english/foulkes-partial-results.tex)
+
+One article contains all five former documents, with a shared abstract, contents page and bibliography:
+
+| Chapter | Content | Lean coverage |
 | --- | --- | --- |
-| Positive counts for shapes (ab−r−2,r,2), a,b≥4 and 2≤r with 2r+2≤ab | [PDF](english/three-row-two.pdf) · [LaTeX](english/three-row-two.tex) | [Third-row-two](formalization-three-row) — 29 registered items |
-| Nonzero root-power overlap for the Levis omitting the first and second axes, in arbitrary-rank polynomial GL_m irreducibles, under the stated admissibility bounds | [PDF](english/general-branching-overlap.pdf) · [LaTeX](english/general-branching-overlap.tex) | [Branching](formalization-branching) — 24 registered items |
-| Substantial supporting lemmas and their proofs | [PDF](english/formalization-support.pdf) · [LaTeX](english/formalization-support.tex) · [Markdown](english/formalization-support.md) | Linked declarations and source provenance in the two packages |
+| 1 | Positive counts for shapes (ab−r−2,r,2), a,b≥4 and 2≤r with 2r+2≤ab | [Third-row-two](formalization-three-row) — 29 registered items |
+| 2 | Nonzero root-power overlap for the first-two-omission Levis in arbitrary-rank polynomial GL_m irreducibles | [Branching](formalization-branching) — 24 registered items |
+| 3 | Substantial supporting lemmas and their English proofs | Reviewed support declarations in the two packages |
+| 4 | Earlier rank-three harmonic-projection calculation | Separate construction not formalized |
+| 5 | Auxiliary transversal Mackey component | English derivation; separate formalization/prior-art work unfinished |
 
 The first result identifies the multiplicity with the coefficient of q^(r−2) in (1−q) Gaussian(b−1,2) Gaussian(a+b−2,b), then gives a positive count using marked KOH trees. At a=4 it gives an elementary integer-pair count. It uses the actual induced representation and Specht-Hom multiplicity. The second result evaluates an unweighted local pairing by a nonzero factorial formula; it does not establish the weighted cancellation needed for the full problem.
 
@@ -19,6 +25,9 @@ The main English proofs each received two independent English reviews. Lean endp
 The Foulkes weight-orbit reduction uses Ian Xiao's [Bimodule String Diagrams and the Generalized Mackey Decomposition](https://github.com/Alphabeta-Math/mackey-bimodule-diagrams-lean), particularly parabolic intersections and double-coset matrices. The base S_a^b is parabolic; the additional block-permutation quotient of the wreath subgroup is handled by unordered matrix columns. The branching norm and quantum-minor inputs are classical, with exact source and adaptation provenance in each package's external-proof ledger.
 
 ## Build
+
+Build the combined article with `./tools/build-english.sh` (Python 3, LuaLaTeX, Nimbus Roman and DejaVu Sans Mono fonts and the TeX packages named in its preamble). It regenerates the self-contained LaTeX from the [preserved source notes](english/source-notes) and compiles the single PDF. The [consolidation receipt](english/consolidation-receipt.json) verifies preservation of all five mathematical bodies and binds the PDF/build log. Original standalone PDFs remain in Git history; current `english/` contains one article PDF.
+
 
 Install [elan](https://github.com/leanprover/elan), clone this repository, then run:
 
@@ -38,7 +47,7 @@ Each package contains `PROJECT.md`, `DEPENDENCIES.md`, `proof-graph.json`, `EXTE
 - [Final ten-minute literature pass](docs/research/ten-minute-literature-pass/manifest.json) and [research cutoff](docs/research/CUTOFF_REPORT.md)
 - [Exploration reports](docs/research) and [finite checks](experiments/REPRODUCE.txt)
 
-The original [16-item full-target prerequisite plan](state.json) and the [initial partial-result supplier plan](formalization/state.json) remain incomplete historical records, distinct from the two completed child packages. The optional choice-free map construction in the initial supplier plan is unproved and earns no proof credit. The [transversal-restriction draft](english/transversal-restriction.pdf) and [earlier GL3 note](english/gl3-branching-overlap.pdf) remain auxiliary English research, without a separate completed Lean package.
+The original [16-item full-target prerequisite plan](state.json) and the [initial partial-result supplier plan](formalization/state.json) remain incomplete historical records, distinct from the two completed child packages. The optional choice-free map construction in the initial supplier plan is unproved and earns no proof credit. Chapters 4–5 of the combined article preserve the earlier GL3 calculation and auxiliary transversal derivation, without a separate completed Lean package.
 
 Primary problem source: P. Hegedüs and S. P. Madireddi, *Some Properties of the Generalized Foulkes Module*, Algebras and Representation Theory 28 (2025), 1303–1314; [DOI](https://doi.org/10.1007/s10468-025-10359-0), [arXiv v2](https://arxiv.org/abs/2110.01055v2). The article bibliographies identify the exact positive-tree and classical branching inputs. No worldwide novelty or accepted LeftToSolve credit is asserted.
 

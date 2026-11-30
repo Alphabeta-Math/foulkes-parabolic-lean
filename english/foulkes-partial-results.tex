@@ -1,0 +1,1195 @@
+\documentclass[11pt,notitlepage]{report}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage{fontspec,unicode-math}
+\setmainfont{Nimbus Roman}
+\setmonofont{DejaVu Sans Mono}
+\usepackage{fvextra,seqsplit,newunicodechar}
+\DefineVerbatimEnvironment{verbatim}{Verbatim}{breaklines=true,breakanywhere=true,fontsize=\small}
+\newunicodechar{ℓ}{\ensuremath{\ell}}
+\newunicodechar{⋯}{\ensuremath{\cdots}}
+\newunicodechar{₁}{\ensuremath{_1}}
+\newunicodechar{₂}{\ensuremath{_2}}
+\let\supporttexttt\texttt
+\renewcommand{\texttt}[1]{\supporttexttt{\seqsplit{#1}}}
+\providecommand{\tightlist}{\setlength{\itemsep}{0pt}\setlength{\parskip}{0pt}}
+\usepackage[unicode,hidelinks]{hyperref}
+\usepackage{bookmark}
+\IfFileExists{xurl.sty}{\usepackage{xurl}}{}
+\urlstyle{same}
+\setlength{\emergencystretch}{3em}
+\newcommand{\C}{\mathbb C}
+\newcommand{\qb}[2]{\begin{bmatrix}#1\\#2\end{bmatrix}_q}
+\newcommand{\qi}[1]{[#1]_q}
+\newcommand{\rise}[2]{(#1)^{\overline{#2}}}
+\newcommand{\fall}[2]{(#1)_{\underline{#2}}}
+\newcommand{\Ind}{\operatorname{Ind}}
+\newcommand{\Res}{\operatorname{Res}}
+\newcommand{\Inf}{\operatorname{Inf}}
+\newcommand{\Sym}{\operatorname{Sym}}
+\newtheorem{theorem}{Theorem}[chapter]
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{corollary}[theorem]{Corollary}
+\title{Foulkes Modules: Positive Counts and Parabolic Branching\\[0.6em]
+\large Partial results and supporting calculations}
+\author{Ian Xiao}
+\date{30 November 2026}
+\hypersetup{pdfauthor={Ian Xiao},pdftitle={Foulkes Modules: Positive Counts and Parabolic Branching}}
+\begin{document}
+\maketitle
+\begin{abstract}
+The uniform positive Specht-decomposition problem for Foulkes modules,
+listed by Heged\"us and Madireddi in \emph{Some Properties of the
+Generalized Foulkes Module}~\cite{HM}, remains open. For shapes
+$(ab-r-2,r,2)$, with $a,b\ge4$, $r\ge2$ and $2r+2\le ab$, we give a
+Gaussian-product formula and a positive marked-tree count; blocks of size
+four admit an elementary integer-pair rule. We also evaluate a nonzero
+root-power pairing between the highest lines for the Levis omitting the
+first and second axes in arbitrary-rank polynomial $\mathrm{GL}_m$
+representations. Xiao's string-diagrammatic generalized Mackey and
+parabolic-intersection machinery~\cite{Xiao} identifies the Foulkes weight
+orbits and underlies an auxiliary transversal restriction calculation.
+Classical KOH, branching and Capelli inputs are attributed separately.
+The article includes the supporting formalization lemmas and an earlier
+rank-three harmonic-projection proof. The two main partial results have
+Lean formalizations; the auxiliary calculations retain their stated
+research status.
+\end{abstract}
+\paragraph{AI disclosure.}
+Codex was used for ideation, proof development, drafting, review and Lean
+formalization. The Foulkes application uses machinery developed by me in
+\emph{Bimodule String Diagrams and the Generalized Mackey
+Decomposition}~\cite{Xiao}. I take full responsibility for correctness.
+
+\paragraph{Scope and reading guide.}
+Chapters~\ref{chapter:three-row-two} and
+\ref{chapter:general-branching-overlap} contain the two main formalized
+partial results. Chapter~\ref{chapter:formalization-support} records
+substantial supporting lemmas and their English proofs.
+Chapter~\ref{chapter:gl3-branching-overlap} preserves a rank-three
+calculation in its original normalization.
+Chapter~\ref{chapter:transversal-restriction} treats only the transversal
+component of the source's restriction question; its formula retains
+smaller plethysms and Kronecker coefficients. Neither the combined
+manuscript nor these auxiliary calculations solve the full uniform
+Foulkes problem. Variables are local to their chapters, and any switch
+between zero-based and one-based indices is stated explicitly.
+
+\tableofcontents
+
+\chapter{Positive counts for three-row Foulkes constituents}\label{chapter:three-row-two}
+\paragraph{Status and conventions.} Native Lean package: 29 registered items; exact endpoint reviews and final audits are recorded in the repository.
+
+% BEGIN PRESERVED BODY: three-row-two
+\section{Precise scope and the coefficient formula}
+Let $a,b\ge4$ be integers, $N=ab$, and let $F_b^a$ be the complex permutation module of $S_N$ on unordered partitions into $b$ blocks of size $a$. Thus
+$F_b^a=\Ind_{S_a\wr S_b}^{S_N}\mathbf1$.
+For a partition $\lambda$ of $N$, write $m_\lambda(a,b)$ for the multiplicity of the complex Specht module $S^\lambda$ in $F_b^a$. The general problem of giving a useful uniform positive combinatorial rule for all these multiplicities is the target identified in~\cite{HM}.
+Write $\qi{s}=1+q+\cdots+q^{s-1}$ and
+\[
+ \qb{u}{v}=\prod_{i=1}^{v}\frac{1-q^{u-v+i}}{1-q^i}\quad(0\le v\le u).
+\]
+This Gaussian polynomial enumerates partitions in a $v\times(u-v)$ rectangle by size. Put $P_{b,a}=\qb{a+b}{b}$.
+
+\begin{theorem}\label{three-row-two:thm:product}
+If $2\le r\le\lfloor(N-2)/2\rfloor$ and $\lambda=(N-r-2,r,2)$, then
+\[
+ \boxed{\displaystyle
+ m_\lambda(a,b)=[q^{r-2}](1-q)\qb{b-1}{2}\qb{a+b-2}{b}.}
+\]
+\end{theorem}
+We prove this first, then replace its first difference by an explicit positive count. The argument does not identify all Specht constituents of $F_b^a$.
+
+\section{Parabolic orbits and the low third weights}
+The Frobenius characteristic of $F_b^a$ is $h_b[h_a]$. In three variables, let $M_c(s)$ be the coefficient of $x_1^{N-s-c}x_2^s x_3^c$, with a negative exponent giving zero, and set $M_c(q)=\sum_s M_c(s)q^s$.
+
+These monomial coefficients have a direct orbit description. Fix a partition of the letters into three color classes and let $K$ be its Young subgroup. The multiplicity of its permutation character against $F_b^a$ is the number of double cosets $K\backslash S_N/(S_a\wr S_b)$, by finite-group Mackey theory and Frobenius reciprocity. Start with the ordered parabolic base $P=S_a^b$. Its double cosets are nonnegative intersection matrices with prescribed row and column sums. Passing to $P\rtimes S_b$ forgets column order. Consequently $M_c(s)$ counts multisets of $b$ triples
+\[
+ (a-j-k,j,k),\qquad j,k\ge0,\quad j+k\le a,
+\]
+whose second and third coordinates sum to $s,c$. This is the precise use of the parabolic and Mackey constructions formalized in~\cite{Xiao}; the underlying matrix classification is classical.
+
+\begin{lemma}\label{three-row-two:lem:weights}
+The first three third-weight polynomials are
+\begin{align*}
+ M_0(q)&=P_{b,a},\\
+ M_1(q)&=\qi{a}P_{b-1,a},\\
+ M_2(q)&=\qi{a-1}P_{b-1,a}+\qb{a+1}{2}P_{b-2,a}.
+\end{align*}
+\end{lemma}
+\begin{proof}
+For third weight zero, the second coordinates form a multiset of $b$ integers in $[0,a]$, giving the first Gaussian polynomial. For third weight one, exactly one triple has third coordinate one; its second coordinate ranges from $0$ to $a-1$. The remaining $b-1$ triples have third coordinate zero.
+
+For third weight two, either one triple has third coordinate two, contributing $\qi{a-1}P_{b-1,a}$, or two triples have third coordinate one. Their second coordinates are an unordered pair $0\le j_1\le j_2\le a-1$, whose sum generating function is $\qb{a+1}{2}$. The remaining $b-2$ triples give $P_{b-2,a}$. In particular, a repeated second coordinate contributes $q^{2j}$, not $q^j$.
+\end{proof}
+
+\begin{lemma}[Weyl alternation]\label{three-row-two:lem:weyl}
+Under the hypotheses of Theorem~\ref{three-row-two:thm:product},
+\[
+ m_\lambda(a,b)=[q^r](1-q)
+ \bigl(M_2(q)-(1+q^{-1})M_1(q)+q^{-1}M_0(q)\bigr).
+\]
+\end{lemma}
+\begin{proof}
+In three variables the Schur coefficient is obtained by the Weyl alternant. Its six weight terms are
+\[
+ M_2(r)-M_2(r-1)-M_1(r+1)+M_1(r-1)
+   +M_0(r+1)-M_0(r).
+\]
+They are the shifts $\lambda+(\sigma(1)-1,\sigma(2)-2,\sigma(3)-3)$, with the sign of $\sigma\in S_3$. Grouping these terms gives the displayed expression. Specialization to three variables preserves coefficients of partitions with at most three parts, since their Schur polynomials remain linearly independent and longer partitions specialize to zero.
+\end{proof}
+
+\begin{lemma}[Gaussian simplification]\label{three-row-two:lem:factor}
+For $a,b\ge4$,
+\[
+ M_2-(1+q^{-1})M_1+q^{-1}M_0
+   =q^2\qb{b-1}{2}\qb{a+b-2}{b}.
+\]
+\end{lemma}
+\begin{proof}
+The identity $\qi{a-1}-(1+q^{-1})\qi{a}=-q^{-1}\qi{a+1}$ reduces the left side to
+\[
+ q^{-1}(P_{b,a}-\qi{a+1}P_{b-1,a})
+       +\qb{a+1}{2}P_{b-2,a}.
+\]
+Here is an explicit rational calculation verifying the simplification. Put $x=q^a$, $y=q^b$, $B=P_{b-2,a}$. Then
+\[
+ \frac{P_{b,a}}B=\frac{(q-xy)(1-xy)}{(q-y)(1-y)},
+ \qquad \frac{P_{b-1,a}}B=\frac{q-xy}{q-y}.
+\]
+The bracket
+$(1-xy)/(1-y)-(1-qx)/(1-q)$ equals
+$-(1-x)(q-y)/((1-y)(1-q))$. After collecting terms, the reduced left side divided by $B$ is
+\[
+ \frac{1-x}{(1-q)(1-q^2)(1-y)}
+ \left(-(1-xy/q)(1-q^2)+(1-qx)(1-y)\right).
+\]
+The parenthesis is $q^2(1-x/q)(1-y/q^2)$. Substituting $x=q^a,y=q^b$ and the Gaussian products gives the claimed right side. This calculation takes place in $\mathbb Q(q)$; both resulting expressions are the displayed polynomials. Combining this lemma with Lemma~\ref{three-row-two:lem:weyl} proves Theorem~\ref{three-row-two:thm:product}.
+\end{proof}
+
+\section{A positive rule for all shapes in this family}
+We use the following established KOH-tree expansion~\cite[Definition~3.2, Proposition~3.4]{PPS}. A tree of type $(n,k)$ is a finite rooted tree with ordered children and vertex labels $(\mu,c,d)$, where $c\ge0$, $d\ge1$, $\mu\vdash d$, and the root has $c=n,d=k$. A leaf has $d=1,\mu=(1)$ and leaf label $c$. At a nonleaf, require $d\ge2$ and let $j_1<\cdots<j_t$ be the distinct part sizes in $\mu$. Its ordered children have parameters
+\[
+ c_i=(c+2)j_i-2\sum_{h=1}^{j_i}\mu'_h,
+ \qquad d_i=\#\{\text{parts of }\mu\text{ equal to }j_i\}.
+\]
+Each child chooses its partition of $d_i$ and follows the same rule; negative $c_i$ is disallowed. For the multiset of leaf labels $L(T)$ one has
+\[
+ \qb{n+k}{k}
+ =\sum_T q^{(nk-\sum_{d\in L(T)}d)/2}
+                \prod_{d\in L(T)}\qi{d+1}.
+\]
+The cited expansion includes finiteness, integrality and nonnegativity of these shifts.
+
+For $a,b,r$ as in Theorem~\ref{three-row-two:thm:product}, define $\mathcal C(a,b,r)$ as follows. Choose two KOH trees of types $(b-3,2)$ and $(a-2,b)$. List all their leaves in depth-first order, taking the first tree first, with labels $d_1,\ldots,d_\ell$. Set
+\[
+ D=ab-6,\qquad \delta=\frac{D-\sum_i d_i}{2},\qquad t=r-2.
+\]
+Attach integer marks satisfying
+\[
+ 0=k_1\le k_2\le\cdots\le k_\ell=t-\delta,
+ \qquad
+ k_{i+1}-k_i\le
+ \min\left(\sum_{j\le i}d_j-2k_i,d_{i+1}\right)
+ \quad(i<\ell).
+\]
+There are no admissible marks if the conditions cannot hold. This defines the objects using finite trees and explicit integer inequalities, without a rank or coefficient test.
+
+\begin{theorem}[Positive counting rule]\label{three-row-two:thm:positive}
+For $a,b\ge4$ and $2\le r\le\lfloor(ab-2)/2\rfloor$,
+\[
+ m_{(ab-r-2,r,2)}(a,b)=|\mathcal C(a,b,r)|.
+\]
+\end{theorem}
+\begin{proof}
+Apply the KOH expansion to both Gaussian factors in Theorem~\ref{three-row-two:thm:product}. A pair of trees contributes $q^\delta\prod_i\qi{d_i+1}$. Its center is $D/2$, since $2\delta+\sum_i d_i=D$. If $t-\delta<0$ it contributes zero. Otherwise $t\le D/2$ gives $t-\delta\le(\sum_i d_i)/2$. The product-of-$q$-integers difference identity~\cite[Lemma~4.2]{PPS} says that the coefficient of $q^{t-\delta}$ in $(1-q)\prod_i\qi{d_i+1}$ is exactly the number of the displayed markings. Sum over the tree pairs and apply Theorem~\ref{three-row-two:thm:product}. All sums are finite.
+\end{proof}
+
+\section{An elementary two-integer rule for blocks of size four}
+\begin{corollary}\label{three-row-two:cor:four}
+Let $b\ge4$ and $2\le r\le2b-1$. Then $m_{(4b-r-2,r,2)}(4,b)$ is the number of pairs $(j,k)\in\mathbb Z_{\ge0}^2$ satisfying
+\[
+ 2j\le b-3,\qquad 2k\le b,\qquad
+ 0\le r-2-2j-2k\le\min(2b-6-4j,2b-4k).
+\]
+\end{corollary}
+\begin{proof}
+For $c\ge0$, partitions $(x,y)$ with $0\le y\le x\le c$ split into chains indexed by $0\le j\le\lfloor c/2\rfloor$. The chain starts at $(j,j)$, follows $(x,j)$ to $(c-j,j)$ and then follows $(c-j,y)$ to $(c-j,c-j)$. A pair belongs to chain $j=\min(y,c-x)$, proving disjointness and coverage. Its rank generating function is $q^{2j}\qi{2c-4j+1}$. Thus
+\[
+ \qb{c+2}{2}=\sum_{j=0}^{\lfloor c/2\rfloor}q^{2j}\qi{2c-4j+1}.
+\]
+For $a=4$, the Gaussian product is $\qb{b-1}{2}\qb{b+2}{2}$. Apply the chain formula with $c=b-3$ and $c=b$. The elementary identity
+\[
+ \qi{L+1}\qi{M+1}
+ =\sum_{i=0}^{\min(L,M)}q^i\qi{L+M-2i+1}
+\]
+follows by counting each coefficient on both sides. Each shifted summand from these two chain decompositions has center $(4b-6)/2$. On this first half, multiplication by $(1-q)$ selects its starting exponent. That exponent is $2j+2k+i$, with $0\le i\le\min(2b-6-4j,2b-4k)$. Setting it equal to $r-2$ gives precisely the stated inequalities.
+\end{proof}
+
+\section{Source correction and limits}
+The inspected 2020 NSF copy of~\cite{DIP}, Proposition~4.5 on PDF p.~10, counts a repeated third-weight-one monomial using $\qi{a}$; its second-coordinate contribution is $\sum_{j=0}^{a-1}q^{2j}=[a]_{q^2}$. The propagated individual formula in Proposition~4.8, PDF p.~12, differs accordingly. At $a=b=4$, $\lambda=(11,3,2)$, direct multiset enumeration gives the six Weyl terms $14,10,9,5,4,3$ and hence
+\[
+ m_{(11,3,2)}(4,4)=14-10-9+5+4-3=1,
+\]
+whereas that printed formula gives $3$. The correction in Lemma~\ref{three-row-two:lem:weights} gives $1$. Attribution is to the inspected preprint version; the publisher PDF was inaccessible. The error is symmetric in $a,b$ and cancels in their swap difference, so this computation does not refute their comparison proposition or its corollary.
+
+Finite computations, source reading limits and the prior-art search are retained separately in this repository. The tree expansion and marking lemma are existing results of~\cite{PPS}; no priority claim is made for their use here. A rule for this third-row-two family leaves all other shapes in the original uniform decomposition problem to be addressed. The accompanying Lean package formalizes the stated results and their required inputs.
+% END PRESERVED BODY: three-row-two
+
+\chapter{Root-string moments and branching nonvanishing}\label{chapter:general-branching-overlap}
+\paragraph{Status and conventions.} Native Lean package: 24 registered items. Displayed equation numbers (1)--(6) are local to this chapter.
+
+% BEGIN PRESERVED BODY: general-branching-overlap
+All indices for $GL_m$ are zero based. Let $\gamma_0\ge\cdots\ge
+\gamma_{m-1}\ge0$ be integers, $m\ge2$, and let $V=L_\gamma$ carry a
+positive $U(m)$-invariant Hermitian form, with $E_{ij}^*=E_{ji}$. Put
+$F=E_{10}$, $E=E_{01}$, $H=E_{00}-E_{11}$, and
+\[
+ W=\exp(F)\exp(-E)\exp(F).
+\]
+On the first two coordinates $W$ is the unitary matrix
+$\left(\begin{smallmatrix}0&-1\\1&0\end{smallmatrix}\right)$.
+For an empty product or sum below use one or zero, respectively.
+
+Choose integers $c_j$ for $2\le j\le m-1$ with
+\[
+ \gamma_{j-1}\ge c_j\ge\gamma_j.
+\]
+Define
+\[
+ p=\gamma_0-\gamma_1,\quad s_j=c_j-\gamma_j,\quad
+ S=\sum_{j=2}^{m-1}s_j,\quad k=p-S,\quad
+ b_j=\gamma_1-c_j+j,\quad a_j=b_j+s_j=\gamma_1-\gamma_j+j.
+\]
+Assume $k\ge0$. Each $b_j\ge j\ge2$.
+Let $w$ be a unit vector of weight
+\[
+ (\gamma_0-S,\gamma_1,c_2,\ldots,c_{m-1})
+\]
+highest for the Levi on rows $1,\ldots,m-1$; branching gives a unique
+such line. It has $H$-weight $k$.
+
+\begin{theorem}\label{general-branching-overlap:main}
+For integers $b,d\ge0$ with $b+d\le k$, put
+\[
+ h=k-b-d,\qquad v_b=F^bw,\qquad z_d=WF^dw.
+\]
+These are nonzero highest vectors for the Levis omitting row $0$ and
+row $1$, of respective weights
+\[
+ (\gamma_0-S-b,\gamma_1+b,c_2,\ldots),\qquad
+ (\gamma_1+d,\gamma_0-S-d,c_2,\ldots).
+\]
+Their root-power overlap is
+\[
+ \boxed{\displaystyle
+ \langle z_d,F^h v_b\rangle
+ =(-1)^{S+d}\frac{p!}{\prod_{j=2}^{m-1}\rise{b_j}{s_j}}\ne0.}
+\]
+Consequently every admissible pair of highest lines for these two Levis,
+with the same tail and a nonnegative power of $F$, has nonzero overlap.
+\end{theorem}
+
+\paragraph{Exact branching input and the moment formula.}
+Order the coordinates as $1,2,\ldots,m-1,0$. Then $F$ becomes the
+matrix unit $E_{1m}$ in one-based notation. Apply Molev's explicit
+branching construction~\cite[Theorem~2.1, Lemma~2.6, Theorem~2.7,
+Lemma~2.13]{Molev}. Write $\xi_B$ for its highest vector of Levi type
+$(B,c_2,\ldots,c_{m-1})$, where $\gamma_1\le B\le\gamma_0$.
+The first raising operator is $z_{1m}=E_{1m}$, and Lemma~2.13 gives
+\[
+ F\xi_B=A_B\xi_{B+1},\qquad
+ A_B=(\gamma_0-B)\prod_{i=1}^{m-1}(B-\gamma_i+i).
+\tag{1}
+\]
+This formula is used for $B<\gamma_0$, and $F\xi_{\gamma_0}=0$.
+There is no projection or tensor-factor identification in (1):
+$[E_{ij},F]=0$ for $1\le i<j\le m-1$.
+
+For completeness, the $B$-dependent factors of the squared norm in
+Molev's Proposition~2.4 are
+\[
+ N_B=\|\xi_B\|^2
+ =K\frac{(\gamma_0-B)!}
+ {\displaystyle
+  \prod_{i=1}^{m-1}(B-\gamma_i+i-1)!
+  \prod_{j=2}^{m-1}(B-c_j+j-1)!},
+\tag{2}
+\]
+where $K>0$ is independent of $B$. Indeed all lower GT rows of a
+Levi-highest vector are prefixes of its Levi highest row, so their norm
+factors cancel; inspection of the remaining top row gives (2).
+Thus
+\[
+ \frac{N_{B+1}}{N_B}
+ =\frac1{A_B\prod_{j=2}^{m-1}(B-c_j+j)},
+\]
+and (1) implies
+\[
+ \frac{\|F\xi_B\|^2}{\|\xi_B\|^2}
+ =\frac{(\gamma_0-B)\prod_{i=1}^{m-1}(B-\gamma_i+i)}
+ {\prod_{j=2}^{m-1}(B-c_j+j)}.
+\tag{3}
+\]
+Iterating from $B=\gamma_1$, with $\|w\|=1$, gives
+\[
+ n_\ell:=\|F^\ell w\|^2
+ =\fall p\ell\,\ell!
+   \prod_{j=2}^{m-1}\frac{\rise{a_j}\ell}{\rise{b_j}\ell}
+ \quad(0\le\ell\le p),
+ \qquad F^{p+1}w=0.
+\tag{4}
+\]
+Every displayed moment is positive. All factorials in (2) and all
+factors in (1)--(4) are valid under interlacing. In particular (4)
+proves every $F^bw$ in the theorem is nonzero.
+
+\begin{lemma}[An $SU(2)$ moment identity]\label{general-branching-overlap:moment}
+In a finite-dimensional $\mathfrak{sl}_2(\C)$-module equipped with an
+$SU(2)$-invariant positive Hermitian form and $E^*=F$, let $v$ have
+integral $H$-weight $k\ge0$. Define the finite
+polynomial
+\[
+ G_v(z)=\sum_{\ell\ge0}\frac{\|F^\ell v\|^2}{(\ell!)^2}z^\ell.
+\]
+Then
+\[
+ \langle Wv,F^kv\rangle=G_v^{(k)}(-1).
+\]
+\end{lemma}
+\begin{proof}
+Decompose orthogonally into irreducible $SU(2)$ modules. A weight-$k$
+component lies in a copy of $\operatorname{Sym}^{k+2r}\C^2$, $r\ge0$,
+and is a multiple of $u=x_0^{k+r}x_1^r$. Multiplicities cause no change,
+since the operators act trivially on the multiplicity factors. Directly,
+\[
+ \frac{\|F^\ell u\|^2}{\|u\|^2}
+ =\fall{k+r}\ell\,\rise{r+1}\ell,
+ \qquad
+ \frac{\langle Wu,F^ku\rangle}{\|u\|^2}
+ =(-1)^r\frac{(k+r)!}{r!}.
+\]
+The normalized moment polynomial is
+\[
+ \sum_\ell {k+r\choose\ell}{r+\ell\choose\ell}z^\ell
+ =\sum_{t=0}^r{k+r\choose t}{r\choose t}
+                   z^t(1+z)^{k+r-t}.
+\]
+To verify the equality, compare the coefficient of $z^\ell$ and use
+$\sum_t{\ell\choose t}{r\choose t}={r+\ell\choose\ell}$.
+Only $t=r$ survives $k$ derivatives at $z=-1$, giving precisely
+$(-1)^r(k+r)!/r!$. Summing the orthogonal components proves the lemma.
+\end{proof}
+
+\paragraph{Endpoint evaluation by a finite difference.}
+Apply Lemma~\ref{general-branching-overlap:moment} to $w$ and use (4). Differentiating $k$ times
+and using $p-k=S$ gives
+\[
+ G_w^{(k)}(-1)
+ =\fall pk\prod_j\frac{\rise{a_j}k}{\rise{b_j}k}
+   \sum_{\ell=0}^S(-1)^\ell{S\choose\ell}
+         \prod_j\frac{\rise{a_j+k}\ell}{\rise{b_j+k}\ell}.
+\tag{5}
+\]
+Since $a_j=b_j+s_j$,
+\[
+ \frac{\rise{a_j+k}\ell}{\rise{b_j+k}\ell}
+ =\frac{\rise{b_j+k+\ell}{s_j}}{\rise{b_j+k}{s_j}}.
+\]
+The product in (5) is a polynomial in $\ell$ of degree $S$, with
+leading coefficient $1/\prod_j\rise{b_j+k}{s_j}$. The elementary finite-difference identity
+\[
+ \sum_{\ell=0}^S(-1)^\ell{S\choose\ell}Q(\ell)
+ =(-1)^SS![\ell^S]Q(\ell)
+ \quad(\deg Q\le S)
+\]
+therefore evaluates the sum. Using
+$\fall pk=p!/S!$ and
+$\rise{b_j}{k+s_j}=\rise{b_j}{s_j}\rise{b_j+s_j}k$
+yields
+\[
+ \langle Ww,F^kw\rangle
+ =(-1)^S\frac{p!}{\prod_j\rise{b_j}{s_j}}.
+\tag{6}
+\]
+All denominators are positive, so this is nonzero.
+
+\paragraph{Finish the changed-Levi statement.}
+$F$ commutes with all positive root operators of the Levi omitting $0$,
+so each $F^bw$ has the claimed highest property and weight.
+$W$ conjugates this Levi to the one omitting $1$, preserving its highest
+conditions up to harmless root-vector signs, and swaps the first two
+weights. Thus $WF^dw$ is the target highest vector. Also
+$WF^d=(-E)^dW$ and $E^*=F$, whence
+\[
+ \langle WF^dw,F^{k-d}w\rangle
+ =(-1)^d\langle Ww,F^kw\rangle.
+\]
+Since $b+h=k-d$, (6) proves Theorem~\ref{general-branching-overlap:main}.
+Conversely, any admissible source branch
+$(B,c_2,\ldots)$ and target branch $(D,c_2,\ldots)$ has
+$b=B-\gamma_1$, $d=D-\gamma_1$ and
+$h=p-S-b-d$. Thus $h\ge0$ is exactly the theorem's inequality.
+
+\paragraph{Scope and regression.}
+This proof handles arbitrary rank and arbitrary dominant integral polynomial
+highest weight for this unweighted first-two-omission pair. It does not identify
+independently chosen GT bases with a rescaled tensor-product basis.
+In the full-flag regression $\gamma=(8,2,1,0)$ with common tail $(2,1)$,
+we have $p=6$, $S=2$, $k=4$, $(b_2,b_3)=(2,4)$, and (6) gives
+$\langle Ww,F^4w\rangle=90$ for unit $w$. Exact rank-$3,4,5,6$
+checks are retained separately. This does not by itself prove the weighted
+higher-layer nonvanishing needed for a general compressed cancellation
+operator, nor a uniform positive Foulkes multiplicity rule.
+% END PRESERVED BODY: general-branching-overlap
+
+\chapter{Supporting lemmas for the formalizations}\label{chapter:formalization-support}
+\paragraph{Status and conventions.} Substantial standalone support statements have two independent endpoint reviews. The notation and coordinate convention are specified in each section.
+
+% BEGIN PRESERVED BODY: formalization-support
+\section{English statements for substantial formalization
+support}\label{formalization-support:english-statements-for-substantial-formalization-support}
+
+These are supporting results for the branching note, not a solution of
+the full Foulkes problem. The endpoint reviews bind these statements to
+the actual compiled Lean declarations. Ordinary internal calculations
+are omitted here. Use the convention that a complex inner product is
+conjugate-linear in its first argument. Matrix units act through the
+displayed Lie differential.
+
+\begin{enumerate}
+\def\labelenumi{\arabic{enumi}.}
+\item
+  \textbf{Polynomial action of a root subgroup}
+  (\texttt{branchingRootPolynomial}). Let ρ be a rational complex
+  representation of GL\_r in the sense of the pinned TauCeti
+  \texttt{IsRationalRep} API, and let i ≠ j. There exist N
+  \textgreater{} 1 and complex-linear endomorphisms A\_a, zero for all a
+  ≥ N, such that, for every complex t, ρ(I+tE\_ij) = Σ\_(a=0)\^{}(N−1)
+  t\^{}a A\_a. Proof: the rational root-subgroup API supplies a finite
+  endomorphism polynomial. Extend its coefficient sequence by zero and
+  pad the cutoff to be greater than one. No finite-dimensionality
+  hypothesis is added to this statement.
+\item
+  \textbf{Actual differential as the linear coefficient}
+  (\texttt{branchingRootLinearCoefficient}). Under the same rationality
+  and root-index hypotheses, any such polynomial expression with cutoff
+  N \textgreater{} 1 has A\_1 = dρ(E\_ij). Proof: apply a complex-linear
+  functional to the action on an arbitrary vector. The differential of
+  the resulting regular matrix coefficient at the identity is its linear
+  coefficient. The tangent/counit definition of the actual Lie
+  differential gives the other side. Linear functionals separate
+  vectors, so the endomorphisms agree. This is an identity with the
+  actual differential, not a choice of an unrelated operator called a
+  derivative.
+\item
+  \textbf{Finite exponential for a transvection}
+  (\texttt{branchingTransvectionExp}). For this rational representation
+  and i ≠ j, let D=dρ(E\_ij). For every complex t, tD is nilpotent and
+  ρ(I+tE\_ij) = exp(tD), where exp is the finite rational exponential of
+  a nilpotent endomorphism. Proof: use
+  ρ(I+(s+t)E\_ij)=ρ(I+sE\_ij)ρ(I+tE\_ij) and the polynomial expression
+  in (1). Comparing coefficients after differentiation yields
+  (a+1)A\_(a+1)=D A\_a, with A\_0=Id and A\_1=D. Induction gives a!
+  A\_a=D\^{}a. The zero coefficients beyond the cutoff give nilpotence,
+  and the polynomial is therefore exactly the finite exponential. This
+  proves the connection needed between the group's Weyl word and the
+  Lie-algebra word.
+\item
+  \textbf{The actual highest line for an arbitrary interlacing row}
+  (\texttt{branchingLeviHighestLineOfInterlaces}). Let m=n+2, n ≥ 0, and
+  let ρ be an irreducible rational complex representation of GL\_m. Let
+  γ be a weakly decreasing integral weight and let v be a nonzero vector
+  of full torus weight γ fixed by every positive root subgroup. For any
+  integral row μ of length m−1 interlacing γ, there is a nonzero vector
+  w whose complex span is exactly the set of all vectors of full torus
+  weight (Σ γ\_i − Σ μ\_j, μ\_0, \ldots, μ\_(m−2)) annihilated by every
+  E\_ij with 0 \textless{} i \textless{} j \textless{} m. The zero
+  vector is included in this equality of subspaces. Proof: apply the
+  actual multiplicity-one GL\_m-to-GL\_(m−1) branching theorem to the
+  usual block Levi, then transport it by the cyclic permutation of
+  coordinates. The central scalar torus determines the omitted
+  coordinate from the total weight. Rationality and (3) identify the
+  positive-root group and differential conditions. Thus the resulting
+  line belongs to the actual ambient module.
+\item
+  \textbf{Irreducible root-string moment and overlap formulas without
+  group data} (\texttt{irreducibleSuTwoMomentsAndOverlapLie}). Let V be
+  a finite-dimensional complex inner-product space with a complex-linear
+  sl₂ action. Let E,F,H be the standard operators, so {[}E,F{]}=H and
+  {[}H,E{]}=2E, {[}H,F{]}=−2F, and assume E*=F. Put
+  W=exp(F)exp(−E)exp(F). Let S be an irreducible Lie submodule, let k be
+  a natural number, and let 0 ≠ v ∈ S satisfy Hv=kv. Then there exist a
+  natural number r, a Lie-module isomorphism e from the standard module
+  V(k+2r) to S, and a complex scalar c such that v=c u, where u=e(e\_r).
+  Here the standard module V(N) has basis e\_0,\ldots,e\_N with E e\_i=i
+  e\_(i−1), F e\_i=(N−i)e\_(i+1), and H e\_i=(N−2i)e\_i, with an
+  out-of-range basis vector interpreted as zero. For every natural ℓ,
+
+  \textbar\textbar F\^{}ℓ u\textbar\textbar² /
+  \textbar\textbar u\textbar\textbar² = (k+r)\emph{(falling ℓ)
+  (r+1)}(rising ℓ), \textless Wu,F\^{}k u\textgreater{} /
+  \textbar\textbar u\textbar\textbar² = (−1)\^{}r (k+r)!/r!.
+\end{enumerate}
+
+All norms and the inner product are taken in the ambient V. Proof:
+finite-dimensional complex sl₂ classification supplies the standard
+module. Its weights force N=k+2r and put v on the line of e\_r.
+Adjointness computes the consecutive basis norms. Multiplying the
+consecutive factors gives the first formula, including the vanishing
+factors above the bottom of the string. The signed Weyl action on the
+standard basis gives the second formula. The displayed isomorphism fixes
+the basis normalization used in both formulas.
+
+\begin{enumerate}
+\def\labelenumi{\arabic{enumi}.}
+\setcounter{enumi}{5}
+\item
+  \textbf{The moment identity under Lie-algebra and adjoint hypotheses
+  alone} (\texttt{suTwoMomentIdentityLie}). Let V,E,F,H,W satisfy the
+  finite-dimensional Lie and inner-product hypotheses of (5). For any
+  natural k and any vector v, including zero, with Hv=kv, define
+
+  P\_v(t)=Σ\_(ℓ=0)\^{}(dim(V)−1) \textbar\textbar F\^{}ℓ
+  v\textbar\textbar² t\^{}ℓ/(ℓ!)².
+\end{enumerate}
+
+Then the full complex equality \textless Wv,F\^{}k v\textgreater{} =
+P\_v\^{}(k)(−1) holds. No separate SU(2) representation or
+group-differentiation hypothesis is needed in this supporting form of
+the article's moment lemma. Proof: finite-dimensional complete
+reducibility and E*=F split V into invariant orthogonal irreducible
+subspaces. Indeed the adjoints of E,F,H preserve each subspace, so its
+orthogonal complement is invariant too. Project v to these subspaces;
+all nonzero components retain H-weight k. Apply (5) to each component.
+The irreducible polynomial identity proved in the note turns its kth
+derivative at −1 into the stated signed factorial overlap. Higher powers
+of F vanish, so each sum can be padded to the ambient dimension.
+Orthogonality makes both the squared norms and the pairings additive,
+giving the full complex identity.
+
+The two finite-difference support statements are stated in English
+immediately above their Lean declarations in
+\texttt{FiniteDifference.lean}; both generic endpoints have separate
+independent translation reviews. The three Molev interfaces are stated
+in the native plan with exact equation locators. The scalar interface
+must retain complex weights, arbitrary rank, and a nonzero highest
+vector as specified by the final reviewed endpoint. Quantum-minor
+adapters retain the original source statements, licenses, revisions and
+declaration links in their proof comments and external-proof ledger;
+kernel checking does not replace endpoint-fidelity review.
+
+\section{English statements of the quantum-minor support
+interfaces}\label{formalization-support:english-statements-of-the-quantum-minor-support-interfaces}
+
+These statements describe substantial interfaces in the compiled
+\texttt{MolevCapelliRaiseLowerEvaluation.lean}. They are supporting
+results, not a solution of the full Foulkes problem. All indices below
+are zero based.
+
+Fix m=n+2 and a complex-linear Lie homomorphism D from gl\_m to the
+algebra of complex-linear endomorphisms of a complex vector space V. Put
+T\_ab=D(E\_ab), h\_j=T\_jj−j Id, and A\_ab(t)=T\_ab+δ\_ab t Id. Products
+of endomorphisms are written in their ordinary algebra order: the
+rightmost factor acts first. V need not be finite dimensional or
+nonzero.
+
+For lists R,C of length k with entries in \{0,\ldots,m−1\}, repetitions
+allowed, define
+
+\begin{verbatim}
+Q(R,C;u)=Σ_(σ∈S_k) sign(σ) Π_(j=0,…,k−1) A_(R_(σ(j)),C_j)(u−j),
+Qrev(R,C;u)=Σ_(σ∈S_k) sign(σ) Π_(j=k−1,…,0) A_(R_j,C_(σ(j)))(u−j).
+\end{verbatim}
+
+The first product is in increasing j order and the second in decreasing
+order. Both empty products are Id. Let
+C\_m(u)=Q((0,\ldots,m−1),(0,\ldots,m−1);u).
+
+For i∈\{0,\ldots,m−2\}, let C\^{}i be the length-m list
+(0,\ldots,i−1,m−1,i,\ldots,m−2). Set
+
+\begin{verbatim}
+L_i(u)=Q((0,…,i),(0,…,i−1,m−1);u),
+R_i(u)=Q((i+1,…,m−1),(i,…,m−2);u).
+\end{verbatim}
+
+For the next definitions a chain can be empty. Define the normalized
+lowerer Z\_i as the sum over all increasing chains
+i\textless s\_1\textless\ldots\textless s\_a\textless m−1 of
+
+\begin{verbatim}
+T_(s_1,i) T_(s_2,s_1) … T_(m−1,s_a)
+   · Π_(j∈{i+1,…,m−2} outside the chain) (h_i−h_j).
+\end{verbatim}
+
+Its empty-chain root product is T\_(m−1,i). Define the raiser Y\_i
+analogously, using decreasing chains
+i\textgreater s\_1\textgreater\ldots\textgreater s\_a≥0, root product
+T\_(i,s\_1) T\_(s\_1,s\_2) \ldots{} T\_(s\_a,m−1), and complement
+\{0,\ldots,i−1\}. Its empty-chain root product is T\_(i,m−1). Complement
+products are on the RIGHT of the root words, in increasing
+complement-index order.
+
+\begin{enumerate}
+\def\labelenumi{\arabic{enumi}.}
+\item
+  \textbf{Column and reversed-row quantum minors agree}
+  (\texttt{columnMinor\_eq\_rowMinor}). For every natural k, every R,C
+  as above, and every complex u, Q(R,C;u)=Qrev(R,C;u). No distinctness
+  of the entries is assumed. Proof: the matrix-unit brackets give
+  adjacent-slot interchange identities. Signed alternation extends these
+  to permutations. Symmetrizing the unaltered axis gives the same double
+  signed sum on both sides; reversing its slots and pairing adjacent
+  shifts identifies the two sums. Cancel the nonzero complex number k!.
+  This also covers k=0.
+\item
+  \textbf{Moving the last column} (\texttt{move\_capelli\_column},
+  \texttt{CapelliMovedType}). For every i and complex u,
+
+  C\_m(u)=(−1)\^{}(m−1−i) Q((0,\ldots,m−1),C\^{}i;u).
+\end{enumerate}
+
+Proof: adjacent column alternation moves the final column left by m−1−i
+slots. The spectral shifts stay attached to their ordered product slots.
+Each adjacent exchange contributes one minus sign.
+
+For the remaining statements, μ is ANY integral row of length m−1 and v
+is any vector, possibly zero, satisfying T\_jj v=μ\_j v for all
+j\textless m−1 and T\_ab v=0 for all 0≤a\textless b\textless m−1.
+Dominance of μ is not assumed in these support interfaces. Put
+U\_i=1−μ\_i+i.
+
+\begin{enumerate}
+\def\labelenumi{\arabic{enumi}.}
+\setcounter{enumi}{2}
+\item
+  \textbf{Cutting the moved minor} (\texttt{cut\_capelli\_at\_weight},
+  \texttt{CapelliCutType}).
+
+  Q((0,\ldots,m−1),C\^{}i;U\_i)v=L\_i(U\_i) R\_i(−μ\_i)v.
+\end{enumerate}
+
+Proof: expand the moved column minor by its permutation assignments.
+Move each root crossing the cut through its suffix. The positive Levi
+terms annihilate v, and the diagonal eigenvalue at U\_i eliminates the
+other crossing terms. The surviving assignments split into the left and
+right blocks. The right block begins after i+1 slots, so its parameter
+is U\_i−(i+1)=−μ\_i. The right block acts first, as in the displayed
+product.
+
+\begin{enumerate}
+\def\labelenumi{\arabic{enumi}.}
+\setcounter{enumi}{3}
+\item
+  \textbf{Right minor is the literal lowerer} (\texttt{capelliRight},
+  \texttt{CapelliRightType}).
+
+  R\_i(−μ\_i)v=Z\_i v.
+\end{enumerate}
+
+Proof: the surviving assignments form an increasing cycle through the
+cut; the other indices are fixed. The cycle gives exactly the ordered
+lowerer root word. The fixed complement supplies the shifted diagonal
+factors. Their signs cancel the permutation sign, giving the literal
+path sum with no rescaling.
+
+\begin{enumerate}
+\def\labelenumi{\arabic{enumi}.}
+\setcounter{enumi}{4}
+\item
+  \textbf{Left minor is the literal raiser on the lowered vector}
+  (\texttt{left\_capelli\_normalization}, \texttt{CapelliLeftType}). Fix
+  m and V. Assume a UNIFORM conversion family: for every complex-linear
+  matrix Lie action Dprime on this V, every j∈\{0,\ldots,m−2\}, and
+  every complex u,
+
+  Q\_Dprime((0,\ldots,j),(0,\ldots,j−1,m−1);u)
+  =Qrev\_Dprime((0,\ldots,j),(0,\ldots,j−1,m−1);u).
+\end{enumerate}
+
+Then for every D, every integral μ and vector v satisfying the stated
+Levi weight and annihilation conditions, and every i∈\{0,\ldots,m−2\},
+
+\begin{verbatim}
+L_i(U_i)(Z_i v)=(−1)^i Y_i(Z_i v).
+\end{verbatim}
+
+Proof: use (1) to order the left-minor word by decreasing rows. Positive
+roots in the retained prefix annihilate Z\_i v. The surviving
+assignments are the descending chains of the literal raiser. On the
+lowered vector the i-th weight is μ\_i−1; the complement's eigenvalues
+are therefore the negatives of the raiser's shifted diagonal factors.
+Combining the cycle and complement signs gives (−1)\^{}i. The separately
+compiled (1) supplies the only displayed additional input in this
+theorem's Lean signature.
+
+Combining (2)--(5) gives C\_m(U\_i)v=(−1)\^{}(m−1)Y\_i Z\_i v, the
+evaluation endpoint. The exact standalone endpoint is separately bound
+to its two independent reviews through
+\texttt{EvaluationReviewedConnection.lean}.
+
+Source conventions: Molev, arXiv:math/0211289v2, (2.9)--(2.10), (2.21),
+(2.25), (2.35)--(2.36), and Proposition2.19/(2.38). The reversed product
+here is the precise convention proved in the Lean interface, rather than
+an implicit change of factor order. References to (2.26)--(2.28) as
+quantum-minor definitions in intermediate generated notes were corrected
+in the consolidated proof; those numbers instead concern spanning, basis
+vectors, and the raising coefficient.
+
+\section{Three classical Molev
+interfaces}\label{formalization-support:three-classical-molev-interfaces}
+
+This section uses the original source's ONE-BASED index convention; the
+compiled translations use the corresponding zero-based indices. The
+lowerer and evaluation interfaces have m=n+2. The scalar interface
+allows any natural rank m and complex highest weights; the full
+determinant at rank zero is Id. The highest vector in the scalar
+interface is nonzero. The lowerer and evaluation interfaces concern
+every vector satisfying the stated eigenvalue and annihilation
+equations, including zero.
+
+\subsection{MolevNormalizedLowererHighestness}\label{formalization-support:molevnormalizedlowererhighestness}
+
+Let E\_ab be the matrix-unit action of gl\_m on a complex module. Use
+one-based coordinates and the upper-left gl\_(m−1) Levi. Let v be a
+simultaneous Levi diagonal eigenvector of integral weight μ and satisfy
+E\_ab v=0 for 1≤a\textless b\textless m. For every 1≤i\textless m, the
+explicit lowering operator z\_(m,i) of (2.10) satisfies E\_ab z\_(m,i)
+v=0 for every 1≤a\textless b\textless m. In z\_(m,i), each increasing
+chain i\textless i₁\textless⋯\textless i\_s\textless m gives the ordered
+root product E\_(i₁,i) E\_(i₂,i₁) ⋯ E\_(m,i\_s), with E\_(m,i) for the
+empty chain, multiplied on the right by ∏\_(j in the complementary
+subset of \{i+1,\ldots,m−1\})(h\_i−h\_j), where h\_j=E\_jj−j+1. Sum over
+all chains.
+
+Proof: commute each adjacent positive Levi root through the literal path
+sum. Pair paths differing by the adjacent intermediate index; their root
+commutators cancel the difference of shifted diagonal factors. Brackets
+of adjacent roots give every positive Levi root.
+
+\subsection{MolevCapelliScalarAction}\label{formalization-support:molevcapelliscalaraction}
+
+Let E\_ab be the matrix-unit action of gl\_m on a complex module
+generated by a highest-weight vector v\_top of weight γ in the usual
+order. Generation means that any linear subspace containing v\_top and
+stable under every E\_ab is the whole module. For scalar u, define
+C\_m(u) as the sum over permutations σ of sgn(σ) times the product, in
+increasing column order j=1,\ldots,m, of
+E\_(σ(j),j)+(u−j+1)δ\_(σ(j),j)·1. Then C\_m(u) v = (∏\_(j=1)\^{}m
+(u+γ\_j−j+1)) v for every v and u.
+
+Proof: the matrix-unit commutation relations make the column determinant
+commute with every matrix unit. On the top vector, the increasing-column
+expansion reduces to the diagonal product. The eigenspace for that
+scalar contains top and is invariant under every matrix unit, so cyclic
+generation makes it the whole module. The empty-rank case is immediate.
+
+\subsection{MolevCapelliRaiseLowerEvaluation}\label{formalization-support:molevcapelliraiselowerevaluation}
+
+Use the column-ordered C\_m(u) of (2.21) and the explicit z\_(i,m),
+z\_(m,i) of (2.9) and (2.10), with the complementary shifted diagonal
+factors on the right. Let v be a highest vector for the upper-left
+gl\_(m−1) Levi, with weakly decreasing integral diagonal row μ. For each
+1≤i\textless m put U\_i=1−(μ\_i−i+1). Then C\_m(U\_i) v = (−1)\^{}(m−1)
+z\_(i,m) z\_(m,i) v. Substituting U\_i uses the diagonal weight of v and
+corresponds to the coefficients-left convention of (2.25).
+
+Proof: the moved-column, cut, right-minor and left-minor identities
+above give the evaluation. Their signs multiply to (−1)\^{}(m−1).
+Dominance is retained as part of this interface, although the displayed
+minor normalization lemmas require only the stated integral weight
+equations.
+
+\section{The one-step KOH identity used in the tree
+expansion}\label{formalization-support:the-one-step-koh-identity-used-in-the-tree-expansion}
+
+This is the substantial \texttt{KohExpansionProof.rootIdentity}
+interface in the compiled KOH-tree proof. Gaussian polynomials here have
+coefficients in the rational numbers and are defined by the q-Pascal
+recursion specified in the main article and the Lean module.
+
+Let n and k be natural numbers, with k ≥ 2. For a partition μ of k, let
+μ'\_h be the number of its parts at least h, let m\_j be the
+multiplicity of part j, and let J be its set of distinct part sizes.
+Define the integer widths and natural shift
+
+\begin{verbatim}
+c_j=(n+2)j−2 Σ_(h=1)^j μ'_h,
+β(μ)=Σ_(h=1)^k μ'_h(μ'_h−1).
+\end{verbatim}
+
+Let Valid(n,k) consist of the partitions μ of k for which c\_j ≥ 0 for
+every j∈J. Then
+
+\begin{verbatim}
+Gaussian(n+k,k)
+  =Σ_(μ∈Valid(n,k)) q^β(μ) Π_(j∈J) Gaussian(c_j+m_j,m_j).
+\end{verbatim}
+
+Only the distinct positive part sizes occur in the product. In the Lean
+statement, c\_j is cast from its integer width to a natural number after
+the validity condition; that cast is exact. No positivity assumption on
+n is made, and no integral width is silently truncated inside the
+validity test.
+
+English proof input: this is the classical KOH identity in Pak, Panova
+and Swanson, arXiv:2511.02312v3, §3.1, Theorem3.1, equation(7), using
+the convention that a Gaussian outside its rectangle range is zero. Its
+shift 2b(μ) equals β(μ), by counting pairs of boxes in the same column.
+A part size absent from μ has m\_j=0 and contributes one, so the
+infinite product written there is exactly the finite product over J.
+Terms with negative width contribute zero and may be omitted. This gives
+the displayed finite sum.
+
+The Lean file also supplies a local proof: it constructs a
+rank-preserving bijection between bounded histograms and valid partition
+configurations with bounded multisets of riggings. It identifies the
+histogram rank polynomial with the literal q-Pascal Gaussian, and each
+rigging's rank polynomial with its corresponding smaller Gaussian.
+Finite sums over configurations then give the formula. This is a proof
+of the unconditional interface, not an assumption of that formula in the
+final tree theorem.
+
+The tree expansion follows by applying this identity recursively. Each
+child's second parameter is a positive part multiplicity at most k.
+Equality to k is possible only for a partition consisting of k ones;
+then its first parameter strictly decreases when k ≥ 2. Thus the
+lexicographic pair (k,n) decreases at every recursive child. The base
+k=1 is the unique leaf. The identity 2β(μ)+Σ\_(j∈J)c\_j m\_j=nk yields
+the nonnegative integral shift and the common center after recursion.
+This explains the finite-tree statement already given and reviewed in
+the main article.
+
+Source: I. Pak, G. Panova and J. P. Swanson, \emph{A combinatorial
+interpretation for certain plethysm and Kronecker coefficients},
+arXiv:2511.02312v3, 27 July2026, §3.1, Theorem3.1/(7), Definition3.2,
+and Proposition3.4. This is an established input to the partial result,
+not a claim to solve the full Foulkes problem.
+
+\section{Generic finite-difference
+support}\label{formalization-support:generic-finite-difference-support}
+
+Let R be any commutative ring, P a polynomial over R, and n a natural
+number such that the natural degree of P is at most n.~Write
+{[}X\^{}n{]}P for its nth coefficient and evaluate natural integers by
+the canonical map into R. Then
+
+\begin{verbatim}
+Σ_(i=0)^n (−1)^(n−i) choose(n,i) P(i) = n! [X^n]P,
+Σ_(i=0)^n (−1)^i choose(n,i) P(i) = (−1)^n n! [X^n]P.
+\end{verbatim}
+
+The first statement is
+\texttt{FoulkesBranchingProbe.signed\_binomial\_eval}, and the second is
+\texttt{FoulkesBranchingProbe.alternating\_binomial\_eval}.
+
+Proof: expand the nth forward difference at zero by the binomial theorem
+for the shift operator. Its value is zero on all powers below n and n!
+on X\^{}n, so it is n! times the coefficient of X\^{}n on P. This
+argument uses no division and is valid even when R has positive
+characteristic or is the zero ring. For i between zero and n, the signs
+satisfy (−1)\textsuperscript{(n−i)=(−1)}n(−1)\^{}i. Multiplying the
+first identity by (−1)\^{}n gives the second.
+
+\section{Sources}\label{formalization-support:sources}
+
+\begin{itemize}
+\tightlist
+\item
+  A. I. Molev, \emph{Gelfand--Tsetlin bases for classical Lie algebras},
+  \href{https://arxiv.org/abs/math/0211289v2}{arXiv:math/0211289v2}.
+\item
+  \href{https://github.com/leanprover-community/mathlib4/tree/048fffa1dbcd080d3058fab41d8c188168595c22}{Mathlib},
+  pinned revision 048fffa1dbcd080d3058fab41d8c188168595c22.
+\item
+  \href{https://github.com/TauCetiProject/TauCeti/tree/b2350004c40546f72a9ed4f47921b94b9517174e}{TauCeti},
+  pinned dependency b2350004c40546f72a9ed4f47921b94b9517174e; attributed
+  local quantum-minor adaptations also use revision
+  \href{https://github.com/TauCetiProject/TauCeti/tree/4015761eda3b1a2376b3fc5193ff0e3f5e4c707f}{4015761}.
+  The native external-proof ledger records exact declarations, licenses
+  and uses.
+\item
+  Ian Xiao, \emph{Bimodule String Diagrams and the Generalized Mackey
+  Decomposition},
+  \href{https://github.com/Alphabeta-Math/mackey-bimodule-diagrams-lean}{paper
+  and Lean sources}.
+\end{itemize}
+% END PRESERVED BODY: formalization-support
+
+\chapter{A harmonic-projection calculation in rank three}\label{chapter:gl3-branching-overlap}
+\paragraph{Status and conventions.} This earlier, independently reviewed English calculation is retained with its explicit Fischer-form normalization. Its harmonic-projection construction has no separate completed Lean formalization.
+
+% BEGIN PRESERVED BODY: gl3-branching-overlap
+Let $V=\C^3$ with orthonormal basis indexed by $0,1,2$.
+Write $x_i$ for the standard generators and $y_{ij}$, $i<j$, for the
+generators of $\Lambda^2 V$. On
+\[
+ M_{p,q}=\operatorname{Sym}^p V\otimes
+                 \operatorname{Sym}^q(\Lambda^2 V)
+\]
+use the Fischer Hermitian form: distinct monomials are orthogonal, and
+the squared norm of a monomial is the product of its exponent factorials.
+Matrix units act by derivations on the standard and exterior generators;
+then $E_{ij}^*=E_{ji}$.
+Set
+\[
+ R=x_0y_{12}-x_1y_{02}+x_2y_{01},\qquad
+ \Delta=\partial_{x_0}\partial_{y_{12}}
+       -\partial_{x_1}\partial_{y_{02}}
+       +\partial_{x_2}\partial_{y_{01}}.
+\]
+Multiplication by $R$ has adjoint $\Delta$. Although $R$ transforms by
+the determinant character, the operators $R^j\Delta^j$ are
+$\mathrm{GL}_3$-equivariant endomorphisms of $M_{p,q}$.
+
+\begin{lemma}\label{gl3-branching-overlap:projection}
+The orthogonal projection onto $H_{p,q}=\ker\Delta\subseteq M_{p,q}$ is
+\[
+ P_{p,q}=\sum_{j=0}^{\min(p,q)}
+ \frac{(-1)^j}{j!\fall{p+q+1}{j}} R^j\Delta^j.
+\]
+Moreover $H_{p,q}\cong S_{(p+q,q,0)}V$.
+\end{lemma}
+\begin{proof}
+The commutator is $[\Delta,R]=\mathcal E_x+\mathcal E_y+3$.
+If $f\in M_{p,q}$, this gives
+\[
+ \Delta(R^j\Delta^j f)
+ =R^j\Delta^{j+1}f+j(p+q+2-j)R^{j-1}\Delta^j f.
+\]
+Successive coefficients in the displayed sum cancel, so $\Delta P_{p,q}=0$.
+The projection fixes $\ker\Delta$, and is self-adjoint because each
+$R^j\Delta^j$ is self-adjoint. It is therefore the orthogonal projection.
+
+For $p,q>0$, injectivity of multiplication by $R$ implies surjectivity
+of its adjoint $\Delta$. Consequently
+\[
+ \dim H_{p,q}
+ =\binom{p+2}{2}\binom{q+2}{2}
+   -\binom{p+1}{2}\binom{q+1}{2}
+ =\frac{(p+1)(q+1)(p+q+2)}2.
+\]
+The same formula holds when $p=0$ or $q=0$, directly.
+The vector $x_0^p y_{01}^q$ is a highest-weight vector in the kernel,
+of weight $(p+q,q,0)$. Complete reducibility and the Weyl dimension
+formula show that its irreducible summand has exactly this dimension.
+Thus it is the entire kernel.
+\end{proof}
+
+\begin{theorem}\label{gl3-branching-overlap:overlap}
+Let $\gamma_0\ge\gamma_1\ge d\ge0$ be integers, and suppose
+\[
+ \gamma_1\le B,D\le\gamma_0,\qquad d\le C\le\gamma_1.
+\]
+Put
+\[
+ A=\gamma_0+\gamma_1+d-B-C,\qquad h=A-D\ge0,
+ \quad p=\gamma_0-\gamma_1,\quad q=\gamma_1-d,
+\]
+and $u=\gamma_0-B$, $v=\gamma_1-C$, $s=C-d$.
+In $H_{p,q}\otimes\det^d\cong S_{(\gamma_0,\gamma_1,d)}V$ define
+\begin{align*}
+ w_0&=P_{p,q}\bigl(x_0^u x_1^{p-u}y_{01}^v y_{12}^s\bigr)\otimes1,\\
+ w_1&=P_{p,q}\bigl(x_0^{D-\gamma_1}x_1^{\gamma_0-D}
+                              y_{01}^v y_{02}^s\bigr)\otimes1.
+\end{align*}
+Take the determinant factor to have norm one. The vectors are nonzero;
+$w_0$ has weight $(A,B,C)$ and is highest for the Levi on rows $1,2$,
+while $w_1$ has weight $(D,\gamma_0+\gamma_1+d-D-C,C)$ and is highest
+for the Levi on rows $0,2$. For $F=E_{10}$,
+\[
+ \boxed{\displaystyle
+ \langle w_1,F^h w_0\rangle
+ =\frac{(\gamma_0-B)!(\gamma_0-D)!(\gamma_1-C)!(C-d)!
+                    (\gamma_0-C+1)!}{(\gamma_0-d+1)!}>0.}
+\]
+In particular the corresponding two branching lines have nonzero
+root-power overlap.
+\end{theorem}
+\begin{proof}
+All monomial exponents are nonnegative by the hypotheses. Let $m_0,m_1$
+be the two unprojected monomials. Their weights and the equations
+$E_{12}m_0=E_{02}m_1=0$ follow by direct differentiation.
+The projection is equivariant, so these properties pass to $w_0,w_1$.
+The usual multiplicity-free branching rule identifies each nonzero vector
+with the indicated Levi highest-weight line~\cite[Theorem~2.1]{Molev}.
+
+On $m_0$, $F$ acts only by replacing $x_0$ with $x_1$; hence
+\[
+ F^h m_0=\fall{u}{h}
+ x_0^{u-h}x_1^{p-u+h}y_{01}^v y_{12}^s.
+\]
+Since $P=P_{p,q}$ is self-adjoint and equivariant,
+$\langle w_1,F^h w_0\rangle=\langle m_1,PF^h m_0\rangle$.
+In the projector term $R^j\Delta^j$, the derivatives can only remove
+$x_0y_{12}$ pairs. To remove all $y_{12}$ and produce $y_{02}^s$
+requires exactly $j=s$. In that term $R^s$ must contribute
+$(-x_1y_{02})^s$. Its sign cancels the projector sign.
+Thus the coefficient of $m_1$ is
+\[
+ \frac{\fall{u}{h}\fall{u-h}{s}s!}
+                         {s!\fall{p+q+1}{s}}
+ =\frac{(\gamma_0-B)!(\gamma_0-C+1)!}
+        {(D-\gamma_1)!(\gamma_0-d+1)!}.
+\]
+Here $u-h-s=D-\gamma_1\ge0$, so the coefficient is strictly positive.
+Multiplication by
+\[
+ \|m_1\|^2=(D-\gamma_1)!(\gamma_0-D)!(\gamma_1-C)!(C-d)!
+\]
+gives the asserted formula. Positivity also proves $w_0,w_1\ne0$.
+\end{proof}
+
+\paragraph{Scope of the application.}
+The general Foulkes-module problem remains open~\cite{HM}.
+In the current four-row cancellation calculation, a minimal last-row
+branching case reduces to Theorem~\ref{gl3-branching-overlap:overlap} with $h=3$ and a strictly
+positive scalar factor. General last-row layers, compatibility of the
+higher cancellation paths, and a uniform positive counting rule remain
+unproved here. This note has no completed Lean proof.
+% END PRESERVED BODY: gl3-branching-overlap
+
+\chapter{An auxiliary transversal Mackey component}\label{chapter:transversal-restriction}
+\paragraph{Status and conventions.} This is an auxiliary English derivation for the source's Question~15. Prior-art comparison and a separate Lean formalization remain unfinished. Smaller plethysms and Kronecker multiplicities remain in its conclusion.
+
+% BEGIN PRESERVED BODY: transversal-restriction
+\section{Setting and the source question}
+All representations are finite-dimensional over $\C$, and all tensor-place permutations are ordinary, without additional signs. Fix integers $a\ge2$, $b\ge1$ and set $m=a-1$. Take
+\[
+ X=\{1,\ldots,b\}\times\{0,\ldots,m\},\quad
+ A=\{(i,0):1\le i\le b\},\quad B=X\setminus A.
+\]
+Write $\Delta_i=\{i\}\times\{0,\ldots,m\}$, $G=\Sym(X)$, $H=S_a\wr S_b$ for the stabilizer of this block system, and $K=\Sym(A)\times\Sym(B)$. If $V$ is an $S_a$-module and $W$ an $S_b$-module, let
+\[
+ F(V,W)=\Ind_H^G\bigl(V^{\otimes b}\otimes\Inf W\bigr).
+\]
+The base of $H$ acts on the tensor factors; its top $S_b$ permutes them and acts on $W$. This includes $F_\nu^\lambda$ when $V=S^\lambda$, $W=S^\nu$. The classical module $F_b^a=F(\mathbf1,\mathbf1)$ is the permutation module on unordered $a$-block partitions of $X$.
+
+Let $U(V,W)$ be the submodule of $\Res_K^G F(V,W)$ supported on the cosets whose block system meets $A$ once in every block. These cosets form a single $K$-orbit. The source's full open problem concerns a uniform useful Specht-multiplicity rule for $F_b^a$; Question~15 separately asks for restriction structure~\cite[\S5, Question~15]{HM}. The present statement concerns that restriction structure.
+
+\section{Orbit and stabilizer reductions}
+\begin{lemma}[Block orbit types]
+For $0\le k\le ab$, fix a $k$-point subset $A_k\subset X$. The orbits of $S_{A_k}\times S_{X\setminus A_k}$ on unordered $a$-block partitions are indexed by tuples $(m_0,\ldots,m_a)$ satisfying
+\[
+ m_j\ge0,\qquad \sum_{j=0}^a m_j=b,\qquad \sum_{j=0}^a j m_j=k.
+\]
+Here $m_j$ counts blocks meeting $A_k$ in $j$ points. Their stabilizer is
+\[
+ L_{\mathbf m}=\prod_{j=0}^a (S_j\times S_{a-j})\wr S_{m_j},
+\]
+embedded with the same block permutation on the two sides of each family.
+\end{lemma}
+\begin{proof}
+An element preserving $A_k$ preserves every intersection size. Conversely, match blocks having the same size of intersection, choose a bijection separately on their $A_k$-parts and complement-parts, and take the union of these bijections. This gives the required element of the Young subgroup. A stabilizing permutation can permute only blocks with equal intersection sizes; inside each block it can permute its two parts independently. These are precisely the displayed base groups and their simultaneous top permutations. This proves the orbit classification and the exact stabilizer, including $j=0,a$.
+\end{proof}
+This is the unordered-block version of the parabolic intersection-matrix reduction: first use the ordered base $S_a^b$, then quotient its column labels by $S_b$. Xiao's formalized block and Mackey constructions~\cite{Xiao} supply the underlying methods. The full wreath subgroup also contains these column permutations.
+
+Put $T=S_m\wr S_b\le\Sym(B)$, with quotient $\pi:T\to S_b$. Put $R=\Res_{S_m}^{S_a}V$ (the subgroup fixes $0$) and $E=R^{\otimes b}\otimes\Inf W$ as a $T$-module.
+\begin{lemma}[Transversal graph stabilizer]
+For the reference block system $\{\Delta_i\}$, its stabilizer in $K$ is
+\[
+ \Gamma=\{(\pi(t),t):t\in T\}\le S_b\times\Sym(B).
+\]
+Under $\Gamma\simeq T$, its fiber representation is $E$. Consequently
+$U(V,W)\simeq\Ind_\Gamma^{S_b\times\Sym(B)}E$.
+\end{lemma}
+\begin{proof}
+A permutation carrying $\Delta_i$ to $\Delta_{\sigma(i)}$ must carry $(i,0)$ to $(\sigma(i),0)$ and its other $m$ points to those of the same target block. Thus both sides have the same top permutation $\sigma$, while the $m$-point parts admit arbitrary internal permutations. The inner fiber action restricts to $R$ in each block and retains the ordinary tensor-place action; the outer action is $W$ inflated along $\pi$. The orbit-supported induced-module isomorphism sends $(k\otimes e)$ to $k e$ in the fiber over $kH$. Its balancing relation is exactly the stabilizer action. Applying the Mackey orbit decomposition proves the final assertion.
+\end{proof}
+
+\section{The explicit diagonal-induction step}
+\begin{lemma}[Graph induction]
+Let $Q,T$ be finite groups, $\pi:T\to Q$ a homomorphism and $E$ a complex $T$-module. For $\Gamma_\pi=\{(\pi(t),t):t\in T\}$, one has
+\[
+ \Ind_{\Gamma_\pi}^{Q\times T}E
+ \simeq\C[Q]\otimes E,
+ \qquad (r,t)(z\otimes e)=rz\pi(t)^{-1}\otimes te.
+\]
+If $Q=S_b$, it follows that
+\[
+ \Ind_{\Gamma_\pi}^{Q\times T}E
+ \simeq\bigoplus_{\mu\vdash b}S^\mu\boxtimes
+       \bigl(\Inf (S^\mu)^*\otimes E\bigr).
+\]
+\end{lemma}
+\begin{proof}
+In the group-algebra tensor model, define
+\[
+ (x,t)\otimes e\longmapsto x\pi(t)^{-1}\otimes te.
+\]
+For $s\in T$, replacing $(x\pi(s),ts)\otimes e$ by $(x,t)\otimes se$ leaves this value unchanged because $\pi(ts)=\pi(t)\pi(s)$. The map is therefore balanced. Its inverse is $z\otimes w\mapsto(z,1)\otimes w$; balancing by $(\pi(t),t)$ verifies both inverse identities. Direct substitution verifies the stated $Q\times T$-action. The complex regular bimodule decomposes as
+$\C[Q]\simeq\bigoplus_{\mu\vdash b}S^\mu\otimes(S^\mu)^*$, with left action on the first factor and inverse right action on the second. Restrict this right action along $\pi$ and tensor with $E$. Complete reducibility supplies these choices; no canonical choice of irreducible splitting is asserted.
+\end{proof}
+
+\begin{theorem}[Transversal restriction]
+With the preceding definitions,
+\[
+ U(V,W)\simeq
+ \bigoplus_{\mu\vdash b} S^\mu\boxtimes
+ \Ind_T^{S_{mb}}\bigl(R^{\otimes b}\otimes
+       \Inf((S^\mu)^*\otimes W)\bigr).
+\]
+\end{theorem}
+\begin{proof}
+Apply the graph-induction lemma inside $S_b\times T$, then use induction in stages to $S_b\times S_{mb}$. This induction changes only the second external factor and commutes with finite direct sums. Reordering ordinary tensor factors gives the formula.
+\end{proof}
+\begin{corollary}[Kronecker form]
+For $W=S^\nu$, define
+$F_\eta^R=\Ind_T^{S_{mb}}(R^{\otimes b}\otimes\Inf S^\eta)$.
+Writing $g(\mu,\eta,\nu)$ for the complex Kronecker coefficient gives
+\[
+ U(V,S^\nu)\simeq
+ \bigoplus_{\mu,\eta\vdash b}
+ \bigl(S^\mu\boxtimes F_\eta^R\bigr)^{\oplus g(\mu,\eta,\nu)}.
+\]
+\end{corollary}
+\begin{proof}
+Complex symmetric-group Specht modules are self-dual, and
+$(S^\mu)^*\otimes S^\nu\simeq\bigoplus_\eta(S^\eta)^{\oplus g(\mu,\eta,\nu)}$.
+Substitute this into the theorem and distribute induction. This introduces no unconditional conjugation of a partition.
+\end{proof}
+If $V$ is trivial, $R$ is trivial and this specializes to the source's Theorem~1. In general $R$ may be reducible. The remaining $F_\eta^R$ and Kronecker coefficients are genuine unresolved multiplicity data for the larger decomposition project. Thus this structural recursion leaves the full open problem intact.
+% END PRESERVED BODY: transversal-restriction
+
+\chapter*{Formal verification and source records}
+\addcontentsline{toc}{chapter}{Formal verification and source records}
+The two completed Lean packages contain 29 and 24 registered items.
+Their dependency graphs, exact English--Lean endpoint reviews, final
+compiler receipts and standard-axiom audits are retained in the
+\href{https://github.com/Alphabeta-Math/foulkes-parabolic-lean}{repository}.
+The exact code closeout is
+\href{https://github.com/Alphabeta-Math/foulkes-parabolic-lean/tree/0b982c202da246140b59bfe8bd0a9ecc5f953724}{revision 0b982c2}.
+Both packages use Lean~4.36.0-rc2, Mathlib revision
+\texttt{048fffa1dbcd080d3058fab41d8c188168595c22}, and TauCeti revision
+\texttt{b2350004c40546f72a9ed4f47921b94b9517174e}.
+Selected local quantum-minor adaptations preserve the provenance of
+TauCeti revision \texttt{4015761eda3b1a2376b3fc5193ff0e3f5e4c707f}.
+The final audits allow only Lean's standard \texttt{propext},
+\texttt{Classical.choice} and \texttt{Quot.sound} axioms.
+Two independent endpoint reviewers checked each important translated
+statement. The GL3 harmonic construction and the auxiliary transversal
+formula do not receive additional Lean proof credit by their inclusion here.
+
+This single manuscript consolidates five earlier documents.
+The repository preserves their source notes and the exact reviewed
+historical versions. Consolidation changes presentation, shared metadata,
+reference identifiers and bibliography placement; it does not change the
+mathematical statements or proofs in those source bodies. The consolidation
+receipt records the source hashes and reversible body comparisons.
+Consulted-literature corrections, dismissed concerns and reading limits
+are retained in the repository's full literature ledger and final report.
+
+\begin{thebibliography}{9}
+\bibitem{HM} P. Heged\"us and S. P. Madireddi, \emph{Some Properties of the Generalized Foulkes Module}, Algebras and Representation Theory 28 (2025), 1303--1314; \href{https://doi.org/10.1007/s10468-025-10359-0}{DOI}, \href{https://arxiv.org/abs/2110.01055v2}{arXiv v2}.
+\bibitem{Xiao} I. Xiao, \emph{Bimodule String Diagrams and the Generalized Mackey Decomposition}, \href{https://github.com/Alphabeta-Math/mackey-bimodule-diagrams-lean}{paper, Lean sources and verification records}. Generalized Mackey decomposition, parabolic double cosets and intersections are the methods used here.
+\bibitem{DIP} J. D\"orfler, C. Ikenmeyer and G. Panova, \emph{On geometric complexity theory: Multiplicity obstructions are stronger than occurrence obstructions}, 18 March 2020 preprint, \href{https://par.nsf.gov/servlets/purl/10173796}{inspected PDF}, Propositions~4.5 and~4.8.
+\bibitem{PPS} I. Pak, G. Panova and J. P. Swanson, \emph{A combinatorial interpretation for certain plethysm and Kronecker coefficients}, \href{https://arxiv.org/abs/2511.02312v3}{arXiv:2511.02312v3}, 27 July 2026, Definition~3.2, Proposition~3.4 and Lemma~4.2.
+\bibitem{Molev} A. I. Molev, \emph{Gelfand--Tsetlin bases for classical Lie
+algebras}, arXiv:math/0211289v2, Theorem~2.1, Proposition~2.4,
+equation~(2.9), Theorem~2.7 and Lemma~2.13 (equation~(2.28)).
+The exact raising and norm factors, not a generic factorization claim,
+are the external input used here.
+\bibitem{Brennan} J. P. Brennan, \emph{The restriction of the outer plethysm to a Young subgroup}, Communications in Algebra 21 (1993), 1029--1036, \href{https://doi.org/10.1080/00927879308824606}{DOI}. Full text was inaccessible during the present comparison; its relevance remains a recorded prior-art limit.
+\end{thebibliography}
+\end{document}
