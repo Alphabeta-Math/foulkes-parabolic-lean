@@ -1,0 +1,76 @@
+{
+  "task": "Independently verify the inner-cap zeta basis and test compatibility with natural outer partition-algebra operators",
+  "status": "Inner-cap permutation-basis theorem proved. Exact outer-overflow coefficient formula proved. A concrete natural centered-equality operator fails to preserve the inner-cap kernel; no full uniform Specht filtration or positive rule follows.",
+  "scope": "Read-only English research; no formalization, native workflow changes, repository edits, or extra agents.",
+  "definitions": {
+    "poset": "P_a(r) consists of set partitions of [r] whose blocks have size at most a. Refinement pi<=sigma means sigma is coarser. E_a(r) is its complex permutation module with basis e_pi.",
+    "zeta_basis": "T_pi=sum_(sigma>=pi, sigma in P_a(r)) e_sigma. This is unitriangular in any refinement-compatible linear order.",
+    "insertion": "For i outside the parent label set and rho in P_a(r-1), R_i(rho)=e_(rho+{i})+sum_(B in rho, |B|<a)e_(rho with i adjoined to B), with no outer cap.",
+    "finite_outer_cap": "For block-number bound b, generators are restricted to partitions with at most b blocks, and the new-singleton term is omitted for parents with exactly b blocks."
+  },
+  "inner_only_basis_theorem": {
+    "statement": "For every a>=1 and r>=1, with no outer cap (equivalently b>=r at this depth), quotienting E_a(r) by all insertion relations has an S_r-permuted basis T_pi indexed exactly by no-singleton partitions in P_a(r).",
+    "proof": [
+      "Let pi=rho+{i}. Every coarsening sigma>=pi restricts on deleting i to a unique tau>=rho, and sigma is exactly one admissible insertion extension of tau. Conversely every such extension is a coarsening of pi. Thus T_(rho+{i})=sum_(tau>=rho, tau in P_a(r-1))R_i(tau), with every coefficient one.",
+      "M\u00f6bius inversion on the bounded partition poset gives R_i(rho)=sum_(tau>=rho)mu_a(rho,tau)T_(tau+{i}). Hence the span of all insertion relations is exactly the coordinate span of all T_pi having a singleton.",
+      "The remaining T_pi are independent because the entire zeta basis was unitriangular. Relabeling commutes with coarsening and the block-size bound, so S_r permutes the surviving basis."
+    ],
+    "boundaries": "For a=1 every positive-degree T_pi has singletons and the quotient is zero. Degree r=0 is the separate one-dimensional empty partition case. No stable inner-size hypothesis a>=r is used.",
+    "character": "The resulting Frobenius characteristic is sum over nonnegative multiplicities (m_2,...,m_a) with sum j*m_j=r of product_(j=2)^a h_(m_j)[h_j]. This is a direct permutation-module decomposition by block type, not an explicit uniform positive Specht rule for the plethysms in those products."
+  },
+  "exact_finite_outer_relations": {
+    "statement": "For finite b, use the zeta basis on partitions with block size at most a and at most b blocks. All parent relations with fewer than b blocks kill exactly the singleton T basis elements. The remaining relations are precisely the parent relations R_i(rho) with rho having exactly b blocks, expressed in the no-singleton T basis.",
+    "proof": "The same triangular identity applies to any singleton pi with at most b blocks because its deleted parent and all coarsenings have at most b-1 blocks. Thus it introduces no outer-overflow term. Every other parent has exactly b blocks and contributes only its adjoining-i terms. There are no remaining relation families in the bounded presentation.",
+    "coefficient_formula": "For a no-singleton bounded sigma, put tau=sigma with i deleted, C=the block of sigma containing i, and m_C=number of rho-blocks inside C minus {i}. The coefficient of T_sigma in R_i(rho) is m_C*mu(rho,tau) if tau>=rho, and zero otherwise.",
+    "Mobius": "For rho<=tau, mu(rho,tau)=product_(D in tau)(-1)^(m_D-1)*(m_D-1)!, where m_D counts rho-blocks contained in D. Bounded endpoints give exactly the ordinary partition interval: all intermediate block sizes are bounded by those of the final endpoint, and coarsening cannot increase block number.",
+    "coefficient_proof": "Write each adjoining child e_pi as sum_(sigma>=pi)mu(pi,sigma)T_sigma and drop singleton T terms. For a fixed no-singleton sigma, i must join one of the m_C rho-blocks inside C minus {i}. Every one is eligible since its size is at most |C|-1<a. For each choice, the block counts defining mu(pi,sigma) equal those defining mu(rho,tau); hence all m_C summands have the same coefficient.",
+    "example": "At r5,a=b4, rho has four singletons. Every type(3,2) sigma gets coefficient2 independently of where i lies. Thus the outer relation is2 times the sum of the ten surviving basis elements. If a>=5, the extra T_[5] coefficient is -24."
+  },
+  "natural_outer_operator_counterexample": {
+    "parameters": "r=5,a=4,b>=5; b=10 is a concrete choice safely beyond the usual stable diagram-algebra dimensions.",
+    "ambient_model": "Let U=C^b with basis e_c, u=sum_c e_c, W=u-perp, P=e_c maps to w_c=e_c-u/b. With no inner cap and b>=r, the insertion quotient canonically identifies with (W^tensor r)^(S_b). Indeed ker P^tensor r is the sum of tensor-position insertion subspaces, and finite-group invariants are exact over C.",
+    "basis_identification": "For a set partition pi, the raw diagram tensor delta_pi=sum over one independently chosen color per block of the corresponding pure tensor. Its orbit-sum expansion is sum_(sigma>=pi)e_sigma. Therefore the zeta class T_pi identifies exactly with P^tensor r delta_pi. Singleton blocks vanish.",
+    "vectors": "Let t=T_[5]=sum_c w_c^tensor5 and v=T_(12|345)=(sum_x w_x^tensor2) tensor (sum_c w_c^tensor3). The inner cap a4 kills t and retains v; since these are distinct no-singleton zeta basis elements for b>=5, v is nonzero in the cap quotient.",
+    "operator": "Let A_12 be the standard color-equality projection that kills a pure color tensor unless its first two colors agree. Define C_12=P^tensor5 A_12 P^tensor5 on W^tensor5. This is the explicit centered equality element of the outer partition-algebra corner.",
+    "identity": "C_12(t)=(1-2/b)*t+(1/b^2)*v.",
+    "proof": [
+      "For a fixed color c, w_c has coefficient delta_(x,c)-1/b at color x. Equality projection on the first two factors keeps sum_x(delta_(x,c)-1/b)^2 e_x tensor e_x.",
+      "Since(delta_(x,c)-1/b)^2=(1-2/b)delta_(x,c)+1/b^2, centering the two factors gives(1-2/b)w_c tensor w_c+(1/b^2)sum_x w_x tensor w_x.",
+      "Tensor with the remaining three w_c factors and sum c. This gives the displayed identity."
+    ],
+    "conclusion": "The inner-cap kernel is not invariant under this natural centered equality operator. Consequently the inner-cap quotient is not a quotient module for the full inherited outer diagram-corner action. A cell/Murphy/path argument based on inheriting that action must supply genuinely new compatibility or modified operators.",
+    "commuting_operator_sharpening": "The sum J=sum_(i<j)C_ij commutes with S5, but J(t)=10(1-2/b)t+(1/b^2)sum_(|B|=2)T_(B|B-complement). Thus an S5-commuting natural operator mixes the killed trivial line with a retained trivial line in the multiplicity-two trivial isotypic space. For b10, J(t)=8t+(1/100)sum_B T_(B|B-complement).",
+    "precise_limit": "This refutes descent of the specified natural diagram action and any argument assuming its preservation from S_r commutation. It does not prove that every possible S_r Specht filtration, bespoke local path bound, or modified algebra action is impossible."
+  },
+  "verified_computations": {
+    "script": "/tmp/foulkes-inner-cap-zeta-check.py",
+    "script_sha256": "ce114d1bff3294ec6a0c4b4e1120a0413d6754e8eac0a429518b66063ffa8e46",
+    "output": "/tmp/foulkes-inner-cap-zeta-check.json",
+    "output_sha256": "7954ea57d4b6ea9a69d379a75f19934cd7e460ee5369c35bf388edd5008a931d",
+    "command": "python3 /tmp/foulkes-inner-cap-zeta-check.py",
+    "exit_code": 0,
+    "counts": "1024 exact zeta/insertion identities and20802 exact outer M\u00f6bius coefficient comparisons for r<=6,a<=4;10901 exact integer-scaled tensor-coordinate comparisons for the centered equality identity at b5 and6.",
+    "role": "Corroboration of the general proofs, not a replacement for them."
+  },
+  "external_source_dependencies": "No new external theorem is needed for the zeta/insertion identities, partition-interval M\u00f6bius formula, or explicit centered operator calculation. The actual Foulkes/depth quotient bridge remains the separately source-bound statement in reviewer1 report.",
+  "remaining_full_target_gap": "An explicit uniform Specht filtration of the finite-b outer-overflow relation quotient remains unproved. Commutation with S_r cannot separate the multiplicity spaces, and the natural parameter-b diagram-corner action does not survive the inner cap. No full positive rule or general Hall theorem is claimed.",
+  "next_mathematical_requirement": "Either construct a direct S_r-equivariant Specht straightening for the explicit m_C*mu overflow maps, or exhibit a different algebra/path filtration whose compatibility with the cap is proved rather than inferred. The centered-equality calculation is a concrete regression requirement for any claimed inherited partition-algebra filtration.",
+  "polarized_followup": {
+    "path": "/tmp/foulkes-polarized-lefschetz-route.json",
+    "sha256": "3cd3c3405803bae2f4b944cbbc32efdb17fa65ddde50a8e9aa8dcc79351f1248",
+    "status": "A complete GL(V)-equivariant polarized truncated-algebra/parabolic-coinvariant model is derived. It is an exact reformulation of all multiplicities, not their uniform positive calculation. No verified Springer/Grassmannian Specht filtration was found."
+  },
+  "first_outer_overflow_theorem": {
+    "hypotheses": "r=b+1>=2, a>=1. Let P_a(r) denote the permutation module on no-singleton partitions of[r] with every block<=a.",
+    "statement": "The finite-b quotient Q_r(a,b) is P_a(r)/C v, where v=sum_sigma (-1)^(r-number_of_blocks(sigma)-1) product_(D in sigma)(|D|-1)! T_sigma. If P_a(r)=0, the sum is empty and the relation space is zero; otherwise v is nonzero and invariant, and exactly one trivial constituent is removed.",
+    "proof": [
+      "A bounded parent on r-1 labels with exactly b=r-1 blocks can only be the discrete partition. Thus these are the only remaining outer relations, one for each distinguished i.",
+      "For a final no-singleton sigma, all parent blocks are singletons. The block C containing i contributes m_C=|C|-1, while every other block D contributes m_D=|D| to the M\u00f6bius formula.",
+      "The coefficient m_C*mu simplifies to (-1)^(r-number_of_blocks(sigma)-1) product_D(|D|-1)!, which is independent of i. Thus every remaining relation is the same vector v.",
+      "The coefficient is constant on each S_r orbit and nonzero for every allowed sigma. Therefore v is invariant and nonzero whenever the basis is nonempty. The relation span is exactly C v, proving the quotient statement."
+    ],
+    "Specht_consequence": "Every nontrivial S^kappa multiplicity is unchanged from P_a(r). The trivial multiplicity is the number of admissible block-size types minus one, if the basis is nonempty. This latter number has a direct positive count by omitting any one canonically chosen admissible type.",
+    "induction_limit": "P_a(r) decomposes by block type into products of smaller-degree Foulkes permutation modules, with Frobenius product_j h_(m_j)[h_j]. In the owner range a,b>3, r=b+1<ab. This is an actual smaller-degree module reduction for the first outer boundary, but it does not provide a reduction at all later boundaries, so it is not a full uniform algorithm.",
+    "example": "a=b4,r5 gives the invariant relation2 sum_(type3,2)T_sigma and quotient S^(4,1) direct sum S^(3,2)."
+  }
+}

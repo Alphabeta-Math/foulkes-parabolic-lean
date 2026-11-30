@@ -1,0 +1,1506 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-11-30",
+  "lean": "leanprover/lean4:v4.36.0-rc2",
+  "mathlib": "048fffa1dbcd080d3058fab41d8c188168595c22",
+  "TauCeti": "b2350004c40546f72a9ed4f47921b94b9517174e",
+  "workspace": "/home/lazyinspirit/Projects/foulkes-parabolic-lean/formalization",
+  "cacheOnlyRestoreExitCode": 0,
+  "cacheOnlyRestoreLog": "/home/lazyinspirit/Projects/.foulkes-cache/tauceti-cache-only-restored.log",
+  "upstreamSourcesRebuilt": false,
+  "probe": "/home/lazyinspirit/Projects/.foulkes-cache/ExactSupplierProbe.lean",
+  "probeLog": "/home/lazyinspirit/Projects/.foulkes-cache/exact-supplier-probe.log",
+  "probeExitCode": 0,
+  "closure": {
+    "sourceRoot": "/home/lazyinspirit/Projects/.foulkes-cache/package/TauCeti-b2350004c40546f72a9ed4f47921b94b9517174e",
+    "rootImports": [
+      "TauCeti.RepresentationTheory.Symmetric.FrobeniusCharacteristic",
+      "TauCeti.RingTheory.MvPolynomial.Symmetric.Schur.Bialternant",
+      "TauCeti.RepresentationTheory.Induction.Permutation",
+      "TauCeti.RepresentationTheory.Induction.FiniteDimensional.Adjunction",
+      "TauCeti.GroupTheory.Perm.WreathProduct.Basic"
+    ],
+    "tauCetiClosure": [
+      "TauCeti.Algebra.Algebra.Pi",
+      "TauCeti.Algebra.BigOperators.Finset.Range",
+      "TauCeti.Algebra.BigOperators.Group.List",
+      "TauCeti.Algebra.Category.FGModuleCat.Basic",
+      "TauCeti.Algebra.Group.Action.End",
+      "TauCeti.Algebra.Group.Conj",
+      "TauCeti.Algebra.Group.ConjFinite",
+      "TauCeti.Algebra.Group.Hom.Instances",
+      "TauCeti.Algebra.Group.Hom.Lift",
+      "TauCeti.Algebra.Group.NormalizerQuotient.Basic",
+      "TauCeti.Algebra.Group.Subgroup.Finite",
+      "TauCeti.Algebra.Group.Subgroup.Pointwise",
+      "TauCeti.Algebra.GroupAction.OrbitRelQuotient",
+      "TauCeti.Algebra.Matrix.Pi",
+      "TauCeti.Algebra.Module.Equiv.Basic",
+      "TauCeti.Algebra.MonoidAlgebra.Antipode",
+      "TauCeti.Algebra.MonoidAlgebra.Basic",
+      "TauCeti.Algebra.MonoidAlgebra.CharacterTwist",
+      "TauCeti.Algebra.MonoidAlgebra.MapDomain",
+      "TauCeti.Algebra.MonoidAlgebra.SubgroupCharSum",
+      "TauCeti.Algebra.MvPolynomial.Monomial",
+      "TauCeti.Algebra.Polynomial.BigOperators",
+      "TauCeti.Algebra.Polynomial.Degree.Operations",
+      "TauCeti.Algebra.Polynomial.Reverse",
+      "TauCeti.Algebra.Polynomial.Taylor",
+      "TauCeti.Algebra.Subalgebra.Center",
+      "TauCeti.Analysis.RCLike.Sum",
+      "TauCeti.CategoryTheory.Action.Restriction",
+      "TauCeti.CategoryTheory.Linear.Endomorphism",
+      "TauCeti.CategoryTheory.Linear.FullyFaithful",
+      "TauCeti.CategoryTheory.ObjectProperty",
+      "TauCeti.CategoryTheory.Skeletal",
+      "TauCeti.Combinatorics.Enumerative.Partition.Basic",
+      "TauCeti.Combinatorics.Enumerative.Partition.Conjugate",
+      "TauCeti.Combinatorics.Enumerative.Partition.Dominance",
+      "TauCeti.Combinatorics.Young.BenderKnuth",
+      "TauCeti.Combinatorics.Young.BetaNumbers",
+      "TauCeti.Combinatorics.Young.Diagram",
+      "TauCeti.Combinatorics.Young.Dominance",
+      "TauCeti.Combinatorics.Young.Interlacing",
+      "TauCeti.Combinatorics.Young.Kostka",
+      "TauCeti.Combinatorics.Young.OfRowLens",
+      "TauCeti.Combinatorics.Young.Partitions",
+      "TauCeti.Combinatorics.Young.SemistandardTableau",
+      "TauCeti.Combinatorics.Young.StandardTableau.Basic",
+      "TauCeti.Combinatorics.Young.StandardTableau.Reading",
+      "TauCeti.Combinatorics.Young.Tableau",
+      "TauCeti.Combinatorics.Young.VerticalStrip",
+      "TauCeti.Data.Fin.Basic",
+      "TauCeti.Data.Fin.StrictAnti",
+      "TauCeti.Data.Finsupp.MapDomain",
+      "TauCeti.Data.Finsupp.Multiset",
+      "TauCeti.Data.Int.Cast.Basic",
+      "TauCeti.Data.List.Lex",
+      "TauCeti.Data.Setoid.Basic",
+      "TauCeti.Data.Sym.Basic",
+      "TauCeti.GroupTheory.Coset.Basic",
+      "TauCeti.GroupTheory.GroupAction.Closure",
+      "TauCeti.GroupTheory.GroupAction.Free",
+      "TauCeti.GroupTheory.GroupAction.PiTransport",
+      "TauCeti.GroupTheory.Perm.Basic",
+      "TauCeti.GroupTheory.Perm.FiberSubgroup",
+      "TauCeti.GroupTheory.Perm.OrbitCount.Basic",
+      "TauCeti.GroupTheory.Perm.Partition",
+      "TauCeti.GroupTheory.Perm.SignedDomination",
+      "TauCeti.GroupTheory.Perm.SumCongr",
+      "TauCeti.GroupTheory.Perm.SwapFactors",
+      "TauCeti.GroupTheory.Perm.WreathProduct.Basic",
+      "TauCeti.GroupTheory.QuotientGroup.Basic",
+      "TauCeti.LinearAlgebra.BilinearForm.Basic",
+      "TauCeti.LinearAlgebra.BilinearForm.BasisToDual",
+      "TauCeti.LinearAlgebra.BilinearMap.Multilinear",
+      "TauCeti.LinearAlgebra.Determinant.Basic",
+      "TauCeti.LinearAlgebra.Determinant.Prod",
+      "TauCeti.LinearAlgebra.Dual.Divisibility",
+      "TauCeti.LinearAlgebra.End.Aeval",
+      "TauCeti.LinearAlgebra.End.Basic",
+      "TauCeti.LinearAlgebra.End.Centralizer",
+      "TauCeti.LinearAlgebra.End.FiniteOrder",
+      "TauCeti.LinearAlgebra.LinearMap.Comp",
+      "TauCeti.LinearAlgebra.Matrix.Block",
+      "TauCeti.LinearAlgebra.Matrix.Charpoly.Resultant",
+      "TauCeti.LinearAlgebra.Matrix.Charpoly.Reverse",
+      "TauCeti.LinearAlgebra.Matrix.Charpoly.Roots",
+      "TauCeti.LinearAlgebra.Matrix.Cholesky.Unitriangular",
+      "TauCeti.LinearAlgebra.Matrix.Diagonal",
+      "TauCeti.LinearAlgebra.Matrix.Polynomial",
+      "TauCeti.LinearAlgebra.Multilinear.Span",
+      "TauCeti.LinearAlgebra.QuadraticForm.Basic",
+      "TauCeti.LinearAlgebra.TensorProduct.Basic",
+      "TauCeti.LinearAlgebra.TensorProduct.Basis",
+      "TauCeti.LinearAlgebra.TensorProduct.Hom",
+      "TauCeti.LinearAlgebra.TensorProduct.Quotient",
+      "TauCeti.LinearAlgebra.TensorProduct.Separation",
+      "TauCeti.LinearAlgebra.TensorProduct.Submodule",
+      "TauCeti.LinearAlgebra.TensorProduct.Tower",
+      "TauCeti.LinearAlgebra.Trace.Basic",
+      "TauCeti.LinearAlgebra.Trace.Pi",
+      "TauCeti.Logic.Function.Basic",
+      "TauCeti.RepresentationTheory.AsAlgebraHom",
+      "TauCeti.RepresentationTheory.AsModule",
+      "TauCeti.RepresentationTheory.BaseChange",
+      "TauCeti.RepresentationTheory.Character.Basic",
+      "TauCeti.RepresentationTheory.CharacterTable.BlockRepresentation",
+      "TauCeti.RepresentationTheory.CharacterTable.CentralCharacter",
+      "TauCeti.RepresentationTheory.CharacterTable.ClassFunction",
+      "TauCeti.RepresentationTheory.CharacterTable.ClassSum.Basic",
+      "TauCeti.RepresentationTheory.CharacterTable.ClassSum.Basis",
+      "TauCeti.RepresentationTheory.CharacterTable.ClassSum.Eigenrow",
+      "TauCeti.RepresentationTheory.CharacterTable.ClassSum.Integral",
+      "TauCeti.RepresentationTheory.CharacterTable.ClassSum.MultiplicationMatrix",
+      "TauCeti.RepresentationTheory.CharacterTable.ClassSum.Representation",
+      "TauCeti.RepresentationTheory.CharacterTable.ClassSum.StructureConstants",
+      "TauCeti.RepresentationTheory.CharacterTable.Completeness",
+      "TauCeti.RepresentationTheory.CharacterTable.Degree",
+      "TauCeti.RepresentationTheory.CharacterTable.Eigenrow",
+      "TauCeti.RepresentationTheory.CharacterTable.Independence",
+      "TauCeti.RepresentationTheory.CharacterTable.Pairing",
+      "TauCeti.RepresentationTheory.CharacterTable.SimpleModuleCount",
+      "TauCeti.RepresentationTheory.CharacterTable.Specification",
+      "TauCeti.RepresentationTheory.CharacterTable.Table",
+      "TauCeti.RepresentationTheory.CharacterTable.Values",
+      "TauCeti.RepresentationTheory.CharacterTable.Wedderburn",
+      "TauCeti.RepresentationTheory.Coinduced",
+      "TauCeti.RepresentationTheory.Coset",
+      "TauCeti.RepresentationTheory.FDRep.Basic",
+      "TauCeti.RepresentationTheory.FiniteIndex",
+      "TauCeti.RepresentationTheory.Finsupp",
+      "TauCeti.RepresentationTheory.FreeOfBasis",
+      "TauCeti.RepresentationTheory.Induction.Basic",
+      "TauCeti.RepresentationTheory.Induction.FiniteDimensional.Adjunction",
+      "TauCeti.RepresentationTheory.Induction.FiniteDimensional.Basic",
+      "TauCeti.RepresentationTheory.Induction.Permutation",
+      "TauCeti.RepresentationTheory.Induction.Projection",
+      "TauCeti.RepresentationTheory.Induction.Restriction",
+      "TauCeti.RepresentationTheory.Induction.Transitivity",
+      "TauCeti.RepresentationTheory.Intertwining",
+      "TauCeti.RepresentationTheory.Invariants",
+      "TauCeti.RepresentationTheory.Irreducible",
+      "TauCeti.RepresentationTheory.OfModule",
+      "TauCeti.RepresentationTheory.OfMulAction",
+      "TauCeti.RepresentationTheory.PermutationForm",
+      "TauCeti.RepresentationTheory.PermutationModule",
+      "TauCeti.RepresentationTheory.QuotSMulTop",
+      "TauCeti.RepresentationTheory.Quotient",
+      "TauCeti.RepresentationTheory.RelativeNorm",
+      "TauCeti.RepresentationTheory.Rep.ChangeOfGroup",
+      "TauCeti.RepresentationTheory.Rep.OfMulAction",
+      "TauCeti.RepresentationTheory.Rep.Subrepresentation",
+      "TauCeti.RepresentationTheory.RestrictScalars",
+      "TauCeti.RepresentationTheory.Simple.Basic",
+      "TauCeti.RepresentationTheory.Simple.FDRepClasses",
+      "TauCeti.RepresentationTheory.SubgroupCharSum",
+      "TauCeti.RepresentationTheory.Subrepresentation",
+      "TauCeti.RepresentationTheory.Symmetric.ClassSize",
+      "TauCeti.RepresentationTheory.Symmetric.Dominance",
+      "TauCeti.RepresentationTheory.Symmetric.Factorization",
+      "TauCeti.RepresentationTheory.Symmetric.FrobeniusCharacteristic",
+      "TauCeti.RepresentationTheory.Symmetric.Partitions",
+      "TauCeti.RepresentationTheory.Symmetric.PermutationModule.Basic",
+      "TauCeti.RepresentationTheory.Symmetric.PermutationModule.Form",
+      "TauCeti.RepresentationTheory.Symmetric.PermutationModule.Multiplicity",
+      "TauCeti.RepresentationTheory.Symmetric.PermutationModule.PowerSum",
+      "TauCeti.RepresentationTheory.Symmetric.PermutationModule.YoungRule",
+      "TauCeti.RepresentationTheory.Symmetric.Relabel",
+      "TauCeti.RepresentationTheory.Symmetric.RowColumnSubgroup",
+      "TauCeti.RepresentationTheory.Symmetric.SignCharacter",
+      "TauCeti.RepresentationTheory.Symmetric.Specht.AbsoluteIrreducibility",
+      "TauCeti.RepresentationTheory.Symmetric.Specht.Basis",
+      "TauCeti.RepresentationTheory.Symmetric.Specht.Character",
+      "TauCeti.RepresentationTheory.Symmetric.Specht.Completeness",
+      "TauCeti.RepresentationTheory.Symmetric.Specht.Complex",
+      "TauCeti.RepresentationTheory.Symmetric.Specht.Distinctness",
+      "TauCeti.RepresentationTheory.Symmetric.Specht.Dominance",
+      "TauCeti.RepresentationTheory.Symmetric.Specht.Ideal.Basic",
+      "TauCeti.RepresentationTheory.Symmetric.Specht.Module",
+      "TauCeti.RepresentationTheory.Symmetric.Specht.Orthogonality",
+      "TauCeti.RepresentationTheory.Symmetric.Specht.SubmoduleTheorem",
+      "TauCeti.RepresentationTheory.Symmetric.Symmetrizer",
+      "TauCeti.RepresentationTheory.Symmetric.TableauSubgroupConjugacy",
+      "TauCeti.RepresentationTheory.Symmetric.Vanishing",
+      "TauCeti.RepresentationTheory.Symmetric.YoungSubgroup",
+      "TauCeti.RingTheory.IntegralClosure.Rat",
+      "TauCeti.RingTheory.KrullSchmidt.Indecomposable",
+      "TauCeti.RingTheory.LocalRing.Basic",
+      "TauCeti.RingTheory.MvPolynomial.Homogeneous",
+      "TauCeti.RingTheory.MvPolynomial.Initial.Weight",
+      "TauCeti.RingTheory.MvPolynomial.Rescale",
+      "TauCeti.RingTheory.MvPolynomial.Symmetric.Alternant",
+      "TauCeti.RingTheory.MvPolynomial.Symmetric.Complete.Basic",
+      "TauCeti.RingTheory.MvPolynomial.Symmetric.Homogeneous",
+      "TauCeti.RingTheory.MvPolynomial.Symmetric.PowerSum.Basic",
+      "TauCeti.RingTheory.MvPolynomial.Symmetric.Schur.Basic",
+      "TauCeti.RingTheory.MvPolynomial.Symmetric.Schur.Basis",
+      "TauCeti.RingTheory.MvPolynomial.Symmetric.Schur.Bialternant",
+      "TauCeti.RingTheory.MvPolynomial.Symmetric.Schur.Branching",
+      "TauCeti.RingTheory.MvPolynomial.Symmetric.Schur.HallInner",
+      "TauCeti.RingTheory.MvPolynomial.Symmetric.Schur.HsymmPart",
+      "TauCeti.RingTheory.MvPolynomial.Symmetric.Schur.Monomial",
+      "TauCeti.RingTheory.MvPolynomial.Symmetric.Schur.Pieri",
+      "TauCeti.RingTheory.MvPolynomial.Symmetric.Schur.Symmetric",
+      "TauCeti.RingTheory.MvPolynomial.WeightedHomogeneous",
+      "TauCeti.RingTheory.Polynomial.Resultant.Basic",
+      "TauCeti.RingTheory.PowerBasis",
+      "TauCeti.RingTheory.RootsOfUnity.Adjoin",
+      "TauCeti.RingTheory.RootsOfUnity.Basic",
+      "TauCeti.RingTheory.Semisimple.CenterDimension",
+      "TauCeti.RingTheory.Semisimple.CentralCharacter",
+      "TauCeti.RingTheory.Semisimple.DoubleCentralizer",
+      "TauCeti.RingTheory.Semisimple.RegularIsotypicComponent",
+      "TauCeti.RingTheory.Semisimple.Schur",
+      "TauCeti.RingTheory.SimpleModule.Basic",
+      "TauCeti.SetTheory.Cardinal.Finite"
+    ],
+    "directExternalImports": [
+      "Mathlib.Algebra.Algebra.Basic",
+      "Mathlib.Algebra.Algebra.Bilinear",
+      "Mathlib.Algebra.Algebra.Defs",
+      "Mathlib.Algebra.Algebra.Equiv",
+      "Mathlib.Algebra.Algebra.Hom",
+      "Mathlib.Algebra.Algebra.Operations",
+      "Mathlib.Algebra.Algebra.Pi",
+      "Mathlib.Algebra.Algebra.Subalgebra.Basic",
+      "Mathlib.Algebra.Algebra.Subalgebra.Centralizer",
+      "Mathlib.Algebra.Algebra.Subalgebra.Lattice",
+      "Mathlib.Algebra.Algebra.Subalgebra.Pi",
+      "Mathlib.Algebra.Algebra.Subalgebra.Prod",
+      "Mathlib.Algebra.Algebra.Tower",
+      "Mathlib.Algebra.BigOperators.Fin",
+      "Mathlib.Algebra.BigOperators.Finprod",
+      "Mathlib.Algebra.BigOperators.Group.Finset.Basic",
+      "Mathlib.Algebra.BigOperators.Group.Finset.Sigma",
+      "Mathlib.Algebra.BigOperators.Group.List.Basic",
+      "Mathlib.Algebra.BigOperators.GroupWithZero.Action",
+      "Mathlib.Algebra.BigOperators.Intervals",
+      "Mathlib.Algebra.BigOperators.NatAntidiagonal",
+      "Mathlib.Algebra.BigOperators.Ring.Finset",
+      "Mathlib.Algebra.Category.FGModuleCat.Abelian",
+      "Mathlib.Algebra.Category.FGModuleCat.Colimits",
+      "Mathlib.Algebra.Category.ModuleCat.Algebra",
+      "Mathlib.Algebra.Category.ModuleCat.Biproducts",
+      "Mathlib.Algebra.Category.ModuleCat.ChangeOfRings",
+      "Mathlib.Algebra.Category.ModuleCat.FilteredColimits",
+      "Mathlib.Algebra.Category.ModuleCat.Free",
+      "Mathlib.Algebra.Category.ModuleCat.Projective",
+      "Mathlib.Algebra.Category.ModuleCat.Simple",
+      "Mathlib.Algebra.Category.ModuleCat.Ulift",
+      "Mathlib.Algebra.Central.Basic",
+      "Mathlib.Algebra.Central.Matrix",
+      "Mathlib.Algebra.CharP.Defs",
+      "Mathlib.Algebra.CharP.Two",
+      "Mathlib.Algebra.DirectSum.LinearMap",
+      "Mathlib.Algebra.Field.Basic",
+      "Mathlib.Algebra.Field.Defs",
+      "Mathlib.Algebra.GCDMonoid.IntegrallyClosed",
+      "Mathlib.Algebra.Group.Action.Basic",
+      "Mathlib.Algebra.Group.Action.Defs",
+      "Mathlib.Algebra.Group.Action.End",
+      "Mathlib.Algebra.Group.Action.Pointwise.Set.Basic",
+      "Mathlib.Algebra.Group.Action.Pretransitive",
+      "Mathlib.Algebra.Group.Action.Sigma",
+      "Mathlib.Algebra.Group.Action.Sum",
+      "Mathlib.Algebra.Group.ConjFinite",
+      "Mathlib.Algebra.Group.End",
+      "Mathlib.Algebra.Group.Equiv.Basic",
+      "Mathlib.Algebra.Group.Fin.Basic",
+      "Mathlib.Algebra.Group.Hom.Defs",
+      "Mathlib.Algebra.Group.Hom.Instances",
+      "Mathlib.Algebra.Group.Nat.Defs",
+      "Mathlib.Algebra.Group.PUnit",
+      "Mathlib.Algebra.Group.Pi.Units",
+      "Mathlib.Algebra.Group.Subgroup.Finite",
+      "Mathlib.Algebra.Group.Subgroup.Ker",
+      "Mathlib.Algebra.Group.Subgroup.Lattice",
+      "Mathlib.Algebra.Group.Subgroup.Map",
+      "Mathlib.Algebra.Group.Subgroup.Pointwise",
+      "Mathlib.Algebra.GroupWithZero.NonZeroDivisors",
+      "Mathlib.Algebra.Homology.ShortComplex.ExactFunctor",
+      "Mathlib.Algebra.Module.LinearMap.Defs",
+      "Mathlib.Algebra.Module.LinearMap.End",
+      "Mathlib.Algebra.Module.Projective",
+      "Mathlib.Algebra.Module.Submodule.Equiv",
+      "Mathlib.Algebra.Module.Submodule.Invariant",
+      "Mathlib.Algebra.Module.Torsion.Basic",
+      "Mathlib.Algebra.Module.Torsion.Free",
+      "Mathlib.Algebra.MonoidAlgebra.Basic",
+      "Mathlib.Algebra.MonoidAlgebra.MapDomain",
+      "Mathlib.Algebra.MonoidAlgebra.Module",
+      "Mathlib.Algebra.MvPolynomial.Equiv",
+      "Mathlib.Algebra.MvPolynomial.NoZeroDivisors",
+      "Mathlib.Algebra.NeZero",
+      "Mathlib.Algebra.Order.Antidiag.Finsupp",
+      "Mathlib.Algebra.Order.Antidiag.Pi",
+      "Mathlib.Algebra.Order.BigOperators.Group.Finset",
+      "Mathlib.Algebra.Polynomial.AlgebraMap",
+      "Mathlib.Algebra.Polynomial.BigOperators",
+      "Mathlib.Algebra.Polynomial.Degree.Defs",
+      "Mathlib.Algebra.Polynomial.Degree.Domain",
+      "Mathlib.Algebra.Polynomial.Degree.Lemmas",
+      "Mathlib.Algebra.Polynomial.Degree.Operations",
+      "Mathlib.Algebra.Polynomial.Degree.SmallDegree",
+      "Mathlib.Algebra.Polynomial.Eval.Defs",
+      "Mathlib.Algebra.Polynomial.Eval.SMul",
+      "Mathlib.Algebra.Polynomial.Laurent",
+      "Mathlib.Algebra.Polynomial.Monic",
+      "Mathlib.Algebra.Polynomial.Reverse",
+      "Mathlib.Algebra.Polynomial.RingDivision",
+      "Mathlib.Algebra.Polynomial.Taylor",
+      "Mathlib.Algebra.Ring.GeomSum",
+      "Mathlib.Algebra.Ring.Parity",
+      "Mathlib.Analysis.Complex.Basic",
+      "Mathlib.Analysis.Complex.Polynomial.Basic",
+      "Mathlib.Analysis.Convex.Combination",
+      "Mathlib.Analysis.RCLike.Basic",
+      "Mathlib.Basic.Denumerable",
+      "Mathlib.Basic.ENNReal.Operations",
+      "Mathlib.Basic.Rel",
+      "Mathlib.CategoryTheory.Action.Limits",
+      "Mathlib.CategoryTheory.Adjunction.Additive",
+      "Mathlib.CategoryTheory.Adjunction.CompositionIso",
+      "Mathlib.CategoryTheory.Adjunction.Limits",
+      "Mathlib.CategoryTheory.Adjunction.Restrict",
+      "Mathlib.CategoryTheory.Adjunction.Unique",
+      "Mathlib.CategoryTheory.Equivalence",
+      "Mathlib.CategoryTheory.Filtered.Final",
+      "Mathlib.CategoryTheory.Limits.Preserves.Filtered",
+      "Mathlib.CategoryTheory.Limits.Shapes.BinaryBiproducts",
+      "Mathlib.CategoryTheory.Linear.Basic",
+      "Mathlib.CategoryTheory.Linear.LinearFunctor",
+      "Mathlib.CategoryTheory.ObjectProperty.ClosedUnderIsomorphisms",
+      "Mathlib.CategoryTheory.ObjectProperty.ContainsZero",
+      "Mathlib.CategoryTheory.ObjectProperty.FiniteProducts",
+      "Mathlib.CategoryTheory.ObjectProperty.Small",
+      "Mathlib.CategoryTheory.Preadditive.AdditiveFunctor",
+      "Mathlib.CategoryTheory.Preadditive.Opposite",
+      "Mathlib.CategoryTheory.Skeletal",
+      "Mathlib.Combinatorics.Enumerative.Partition.Basic",
+      "Mathlib.Combinatorics.Enumerative.Partition.YoungDiagram",
+      "Mathlib.Combinatorics.Young.SemistandardTableau",
+      "Mathlib.Combinatorics.Young.YoungDiagram",
+      "Mathlib.Data.Fin.Tuple.Basic",
+      "Mathlib.Data.Fin.Tuple.Reflection",
+      "Mathlib.Data.Fin.Tuple.Sort",
+      "Mathlib.Data.Fin.VecNotation",
+      "Mathlib.Data.Finite.Perm",
+      "Mathlib.Data.Finset.Basic",
+      "Mathlib.Data.Finset.Card",
+      "Mathlib.Data.Finset.NatAntidiagonal",
+      "Mathlib.Data.Finset.Powerset",
+      "Mathlib.Data.Finset.Sym",
+      "Mathlib.Data.Finsupp.Basic",
+      "Mathlib.Data.Finsupp.Lex",
+      "Mathlib.Data.Finsupp.Multiset",
+      "Mathlib.Data.Finsupp.SMul",
+      "Mathlib.Data.Finsupp.Weight",
+      "Mathlib.Data.Fintype.Basic",
+      "Mathlib.Data.Fintype.Card",
+      "Mathlib.Data.Fintype.EquivFin",
+      "Mathlib.Data.Fintype.Perm",
+      "Mathlib.Data.Fintype.Pi",
+      "Mathlib.Data.Fintype.Pigeonhole",
+      "Mathlib.Data.FunLike.Fintype",
+      "Mathlib.Data.Int.Cast.Basic",
+      "Mathlib.Data.Int.GCD",
+      "Mathlib.Data.List.FinRange",
+      "Mathlib.Data.List.GetD",
+      "Mathlib.Data.List.Lex",
+      "Mathlib.Data.List.OfFn",
+      "Mathlib.Data.List.Sort",
+      "Mathlib.Data.Matrix.Basic",
+      "Mathlib.Data.Matrix.Basis",
+      "Mathlib.Data.Matrix.Mul",
+      "Mathlib.Data.Multiset.Fintype",
+      "Mathlib.Data.Multiset.Sort",
+      "Mathlib.Data.Nat.Cast.Field",
+      "Mathlib.Data.Set.Card",
+      "Mathlib.Data.Set.Finite.Basic",
+      "Mathlib.Data.Set.Operations",
+      "Mathlib.Data.Sym.Basic",
+      "Mathlib.Data.ZMod.Basic",
+      "Mathlib.Data.ZMod.QuotientGroup",
+      "Mathlib.Dynamics.PeriodicPts.Defs",
+      "Mathlib.Dynamics.PeriodicPts.Lemmas",
+      "Mathlib.FieldTheory.Finite.Basic",
+      "Mathlib.FieldTheory.IntermediateField.Adjoin.Basic",
+      "Mathlib.FieldTheory.IsAlgClosed.AlgebraicClosure",
+      "Mathlib.FieldTheory.IsAlgClosed.Basic",
+      "Mathlib.FieldTheory.IsAlgClosed.Spectrum",
+      "Mathlib.FieldTheory.Minpoly.Basic",
+      "Mathlib.FieldTheory.Separable",
+      "Mathlib.GroupTheory.ClassEquation",
+      "Mathlib.GroupTheory.Coset.Basic",
+      "Mathlib.GroupTheory.Coset.Defs",
+      "Mathlib.GroupTheory.GroupAction.ConjAct",
+      "Mathlib.GroupTheory.GroupAction.Defs",
+      "Mathlib.GroupTheory.GroupAction.FixingSubgroup",
+      "Mathlib.GroupTheory.GroupAction.Quotient",
+      "Mathlib.GroupTheory.GroupAction.SubMulAction",
+      "Mathlib.GroupTheory.GroupAction.Transitive",
+      "Mathlib.GroupTheory.Index",
+      "Mathlib.GroupTheory.OrderOfElement",
+      "Mathlib.GroupTheory.Perm.Centralizer",
+      "Mathlib.GroupTheory.Perm.Cycle.Basic",
+      "Mathlib.GroupTheory.Perm.Cycle.PossibleTypes",
+      "Mathlib.GroupTheory.Perm.Cycle.Type",
+      "Mathlib.GroupTheory.Perm.DomMulAct",
+      "Mathlib.GroupTheory.Perm.Fin",
+      "Mathlib.GroupTheory.Perm.Sign",
+      "Mathlib.GroupTheory.Perm.ViaEmbedding",
+      "Mathlib.GroupTheory.QuotientGroup.Basic",
+      "Mathlib.GroupTheory.SemidirectProduct",
+      "Mathlib.GroupTheory.SpecificGroups.Alternating",
+      "Mathlib.GroupTheory.Subgroup.Centralizer",
+      "Mathlib.GroupTheory.Submonoid.Center",
+      "Mathlib.GroupTheory.Torsion",
+      "Mathlib.LinearAlgebra.Alternating.Basic",
+      "Mathlib.LinearAlgebra.Basis.Bilinear",
+      "Mathlib.LinearAlgebra.Basis.Defs",
+      "Mathlib.LinearAlgebra.Basis.VectorSpace",
+      "Mathlib.LinearAlgebra.BilinearForm.Orthogonal",
+      "Mathlib.LinearAlgebra.BilinearForm.Properties",
+      "Mathlib.LinearAlgebra.BilinearMap",
+      "Mathlib.LinearAlgebra.Charpoly.Basic",
+      "Mathlib.LinearAlgebra.Charpoly.ToMatrix",
+      "Mathlib.LinearAlgebra.Contraction",
+      "Mathlib.LinearAlgebra.DFinsupp",
+      "Mathlib.LinearAlgebra.Determinant",
+      "Mathlib.LinearAlgebra.Dimension.Constructions",
+      "Mathlib.LinearAlgebra.Dimension.Finite",
+      "Mathlib.LinearAlgebra.Dimension.Finrank",
+      "Mathlib.LinearAlgebra.Dimension.Free",
+      "Mathlib.LinearAlgebra.Dimension.StrongRankCondition",
+      "Mathlib.LinearAlgebra.Dual.Basis",
+      "Mathlib.LinearAlgebra.Dual.Lemmas",
+      "Mathlib.LinearAlgebra.Eigenspace.Charpoly",
+      "Mathlib.LinearAlgebra.Eigenspace.Minpoly",
+      "Mathlib.LinearAlgebra.Eigenspace.Semisimple",
+      "Mathlib.LinearAlgebra.FiniteDimensional.Defs",
+      "Mathlib.LinearAlgebra.FiniteDimensional.Lemmas",
+      "Mathlib.LinearAlgebra.Finsupp.LinearCombination",
+      "Mathlib.LinearAlgebra.Finsupp.SumProd",
+      "Mathlib.LinearAlgebra.Finsupp.Supported",
+      "Mathlib.LinearAlgebra.Finsupp.VectorSpace",
+      "Mathlib.LinearAlgebra.FreeModule.Finite.Matrix",
+      "Mathlib.LinearAlgebra.Isomorphisms",
+      "Mathlib.LinearAlgebra.LinearIndependent.Lemmas",
+      "Mathlib.LinearAlgebra.Matrix.Adjugate",
+      "Mathlib.LinearAlgebra.Matrix.Basis",
+      "Mathlib.LinearAlgebra.Matrix.Block",
+      "Mathlib.LinearAlgebra.Matrix.Charpoly.Coeff",
+      "Mathlib.LinearAlgebra.Matrix.Charpoly.Eigs",
+      "Mathlib.LinearAlgebra.Matrix.Charpoly.Minpoly",
+      "Mathlib.LinearAlgebra.Matrix.Determinant.Basic",
+      "Mathlib.LinearAlgebra.Matrix.FiniteDimensional",
+      "Mathlib.LinearAlgebra.Matrix.IsDiag",
+      "Mathlib.LinearAlgebra.Matrix.Nonsingular",
+      "Mathlib.LinearAlgebra.Matrix.SchurComplement",
+      "Mathlib.LinearAlgebra.Matrix.ToLin",
+      "Mathlib.LinearAlgebra.Multilinear.Basic",
+      "Mathlib.LinearAlgebra.QuadraticForm.Basic",
+      "Mathlib.LinearAlgebra.SpecialLinearGroup",
+      "Mathlib.LinearAlgebra.StdBasis",
+      "Mathlib.LinearAlgebra.TensorProduct.Associator",
+      "Mathlib.LinearAlgebra.TensorProduct.Basis",
+      "Mathlib.LinearAlgebra.TensorProduct.Finiteness",
+      "Mathlib.LinearAlgebra.TensorProduct.Lift",
+      "Mathlib.LinearAlgebra.TensorProduct.Pi",
+      "Mathlib.LinearAlgebra.TensorProduct.Quotient",
+      "Mathlib.LinearAlgebra.TensorProduct.RightExactness",
+      "Mathlib.LinearAlgebra.TensorProduct.Tower",
+      "Mathlib.LinearAlgebra.Trace",
+      "Mathlib.LinearAlgebra.Vandermonde",
+      "Mathlib.Logic.Equiv.Defs",
+      "Mathlib.Logic.Equiv.Fin.Basic",
+      "Mathlib.Logic.Equiv.Fin.Rotate",
+      "Mathlib.Logic.Equiv.Option",
+      "Mathlib.Logic.Function.Defs",
+      "Mathlib.Logic.Function.Iterate",
+      "Mathlib.Order.Interval.Finset.Fin",
+      "Mathlib.Order.Preorder.Finite",
+      "Mathlib.Order.Setoid.Basic",
+      "Mathlib.Order.SuccPred.Fin",
+      "Mathlib.Order.SuccPred.IntervalSucc",
+      "Mathlib.Order.WellFoundedSet",
+      "Mathlib.RepresentationTheory.AlgebraRepresentation.Basic",
+      "Mathlib.RepresentationTheory.Basic",
+      "Mathlib.RepresentationTheory.Character",
+      "Mathlib.RepresentationTheory.Coinduced",
+      "Mathlib.RepresentationTheory.Coinvariants",
+      "Mathlib.RepresentationTheory.Equiv",
+      "Mathlib.RepresentationTheory.FDRep",
+      "Mathlib.RepresentationTheory.FinGroupCharZero",
+      "Mathlib.RepresentationTheory.FiniteIndex",
+      "Mathlib.RepresentationTheory.Induced",
+      "Mathlib.RepresentationTheory.Intertwining",
+      "Mathlib.RepresentationTheory.Invariants",
+      "Mathlib.RepresentationTheory.Irreducible",
+      "Mathlib.RepresentationTheory.Maschke",
+      "Mathlib.RepresentationTheory.Rep.Basic",
+      "Mathlib.RepresentationTheory.Rep.Iso",
+      "Mathlib.RepresentationTheory.Rep.Res",
+      "Mathlib.RepresentationTheory.Semisimple",
+      "Mathlib.RepresentationTheory.Submodule",
+      "Mathlib.RingTheory.Coprime.Basic",
+      "Mathlib.RingTheory.FiniteLength",
+      "Mathlib.RingTheory.Finiteness.Defs",
+      "Mathlib.RingTheory.Finiteness.Prod",
+      "Mathlib.RingTheory.Finiteness.Projective",
+      "Mathlib.RingTheory.Finiteness.Small",
+      "Mathlib.RingTheory.Flat.Basic",
+      "Mathlib.RingTheory.Flat.Equalizer",
+      "Mathlib.RingTheory.HopfAlgebra.Convolution",
+      "Mathlib.RingTheory.HopfAlgebra.MonoidAlgebra",
+      "Mathlib.RingTheory.Ideal.Defs",
+      "Mathlib.RingTheory.Ideal.Maps",
+      "Mathlib.RingTheory.Ideal.Operations",
+      "Mathlib.RingTheory.Ideal.Quotient.Defs",
+      "Mathlib.RingTheory.Ideal.Quotient.Operations",
+      "Mathlib.RingTheory.Ideal.Span",
+      "Mathlib.RingTheory.IntegralClosure.Algebra.Basic",
+      "Mathlib.RingTheory.IntegralClosure.IsIntegralClosure.Basic",
+      "Mathlib.RingTheory.Jacobson.Ideal",
+      "Mathlib.RingTheory.LocalRing.Basic",
+      "Mathlib.RingTheory.LocalRing.ResidueField.Basic",
+      "Mathlib.RingTheory.MvPolynomial.Homogeneous",
+      "Mathlib.RingTheory.MvPolynomial.MonomialOrder",
+      "Mathlib.RingTheory.MvPolynomial.Symmetric.Defs",
+      "Mathlib.RingTheory.MvPolynomial.WeightedHomogeneous",
+      "Mathlib.RingTheory.MvPowerSeries.NoZeroDivisors",
+      "Mathlib.RingTheory.Nilpotent.Basic",
+      "Mathlib.RingTheory.Nilpotent.Defs",
+      "Mathlib.RingTheory.Noetherian.Basic",
+      "Mathlib.RingTheory.Polynomial.Resultant.Basic",
+      "Mathlib.RingTheory.Polynomial.Vieta",
+      "Mathlib.RingTheory.PowerBasis",
+      "Mathlib.RingTheory.PowerSeries.Basic",
+      "Mathlib.RingTheory.QuotSMulTop",
+      "Mathlib.RingTheory.RootsOfUnity.CyclotomicUnits",
+      "Mathlib.RingTheory.RootsOfUnity.EnoughRootsOfUnity",
+      "Mathlib.RingTheory.RootsOfUnity.Minpoly",
+      "Mathlib.RingTheory.RootsOfUnity.PrimitiveRoots",
+      "Mathlib.RingTheory.SimpleModule.Basic",
+      "Mathlib.RingTheory.SimpleModule.IsAlgClosed",
+      "Mathlib.RingTheory.SimpleModule.Isotypic",
+      "Mathlib.RingTheory.SimpleModule.Rank",
+      "Mathlib.RingTheory.SimpleRing.Basic",
+      "Mathlib.RingTheory.TensorProduct.Basic",
+      "Mathlib.RingTheory.TensorProduct.Finite",
+      "Mathlib.RingTheory.TensorProduct.IsBaseChangeHom",
+      "Mathlib.RingTheory.TensorProduct.Maps",
+      "Mathlib.SetTheory.Cardinal.Finite",
+      "Mathlib.SetTheory.Cardinal.NatCard",
+      "Mathlib.Tactic.Abel",
+      "Mathlib.Tactic.Choose",
+      "Mathlib.Tactic.ComputeDegree",
+      "Mathlib.Tactic.FinCases",
+      "Mathlib.Tactic.LinearCombination",
+      "Mathlib.Tactic.Ring"
+    ],
+    "missingSources": []
+  },
+  "sourceArtifactHashes": {
+    "TauCeti.Algebra.Algebra.Pi": {
+      "source": "19826629cbfbd14ae0196a68cb2cd6e21434d7c2e8ca03d4fa7ea8f1cc9b65f3",
+      "olean": "c3d1df7d8acb1788f8b6b09712ee339b27b0e7d3df44306e605d692273eabdc1"
+    },
+    "TauCeti.Algebra.BigOperators.Finset.Range": {
+      "source": "0251949c9399c59bf81675b35d01612c5cab4320cb2d848f08a6911a4582b041",
+      "olean": "319a07bd71cfe0d23fcdffe819b290cd8891d65ed03122b54073e9b6af928ea5"
+    },
+    "TauCeti.Algebra.BigOperators.Group.List": {
+      "source": "60cbf36b8c25f332fd2c85d259fa37f023db886cd49bcee1afeeae012bdbb4ad",
+      "olean": "dd062da9a79b0074e4a05b46287bda1059ecd164f153793ecb97f4299bfe9731"
+    },
+    "TauCeti.Algebra.Category.FGModuleCat.Basic": {
+      "source": "2a78db82c7ada50196b9fa55d77a68945f257fa9fb1f8ab44a0115a7b54c6546",
+      "olean": "d30fe352a0373d7b630fe6d5dba20796562ef6e2ca0473ab84ae316cbf6ebb39"
+    },
+    "TauCeti.Algebra.Group.Action.End": {
+      "source": "4940f87c84e3ea366c414106fd56bda6576f29d42d6a5a91b755bb9ce19e9703",
+      "olean": "cef1849ff902861eb9ca26073deb1b44aa315d67c6c0b3007de938f01f7152a4"
+    },
+    "TauCeti.Algebra.Group.Conj": {
+      "source": "9dbdde5afab0e0f8f482b9931c2758b59e7a800c214a97e88ba9cddef8c5af80",
+      "olean": "837edf3f461f343bc537a24919ea2fe1765437814affd9930486534eb417f470"
+    },
+    "TauCeti.Algebra.Group.ConjFinite": {
+      "source": "7df9b24957fc64468937b82424f7916e0af98066492519f8ecdf4b305ab0d65d",
+      "olean": "9e247edef8d8671f8f6d891dee5eb5aa0daabc97d4998e6f507e3ad4001888d9"
+    },
+    "TauCeti.Algebra.Group.Hom.Instances": {
+      "source": "c9392ea0f7fcd98b06434028add62010482d2da1cb2e05fa1e7eb1168b377220",
+      "olean": "98aad875fa560f9c099efffbec1f7710ca0669e5a9ae98dd9bfe02198c1d13cb"
+    },
+    "TauCeti.Algebra.Group.Hom.Lift": {
+      "source": "95492844f117bec1da21085a57354ba374e2342123ca8062994a42ce259ce9ed",
+      "olean": "ac5df670fdabd24839a926fd4ca20283b5e0e2fc2c171e2b26a1f321e7237344"
+    },
+    "TauCeti.Algebra.Group.NormalizerQuotient.Basic": {
+      "source": "bd219c8fdf0b187abc4eeecf7e8ba3d0ba8ea01279f370f4a51f2e57c8968d51",
+      "olean": "e22f36632b9ede97d8cc8e7d71bb1e9dd5bebf5c8c5705909dd6c477e2aabd25"
+    },
+    "TauCeti.Algebra.Group.Subgroup.Finite": {
+      "source": "1c1738dacfa6786fedfb01a89683d71083479e28b6a198aa87332f174caa396b",
+      "olean": "78138885d0fc066569956d2d00ca99df6b54be7209037c870e26c753aa88c571"
+    },
+    "TauCeti.Algebra.Group.Subgroup.Pointwise": {
+      "source": "d8254d40561b3b5333e3740d8432d55db377b1cefa6851331232e266f47a88d0",
+      "olean": "6361c07ae8086f02b47520be8b9ded05f70289fff6179e0e0f59d6c4e10ed5f2"
+    },
+    "TauCeti.Algebra.GroupAction.OrbitRelQuotient": {
+      "source": "cab45ed6adec3f2b5336dfa23c84e405658fcbd0b22f7020461211ac24103595",
+      "olean": "674411a8b576d4d68ed03a80fa2ce1813a7c77ac3b402fd98705240f35790f2b"
+    },
+    "TauCeti.Algebra.Matrix.Pi": {
+      "source": "6d63668a7ed4e82bebbec3112dcc1334351971c7ddcb34386e9ff41e2b5922b9",
+      "olean": "ff260defd1452862a42a18674cda7044b2efa5511eef91e8dadaf6e5ccaf2967"
+    },
+    "TauCeti.Algebra.Module.Equiv.Basic": {
+      "source": "68d9c7da276778cd7f2086186626fb7186fff1d0cf5fa0c3788a1780e8f942c3",
+      "olean": "0ce12c5d0c5a3e92f302ccdd8666dcacd57ca3a7d5d16766b725842529c8f651"
+    },
+    "TauCeti.Algebra.MonoidAlgebra.Antipode": {
+      "source": "d4c694c1740bef37a8bf992b7faa38bae529330c2bd9ef354c7cbfc22d140de3",
+      "olean": "b63e583b31a3f9f258a2fd9ae27f2b21041b0afdd766148f30f0921ed8b371ea"
+    },
+    "TauCeti.Algebra.MonoidAlgebra.Basic": {
+      "source": "d2ad3dd16d7b17a600df943fd685131e02b05fd87694470578ec95117a44767b",
+      "olean": "971714c61d6eace6581a7edf44e68bfc358e3046507419a492bf0067b19c3339"
+    },
+    "TauCeti.Algebra.MonoidAlgebra.CharacterTwist": {
+      "source": "cb9735553a1f7469b33d41b4f02f279ae42aaab877cfaa25904f21acd262553e",
+      "olean": "a654f560155342a29de974a39f0dd5e52af899ef0cf896f43be34c8e6cb6a823"
+    },
+    "TauCeti.Algebra.MonoidAlgebra.MapDomain": {
+      "source": "a52b03350ee6fd9a290ecde38f0f93a7fb42a213d5cd0900d7bd6dbd9f265df6",
+      "olean": "6915fe0ceba90ed506819a82b583cb0b105ed75e629e741a8376f06fd1176776"
+    },
+    "TauCeti.Algebra.MonoidAlgebra.SubgroupCharSum": {
+      "source": "c31b566542c6a4055331ac31853ed2ac756892fee0a5169a3c6c5520a1a4e1bf",
+      "olean": "d98546f125efdeb62f51c47afc2ea804f477c7fd373faa7d15360f95c1d2fca6"
+    },
+    "TauCeti.Algebra.MvPolynomial.Monomial": {
+      "source": "88114369aeaa5ef7a0f5ba1be63126dc8b234bbed4ccef3090eea47ad95245a8",
+      "olean": "c0c835884620ad5bbce002181d29d3a3eff682cbe01cc6921a9095f19b747242"
+    },
+    "TauCeti.Algebra.Polynomial.BigOperators": {
+      "source": "c185dcb8ac5f606b32640d995da5b23e297b6e94e82568262601dc0fe81ab393",
+      "olean": "4c7fafde7ecc3d1d7e936de373ccb568e96c0fb1bd3b796a863552b1d48a109e"
+    },
+    "TauCeti.Algebra.Polynomial.Degree.Operations": {
+      "source": "4a7ecee86aff58202c2c7d3c510407fb8d2f12fffb1606bdf857bb4e0b1c8557",
+      "olean": "587179ec412caf4d676224450beae3bc44bf823f7e1e4734b8166c7266f58efd"
+    },
+    "TauCeti.Algebra.Polynomial.Reverse": {
+      "source": "af181006b4de98124eb55b76c0ab8f3975ef40a75e5912b0df740b32845f87d9",
+      "olean": "ca8190dcd59d07cf6f3bc79d42d395a45a4d69211f5242984d4140a365f45410"
+    },
+    "TauCeti.Algebra.Polynomial.Taylor": {
+      "source": "9b6def02fcf5d8112ae0b87e60ad0edd4f6e1cc0827b23f7a612cd6e74dbf076",
+      "olean": "8313f7a7294011c7353ccbc8c38a25e924fca88dc9bbe05ccadaa7f106f076ec"
+    },
+    "TauCeti.Algebra.Subalgebra.Center": {
+      "source": "5cc52b801dfc68d52be32b4517a5b86cbe88d731fba7a1bd7a3e8f9e8645b7d9",
+      "olean": "09cde64f0a030cde0c62bd56b5a1c0ebfdb274e7045e5ec6a2ac261333bd2b0a"
+    },
+    "TauCeti.Analysis.RCLike.Sum": {
+      "source": "d6e09e6256229582f78e2259b053a17d63502d985f3f5a95167aa03baa1cf6cd",
+      "olean": "aef4a0256a8c526d7e37ea363f43a008ef6daff5781f658ba0bc971387dffed4"
+    },
+    "TauCeti.CategoryTheory.Action.Restriction": {
+      "source": "4ba88adc78b1ac453b6c82b6742592c145233fa041b79be93e5ff25a939ec733",
+      "olean": "de42989642fe9794dd51ac06bf21c855bc86621604e7f0df909be183918c5985"
+    },
+    "TauCeti.CategoryTheory.Linear.Endomorphism": {
+      "source": "df62390fd187d51b10461c1729acdcafb11b7a317c7c018f3c7265b6c51dcec8",
+      "olean": "be41b459e4c9e2a3269681144e9ee79bde81c03034b28cc13cc4d34fb3b88cf0"
+    },
+    "TauCeti.CategoryTheory.Linear.FullyFaithful": {
+      "source": "a9e2e840f951a10cacbf575c3f749554bd2596fd67a3055cca293fb782226d6e",
+      "olean": "c1d4e33529551181360eca6c5be6fa4ebaf1df5b90b16a3f2927c29e45c4b5fb"
+    },
+    "TauCeti.CategoryTheory.ObjectProperty": {
+      "source": "5df46c37f343a8ea2ca1d3a26f6ac60993c6d39e4f4511e87474c81b1da5762a",
+      "olean": "83d509cba7c310f768594606aa6b2d0491598e8ae2ee0f5e269b9fc740a4a4b1"
+    },
+    "TauCeti.CategoryTheory.Skeletal": {
+      "source": "e00c4b78e4ef2388b86dcd7e0e4d0f9c46c800658d6b7cc964ab6227b8edb931",
+      "olean": "6dcacab4a58cf746575de1d0f50c7c6b032acd5e727111ac426b249cc25354ab"
+    },
+    "TauCeti.Combinatorics.Enumerative.Partition.Basic": {
+      "source": "5682174af161536cd16631ea367e7e3577af43a8e0146f24af51b8751707f038",
+      "olean": "da331bd3b3d2dd9fe0486d6a8f9eac131a893cc11dbc1882a4b9bcc89778ae75"
+    },
+    "TauCeti.Combinatorics.Enumerative.Partition.Conjugate": {
+      "source": "386518c39fa46cc33006cfe852b7586cb220281542f406a45d372e80527e39a5",
+      "olean": "36d1f599fbab4915c0bc08a91e21ee0aa612f9bb806d1ec0dd8cd40055067a1f"
+    },
+    "TauCeti.Combinatorics.Enumerative.Partition.Dominance": {
+      "source": "d8b622d0d527ae55f22f3b45bef8b0d614b1a08ebcc76360925d388f2bc033d0",
+      "olean": "726e7518abe9872d2f19956dd73e814074b118d32996fa2aab7f242b5bbd6910"
+    },
+    "TauCeti.Combinatorics.Young.BenderKnuth": {
+      "source": "5b4d13ef2d7d39097ae0c3570b7c39598f42ba0cf8aa0886e46b021925fc639d",
+      "olean": "09f232b8d47e3af9c5d550a709e3ac31e58ae610d510c9728f52897717975da5"
+    },
+    "TauCeti.Combinatorics.Young.BetaNumbers": {
+      "source": "7bb0445f4b3cddd8f84b07be75acab39040df34a9147162de6db9ddeca83698c",
+      "olean": "45cb31f8e470a322c8fc9a2aeaa1a9bead6d08626b117cbf2d34cd035bdf915e"
+    },
+    "TauCeti.Combinatorics.Young.Diagram": {
+      "source": "66400cb76d2bc02d0a2ae6baac8636c4f24ff9cb10e0d41c65425f0382df4e72",
+      "olean": "58cd947e6302cc98d29dd6af4c01d248d0e79b16827f385a64b83a4a32607038"
+    },
+    "TauCeti.Combinatorics.Young.Dominance": {
+      "source": "7f93f4a437777be9fa0712b04e55193819cb1d012fe08e93d2ca6fd53a854924",
+      "olean": "1bf92a596e4dae7a7721789e2a35b2c1e0b71f199de5de89764870be69a37038"
+    },
+    "TauCeti.Combinatorics.Young.Interlacing": {
+      "source": "d7a7fd7533c537ddfe350b6dcc351d64ee2e23562141db064111cd8be30e3a7b",
+      "olean": "b8bebe3f30b5e9ba50a9f1c425a31fe1995d5717331f8cdca579ad8e31bbb870"
+    },
+    "TauCeti.Combinatorics.Young.Kostka": {
+      "source": "fed5f350a8ef68ccd34af7d65c3cb2d668bc96c6457ebef09facd80ec24beecf",
+      "olean": "1311b00a974bc9ef51226a48b74bf108f577786485b16ce8fe5cac82defadee2"
+    },
+    "TauCeti.Combinatorics.Young.OfRowLens": {
+      "source": "449716fab705d624f27cdb6376c094a9e3109b1b0881f436577b123a8b49a1ad",
+      "olean": "faa0c3e09f9b6969270472ef974c5a65ff3be23a6a5e7c205c9f482fd4385291"
+    },
+    "TauCeti.Combinatorics.Young.Partitions": {
+      "source": "141332f14bd6e94ec4b72852dff51e97e199998594d6f99a994a4cd51dbf2c32",
+      "olean": "a8b2e4180c9f5528f78e4abcec8bd6c272549ad37e965a12521cfc3cf1795dd4"
+    },
+    "TauCeti.Combinatorics.Young.SemistandardTableau": {
+      "source": "0495e9d1cf56e7da50ffcd8e738052a4a219879bb737fff9eb563c3b330e2880",
+      "olean": "552f552a3e8d0ea0df3e8ad02567c3abb880f31779b0aa41c70f9206140a1bd1"
+    },
+    "TauCeti.Combinatorics.Young.StandardTableau.Basic": {
+      "source": "94de5bdc0978a21cba6a0c0b8ad58967c4f42d741561ec6ebed1f028eccd590b",
+      "olean": "71c4eb50c073a70c4964d8c2fac022be91d63c8ab492169602e13462a0fa603b"
+    },
+    "TauCeti.Combinatorics.Young.StandardTableau.Reading": {
+      "source": "d0452dc75de51aa8465b32fae3f081a7b1fa143250d49de33376e1340ca67877",
+      "olean": "278e7002b6ad65f2310bc1bc7eae38fa8726aee7240f435ce8557d15dd2eaa70"
+    },
+    "TauCeti.Combinatorics.Young.Tableau": {
+      "source": "7b97462e374e24e83eee7713c3e4db0c27132b0adc9e4aa836d2a25ae94ee283",
+      "olean": "5c6bb8a6fad50e53b789920cb3741318ba9e1e300ba179f786f786243d2445a5"
+    },
+    "TauCeti.Combinatorics.Young.VerticalStrip": {
+      "source": "111a0a1a633c22711431b7db3005dd4e114dd15ea05db8c2664031526c9cced9",
+      "olean": "bf3d3412d6577fb82a4d9e0c0610dc4fa4d822a41b199ba73a826f613ff27641"
+    },
+    "TauCeti.Data.Fin.Basic": {
+      "source": "03da0471917e9b70d68e7912e46a8ffb4cee4c9f667586a8b158be397f2a431d",
+      "olean": "10ee63331d106f5885d4a42be0f591424c046272b4458db9fdc9d2dae5bcb5a2"
+    },
+    "TauCeti.Data.Fin.StrictAnti": {
+      "source": "2e57ea248ec7f6bd521df708f13cb6cd8d687fb789cd4bd50ac7d55a5dc39d4c",
+      "olean": "d394168fae0364944e05bb0f1fca7326367d477899af7f20454f33bd32c9ef61"
+    },
+    "TauCeti.Data.Finsupp.MapDomain": {
+      "source": "07b0d62660ea0c3eb821f49f7d6a0ebbcf9c42848d57fbf4b1d3adb85fa4b120",
+      "olean": "2a4fdf998e2a74587ec01f8572d0f38b6b2d991060cb4e5b38fc9d60978f86fc"
+    },
+    "TauCeti.Data.Finsupp.Multiset": {
+      "source": "7d8defc292ae6f62e475b1595101259f45236ba7b3c7a417edbe162b95769af7",
+      "olean": "f862ff06bf2de6b930078b1046b99390c423944b8fdbae6ef8cfcab7868509a0"
+    },
+    "TauCeti.Data.Int.Cast.Basic": {
+      "source": "eb4c1ec6ea087b9815fc8bbf99405882b1d265d0c8bbf594ddaf5e13777adb92",
+      "olean": "841233c372cd4c45785cf1a1a8892ac5e18890776a3c6f15ea9d63af8143fec1"
+    },
+    "TauCeti.Data.List.Lex": {
+      "source": "29c3241ab71eeb900c2d4d10610a1d6a13367ff6fa05f08bfcc5980690124c9d",
+      "olean": "781530f2ab52c787b503231019fcce1731e36d0722eafe0b430709af339610ba"
+    },
+    "TauCeti.Data.Setoid.Basic": {
+      "source": "095068420eb420e397a22e77874651c9c36134eacd2e59fc788640dce01968a8",
+      "olean": "12c47d093eec65f6cccc4df8df13412ed634c862c0888e980a517fae11ccc47d"
+    },
+    "TauCeti.Data.Sym.Basic": {
+      "source": "ed8d51056783c0778e185faeb6be63fd63533f3b14c9a97445314cdc1fa8390e",
+      "olean": "1e425ae0a61a815027dd6422e768ca8a4763506a87b286d0f07fd76a662716e1"
+    },
+    "TauCeti.GroupTheory.Coset.Basic": {
+      "source": "6406038a595b8dc08601919f4d7a14197d0f067a77ecd077aef9cce798cedc07",
+      "olean": "8416e51432be79e6f0194f4178f804aae65f965d21f06b6b08fc1deee6e1b153"
+    },
+    "TauCeti.GroupTheory.GroupAction.Closure": {
+      "source": "0e1b3f5ad37f14a24fbc4d57b8bcf402a87a046eff893680f8e08c2801fe6b78",
+      "olean": "aa129888c1dfb21b24b0a8a3ae7f01233ac029120ff7fe5b7d13db2a96a028e9"
+    },
+    "TauCeti.GroupTheory.GroupAction.Free": {
+      "source": "bb9e0df84aa89b251a23112aeb6d8ffe769eeac5532af3384bc253066d0c8ea6",
+      "olean": "1065eb176e833a0718ccf50032956d931f1cd412f041f09d677cd20638ed6367"
+    },
+    "TauCeti.GroupTheory.GroupAction.PiTransport": {
+      "source": "5486f02a47ab439723945ba2a00553a2c741aaa901dd828e246be9f8b3ea5aad",
+      "olean": "85cd11dade92a13ded3700615fb6c015d69602ff903345dfd83103772f2d494b"
+    },
+    "TauCeti.GroupTheory.Perm.Basic": {
+      "source": "6d1eb95e80febce631fb3b80d4c160f9d15ac3d1d7f2201b10a2ff30f9e02268",
+      "olean": "ed0fc41aedf78822cef7768084e0f6101935d95683438a75ead307629d2c134b"
+    },
+    "TauCeti.GroupTheory.Perm.FiberSubgroup": {
+      "source": "7399a4c6d7e5d2f884062d89343d7596e875188ce7160ffcb9b2e45f2331689f",
+      "olean": "8c156ed904f85ffc8d731068ce800e56fd8281d59c94dad23c31cc89d0387b5f"
+    },
+    "TauCeti.GroupTheory.Perm.OrbitCount.Basic": {
+      "source": "cd63807c0c0e51b2843de5084e0f793eb6ba822ef773fb2b3530aeaa3a7828a2",
+      "olean": "5b6bcdaffaf396cedcc202875c79c8ef10557794efb70edfd367e86e324bc963"
+    },
+    "TauCeti.GroupTheory.Perm.Partition": {
+      "source": "ff25cb4e5b0032cae39d42d3e623efe1d6a144023b1e42fe759294643e3be915",
+      "olean": "8bd7d087cdfbe5050f9bac7648e800f2bd6fb1e72837a40c401801b38681ac7f"
+    },
+    "TauCeti.GroupTheory.Perm.SignedDomination": {
+      "source": "6032b2437140ebd53af51dc61bea2b386a32855b0848669a06a5f31ffa776a6b",
+      "olean": "5ce8af184d9a9d3fea949590577c3f042d3649b30c8c41ed3ad98154795d1798"
+    },
+    "TauCeti.GroupTheory.Perm.SumCongr": {
+      "source": "ca8753d7a00285569e98ba6abcb9e8c7ea085140b0d27558bbe0a4303d0f6dda",
+      "olean": "b1ce484883a83ea66cc722eb1632c8330eadc4e7b53e02c5d51e6375698a7998"
+    },
+    "TauCeti.GroupTheory.Perm.SwapFactors": {
+      "source": "2157edda8d20f4e78f6bcef9f45caef1ba1bd643656f0d5368f7d88fe5382731",
+      "olean": "58f471352f03904c3edf968aebed065720d5e1d9105da84f71723bd7b3d8f5d0"
+    },
+    "TauCeti.GroupTheory.Perm.WreathProduct.Basic": {
+      "source": "3274839d92ba4288e5383ed79aaee82a86dd3a66fdb6bff65f1c17fec69ab157",
+      "olean": "62219cf45fe8ad6d3248d63d49d4d4323fd84b1e579509fd29c9ea62dc91fab3"
+    },
+    "TauCeti.GroupTheory.QuotientGroup.Basic": {
+      "source": "9db6cb9c07f41766e9f1be59b0f8fe82c99a007ca355880701e16c2e4d4185f3",
+      "olean": "0cd7c592c87d18be213b40aa0febefea30d261374de97345489368b2cd303c0e"
+    },
+    "TauCeti.LinearAlgebra.BilinearForm.Basic": {
+      "source": "d60e39741f3420f941769cd98979a5186fe2e50e1d1fd22b9262fdac9d72ee73",
+      "olean": "bcd965d28e909ac455ae79459b42a6373000a58b12e4ddd9cabe4640db7747e2"
+    },
+    "TauCeti.LinearAlgebra.BilinearForm.BasisToDual": {
+      "source": "982ab79a1b6e971d93ce93b9428b0efc0b9406bdb7b7abc2f98d64248ff2914e",
+      "olean": "96bc8e65b9c04d7cf5feacc2e7c922a71e78c6100120734681271960d22be266"
+    },
+    "TauCeti.LinearAlgebra.BilinearMap.Multilinear": {
+      "source": "65f39cc7aff99bb69873951ddfca3d8949c47588439a5fdcdc2793578cd71d30",
+      "olean": "cfce6bbfbee38478966e55d1081638cefc24a343c2e05698189e0a08ee5b4583"
+    },
+    "TauCeti.LinearAlgebra.Determinant.Basic": {
+      "source": "893c64601663ce332bf587a7703a5c01dd383560efba3bb8de0878a97cdc671e",
+      "olean": "17a37ec18f408adbb0feba4e163d02b11eab81c2f189f8db7f3402be0c98969b"
+    },
+    "TauCeti.LinearAlgebra.Determinant.Prod": {
+      "source": "7776d91cc0a79b3446d6a5916c754b8227c77ddcabdc32ceb10f17863fefcf8c",
+      "olean": "46b6b260ef177f74cab9c0dacb0e32802c3c877e4fa30a9ef6c242dfa6f28f06"
+    },
+    "TauCeti.LinearAlgebra.Dual.Divisibility": {
+      "source": "29298ce6a4901602ff0ef4d4c25e4372d6c266dd34ada4ed49d1e3ac0a7c174d",
+      "olean": "70c95c0ac19160a3e93bfc366f02cb24556cb4162d86b7aa4f2db80a11c6814e"
+    },
+    "TauCeti.LinearAlgebra.End.Aeval": {
+      "source": "de84eff138a18c41c05c2190b35a8da00f5a47186a42dd4aec31b85ea91a603d",
+      "olean": "cee9f298cd2639460bdc80ac54a6c0948dc9655f9d30b9b969cc490166b4b4ef"
+    },
+    "TauCeti.LinearAlgebra.End.Basic": {
+      "source": "7b85af8dfc369e163529801b2c1b2d5a2ea96712cbb06850689e4fb6da6a9d72",
+      "olean": "4d276203f5196eda6594729fd57d7b65367dd7c91d5c2d13c3b4613745980c2c"
+    },
+    "TauCeti.LinearAlgebra.End.Centralizer": {
+      "source": "e0ec3dc93896874fbd402d2799636408816892ea430ceb0375c5b1e9071fb115",
+      "olean": "0be439c9edf8f17c722968ae294cae964672688e8159169ae748cee611b4ecbd"
+    },
+    "TauCeti.LinearAlgebra.End.FiniteOrder": {
+      "source": "8a66357d579efc805d0f4a467a003e86fd57d17759fe747e364457418f201352",
+      "olean": "d80e9e5c674907aa804f5b47a86631e40c73fc73d0d131a5e03b22c751451c9f"
+    },
+    "TauCeti.LinearAlgebra.LinearMap.Comp": {
+      "source": "ebc728b29d8d2f5b64ffd88fa79d42524597b486344461eafd93f7f00200b3bf",
+      "olean": "e362d175c477d6602647b0d2f05100e2c4d3663fed065a0073fc5b91d9efab05"
+    },
+    "TauCeti.LinearAlgebra.Matrix.Block": {
+      "source": "186e170595d37205b71951b38607a739637292f4033e47553f124f83647d7af3",
+      "olean": "2ec290e4487956c9dea08184650ee635808ac20262f3d270832a029ba08d168c"
+    },
+    "TauCeti.LinearAlgebra.Matrix.Charpoly.Resultant": {
+      "source": "02184bf1d1f311e1f045cbebfbc2e7631dd5cf3da064ff1308221505ea5146fa",
+      "olean": "32346b037be8f1b722d4c4981e1975ecd98b8d62014b29dbd86238c8048d020b"
+    },
+    "TauCeti.LinearAlgebra.Matrix.Charpoly.Reverse": {
+      "source": "8d2f2665fd9d295569651b94c87a511b92e09a7003d3c39d442d5850e81a2fc7",
+      "olean": "bbc076154e58980a5fb4c8a5776a90ed964e3951f30062fba42e364d92de0059"
+    },
+    "TauCeti.LinearAlgebra.Matrix.Charpoly.Roots": {
+      "source": "a2ac9093a8396e86487c1a43168e31d6489f2bd59ca00fe9e1ac315ada9758ef",
+      "olean": "256f38aee308738ea0feb565ce2ff34e589a41fd3cad8e781540e30b3024c0ff"
+    },
+    "TauCeti.LinearAlgebra.Matrix.Cholesky.Unitriangular": {
+      "source": "97af8e73197fa6cff71a7b0bd38cc669446a536ba36f5eef53bfc7e042a42246",
+      "olean": "0d4fb5bf03222540a1ba4c4b08ee3dfde26f67705b083ae52700ae3a4bbefa8e"
+    },
+    "TauCeti.LinearAlgebra.Matrix.Diagonal": {
+      "source": "ead0310b8492fce08dac8ac9f627a90178a44867160ca51c6dd32ee872328b15",
+      "olean": "a6892129594124ee84af47704342e31780e20217c90c98cd60f51ae25a122d1f"
+    },
+    "TauCeti.LinearAlgebra.Matrix.Polynomial": {
+      "source": "93208a06100be5390657ab9ff7f81eb7ec7c96fc5c537f97491be34d662042d3",
+      "olean": "5a64d06f9f4ffaa6efcbd28743952c0fd49353ab86268a729e50d4108dea9866"
+    },
+    "TauCeti.LinearAlgebra.Multilinear.Span": {
+      "source": "4103940ecc94f19a6c921161d1ed4e1e6dd41a65c41eece82d6bc9200c1162b8",
+      "olean": "988a62386b5d4cae1eea0a61166aac362f4012a3c888b0a6637dedc924acaf00"
+    },
+    "TauCeti.LinearAlgebra.QuadraticForm.Basic": {
+      "source": "0bcccfe919ed8f058e341bd9ed1eee22ec66ca48c27d9cd6e66d7ae80e7b7586",
+      "olean": "c0bf99ac1ab59596d326ef6cb4921c0056716e9dc0de62a0922c4d450f989c71"
+    },
+    "TauCeti.LinearAlgebra.TensorProduct.Basic": {
+      "source": "6feb65d948edad336833b3571134288165f3a1f61e854147fdc1e25f569601e2",
+      "olean": "f6b7e49db9384e72a051e394dd1659aee8044cc7bd7d2ce301762fe2bc497b45"
+    },
+    "TauCeti.LinearAlgebra.TensorProduct.Basis": {
+      "source": "1377bf5a167973fb3602ef3cf0c3decb949f7124d44818142b912f61ec7e7c4b",
+      "olean": "baff83d8df20e0781404ae1d1261281d6eafafc98ccd60f9f451d8874ea97515"
+    },
+    "TauCeti.LinearAlgebra.TensorProduct.Hom": {
+      "source": "c727d71c6caabf1ec74b256b29fe46bcabfc42c8580ce54b835ddaddf0560389",
+      "olean": "4ccd08c3ab8c10067f23dfd5e4eb717da63d5757074c16807a38f25bfee3a8b3"
+    },
+    "TauCeti.LinearAlgebra.TensorProduct.Quotient": {
+      "source": "9be35988d73f7367c84a6fa1794217accc95727dab3bc839525a2d4e4afae337",
+      "olean": "89948baf05d7a07313a3a77bf04fbfe47393f54e1040a69a259bbdcb3033daab"
+    },
+    "TauCeti.LinearAlgebra.TensorProduct.Separation": {
+      "source": "0b1841421fabd92347938c09eecdacd2bdbb216ba88cccadb31f2e5e8f7af3fa",
+      "olean": "2dacf274d4c90181b38019a83a8306819cde727e4af158b7e3f7eb16bbd266e7"
+    },
+    "TauCeti.LinearAlgebra.TensorProduct.Submodule": {
+      "source": "18617758306fe4a3edeaf1cc4fa9f4fa138353e423f2a4452be58d457298fc79",
+      "olean": "864864811a9176319ddc07b56c6b3ba6c8fbfe39e95b0aeb2e0ec3a482910306"
+    },
+    "TauCeti.LinearAlgebra.TensorProduct.Tower": {
+      "source": "488f39c7755bfc8b683a5a9f7d654b5c7e23efab143a01ddd1288d4f3f67be46",
+      "olean": "5edb97fc273e747d01785d00e880e53f9386c0a79a54fadd494c70cfd373566e"
+    },
+    "TauCeti.LinearAlgebra.Trace.Basic": {
+      "source": "a1fc17c5f980f6000941185bbf6c679867f8c92f79e3ef2a56d4923845e6b6cd",
+      "olean": "8a3344ccd5cf887dbe91a97bc170c57fd1098a535d5e29751fdc68f5c0a330a7"
+    },
+    "TauCeti.LinearAlgebra.Trace.Pi": {
+      "source": "28bb68d67994bf36e10189cc80bba453ffcce01e465cda890dde56726f433372",
+      "olean": "4ce664ff5013bb04f4a913ec309a0fe559e2974e481dfafb7dcb60e31ffb0cf7"
+    },
+    "TauCeti.Logic.Function.Basic": {
+      "source": "183fe0dd451bcbf005dca18154768cf9c9e04db36197ba228a5dc4a4e78bb68e",
+      "olean": "201faa6f0a072ac6c67fefa3bfa1e74fcd81c94293ae2791d446b2b65fb627f6"
+    },
+    "TauCeti.RepresentationTheory.AsAlgebraHom": {
+      "source": "75354e2e2ca9533af0c824159bb46a768e040118b9e4dbe560ab55cb722303dc",
+      "olean": "5c4a1a56eb3c9375a083b0ba6c0583f31322d1e0a5bf81422f130318c7ccfb3d"
+    },
+    "TauCeti.RepresentationTheory.AsModule": {
+      "source": "03de98ea1517f781ee6a87f0aab104225b3ef27250d55f1b4c4b10c5d09f292d",
+      "olean": "9af4a45096a12fb4905b57cc39b3c52691bcda05f0ddc3da48c9d64f12e1dd28"
+    },
+    "TauCeti.RepresentationTheory.BaseChange": {
+      "source": "32ac1502fd0555a428f44f77ac918f2ced16f5ddbd84e3c0883525c7fc4194ea",
+      "olean": "4941aa569841d3b9fe9c46c67024fb3d02feef62a989dd67a2925b20f1b935e9"
+    },
+    "TauCeti.RepresentationTheory.Character.Basic": {
+      "source": "fe47ab661eca144f64b45e97426e570516cc9763ef31faaf0a1da50d919d1536",
+      "olean": "a046d3e71c7d8f80c71bb13c0d7c3d22c59d2e77c79f26e2a9355f799f754127"
+    },
+    "TauCeti.RepresentationTheory.CharacterTable.BlockRepresentation": {
+      "source": "dd65aebc59844eff702471ed8a8d6afab1b2256e56a2a2b1fa7c9024683f66db",
+      "olean": "668f76c5c42e3acef578162d75bd393dbfd58336749fcd5182e4d37f206370a0"
+    },
+    "TauCeti.RepresentationTheory.CharacterTable.CentralCharacter": {
+      "source": "bf820371802f22964e5f94b34947aac277b3169eade198e5058cc73866f8d17a",
+      "olean": "c9321a442800bf2ebbb5fc045ceab19ea78d4fc4ff4450a37bf4b15432b7d3e2"
+    },
+    "TauCeti.RepresentationTheory.CharacterTable.ClassFunction": {
+      "source": "e6af03f1fedd007ef5bb5dad17efc177c8bedbf0f15d83deed2c4246f053f779",
+      "olean": "849b8240bd75450b33e9083df599f9c11d18bc6149f7fd293b3b1b4774c2a10e"
+    },
+    "TauCeti.RepresentationTheory.CharacterTable.ClassSum.Basic": {
+      "source": "15a7c10cd0fdc36c11914cb15ba1e1523a574f2b332c7624ab87011c078ad317",
+      "olean": "d1b638d6f7e56ef3cae2843eb283eae15f5a39967875908a0d4f869b728e87dc"
+    },
+    "TauCeti.RepresentationTheory.CharacterTable.ClassSum.Basis": {
+      "source": "2dc424ce3825c1c46f7bf9e7f2d5426e3f55fa42ccdb9398e89e506153e94a96",
+      "olean": "28424492d70707d5bf360465933dd0fed57d621bc9fc85b6b8aeb6d3f517bf31"
+    },
+    "TauCeti.RepresentationTheory.CharacterTable.ClassSum.Eigenrow": {
+      "source": "c959fbd982e0b6df7cbbe0a28e4e89be414a2e3de41cca5d961bfb4e2cc791eb",
+      "olean": "a44812693e0694dfd54164c4be983176d717e1963c99684fda6c72d7bccf097e"
+    },
+    "TauCeti.RepresentationTheory.CharacterTable.ClassSum.Integral": {
+      "source": "3b4a5a771273b30d01e65ad3b159cea9f4753531c6e46dfa6a198db451d1524e",
+      "olean": "b7dad618fda38ed4c2eaf7d6f020b4540b95ac30ed217a47b7bcae1fc7d4c3a6"
+    },
+    "TauCeti.RepresentationTheory.CharacterTable.ClassSum.MultiplicationMatrix": {
+      "source": "2218a07c6649ca3a5028d64269214e11c8cbe23aeec893133017cfa255de5f3f",
+      "olean": "a65845c8b8922d552f13d603f5be22d5992c035ea033a15f303a0a0f5874dbc3"
+    },
+    "TauCeti.RepresentationTheory.CharacterTable.ClassSum.Representation": {
+      "source": "91f97fb2e84d361f2a67c4a2de2eee90e45bcb37c3ca6d44d2c0bad7021eba90",
+      "olean": "42b433f739728a20798667319952a65872f5d1ba3e51d83f77d5488347d0a1cb"
+    },
+    "TauCeti.RepresentationTheory.CharacterTable.ClassSum.StructureConstants": {
+      "source": "73646385e2633936573fda791afb379fec09bf37da1640931704dbc5a146bda6",
+      "olean": "f1b8f97cf25358e5d8c143e57ea11298fc89e7a417b25e818e22935e0c314900"
+    },
+    "TauCeti.RepresentationTheory.CharacterTable.Completeness": {
+      "source": "ec7939c790d060d3a5c76a4a684b775c13a5220fd72c9945d7a7fa200fa9cb74",
+      "olean": "d729aa0c4d38433aecce3a154e501778bef901454eb7819f9c61347532b22ef1"
+    },
+    "TauCeti.RepresentationTheory.CharacterTable.Degree": {
+      "source": "8df5da9ab7bb38951b068ea704c6b5e02c2875038be332ceebff1231a7e84b9c",
+      "olean": "84ba2a273fd3df5dfbb847171766b5a012a3aa07d7318a293c5922372443286c"
+    },
+    "TauCeti.RepresentationTheory.CharacterTable.Eigenrow": {
+      "source": "2a2bcc2ed689ba6b1f32f38ac9856990df7f42fb0fc30a5fb580e6c52408a44f",
+      "olean": "3ae50d694e3a62be7cb5787365c046a0a46ba735726a93cb6e669fdb0d5a80c7"
+    },
+    "TauCeti.RepresentationTheory.CharacterTable.Independence": {
+      "source": "ba1ce13e9decbf3d4c2307d46889a4a746aeda79ef9ff15fb946387bcae20a29",
+      "olean": "5a86b127bb6c31320b982af01dc7b024671b79f6a6bc160ee24b0088d42a2fd2"
+    },
+    "TauCeti.RepresentationTheory.CharacterTable.Pairing": {
+      "source": "e89632eb38368a9a66a2763a255a129743bc4c50d31de1d518fd6738e1024940",
+      "olean": "6f77f26a1472363c049c1b4f16829cb7b92d76077d272ef9c49f620b56ca0531"
+    },
+    "TauCeti.RepresentationTheory.CharacterTable.SimpleModuleCount": {
+      "source": "d80d13404d8b39c5077c4b446d30c04891a868ed6bc6a7e1eeaeaeb43c864d93",
+      "olean": "c25694a743a9fdbcee78da69b07c199648a271312eb4e99292a01d35d50b13e5"
+    },
+    "TauCeti.RepresentationTheory.CharacterTable.Specification": {
+      "source": "0fe0329c2a3da1463e0855e23876eeb9fbc874ec34936c0625deaee6dca09756",
+      "olean": "2088b83a9bd613ac14a935602493e3e591a1cf5a649780dbd93d934f083fcdf9"
+    },
+    "TauCeti.RepresentationTheory.CharacterTable.Table": {
+      "source": "0b4bb00e2a9e51f0590117be977737a26a3d81d99286d5cbe751d4e9f0061c60",
+      "olean": "3d1b5afa1eb8b80815f35d40d764a8c72adf089a7a0c72ae774eff6c45898a25"
+    },
+    "TauCeti.RepresentationTheory.CharacterTable.Values": {
+      "source": "489cd47b38bd8f09b44a5234127e8b0fd79f0374087ba307ed7eefa4f3433889",
+      "olean": "82f7de4d22af2df9fe07426ea0ba2b39fcd2524d646705976063a84bbcc68af9"
+    },
+    "TauCeti.RepresentationTheory.CharacterTable.Wedderburn": {
+      "source": "d2f58bc7e5be2136b082e190d016899c2b8f1fe366ad7778ef6bc1ed95c939c0",
+      "olean": "a96ed43a6d96cce18cfa74f53f1f49102df4d346fc36a9b9e3f1cdadb85749ef"
+    },
+    "TauCeti.RepresentationTheory.Coinduced": {
+      "source": "d0e1b01254e5d911793ef3c5ebc9da600ba7d91cb75515a6eb4808eac844b907",
+      "olean": "d5921e0362647b00e3ba1d139780fbf646cca32f812fadc10d09cb3984a2d779"
+    },
+    "TauCeti.RepresentationTheory.Coset": {
+      "source": "4769c4cb6187bbefaed70782d683ae8c57bf1a488c1fe1cf91840869c004c73e",
+      "olean": "11d2d380e928a7063f5c57ba34bf6ec5db63d3a9fd9b9ae09b52578f8fb3f814"
+    },
+    "TauCeti.RepresentationTheory.FDRep.Basic": {
+      "source": "05a9b3c8e7d8bb2ebde62b93e8ea299cb4013f71a51e0ceef10d88bcd0aa9662",
+      "olean": "ecbfe1ac27a903eb35b91d1d341041dc36724974a3b0ed9497f70f66b0b5cc02"
+    },
+    "TauCeti.RepresentationTheory.FiniteIndex": {
+      "source": "9764ed5cae103f6487d97a78234f7443adc34b04b1d979a0aab5ef3987615651",
+      "olean": "2bcd5426c160911b83e4b8fd5c0f608ce8cf0184648bf7a37267bcd47f13e627"
+    },
+    "TauCeti.RepresentationTheory.Finsupp": {
+      "source": "d5e3bf464f5212ffffad158543853f59b95d0f071799b71b2fbaae55b14d6d69",
+      "olean": "03d02ef87c668b196f6ff9f448d54cb62017aeea73f7f5c550cceaef927b5b39"
+    },
+    "TauCeti.RepresentationTheory.FreeOfBasis": {
+      "source": "83a9821eb18822075ae8889d14d7347b0e3a606d17ebc4dadb646672d2910c3b",
+      "olean": "1b1064f65639769f285e004546d0fef2b07a2dcc1c9a215ea363adc4397cabf0"
+    },
+    "TauCeti.RepresentationTheory.Induction.Basic": {
+      "source": "40c5308a14431115daefff1305c625eff356cbf045b6b8ce93f941de89625fe3",
+      "olean": "054e9c4b4ecf701c8d5b65b5fa8c8b286918092a7a0061e3438d00b1027bf8c4"
+    },
+    "TauCeti.RepresentationTheory.Induction.FiniteDimensional.Adjunction": {
+      "source": "fe3c0185ebd7a3835aebc171f44473845e38f1ec4cb721a6e22c8555da127a48",
+      "olean": "260df563c3fbbec33607a08ca32d3c9fd57afc29bf5ef46c28618d426936b2fb"
+    },
+    "TauCeti.RepresentationTheory.Induction.FiniteDimensional.Basic": {
+      "source": "4becd3caf7e1432560328668cbff4742c43dc65d1d600c239baddb277e3d192a",
+      "olean": "9ed060364cc2aab73bd6660bc57215ede52e0089355442a33bc51abd6d47efa0"
+    },
+    "TauCeti.RepresentationTheory.Induction.Permutation": {
+      "source": "b4c75c1b102a0bc6f2687a84555de2afcc96cb799ced2b15f978df204efdc4ef",
+      "olean": "ee1bc416eeef88cf299cc8434b0cac530c65227a2b1fa34520b6155ac5d23c06"
+    },
+    "TauCeti.RepresentationTheory.Induction.Projection": {
+      "source": "eefa1700589fcf220dacb04ab09365b2ba3f2e9fa0ca438f5b89d88eca8a5533",
+      "olean": "0dff332b4c8b9a8c230f21475fb77549b7c27abe51bba5863005058f3574cfe2"
+    },
+    "TauCeti.RepresentationTheory.Induction.Restriction": {
+      "source": "38a8ff9169945a4092f55b3b54ccc93ab991accd0c156eb7e0b69fdbebac4f66",
+      "olean": "268b3a6805a5579ae8329ad98a99c82ebd47dc9deb068270843f5565d47396d1"
+    },
+    "TauCeti.RepresentationTheory.Induction.Transitivity": {
+      "source": "a4b76f0ce1d071e0e0165b35346e70bc381b5868c69ff057e270c8246cf2c664",
+      "olean": "e838853fc0ce64ca202c6d9ea3ba51dc60236b9676cc0c7549b897a1d7bce557"
+    },
+    "TauCeti.RepresentationTheory.Intertwining": {
+      "source": "ea091773c7fc80d1b92cdfe8cb0d8232e8094face43762acfa37c597a29a2176",
+      "olean": "42324f3d16bd91f1616d59d33cc22568bff0bc0424c9420efa4c960628ba5b35"
+    },
+    "TauCeti.RepresentationTheory.Invariants": {
+      "source": "82b50dadc4898f677043a84650275224651f3f768869a4841b71be9fd70269e3",
+      "olean": "d14e6fd8a9db9f7321fb53c913ee5c04cc67d22607834fd046b2759f97eddc2f"
+    },
+    "TauCeti.RepresentationTheory.Irreducible": {
+      "source": "e59141d139f9f04aeef6ffef488fa35d339778b58b6fcf2fe1e47169355fb90b",
+      "olean": "3c7d047388720d6d829ba146b5882f9849e4586119043ad2644d63c89a165d12"
+    },
+    "TauCeti.RepresentationTheory.OfModule": {
+      "source": "af809c7517add7ff49a970a56e332c953012fc76510a46f7a0d3c64cb55e0933",
+      "olean": "ed1a6c134b963a278e6c0c1dcfcc12976f1cb5e300041f9fe567e6de94b1d5fc"
+    },
+    "TauCeti.RepresentationTheory.OfMulAction": {
+      "source": "89a03021c9d258afa4bd9e3145e1ab9d0031bdaf7bf887266701b4b5df1884fa",
+      "olean": "f793cba1ea1f483eb5a9cabe40d898eec37786e6f6019db525e0da73f84c8d8c"
+    },
+    "TauCeti.RepresentationTheory.PermutationForm": {
+      "source": "f9f8086a06c298dc010bc0dc445040236ee3a215de21791f440fb35f424a85c0",
+      "olean": "2a54f27a07fc9d66c59418f8908512e7b155a2936074099ff1238542564f4c91"
+    },
+    "TauCeti.RepresentationTheory.PermutationModule": {
+      "source": "62807dda3d50c98292c2ec49a480559fccbd9772b6d50385016853a28eda5d52",
+      "olean": "b3361deeab20df4ac904a00f5c67bb7050030961003d69f0755dea19c1a145ae"
+    },
+    "TauCeti.RepresentationTheory.QuotSMulTop": {
+      "source": "e7135c030381d32e603904b49d73e8cd4c8e2a4b88bb424f0507daa6036a43ac",
+      "olean": "f6f68b482ae76ebc31d7c00e3aad8a8b1f6d02649a68064ba1075f897308831c"
+    },
+    "TauCeti.RepresentationTheory.Quotient": {
+      "source": "8565695090054fc18e948351fd0ec235d9c19cd46d33c83460e9a3d498ef3e0a",
+      "olean": "bcd240085eda8902a642da665cf01e7f2f5fc712515167caa75e7489a4ed3ff3"
+    },
+    "TauCeti.RepresentationTheory.RelativeNorm": {
+      "source": "072e84ac522c254fec550663da42d13324b795de68387d10e0cd19902f6f65c2",
+      "olean": "ab0dacdba76730da050dfa0adcdd58f57218853300f5a81830a51958d85bf20e"
+    },
+    "TauCeti.RepresentationTheory.Rep.ChangeOfGroup": {
+      "source": "d65046a1fa00a932867710c439e6762d1b378973e05dd3dbe0cfdd7b70a3c324",
+      "olean": "ff0a49be374d642e567a15054cb43fd59a7b195e96a793bf632648db6a012e95"
+    },
+    "TauCeti.RepresentationTheory.Rep.OfMulAction": {
+      "source": "c3e47bd58722c903538614056c24a2558806b0e796a12b67fafcf7f15fe37302",
+      "olean": "e44a5447041fcc88e55de109df4ec524cabf3035d9a299c9fbefb582332f4795"
+    },
+    "TauCeti.RepresentationTheory.Rep.Subrepresentation": {
+      "source": "8b05e9e601ecae68272336d596118ea0dd4ad70fd7eae4703ea5b7a02787e4f5",
+      "olean": "df5688412bf61ef985c231423be7427527641b7dc5f818969908571bb2fe82dd"
+    },
+    "TauCeti.RepresentationTheory.RestrictScalars": {
+      "source": "b63523ef279606ad35057ca84b13095cf28b1fcf5f6b2e9d7f8aca1b05f24f70",
+      "olean": "42760be9edf94bcb5758598580c70258ef6ba232c76a062e2d955fa06781114e"
+    },
+    "TauCeti.RepresentationTheory.Simple.Basic": {
+      "source": "9937d221a1f4713222a2757ef1a4ee7b204c6db37461e22167bfa9be899d36de",
+      "olean": "396b89824a2220b82854caf2693a96a867b370cfdc1ba63e5a57403754b5604f"
+    },
+    "TauCeti.RepresentationTheory.Simple.FDRepClasses": {
+      "source": "1b5e3d656b83a4b4a996803dd02e12b084ef98a70e047669628babb339abb5b0",
+      "olean": "0277ade5bf810cfff47da5d576ea0cc88132cdc6dec4c51329b3a2cbd2619fb0"
+    },
+    "TauCeti.RepresentationTheory.SubgroupCharSum": {
+      "source": "65b69b7f239eb22f2ddf6857f12b6897f4e0039903737aefab2c75949ccee8ca",
+      "olean": "6eb5247fcee161d4556163f9439860079f26100a4b42db89902542eb7321702c"
+    },
+    "TauCeti.RepresentationTheory.Subrepresentation": {
+      "source": "49b39488f4520bc506e8f8c234ba13e801d89af0b84f4c1ef3450cb5b5398fe6",
+      "olean": "5819a33ac67af9423c79dbe4d6990767ae463d321a2c60e8c0d70ab4d4a3f68d"
+    },
+    "TauCeti.RepresentationTheory.Symmetric.ClassSize": {
+      "source": "22c05486f2e2b959f5b24b21d89772f312bd75ac2fc89b4867a6aa5b8f8c2f92",
+      "olean": "2b7610fd476e54ae17a09309898e9646bd39c1575b4f15064ae0c24214682505"
+    },
+    "TauCeti.RepresentationTheory.Symmetric.Dominance": {
+      "source": "735b92ee237cdbbaac969e39e7abc900940c44d9136773dcb19a6c92e365158e",
+      "olean": "7a8a8702f3c4f85653e2adf37c09d85331c6a4e704f49568b4ff0f1bcfb30ff6"
+    },
+    "TauCeti.RepresentationTheory.Symmetric.Factorization": {
+      "source": "7aa65535cf91098ef68f87712b173cf7acb69895371939218c457a38102ad648",
+      "olean": "399d9acd92c5fad119e83fa73bc907eb2cdb2915b04899e35f475714997f27bb"
+    },
+    "TauCeti.RepresentationTheory.Symmetric.FrobeniusCharacteristic": {
+      "source": "3d83bf291545b63d6b463306a79323f2751daf3345080583493cab295ebeaed0",
+      "olean": "a57e1fd8eceddb8035b960f2a18aecafbc7a84ffe9ce61698a3cec9056e0d3a2"
+    },
+    "TauCeti.RepresentationTheory.Symmetric.Partitions": {
+      "source": "0b1436e13622bdea17148109f56d13192ab205408a3c3fed94d3329b97065dae",
+      "olean": "a22fb643d58d40a1aee8c51abe6de4ed891d76b1dd5b20bc2aa41215d130d2ee"
+    },
+    "TauCeti.RepresentationTheory.Symmetric.PermutationModule.Basic": {
+      "source": "5da9ca80c2d1c3b15439e22082df32bfb71359e9dcb386f1e13d90694e3428f0",
+      "olean": "be053c6733af551508afae082b6ab979a1cb9969b7f62ef154c444e93fa80839"
+    },
+    "TauCeti.RepresentationTheory.Symmetric.PermutationModule.Form": {
+      "source": "daa040a690172942d4af1dbc2025b833f3621585831a0ea2fcd91f8c3c2d0e24",
+      "olean": "a7403f95caefcba2734bad2752a90747c90c2102ba8e8cb2501d48deac382048"
+    },
+    "TauCeti.RepresentationTheory.Symmetric.PermutationModule.Multiplicity": {
+      "source": "cafdb48a5a1197549cc6282db4aaef5c33c5a61d8b6eed7419f00da9d1ae36b8",
+      "olean": "a60e9b80b2d23c573ad14362ff2f29895ccb84ffa8b61e28fdbfe223862f4fa1"
+    },
+    "TauCeti.RepresentationTheory.Symmetric.PermutationModule.PowerSum": {
+      "source": "fa33845944b8ef14acd59ea081259ce53d2dc9ea40e5c0824217ac53d7ce19ef",
+      "olean": "25b9b05c984f629741120b15cfe6efd8125a4b7fc27bb44f30e890090500e32f"
+    },
+    "TauCeti.RepresentationTheory.Symmetric.PermutationModule.YoungRule": {
+      "source": "f6b546d2677e071bab463dcf7c5683705f59e0d275321b59d20fe83e69ef915e",
+      "olean": "d2a2cca49e7a6dabe303c40ce58e441e2b8d5cb3dc651006ed27f7ac763d0ce7"
+    },
+    "TauCeti.RepresentationTheory.Symmetric.Relabel": {
+      "source": "1ff5098e77273623745a874c65becbf01c340f4c5e920bf9dd528dc3eafb3a56",
+      "olean": "7ebc0b340dd098bc07f3880c0f7b20cd2ebd9de49e04588b8b9e0f1d94349900"
+    },
+    "TauCeti.RepresentationTheory.Symmetric.RowColumnSubgroup": {
+      "source": "bbc1101298b00b09a7d69253f9714ade9363079f9f95431915a0f2332cf41722",
+      "olean": "00c1c63b437442b33636713c5085c2e77d50a9deb291c40f233652523a793bb9"
+    },
+    "TauCeti.RepresentationTheory.Symmetric.SignCharacter": {
+      "source": "7dd59254970eaaa4ca7c8f77b9ed6203cd5d8fa02f5224bfde835656d0885385",
+      "olean": "3d4fc12b1e2045c55c2072ef95448fa76e25925e1a8a08fe2c31814e8e5affaf"
+    },
+    "TauCeti.RepresentationTheory.Symmetric.Specht.AbsoluteIrreducibility": {
+      "source": "dc3a01a0aba70068d95063854b54ea08f5afafb04d858e204c53eb0cae6bd958",
+      "olean": "8a51fa1b6a3dd75db33b19835f04346b1a80088ba28dd77e1bf6e9dcd2e945f9"
+    },
+    "TauCeti.RepresentationTheory.Symmetric.Specht.Basis": {
+      "source": "10757ca3504cd3104ce526477df61f8d9f340b203bae9d108ce1e4a34c022e14",
+      "olean": "363d2491485f444dde5dfd8d78df779ff9161c9a02461f8aa05398b8f13ef0bc"
+    },
+    "TauCeti.RepresentationTheory.Symmetric.Specht.Character": {
+      "source": "d0918c0d9338768be60ad14ceaea4a5a35aedc69899873dff26c8c69c6f87198",
+      "olean": "318e7bc84594ef90b4b12b4b03bd8ca25ff7898f393078bef55c0c9cf469d2d4"
+    },
+    "TauCeti.RepresentationTheory.Symmetric.Specht.Completeness": {
+      "source": "343e63eccb48553e063d57e496fab1a58ee60e43227daa200c5b7ec387032ff8",
+      "olean": "076a1ff182f7720aaa737db60730770d69848c919d542c91bdf5a0dcd8a4423a"
+    },
+    "TauCeti.RepresentationTheory.Symmetric.Specht.Complex": {
+      "source": "bcab5ff53fb630df46da3565c3a78991be0fe30d2f97bb7c48a5141750a2e9bf",
+      "olean": "3ffe4538f8b80dc0fcb214103b2e69b396b24b2f307fecb407e241ef493d7073"
+    },
+    "TauCeti.RepresentationTheory.Symmetric.Specht.Distinctness": {
+      "source": "ac59091f7599defb0086cb4b2266133110e79a4b0073f7dbf084b115459d964c",
+      "olean": "5e70211bb975683a20aec050ab54711fdc04454e4609a1daa3f3462c591aeaee"
+    },
+    "TauCeti.RepresentationTheory.Symmetric.Specht.Dominance": {
+      "source": "4ceb2c152319c5eab4a398f36af34a191e6b7e6b3bad49f601859f2ec73fe7e2",
+      "olean": "799703be426019ab39257531ad031a27b4df02318995fccb15e5ae029dd04d3f"
+    },
+    "TauCeti.RepresentationTheory.Symmetric.Specht.Ideal.Basic": {
+      "source": "fdbc80e809c18c59bb156a9cb9f3b6692d530d40a26be7ae1c1243d80ef9f276",
+      "olean": "a05f6c01155061cb317c245f6997c69d33510eaba1c21adcfd881f9301ec5241"
+    },
+    "TauCeti.RepresentationTheory.Symmetric.Specht.Module": {
+      "source": "955920766700eade12f000a8084865b2680ad1ca0f67f941af11576ba6c72aff",
+      "olean": "c7f3acf9f4a7677832a547cd821f57d413dd755b164da67c2461892fcd652101"
+    },
+    "TauCeti.RepresentationTheory.Symmetric.Specht.Orthogonality": {
+      "source": "23032cc61ab72a6def4a996bca77d4e1bc0e3c6f4d05641c711ac7edf4ae0657",
+      "olean": "d03855014f77dd7815a9e674d8c4d55651c3069edf4176c3df2f3f476d59c838"
+    },
+    "TauCeti.RepresentationTheory.Symmetric.Specht.SubmoduleTheorem": {
+      "source": "9589efd4dc0539d069e97f646a5746c14945da88ee01f6598739dba802641b39",
+      "olean": "0b6eea6d350ce0cdc5b61a90cf8df39eb95215e90e5e50997a4bef3864e943f8"
+    },
+    "TauCeti.RepresentationTheory.Symmetric.Symmetrizer": {
+      "source": "129be9ee364702be1bd544e2647cd7af72557c7db166317cbbc4ace81ef94b65",
+      "olean": "126ea2e012da74c648efde608261ad805115b982bb751f302405e7af8ad9b321"
+    },
+    "TauCeti.RepresentationTheory.Symmetric.TableauSubgroupConjugacy": {
+      "source": "bcaa561b345d1bc9afd1d034a6cfba5a3d9dc90d538d97ed8fcfcb0cd246a0f2",
+      "olean": "3adb38e92fc3adca1090f1252def3c592ae59ebe2e889d606baaed329a8e7baa"
+    },
+    "TauCeti.RepresentationTheory.Symmetric.Vanishing": {
+      "source": "ac711dff6265c7e93dbafe4e9eee4b3ce84049e5e500a9353f4fc9e46aea47b6",
+      "olean": "a4b4bc76cc68d828e3698323c0cd4600b880a33c653567f21cc6c0f3a7f50c4d"
+    },
+    "TauCeti.RepresentationTheory.Symmetric.YoungSubgroup": {
+      "source": "4bb383c9b0b64323cdf69fbf6fe1b2703ddf134a75dbd1d751df3667b7cdcf4f",
+      "olean": "1ada1c98f64cd02df756d75586e037c1d0338d2178fc59db528b9cc9cdcacdd4"
+    },
+    "TauCeti.RingTheory.IntegralClosure.Rat": {
+      "source": "d7a28e65f84d5dba365748955f39c92a0d4b0ebf91219850e10a1ddec63ab94d",
+      "olean": "57692f56aff4c06b5705bc86d466a4832d851fda566727884f4bff341c5f2a3b"
+    },
+    "TauCeti.RingTheory.KrullSchmidt.Indecomposable": {
+      "source": "7d131e7daf1b8d6ad33d0d54720a303fd64e0e70b4108586a03adee9278e3024",
+      "olean": "44de488be78afb86436f9b4f325c62c458ebad05e08744c7013ab24cf55b6f0c"
+    },
+    "TauCeti.RingTheory.LocalRing.Basic": {
+      "source": "f435dc44d1b34e4c38a36590ecae616dd8864fb56f31cbcdc67a91a7275729c7",
+      "olean": "899a210d7807a98e2f864d8ba3e9f8e4308b5e1e4d7e5a5b55098880773af4ac"
+    },
+    "TauCeti.RingTheory.MvPolynomial.Homogeneous": {
+      "source": "04238b21216f18daa645ebb0f884214f6444e4b3c36830b52443781f69210d5b",
+      "olean": "8b8de66d1fe1e125f3ba476ce144f2f70133c9d120f5fb2d23a75c40996d6b18"
+    },
+    "TauCeti.RingTheory.MvPolynomial.Initial.Weight": {
+      "source": "ac9d3d196422c72fc1bc4cc5d6985f6732b3caab78602991865c559c17d53743",
+      "olean": "82471da74505495d23f4f89fbb2b750703509d9e3a5967192422eeeb3c937fc1"
+    },
+    "TauCeti.RingTheory.MvPolynomial.Rescale": {
+      "source": "85bea9b2f4f6e4c757d1c45ea7dcf08aaca912bdcf05dd70854d1669672cf420",
+      "olean": "9f3d2bd6492856f2281b3984e1ee3dc070aaff1ebf7370ad14ecd270cfeea89d"
+    },
+    "TauCeti.RingTheory.MvPolynomial.Symmetric.Alternant": {
+      "source": "f6c86f429f751bdd1cb51c61d9025972db30f67690c5ca66a6b04b9958249885",
+      "olean": "a00e29998363a84ec40adb16f3701d20b8634ef8d016129c7421ec54e411d752"
+    },
+    "TauCeti.RingTheory.MvPolynomial.Symmetric.Complete.Basic": {
+      "source": "dcaddad40c187ec2e3f1b66a0c4b27aa65fa2e679b41f57a416db3d467f25edd",
+      "olean": "979002bdf512c0103d376fa71493b00319bb1df16720dd1360968a586144fb1c"
+    },
+    "TauCeti.RingTheory.MvPolynomial.Symmetric.Homogeneous": {
+      "source": "4e704faf495cc28fba49e670dae46848494cf7b49cee3f612d5f97645b14bbd2",
+      "olean": "de50da90f132ee43994bad7c6338e4ab8e215c38930c5c2ddb89712da6bc3fc8"
+    },
+    "TauCeti.RingTheory.MvPolynomial.Symmetric.PowerSum.Basic": {
+      "source": "6107ec61006a2e1b6f9902539e776d62df6bb5dec27dd81fc8d6560b4ed3b027",
+      "olean": "dc957f1988522f30b7393c918f8d89c19fb8e5d09b21846fb334c890a53e235e"
+    },
+    "TauCeti.RingTheory.MvPolynomial.Symmetric.Schur.Basic": {
+      "source": "9380a4b4fe9958a8640f89a642234dd1293965519bff697bcdd326fc67dbbbdd",
+      "olean": "a9a59047ddf3b8f71185379a591d2cb0e76c29f1054e452ff25bd76b35687d12"
+    },
+    "TauCeti.RingTheory.MvPolynomial.Symmetric.Schur.Basis": {
+      "source": "28a86f361a6913a4988e1210f3adc073b667794b40f9734987646b1f9c484814",
+      "olean": "927b50974f20b08c39ccffd194446f0ce5da3e25e1dce360607745d3f8d8187a"
+    },
+    "TauCeti.RingTheory.MvPolynomial.Symmetric.Schur.Bialternant": {
+      "source": "c3f67047f1a0ba4154db1ea8fc59662da85900d5f685d41bc4d9cd02c57bdcd5",
+      "olean": "1c20ec36152fa71e61d0f532334a2be4824e66fbd9853bd583dfa3694efd0b26"
+    },
+    "TauCeti.RingTheory.MvPolynomial.Symmetric.Schur.Branching": {
+      "source": "9278467f3e5b2ebfa51a817f301b9c7f4305b9174f64b0da8bb52414656d5a25",
+      "olean": "80c583d28c72c018ca7cd0ee518147e92f56879d99dde80ac0fb9d380da7b2c3"
+    },
+    "TauCeti.RingTheory.MvPolynomial.Symmetric.Schur.HallInner": {
+      "source": "0624b523368ac37484558d9d558c1be84c206bfd90ac2036c0799159e42f33aa",
+      "olean": "56bdace39f24f6745c82de41e6d22adb2bea925d568cea37abe8e3cd0b21e923"
+    },
+    "TauCeti.RingTheory.MvPolynomial.Symmetric.Schur.HsymmPart": {
+      "source": "e87c506f6f61124c230d35807c4ecece1c85fc3475034545fd52469b746ac866",
+      "olean": "f53d497b59a8295a22e75eca731dd9279b48cd592767e5a00b949f456214d702"
+    },
+    "TauCeti.RingTheory.MvPolynomial.Symmetric.Schur.Monomial": {
+      "source": "e46908fb83e5554a653fb21b1de338226364e3e19ef74a91a7c8e1b60a0717c2",
+      "olean": "cc43d6f1952f08c32ea3961be111dea4334afd4b877bbc9b72bbd7f83810b595"
+    },
+    "TauCeti.RingTheory.MvPolynomial.Symmetric.Schur.Pieri": {
+      "source": "768b4803bde8db5fe7a376a91f893dc6d0ab1347370200aa91c17217d0adb802",
+      "olean": "3628929755eb80d152cecaf02ffd119783dd399cf0b950f6c593106e2ed1b4e8"
+    },
+    "TauCeti.RingTheory.MvPolynomial.Symmetric.Schur.Symmetric": {
+      "source": "f9844ee881f889469652312e352a695fb307287aac9faaf7bdb993795b99dd23",
+      "olean": "48dd193c328a199c14bdbc24d46a3907f51c85226c50510c1bc9cdca890413fc"
+    },
+    "TauCeti.RingTheory.MvPolynomial.WeightedHomogeneous": {
+      "source": "d1a11de99c6bedb7a7a6a76b70676ba4c4daf1d7a74f0da091126fd96b977f16",
+      "olean": "d899a600d41bffbe08024444709e0ea78419f9611d6aa267f466fcb0a83bc9b8"
+    },
+    "TauCeti.RingTheory.Polynomial.Resultant.Basic": {
+      "source": "0546cf9bbfd83a968e7e5490e491f197f3fcd390ac3eef5544e7190c6e16b5e2",
+      "olean": "d4cbf1fd5d973e12b4ab187965cd68df6cb1006a3e5bb38d217c75f1442e15ed"
+    },
+    "TauCeti.RingTheory.PowerBasis": {
+      "source": "20ee972e4fa3c400cab14807aa953682fbf41af4626151dec332f01fa150acef",
+      "olean": "b6b22ef4061c0ba4d2a2469c913d7db749f1652ac04ada1bcf0b90d5835e7ae2"
+    },
+    "TauCeti.RingTheory.RootsOfUnity.Adjoin": {
+      "source": "8469da0c105dbafe4c986298d858f11df92b16761ae03e2ca1e5adbcdeb407f6",
+      "olean": "d79d65155ec303991e1d82dbbdc78618c855e45b6fc8909197ed38eb61cba905"
+    },
+    "TauCeti.RingTheory.RootsOfUnity.Basic": {
+      "source": "2ffbaa9f45577562209d02f18fcd4c668597494a05a4c04f82073ac1cce8235c",
+      "olean": "b045fb2f4b5be4bad4d9ff740266a68c581e168139eea5c21bd1004fca707355"
+    },
+    "TauCeti.RingTheory.Semisimple.CenterDimension": {
+      "source": "a2dc5ac8f907ba544baca98522371f52844bceff95af6e751bbc2f6fdb23b390",
+      "olean": "09f597d5a5875c0bc9135a55dcd1cb9306e3886648e6c86396e300a737cb2d06"
+    },
+    "TauCeti.RingTheory.Semisimple.CentralCharacter": {
+      "source": "290fb1c30a9be75343027e359f188a6c70cdd1512378200b11eab31487b42983",
+      "olean": "b8fa6de89a49079d16757092de1a818aca65c06d64ef4b3110bae63e44c85a07"
+    },
+    "TauCeti.RingTheory.Semisimple.DoubleCentralizer": {
+      "source": "33a833d9a15a9a8e773130dc7f9962ec295959078f46d1428e21c3e799689d52",
+      "olean": "22785735dea4a84a8b131d7aa36b45b5cfe5b01be3468588fc04f0d78ec76030"
+    },
+    "TauCeti.RingTheory.Semisimple.RegularIsotypicComponent": {
+      "source": "daac95473e81831b296ab3c119e9d2bdff9021632d74932e61bfc5cd5d343f52",
+      "olean": "077d37bca7d38a9fa4770ad18fd80c2cf4b6154f98fa93c65e6256566eff35d5"
+    },
+    "TauCeti.RingTheory.Semisimple.Schur": {
+      "source": "d950e23a7ce0ce3db3f04ae48d2605055f8aeeb601d9d105a620dd55017d5845",
+      "olean": "810712e78fde3f4b15a08264d48c12042299cb5ed71ad1afb8f7e1f2f073eabe"
+    },
+    "TauCeti.RingTheory.SimpleModule.Basic": {
+      "source": "2b3c329bdca5df9eafd2ba342262533213b11700299cb59dfbcea9e959705283",
+      "olean": "362a0fb1246aa688ec2bc1d1da25b1e645059beca0f66110fc4fd231f22f0682"
+    },
+    "TauCeti.SetTheory.Cardinal.Finite": {
+      "source": "084bb974c7be97eb837c19ab9b3353d779d1f89a8a404a5f31f27518fb44480f",
+      "olean": "82b96d84f4369b8ae9fbc359f216483e9ca9e2cb70b7b4a9547aaeacb3e523f8"
+    }
+  },
+  "axiomResults": [
+    [
+      "TauCeti.spechtModuleℂ",
+      "propext, Classical.choice, Quot.sound"
+    ],
+    [
+      "TauCeti.instSimpleSpechtModuleℂ",
+      "propext, Classical.choice, Quot.sound"
+    ],
+    [
+      "TauCeti.sum_characterPairing_smul_schurPoly",
+      "propext, Classical.choice, Quot.sound"
+    ],
+    [
+      "TauCeti.schurPoly_mul_alternant",
+      "propext, Classical.choice, Quot.sound"
+    ],
+    [
+      "TauCeti.coeff_alternant",
+      "propext, Classical.choice, Quot.sound"
+    ],
+    [
+      "TauCeti.coeff_alternant_of_injective",
+      "propext, Classical.choice, Quot.sound"
+    ],
+    [
+      "YoungDiagram.eq_of_betaNumber_eq",
+      "propext, Classical.choice, Quot.sound"
+    ],
+    [
+      "TauCeti.coeff_psumPart_eq_card_fixedPoints",
+      "propext, Classical.choice, Quot.sound"
+    ],
+    [
+      "TauCeti.indTrivialEquiv",
+      "propext, Classical.choice, Quot.sound"
+    ],
+    [
+      "TauCeti.quotientHomEquivInvariants",
+      "propext, Classical.choice, Quot.sound"
+    ],
+    [
+      "TauCeti.ClassFunction.characterPairing_ofFDRep_eq_finrank",
+      "propext, Classical.choice, Quot.sound"
+    ],
+    [
+      "TauCeti.ClassFunction.characterPairing_symm",
+      "propext, Classical.choice, Quot.sound"
+    ],
+    [
+      "TauCeti.WreathProduct.imprimitiveToPerm_injective",
+      "propext, Classical.choice, Quot.sound"
+    ],
+    [
+      "FDRep.indResFDRepHomEquiv",
+      "propext, Classical.choice, Quot.sound"
+    ],
+    [
+      "FDRep.resIndFDRepHomEquiv",
+      "propext, Classical.choice, Quot.sound"
+    ]
+  ],
+  "probeHasErrors": false,
+  "ExactSupplierProbe.leanSha256": "a1f6c46371624fd64277c1fb1ec9c4f86b27a8c3d070cebb12371cc7146db770",
+  "exact-supplier-probe.logSha256": "257eb6ec918fbbc7b768f5cb4476980d630cafb278b5fd7ac63a3b178ceeeecf",
+  "tauceti-cache-only-restored.logSha256": "7e200aadd1dded43858c303d276f4d958026b0df83cc867ec3b8f74e5db01088",
+  "tauceti-b235-cache-map.jsonlSha256": "0b03aafaa2e85c3919d6e32be6a9362765d6088b8a61a68aeddbe966acb55270"
+}

@@ -1,0 +1,15 @@
+{
+  "status": "Two independent GPT-6.1 Sol/high endpoint reviews accepted the supplied exact statements; coverage is source-bound, not native proof credit.",
+  "input": "docs/reviews/lie-support-endpoints/input.json",
+  "inputSha256": "b40413d878a5700d25bd0965e3448ad4f54e611b4f3f772b151974ac735633a1",
+  "decisions": "docs/reviews/lie-support-endpoints/decisions.json",
+  "decisionsSha256": "a5ed4d84988c23efea54cc893695e21d804e31981c4be6a3947d7897d0acb9c5",
+  "ids": [
+    "branchingRootPolynomial",
+    "branchingRootLinearCoefficient",
+    "branchingTransvectionExp",
+    "branchingLeviHighestLineOfInterlaces",
+    "irreducibleSuTwoMomentsAndOverlapLie",
+    "suTwoMomentIdentityLie"
+  ]
+}

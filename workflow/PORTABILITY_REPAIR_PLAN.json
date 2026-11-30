@@ -1,0 +1,33 @@
+{
+  "status": "Completed; exact pins and proof sources preserved; native final builds/axiom audits and portable wrapper passed.",
+  "reason": "Both child lakefiles retain unused parent and formal_proofs requirements; formal_proofs is an absolute developer cache path and prevents a clean public clone from resolving dependencies. Current proof source import scan has no imports from either requirement.",
+  "repair": "After active proof work and reviews settle and controllers stop, archive exact old lakefiles/manifests, remove only the two unused require blocks, refresh manifests without changing Lean/Mathlib/TauCeti pins, then rerun native revalidation and closeout. Preserve parent root state/lakefile and its unproved full-problem plan unchanged. Add root build instructions/script that explicitly targets both verified child packages.",
+  "pins": {
+    "lean": "leanprover/lean4:v4.36.0-rc2",
+    "mathlib": "048fffa1dbcd080d3058fab41d8c188168595c22",
+    "TauCeti": "b2350004c40546f72a9ed4f47921b94b9517174e"
+  },
+  "currentImportAudit": {
+    "formalization-three-row": {
+      "sourceModuleCount": 23,
+      "unexpectedImports": [],
+      "proofSourcePrefixes": [
+        "FoulkesThreeRow",
+        "Mathlib",
+        "TauCeti"
+      ],
+      "lakefileSha256": "67b782764c3cc3ed70ce541b12331cbe462e4f150e600220a4d56d358a4ada9a"
+    },
+    "formalization-branching": {
+      "sourceModuleCount": 17,
+      "unexpectedImports": [],
+      "proofSourcePrefixes": [
+        "FoulkesBranching",
+        "Mathlib",
+        "TauCeti"
+      ],
+      "lakefileSha256": "359810ee992713df938de2712cc7aad718ab17b6af791e1595ee6ab0fac0ca3d"
+    }
+  },
+  "finalEvidence": "docs/closeout-evidence.json"
+}

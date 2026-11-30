@@ -1,0 +1,195 @@
+{
+  "universal_relation_checks": [
+    {
+      "r": 1,
+      "partitions": 1,
+      "normal_basis": 0
+    },
+    {
+      "r": 2,
+      "partitions": 2,
+      "normal_basis": 1
+    },
+    {
+      "r": 3,
+      "partitions": 5,
+      "normal_basis": 1
+    },
+    {
+      "r": 4,
+      "partitions": 15,
+      "normal_basis": 4
+    },
+    {
+      "r": 5,
+      "partitions": 52,
+      "normal_basis": 11
+    },
+    {
+      "r": 6,
+      "partitions": 203,
+      "normal_basis": 41
+    },
+    {
+      "r": 7,
+      "partitions": 877,
+      "normal_basis": 162
+    }
+  ],
+  "r5_all_singletons_normal_form": [
+    {
+      "partition": [
+        [
+          1,
+          2
+        ],
+        [
+          3,
+          4,
+          5
+        ]
+      ],
+      "coefficient": -2
+    },
+    {
+      "partition": [
+        [
+          1,
+          2,
+          3
+        ],
+        [
+          4,
+          5
+        ]
+      ],
+      "coefficient": -2
+    },
+    {
+      "partition": [
+        [
+          1,
+          2,
+          3,
+          4,
+          5
+        ]
+      ],
+      "coefficient": 4
+    },
+    {
+      "partition": [
+        [
+          1,
+          2,
+          4
+        ],
+        [
+          3,
+          5
+        ]
+      ],
+      "coefficient": -2
+    },
+    {
+      "partition": [
+        [
+          1,
+          2,
+          5
+        ],
+        [
+          3,
+          4
+        ]
+      ],
+      "coefficient": -2
+    },
+    {
+      "partition": [
+        [
+          1,
+          3
+        ],
+        [
+          2,
+          4,
+          5
+        ]
+      ],
+      "coefficient": -2
+    },
+    {
+      "partition": [
+        [
+          1,
+          3,
+          4
+        ],
+        [
+          2,
+          5
+        ]
+      ],
+      "coefficient": -2
+    },
+    {
+      "partition": [
+        [
+          1,
+          3,
+          5
+        ],
+        [
+          2,
+          4
+        ]
+      ],
+      "coefficient": -2
+    },
+    {
+      "partition": [
+        [
+          1,
+          4
+        ],
+        [
+          2,
+          3,
+          5
+        ]
+      ],
+      "coefficient": -2
+    },
+    {
+      "partition": [
+        [
+          1,
+          4,
+          5
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "coefficient": -2
+    },
+    {
+      "partition": [
+        [
+          1,
+          5
+        ],
+        [
+          2,
+          3,
+          4
+        ]
+      ],
+      "coefficient": -2
+    }
+  ],
+  "r5_a4_b4_quotient": "Permutation module on ten (3,2)-partitions modulo the invariant sum; dimension 9, Specht (4,1)+(3,2).",
+  "method": "Terminating singleton-elimination recursion only. No rank calculation."
+}

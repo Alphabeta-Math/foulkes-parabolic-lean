@@ -1,0 +1,81 @@
+{
+  "role": "capelli-scalar-endpoint-reviewer-2",
+  "context": {
+    "input": {
+      "title": "Root-string moments and all-rank branching nonvanishing",
+      "request": "Formalize ALL main and important intermediate results of Ian Xiao's four-page reviewed English note A root-string moment proof of branching nonvanishing; local TeX ../english/general-branching-overlap.tex, exact reviewed original and two independent English acceptances ../docs/reviews/general-overlap-english. This is an established PARTIAL result; the full Foulkes positive decomposition remains unresolved. At the owner's explicit ten-minute research cutoff, stop searching for a full solution and formalize strongest proved partials. Preserve actual irreducible polynomial GL_m module, positive U(m)-invariant Hermitian form, adjoint matrix units, first TWO omitted axes only, W actual Weyl operator, normalized unit highest vector, precise interlacing, signs and nonzero factorial overlap. Do not replace the endpoint by a numerical identity assuming the branching norm formula, SL2 decomposition, or unknown representation bridge. Inventory exact norm input, SU2 moment identity, finite-difference evaluation, actual Levi-highest lines and main theorem. Use existing Mathlib and TauCeti proofs faithfully, checking exact types, hypotheses and axioms. TauCeti b2350004c40546f72a9ed4f47921b94b9517174e with Mathlib048fffa1dbcd080d3058fab41d8c188168595c22 is already installed via compatible source/artifact cache; do not mix parent65d artifacts. Promising exact source modules: TauCeti.RepresentationTheory.ClassicalGroups.Branching.Canonical (actual rationalWeylRep branching, finrank_intertwiningMap_rationalWeylRep_comp_glBlockSucc, existsUnique_subrepresentation_rationalWeylRep_comp_glBlockSucc), WeylModule.ContravariantForm (positive Hermitian weylForm and star action), GelfandTsetlin, Algebra.Lie.Sl2. Source existence alone is not verified proof coverage. Inspect /home/lazyinspirit/Projects/.foulkes-cache/tauceti-b235-cache-map.jsonl for exact cached artifacts and fetch minimal matching closure instead of broad upstream rebuilds. No established explicit Mickelsson norm Lean supplier yet located; prove the actual norm bridge if needed, no axioms or conditional endpoint weakening. Existing English proof cites exact Molev math/0211289v2 factors. Own Mackey/string diagram paper explains application only; do not pretend it proves the local GT norm. Use native Steps1-4, one translator plus TWO independent fresh GPT6.1 Sol/high endpoint reviewers, other roles GPT6.2 Sol/high. Model router globally caps native workers at5 across both child packages, one compilation, two proof teams for this package. Shared helpers reused, at most5 intermediate results per main chain; ordinary proof decomposition local. Preserve strongest faithful English/Lean endpoints and readable proof. No sorry, no unproved axioms, no Foulkes solution or worldwide novelty claim. No publication/push/PR by workers; defer Step5 closeout; keep Ian Xiao authorship and actual AI disclosure. The sibling three-row-family native workflow is independent; do not alter its state or parent state. Import configuration repair: all reviewed TauCeti statement modules and checked proof supplier modules are now configured and cache-preflighted. Reuse the exact retained complete proof/support for WeylRootPowerOverlapTransfer and FiniteDimensionalSlTwoRepresentations; their old blocked reports concerned imports and must not cause re-proving. Re-submit those same candidates with normal external provenance and no obsolete configuration blocker. For the established all-rank raising theorem, missing Mickelsson/Capelli Lean infrastructure is a local formalization obligation, not an article counterexample or an assumed external axiom. Preserve the checked rank-two case, tail positivity, Levi commutator and first-lowering recurrence. Use all four native helper roles for its substantial prerequisite chain, with precise published Molev source statements and local proof structure; independent endpoints continue. The Euler fixed-plan approval rule does not apply to this project. All important new standalone helper endpoints require English–Lean fidelity reviews before final closeout.",
+      "article": "https://raw.githubusercontent.com/Alphabeta-Math/foulkes-parabolic-lean/28c7b0d0a89b0d789460d0dcf6c90b8c47be669d/english/general-branching-overlap.pdf",
+      "portal": "https://github.com/Alphabeta-Math/foulkes-parabolic-lean/blob/28c7b0d0a89b0d789460d0dcf6c90b8c47be669d/english/general-branching-overlap.tex",
+      "defectReport": "https://raw.githubusercontent.com/Alphabeta-Math/foulkes-parabolic-lean/a8819d7d484444e4914a0736dc3ba8b952523fb8/docs/research/literature-error-ledger.json",
+      "directory": "/home/lazyinspirit/Projects/foulkes-parabolic-lean/formalization-branching",
+      "github": "Alphabeta-Math/foulkes-parabolic-lean",
+      "visibility": "public",
+      "lean": "leanprover/lean4:v4.36.0-rc2",
+      "mathlib": "048fffa1dbcd080d3058fab41d8c188168595c22",
+      "moduleRoot": "FoulkesBranching",
+      "existing": true,
+      "deferCloseout": true,
+      "imports": [
+        "TauCeti.RepresentationTheory.ClassicalGroups.Differential.Basic",
+        "TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Transvection",
+        "TauCeti.RepresentationTheory.ClassicalGroups.Weight.Differential",
+        "TauCeti.RepresentationTheory.ClassicalGroups.Branching.Canonical",
+        "TauCeti.RepresentationTheory.ClassicalGroups.Branching.ContravariantForm",
+        "TauCeti.RepresentationTheory.ClassicalGroups.WeylModule.ContravariantForm",
+        "TauCeti.RepresentationTheory.ClassicalGroups.GelfandTsetlin.Basis",
+        "TauCeti.Algebra.Lie.Sl2.Classification",
+        "TauCeti.Algebra.Lie.Sl2.CompleteReducibility"
+      ]
+    },
+    "reviewScope": "Review the corrected actual author endpoint only. The old candidate is not the endpoint being reviewed. No native proof credit or state mutation.",
+    "item": {
+      "id": "MolevCapelliScalarAction",
+      "title": "Ordered Capelli determinant on a cyclic highest-weight module",
+      "kind": "theorem",
+      "main": false,
+      "article": null,
+      "portal": {
+        "statement": "Let E_ab be the matrix-unit action of gl_m on a complex module generated by a highest-weight vector v_top of weight γ in the usual order. Generation means that any linear subspace containing v_top and stable under every E_ab is the whole module. For scalar u, define C_m(u) as the sum over permutations σ of sgn(σ) times the product, in increasing column order j=1,…,m, of E_(σ(j),j)+(u−j+1)δ_(σ(j),j)·1. Then C_m(u) v = (∏_(j=1)^m (u+γ_j−j+1)) v for every v and u.",
+        "locator": "A. I. Molev, Gelfand–Tsetlin bases for classical Lie algebras, p. 16, ordered determinant (2.21), its centrality and the scalar action (2.22).",
+        "url": "https://arxiv.org/pdf/math/0211289v2#page=18"
+      },
+      "deps": [],
+      "external": []
+    },
+    "translation": {
+      "type": "∀ (m : Nat) (V : Type*) [AddCommGroup V] [Module Complex V]\n    (D : Matrix (Fin m) (Fin m) Complex →ₗ⁅Complex⁆ Module.End Complex V)\n    (γ : Fin m → Complex) (top : V),\n  let X : Fin m → Fin m → Module.End Complex V := fun i j => D (Matrix.single i j 1)\n  (∀ i, X i i top = γ i • top) →\n  (∀ i j, i < j → X i j top = 0) →\n  (∀ W : Submodule Complex V, top ∈ W →\n    (∀ i j (v : V), v ∈ W → X i j v ∈ W) → W = ⊤) →\n  ∀ (u : Complex) (v : V),\n    let C : Module.End Complex V := ∑ σ : Equiv.Perm (Fin m),\n      (((Equiv.Perm.sign σ : ℤˣ) : Int) : Complex) •\n        (List.ofFn fun j : Fin m =>\n          X (σ j) j + if σ j = j then (u - (j.val : Complex)) • 1 else 0).prod\n    C v = (∏ j : Fin m, (u + γ j - (j.val : Complex))) • v",
+      "value": null
+    },
+    "files": [
+      {
+        "file": "/home/lazyinspirit/Projects/foulkes-parabolic-lean/formalization-branching/evidence/proof-main-5ea47389-fd98-4207-9fba-5c7b6614ce91.json",
+        "sha256": "a40c2fbf07c92d895a6808028d9aee0de30c16816d8d9742d8f1b3878f5a2af1"
+      }
+    ],
+    "sourceText": "/tmp/lts-next-problem-20261130/molev-gt.txt"
+  },
+  "answer": {
+    "reviews": [
+      {
+        "id": "MolevCapelliScalarAction",
+        "accept": false,
+        "reasons": "Reject only the omitted nonzero condition on the highest-weight vector. In the usual meaning of the supplied English, v_top is nonzero; Molev explicitly calls the highest vector nonzero in the setup on printed p. 7. The actual Lean type has neither top ≠ 0 nor Nontrivial V. Its cyclicity condition permits the zero complex module with top = 0, D = 0 and arbitrary γ: both highest-weight equations and the stated generation condition hold. Cyclicity forces V to be zero when top = 0, so the mismatch is confined precisely to this degenerate domain extension; it is not a defect in the scalar formula. Smallest faithful repair: insert top ≠ 0 → before the diagonal-weight hypothesis. All remaining endpoint components match: arbitrary m : Nat and complex γ and u; D is a complex-linear Lie algebra action and X uses actual matrix units; i < j gives upper-triangular annihilation; the Submodule condition is exactly the supplied invariant-subspace generation condition. With English j = k+1 and Lean k = j.val, the diagonal shift u−j+1 becomes u−k, and the scalar factor becomes u+γ_j−k. The sign cast gives ±1, σ permutes rows with columns fixed, List.ofFn enumerates columns increasingly, List.prod preserves that written factor order, and Module.End multiplication is ordinary composition. Thus the literal determinant, its identity shifts, and scalar action on every v and every u agree with (2.21)–(2.22) and the supplied English. No finite-dimensionality, irreducibility or dominance assumption was imported from Molev into this explicitly more general English item. The author-report answer.statement equals the supplied translation, including value = null; there is no separate definition value to compare."
+      }
+    ],
+    "readingLimits": "Fresh independent endpoint review of context.json item.portal.statement versus translation.type/value and the matching author-report answer.statement. Consulted the local math/0211289v2 text, printed pp. 7 and 16, and installed definitions of List.ofFn, List.prod and Module.End multiplication. No proof-step assessment, no reliance on compiler success, no Lean checks, no other reviewer decision, and no source or native-state changes. Only this review artifact was written.",
+    "files": [
+      {
+        "file": "/home/lazyinspirit/Projects/foulkes-parabolic-lean/formalization-branching/evidence/proof-main-5ea47389-fd98-4207-9fba-5c7b6614ce91.json",
+        "sha256": "a40c2fbf07c92d895a6808028d9aee0de30c16816d8d9742d8f1b3878f5a2af1"
+      },
+      {
+        "file": "/tmp/lean-agent-dehY4H/context.json",
+        "sha256": "da21fc57cd9036d7606a31145af7c5e99642489e6de35edb0e203bb1da83b552"
+      },
+      {
+        "file": "/tmp/lts-next-problem-20261130/molev-gt.txt",
+        "sha256": "3cde4a7539a2d73edfff8cef2368ec6d18c6e6dfc0671cb315e0925e3c1e3b83"
+      }
+    ]
+  }
+}

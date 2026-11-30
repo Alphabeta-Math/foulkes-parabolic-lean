@@ -1,0 +1,10 @@
+\usepackage{fvextra}
+\DefineVerbatimEnvironment{verbatim}{Verbatim}{breaklines=true,breakanywhere=true,fontsize=\small}
+\setlength{\emergencystretch}{3em}
+\usepackage{newunicodechar}
+\newunicodechar{ℓ}{\ensuremath{\ell}}
+\usepackage{seqsplit}
+\let\supporttexttt\texttt
+\renewcommand{\texttt}[1]{\supporttexttt{\seqsplit{#1}}}
+\sloppy
+\newunicodechar{⋯}{\ensuremath{\cdots}}

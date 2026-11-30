@@ -1,0 +1,764 @@
+{
+  "formalization-three-row": {
+    "GaussianRectangleEnumeration": {
+      "typeSha256": "b2a3e3fb4b705a1a1b923ea1cee03f2d6b665c9a2d00384f5f41af1543e331f4",
+      "reviewer-1": [
+        {
+          "path": "formalization-three-row/evidence/reviewer-1-8308d80b-5d6f-445d-bef7-542393e9b94f.json",
+          "sha256": "07c08c72663e8ff2ed6832b53e154284830ffc289ff884bef1858a6aee978436"
+        }
+      ],
+      "reviewer-2": [
+        {
+          "path": "formalization-three-row/evidence/reviewer-2-bde38707-d3aa-41d3-99b2-6dafafc15a5d.json",
+          "sha256": "0d128c8ce65acaddbc67a23297819795d90cb5c13379891ec83202bb32c2864a"
+        }
+      ]
+    },
+    "KohTreeType": {
+      "typeSha256": "c5739ae1d2b98f784c27fbda7045ab8beb483357b5dae53a19102c8b6ff3aab3",
+      "reviewer-1": [
+        {
+          "path": "formalization-three-row/evidence/reviewer-1-0c5c2b7a-d164-4b7d-b5b0-38d9c4302453.json",
+          "sha256": "9a9963280783a13954e56a79c2d7cac79ecf85fd315f925e352b2ffb652674b8"
+        }
+      ],
+      "reviewer-2": [
+        {
+          "path": "formalization-three-row/evidence/reviewer-2-af957919-7925-47e7-9744-cd7c22222a0e.json",
+          "sha256": "5e34c29a9b6f049e89391f57ac2bf25c6759a2098d0a6b9e73c4ae063039c460"
+        }
+      ]
+    },
+    "KohTreeExpansion": {
+      "typeSha256": "dc2ba626c7811574e02318eb74f9fba25d8b4f6eb5eb21b84d6bc3c0ee74e0b0",
+      "reviewer-1": [
+        {
+          "path": "formalization-three-row/evidence/reviewer-1-892733cb-7d0a-4e7b-96b7-1b20de6604f3.json",
+          "sha256": "ad4052cb54a120fc9ab0b5f0c801b88183f89a69bb57b09589d0c0282002f929"
+        }
+      ],
+      "reviewer-2": [
+        {
+          "path": "formalization-three-row/evidence/reviewer-2-afbc4529-f69b-45ea-afdd-fccff7b54e38.json",
+          "sha256": "83d61b20fd9a476dbe2c76c84103feb839e6579aa1a8d609e1f541e4649f331d"
+        }
+      ]
+    },
+    "ComplexSpechtModule": {
+      "typeSha256": "dccdbc524c06f3519d7700c18bd8918e0f9c42d2dc8911a8a9b80188a098d168",
+      "reviewer-1": [
+        {
+          "path": "formalization-three-row/evidence/reviewer-1-7087e7f8-a096-4c4e-9046-b5d0c36060e0.json",
+          "sha256": "93e0c9f03830d7668ede24a1f0732a16eb431743d5131ffca80328387c1707ff"
+        }
+      ],
+      "reviewer-2": [
+        {
+          "path": "formalization-three-row/evidence/reviewer-2-30d75460-0382-4ccd-ad4e-e981c67cb473.json",
+          "sha256": "d5069e76138ae53ea8056d466199efc3ebf96d0712bb415ae63c37f13b26a87e"
+        }
+      ]
+    },
+    "TwoRowRectangleChainDecomposition": {
+      "typeSha256": "d68bddb091f7f70b5d6986047a6c9b4e2a448bc8af26824aeac20c75d0c834aa",
+      "reviewer-1": [
+        {
+          "path": "formalization-three-row/evidence/reviewer-1-62304899-4009-4f30-bcab-8d46f9a7335b.json",
+          "sha256": "10a8366cffe9edbf1fa644e22f9dbb999daca15fae4b37d5f47d9455de5bc484"
+        }
+      ],
+      "reviewer-2": [
+        {
+          "path": "formalization-three-row/evidence/reviewer-2-ddee2197-92a5-45b1-bbca-ccecb4142ba8.json",
+          "sha256": "90f3eda762dba4cf425d7d2a1920d0a7b5417e6444113644b1ce2f2f62122dea"
+        }
+      ]
+    },
+    "ThreeVariableSchurSpecialization": {
+      "typeSha256": "55e06bfa943be3737a7a708dcee4d03f64e3f77c421c8464771396337e2eade4",
+      "reviewer-1": [
+        {
+          "path": "formalization-three-row/evidence/reviewer-1-daae3643-de9f-41ca-851a-d5a01b3e41a6.json",
+          "sha256": "022e94b11b5d29b829b7343460e3ec74001ba7627f2611b1da5061e103c4346b"
+        }
+      ],
+      "reviewer-2": [
+        {
+          "path": "formalization-three-row/evidence/reviewer-2-26dbeca1-3261-42ae-bc65-6b0498d62cc3.json",
+          "sha256": "6fdbe386f398cfb5424be57aa75eef42a0843647256c4c3c6ac7f73508e97548"
+        }
+      ]
+    },
+    "MarkedKohTreePairs": {
+      "typeSha256": "fc2069333b6ea5fb3d1402fc2202c42ab738646dfe2438748250a16842d0b620",
+      "reviewer-1": [
+        {
+          "path": "formalization-three-row/evidence/reviewer-1-d65a4001-094d-4dba-a3f6-0e24c9b1a3d4.json",
+          "sha256": "635f8f4326dade7b314531aa608eb57c57c66d3a334fe5d2c75084e04083af0a"
+        }
+      ],
+      "reviewer-2": [
+        {
+          "path": "formalization-three-row/evidence/reviewer-2-339bcc06-ebaa-4d2b-aaa3-ffacc57e44d0.json",
+          "sha256": "b2f4f27f2f735b9c7437938194547de46ad0d636abea1c67a376d80d52fe1e59"
+        }
+      ]
+    },
+    "ComplexCharacterFrobeniusReciprocity": {
+      "typeSha256": "3cf12cbce27e6cd4ae8637fdefab5a2c5ff1164be36601d7f6c0303c82ebb38b",
+      "reviewer-1": [
+        {
+          "path": "formalization-three-row/evidence/reviewer-1-7cb32647-65df-4241-bc04-0c354ffe5851.json",
+          "sha256": "ad147336e08a492e221267b2416103a0b77e303b2b423e8f4666f36ca87743eb"
+        }
+      ],
+      "reviewer-2": [
+        {
+          "path": "formalization-three-row/evidence/reviewer-2-34b9195e-f11a-4659-9088-adb43bcf7af4.json",
+          "sha256": "c6cd1dea25e1f4dde89d0602edff704f3bf89f81339b74c6011f14c8c59e6e16"
+        }
+      ]
+    },
+    "QIntegerProductDecomposition": {
+      "typeSha256": "17f42a3ac3786dec3aa2473c0599a1421555fe370d3c2df5060a40737dc310be",
+      "reviewer-1": [
+        {
+          "path": "formalization-three-row/evidence/reviewer-1-0e223427-2516-454b-8f29-c1536301f2af.json",
+          "sha256": "7d09e8c50d06e094805e6d17f71a6c5891ea94f8a86eaeabba6b040bf64aa948"
+        }
+      ],
+      "reviewer-2": [
+        {
+          "path": "formalization-three-row/evidence/reviewer-2-ca4ec782-4c9f-4741-836d-787d14e1b21e.json",
+          "sha256": "726232fd6374bfdc4d952ac779bca6bd7200910bff494102ee9bbc47232d4936"
+        }
+      ]
+    },
+    "TrivialInductionCosetPermutation": {
+      "typeSha256": "72c57bc57f8b2632dcb3d05867d9ca0ed84767780c442fbd453394a78623822a",
+      "reviewer-1": [
+        {
+          "path": "formalization-three-row/evidence/reviewer-1-54b1721a-770a-44f7-aec8-5d2810d5249b.json",
+          "sha256": "35da2ba39c4d6c4ca4f2b259c9e6616245c703430a0efd1ab979e94b3ef35a1a"
+        }
+      ],
+      "reviewer-2": [
+        {
+          "path": "formalization-three-row/evidence/reviewer-2-43df1081-9493-4957-9af8-74c0912e2686.json",
+          "sha256": "a41f57114b16b7591efe1a65bf14733b9d2947fc5f39637eafdb958520ed3570"
+        }
+      ]
+    },
+    "QIntegerProductMarkingIdentity": {
+      "typeSha256": "a81103fe450f9ce5875f82613c6d297f73858d74fcf5332d587ad12c890d2700",
+      "reviewer-1": [
+        {
+          "path": "formalization-three-row/evidence/reviewer-1-c1c1122a-d7b9-440d-9117-5e383aff1df1.json",
+          "sha256": "4f3bfe699e36c29f7f000a5aa9788e80f2748dad9aef22720244c705da96a3df"
+        }
+      ],
+      "reviewer-2": [
+        {
+          "path": "formalization-three-row/evidence/reviewer-2-d4b7fbb1-2d4a-438a-b0d6-543d4682fb60.json",
+          "sha256": "1b638b6943a34a4182f8cebb24e1f95e3c4c8c1bb1cf8e518e736b3c50253609"
+        }
+      ]
+    },
+    "FoulkesPermutationModule": {
+      "typeSha256": "a1d480f931506c37e0ac5d06d88a3774be4d1aa5e6ec951ddbde740a90443934",
+      "reviewer-1": [
+        {
+          "path": "formalization-three-row/evidence/reviewer-1-44bf3bca-3217-4f3c-a797-8fd5a30d92b8.json",
+          "sha256": "59752f3112ebcbc97ad9a314a35742c4a852ce7001fc887b6e7da52ea5acf73f"
+        }
+      ],
+      "reviewer-2": [
+        {
+          "path": "formalization-three-row/evidence/reviewer-2-d9bbfe9e-decf-4123-aa20-985721def2ea.json",
+          "sha256": "249dd3f1bfdde4df45c3decf3ec784fd2a71edef819a2572d29559b9f53dee7f"
+        }
+      ]
+    },
+    "MackeyDoubleCosetMultiplicity": {
+      "typeSha256": "368049dbe625bd43cc79b6ce327b597a20b9b48ec97f8fa87713e84a3c45ede2",
+      "reviewer-1": [
+        {
+          "path": "formalization-three-row/evidence/reviewer-1-175c111f-33ba-45c3-8b2d-031ecc14b3f3.json",
+          "sha256": "23e60d19553da8b42068b9a05c5eaf6bcefdf1d0c932bd7ad1152cbc51b0d227"
+        }
+      ],
+      "reviewer-2": [
+        {
+          "path": "formalization-three-row/evidence/reviewer-2-87e93fea-42e8-46d1-b9d5-21954d7f6e70.json",
+          "sha256": "0b7e26ab8bb3bfb4354e51cf4180f1cf4891911ec6ff0ff0f7a8aeb3176d87b9"
+        }
+      ]
+    },
+    "ParabolicIntersectionMatrices": {
+      "typeSha256": "5017ec1e5b952cc2fa2868e22584af96059ea7c61d75d7831de47a9b2b069e55",
+      "reviewer-1": [
+        {
+          "path": "formalization-three-row/evidence/reviewer-1-1152d692-9743-4f76-9717-69cc6c2fe0e5.json",
+          "sha256": "8fc970dab6a26057ea016ffc31c0676cd53db89fe4bd871e04e6fe3c0f938d49"
+        }
+      ],
+      "reviewer-2": [
+        {
+          "path": "formalization-three-row/evidence/reviewer-2-8cf856d2-554c-4e0d-bbad-5aaa6a27221e.json",
+          "sha256": "022af126e3500bfee94b901024d5ae23b352b52db3ed03ab8ea2ca7380de7335"
+        }
+      ]
+    },
+    "FoulkesFrobeniusCharacteristic": {
+      "typeSha256": "5e5c47c40f6f589d1e3960d1bbfc1c68b4a25843704336366fa4540cc8765d7e",
+      "reviewer-1": [
+        {
+          "path": "formalization-three-row/evidence/reviewer-1-a02807ca-b419-44bf-bd09-9e8e9df67c36.json",
+          "sha256": "770cdc3ba4b1d24b5020c7469b20d45fd91d5c84864820dc8632c3e50164ac37"
+        }
+      ],
+      "reviewer-2": [
+        {
+          "path": "formalization-three-row/evidence/reviewer-2-610b9cb2-ac50-4792-85ff-90d3b4733b6b.json",
+          "sha256": "4308f34e9b7095ca22aecd933ab511b5d6ef340ba3dc9f787fcbb1ef03c0c136"
+        }
+      ]
+    },
+    "ThirdWeightPolynomials": {
+      "typeSha256": "ad346c2ace33207e3a825e4773b6354cdd143e27b88a1d6c465349beb3dd9b40",
+      "reviewer-1": [
+        {
+          "path": "formalization-three-row/evidence/reviewer-1-95c14597-f9af-4c2a-b24a-372c3575e59c.json",
+          "sha256": "9511a894e6c33e7467850cbe65518ecdb0706609616e4c0131718e8a4366de44"
+        }
+      ],
+      "reviewer-2": [
+        {
+          "path": "formalization-three-row/evidence/reviewer-2-1b7e9a9a-6115-4a1a-9116-247a674261eb.json",
+          "sha256": "38d3d0bcb627a7bd529c32d4581e896731771ac71e7f7510bf543200f51e24d7"
+        }
+      ]
+    },
+    "UnorderedIntersectionTripleWeights": {
+      "typeSha256": "b3a314640267b1dd611ea4e105ab43de483233e61f4de7b579c519bf5c6e76e6",
+      "reviewer-1": [
+        {
+          "path": "formalization-three-row/evidence/reviewer-1-420d86b8-0ec1-4989-836e-e5df266c93dd.json",
+          "sha256": "e1103a5a514e1a949b5289b2e03e8d7e213ac0e24da8e0f3713bd319fa49c282"
+        }
+      ],
+      "reviewer-2": [
+        {
+          "path": "formalization-three-row/evidence/reviewer-2-a13da358-a3d6-419a-8ce2-a29ac4cc3bab.json",
+          "sha256": "75b59e34cbcfc926e61c504a0ad78985fbd36eb9e9ffed99d4ac98fe085e3818"
+        }
+      ]
+    },
+    "SixTermWeylExpansion": {
+      "typeSha256": "9034397624c57eb2e1bbfe23d9475bd723b2baa7e0605c93688d25711a6d61bc",
+      "reviewer-1": [
+        {
+          "path": "formalization-three-row/evidence/reviewer-1-674d44f1-25d3-42d1-b892-a2143a67a01a.json",
+          "sha256": "3a653e09effaee8c1c52cb98d57c97a9c46f7dcd93234bc54416635e10054e9e"
+        }
+      ],
+      "reviewer-2": [
+        {
+          "path": "formalization-three-row/evidence/reviewer-2-7df36e1d-6a3d-4bda-97e9-a9e262ffff3c.json",
+          "sha256": "62fe6efe0571141007f2946b3d7dd4c5eccd008f6a3018e736a023134973aad3"
+        }
+      ]
+    },
+    "UnorderedCoordinatePairGeneratingFunction": {
+      "typeSha256": "e00521779fccebcda42eeb00620ed60b6b76b297e3df882a0eaca849cbc99b3c",
+      "reviewer-1": [
+        {
+          "path": "formalization-three-row/evidence/reviewer-1-270a293d-d2c6-473b-85fd-ddff111d4396.json",
+          "sha256": "e937e2b680d034a57d8b46ae16ffdd1644fae371d450a43b3f3d8e4203d41cea"
+        }
+      ],
+      "reviewer-2": [
+        {
+          "path": "formalization-three-row/evidence/reviewer-2-52218c92-b376-4cc5-bea9-1d0f0db1be4c.json",
+          "sha256": "3c3636c34ac8b473c01558c2e3a94df7f5c608241f7fbf0ff42231c1362985a1"
+        }
+      ]
+    },
+    "WeylAlternation": {
+      "typeSha256": "ae11b062192fc0c15b72c7df71195bc77f75e4bcf834ea63ee6e206679722777",
+      "reviewer-1": [
+        {
+          "path": "formalization-three-row/evidence/reviewer-1-7effb2d9-d5f6-4568-9f09-a6f9babeb90c.json",
+          "sha256": "6ac96454eb5a81b1f7f86d89eb8a27a5b50fd92df0a6c38bfe36e025135fb693"
+        }
+      ],
+      "reviewer-2": [
+        {
+          "path": "formalization-three-row/evidence/reviewer-2-feb2701f-17e8-4a3c-baa6-fc5fd8ff2296.json",
+          "sha256": "7377db814b390f33e1967a5e323b1c20601d2afe346192cff9be51838e353e4b"
+        }
+      ]
+    },
+    "LowThirdWeightFormulas": {
+      "typeSha256": "e7817804bcab7371a209e717cbaf27ccf6f01844a2e460dd63c593d255b27be3",
+      "reviewer-1": [
+        {
+          "path": "formalization-three-row/evidence/reviewer-1-c06d52a8-c35f-409e-b1f2-04427c07472d.json",
+          "sha256": "b276df615c83b2ab2a51a50fb09ad9f53aac7fc74a5ddc12492b8a237a48a817"
+        }
+      ],
+      "reviewer-2": [
+        {
+          "path": "formalization-three-row/evidence/reviewer-2-413f17fc-6916-4f0c-9d8e-804f06e01ed3.json",
+          "sha256": "fe2ac8215fca606a842ecbc0e206009e638f654b4239bb9c189ffb2671ef763e"
+        }
+      ]
+    },
+    "GaussianRationalIdentities": {
+      "typeSha256": "1b6cde3d6228e5c2c261e56c3276abaaf55c298cbee68ed65430bd355a64aa3f",
+      "reviewer-1": [
+        {
+          "path": "formalization-three-row/evidence/reviewer-1-c7c93e5d-3571-4841-b741-f5a2d779a929.json",
+          "sha256": "5e5b667d69ec90d547a69e1bcc5a9f4a54873ce010d0248fc0788281bca5846e"
+        }
+      ],
+      "reviewer-2": [
+        {
+          "path": "formalization-three-row/evidence/reviewer-2-e0aa27fa-3b7d-4f49-be89-c65a3ccd9392.json",
+          "sha256": "9fb568642382bbd675e9b26c3ddc0fa2422e389c9409c1344dddc172deac2766"
+        }
+      ]
+    },
+    "RepeatedThirdWeightCorrection": {
+      "typeSha256": "aa8cd15645c1987b079df3dc480668aafe85de5838a2fc8056c43a8f9f8964af",
+      "reviewer-1": [
+        {
+          "path": "formalization-three-row/evidence/reviewer-1-323641c1-c82e-4680-9397-88efcd0c68d9.json",
+          "sha256": "f07208f6f5b5f545432ea231c16b0d680b24f9c752509a6926fea1b5921a11c2"
+        }
+      ],
+      "reviewer-2": [
+        {
+          "path": "formalization-three-row/evidence/reviewer-2-ef85d564-4621-42c0-925b-6d77ba4da46d.json",
+          "sha256": "3c0d90bb6feb9e8504968f63507255b256771591a9041d2034a5059902ed82f5"
+        }
+      ]
+    },
+    "GaussianSimplification": {
+      "typeSha256": "b048531a2227f10e928e50e79b7f2e112822ff0d875cad27730fc886b26bc50d",
+      "reviewer-1": [
+        {
+          "path": "formalization-three-row/evidence/reviewer-1-33419c85-71f7-4194-b095-786ca395c3c2.json",
+          "sha256": "dd8896f2a8775fdbd99f6e5cac2a97f8740d123b4c6cd227b8df6e34e6b5b238"
+        }
+      ],
+      "reviewer-2": [
+        {
+          "path": "formalization-three-row/evidence/reviewer-2-b6b164c6-8d7f-4cf7-b14c-00ef9f66b2bc.json",
+          "sha256": "24a4be0e3da5f7873ec388019c2af57e43720d351005857f846da56f6f668643"
+        }
+      ]
+    },
+    "RepeatedWeightCounterexample": {
+      "typeSha256": "7df900f459a188fec4c9789c8ff2d03241da6fcbfc8ae0fb540c6714100df486",
+      "reviewer-1": [
+        {
+          "path": "formalization-three-row/evidence/reviewer-1-c6559287-d52e-4443-ab37-1f6800aa81fe.json",
+          "sha256": "19afd0eb6b628b04a14b75f901a41945de8f5569b5a553e69f6137fa9acdc752"
+        }
+      ],
+      "reviewer-2": [
+        {
+          "path": "formalization-three-row/evidence/reviewer-2-14d582df-17ed-440f-aaef-99a7e15fdbda.json",
+          "sha256": "60d8fe3478f0eba4b8d4877f65d7fbc458755c5b58d840152f64ac52cff605b3"
+        }
+      ]
+    },
+    "GaussianProductMultiplicity": {
+      "typeSha256": "d433a73970da80c3f48f2d8061bb269d63fdaf34aab11d7a42d565201899b17c",
+      "reviewer-1": [
+        {
+          "path": "formalization-three-row/evidence/reviewer-1-eaa1320f-4f34-4e8f-88b6-dd9205d99db0.json",
+          "sha256": "c2ac80455b29d581b3d87937b853690d3ad813d6e89283734ba5013da6763013"
+        }
+      ],
+      "reviewer-2": [
+        {
+          "path": "formalization-three-row/evidence/reviewer-2-94af046e-ca35-43b7-8e4c-53d57c83f164.json",
+          "sha256": "4bc700c1dca61c60d14c07e234891eae1656b6f924b5eb80f277f0a54edabb89"
+        }
+      ]
+    },
+    "SwapDifferenceCancellation": {
+      "typeSha256": "401e9e55945884c05f3eafdbb5b82908c4da666140c40e2382423b1e8321ab16",
+      "reviewer-1": [
+        {
+          "path": "formalization-three-row/evidence/reviewer-1-7f9967e5-3d64-43ee-a0ee-210a1dfc1af2.json",
+          "sha256": "13e842e4ac1b4b2d9192a42c107851d635e4ee792ab9dd6099f70a62804181bc"
+        }
+      ],
+      "reviewer-2": [
+        {
+          "path": "formalization-three-row/evidence/reviewer-2-bc307535-33fd-4431-8fed-b22f49132734.json",
+          "sha256": "3338d06549f719724c3f4f02cb3065b4e0abdebdcb8c255a4d103fdd0c07e85a"
+        }
+      ]
+    },
+    "PositiveCountingRule": {
+      "typeSha256": "17d405ee3c52abd32f713e7717be79f7f45a72a9787af143862c3ca68860ae18",
+      "reviewer-1": [
+        {
+          "path": "formalization-three-row/evidence/reviewer-1-937629e4-b96a-44c8-a58f-06e71fb20580.json",
+          "sha256": "2013c622fd67155921f51592eadb69cb8ca62e822649e686166fb9fbcf3cb081"
+        }
+      ],
+      "reviewer-2": [
+        {
+          "path": "formalization-three-row/evidence/reviewer-2-ff9ae334-20fd-44b3-9528-18b101b1e847.json",
+          "sha256": "dd5ac4616d40ea6844fadd7e9880d96d60f1a5802d944b7757341590ae66665b"
+        }
+      ]
+    },
+    "BlockSizeFourPairCount": {
+      "typeSha256": "d9dedea19b5614f466bd87cddb136bbaeb9ba9082eb35bf8691045ee1b9a5af8",
+      "reviewer-1": [
+        {
+          "path": "formalization-three-row/evidence/reviewer-1-b91bf7db-776e-4671-a64b-f3a1152e8b4c.json",
+          "sha256": "c51eefe9792ebcb0e47d1032bf297c2c1870a13a5e171164b3f9a04bab2787f5"
+        }
+      ],
+      "reviewer-2": [
+        {
+          "path": "formalization-three-row/evidence/reviewer-2-8fa8a646-6fce-4451-99aa-fdf044257bd5.json",
+          "sha256": "605fbdc3c13a5ce31aa3aad7a041edc70163d671c3fa600d2e26506ae1d5a417"
+        }
+      ]
+    }
+  },
+  "formalization-branching": {
+    "VandermondeIdentity": {
+      "typeSha256": "30752f02d20ed481ef698a564dc00584b5ee77da4868e77efdc6c8c46e46faa6",
+      "reviewer-1": [
+        {
+          "path": "formalization-branching/evidence/reviewer-1-b137e55d-890d-4641-968a-bcb7b629152b.json",
+          "sha256": "e0da964c53d297139497528bd3e18ba1c6aeb55ceb5dae7a89d748e39b9e464a"
+        }
+      ],
+      "reviewer-2": [
+        {
+          "path": "formalization-branching/evidence/reviewer-2-a3cad020-d0d3-45d9-b5f7-68087ed0a671.json",
+          "sha256": "e3ee036755b9910522267dba63b2e7b0e819e5b40531d8f019a4519936d8694e"
+        }
+      ]
+    },
+    "RisingFactorial": {
+      "typeSha256": "eea2f2f11b440bcda0e9cdf38573e1fdf66ea94633fd21ffec12a8fcf49f65e3",
+      "reviewer-1": [
+        {
+          "path": "formalization-branching/evidence/reviewer-1-7f1ba7fd-3d74-4c6d-b891-c37fbe41e81d.json",
+          "sha256": "a4b183e3766f93fdeaccffd8518da38c10d3adeb04b4d54956fb02097a8ba241"
+        }
+      ],
+      "reviewer-2": [
+        {
+          "path": "formalization-branching/evidence/reviewer-2-58ccefdb-ff58-45e9-ae03-72ccee0d5ec3.json",
+          "sha256": "adaedefbc8c276c896d4fd3a294c4f216f1ce029bf87a312482f9c4e3cb76b56"
+        }
+      ]
+    },
+    "FiniteDimensionalSlTwoRepresentations": {
+      "typeSha256": "8d4266cb225ebee900290393456c4b760691145851c01044087547a231e9eb91",
+      "reviewer-1": [
+        {
+          "path": "formalization-branching/evidence/reviewer-1-3c3b4f89-a545-495c-8f7c-be955b20ad75.json",
+          "sha256": "ac7da8c7813af4c62229e3242ff0333c67a4a07555a569137c4e142c15b84fa9"
+        }
+      ],
+      "reviewer-2": [
+        {
+          "path": "formalization-branching/evidence/reviewer-2-5fa7b233-202a-4918-ad60-0b0a54d272c5.json",
+          "sha256": "2cd36d303b8de1b871818c5cc76967be87434ea420ea06827344bafc1aeac561"
+        }
+      ]
+    },
+    "InitialLeviHighestLine": {
+      "typeSha256": "bcf9e15b85d86613c88eebefdd3abdcc42762fd888c384df1190b69ed5984cf2",
+      "reviewer-1": [
+        {
+          "path": "formalization-branching/evidence/reviewer-1-91ba3ffa-6280-4728-94b4-b20a7a8c2a16.json",
+          "sha256": "e2f0553e17bc29a9f3f6207b1b9b403cba6a8b6f1a236a3103745764c3904694"
+        }
+      ],
+      "reviewer-2": [
+        {
+          "path": "formalization-branching/evidence/reviewer-2-13f62d81-b4ef-4b71-8cb2-4bec9a764f78.json",
+          "sha256": "73f40aa42f16e4385ea6bb3dd107b69973d2d3532d1869580b040e06ef032774"
+        }
+      ]
+    },
+    "BranchingRaisingCoefficient": {
+      "typeSha256": "d7f5378d9811660c031a5dd6057f898d6cea13e22712aaffe9ff7808aeeb4ee0",
+      "reviewer-1": [
+        {
+          "path": "formalization-branching/evidence/reviewer-1-7c180896-fdfb-4aa3-a533-92d9c9aca9ca.json",
+          "sha256": "800234be6754c63ed5ac91d489556f004495a3d6d9a825f7ebb51b020f938199"
+        },
+        {
+          "path": "formalization-branching/evidence/reviewer-1-3442ff36-ca3f-4e78-9907-9dc356d5b9cf.json",
+          "sha256": "23b029fa9ecb317ee59db2d6b36f253bde7fb7ba87677cdfc4d2321bfcafbf9a"
+        }
+      ],
+      "reviewer-2": [
+        {
+          "path": "formalization-branching/evidence/reviewer-2-80689cf7-ff3d-4f54-9d8b-2d648ab44ab0.json",
+          "sha256": "3e165add3c66c4a756b9a841e93744ee464c326b9f0a057585ef6c6686076c8a"
+        },
+        {
+          "path": "formalization-branching/evidence/reviewer-2-13622a9f-e841-4532-89a0-26a863fc5514.json",
+          "sha256": "a1eb48d0ad19377fdaad84c190678a5af37f88f3e9873cd5a5acadfa93477879"
+        }
+      ]
+    },
+    "BranchingSquaredNorm": {
+      "typeSha256": "4b63bcec6e99fcff07ac7d968e3d051d88d8efb650203ead59257c1e3ceda17a",
+      "reviewer-1": [
+        {
+          "path": "formalization-branching/evidence/reviewer-1-186872b3-a403-407c-9e98-d1d7d4e2416a.json",
+          "sha256": "ce15b6b6d5e379e89301ff4b766e2d65a82c57306fbe3a78d393f950f481a3ec"
+        }
+      ],
+      "reviewer-2": [
+        {
+          "path": "formalization-branching/evidence/reviewer-2-942d54db-5614-415f-9920-3d6eafd83f0a.json",
+          "sha256": "9167f1ff741414856e3ad5fd7c7f1165b2376285732aa71a690bb3ce6b7454c0"
+        }
+      ]
+    },
+    "IrreducibleSuTwoMomentPolynomial": {
+      "typeSha256": "e63d8cba2ee72be522c38b1a0d2a1c0651e1e8a399383824c843cdc7cce6b454",
+      "reviewer-1": [
+        {
+          "path": "formalization-branching/evidence/reviewer-1-5f5779b5-3d91-490a-85e3-2b09e37a7909.json",
+          "sha256": "c3ef1bc3712f136d8972e0498e8ccb8ff2a167134a8a842b8a23715508049a5b"
+        }
+      ],
+      "reviewer-2": [
+        {
+          "path": "formalization-branching/evidence/reviewer-2-b665df2a-ceec-4d6d-bdc3-e2ca2da6478b.json",
+          "sha256": "8d8bca70a0fa872a1745501c33f28cc0d1b1c258da4e9c9242f47ad37b5000ec"
+        }
+      ]
+    },
+    "IrreducibleSuTwoMomentsAndOverlap": {
+      "typeSha256": "6627fe83f07763845600a7c9ccbcbda7b5fb98a22c242b444f513d0f8c4b0787",
+      "reviewer-1": [
+        {
+          "path": "formalization-branching/evidence/reviewer-1-7a6b61db-ce9c-4c74-a802-c386d549759a.json",
+          "sha256": "633d402718801989e6ea90f7e33fa6d3bf961f0030ff153752cb965c3562f6ed"
+        }
+      ],
+      "reviewer-2": [
+        {
+          "path": "formalization-branching/evidence/reviewer-2-32be197a-917f-44de-85d5-452204e98915.json",
+          "sha256": "184c7876c6f84035afbf5ef7ee8d3d3e029abc64b2d46629e181c9b513c7eeaa"
+        }
+      ]
+    },
+    "RisingFactorialRatioPolynomial": {
+      "typeSha256": "6486c7d17a98f717bce045b159211af0fb6c0cc4f0f3014111de961190a086c5",
+      "reviewer-1": [
+        {
+          "path": "formalization-branching/evidence/reviewer-1-6f67b7a3-9c57-4ee4-b41d-d53d30f30a5f.json",
+          "sha256": "ee41bf0441ac7f77b62cdc2b0923e80fa35dcdba8eda6825713949c5a9b6c552"
+        }
+      ],
+      "reviewer-2": [
+        {
+          "path": "formalization-branching/evidence/reviewer-2-b62560ef-eb99-4a92-b9be-bfb2f708a9d7.json",
+          "sha256": "84a34bbb3191dd3294991fa00b24fda070abf0f7f488aa93fde6f5a26dcef7dc"
+        }
+      ]
+    },
+    "PolynomialFiniteDifferenceIdentity": {
+      "typeSha256": "ee5bfb522726c8afc4e5d543debca34e5ca05f45cda24f37ff3afd6db66bdca3",
+      "reviewer-1": [
+        {
+          "path": "formalization-branching/evidence/reviewer-1-202b4aea-afca-4551-8f6d-62b1de3b28d8.json",
+          "sha256": "b3b295298bc158d4a7f6694001057d63647c34e83127e84bf1c3121a3026d80e"
+        }
+      ],
+      "reviewer-2": [
+        {
+          "path": "formalization-branching/evidence/reviewer-2-acb1fe32-625c-451b-8461-e0b7b106c245.json",
+          "sha256": "2d9251200d2bd06dafca548fd6a5fb1476129a6c8143443e272d80369c97e10e"
+        }
+      ]
+    },
+    "SuTwoMomentIdentity": {
+      "typeSha256": "97a1ab7a6ac04c9b95fb68b5d80923180070886d14cda460fbbe36f5cb74942f",
+      "reviewer-1": [
+        {
+          "path": "formalization-branching/evidence/reviewer-1-9d490d93-2ff7-43d7-8b75-f6278b21551d.json",
+          "sha256": "4850e4efa7e564054e127a553804ab1ea0b001b69b1a2771023ad38f9e656870"
+        }
+      ],
+      "reviewer-2": [
+        {
+          "path": "formalization-branching/evidence/reviewer-2-e042ac0f-3e4b-4320-9670-9d93d32d1192.json",
+          "sha256": "66da9d342569e0380d2323f0ec1ec9074bfc8a2977f9373e49e1a6f5042f88fc"
+        }
+      ]
+    },
+    "BranchingStepNormRatio": {
+      "typeSha256": "833d1670d99ef9ee3286c31b16a77a4b59ba429a036e431cf695a594172a3e59",
+      "reviewer-1": [
+        {
+          "path": "formalization-branching/evidence/reviewer-1-20166930-9d1a-4b24-b773-e65f5348061d.json",
+          "sha256": "6abfc53aa2383fd14db30336709a5bbe7b315d74b13f2ca69539611a23b7b2b0"
+        }
+      ],
+      "reviewer-2": [
+        {
+          "path": "formalization-branching/evidence/reviewer-2-4eed1d55-7690-44f4-9db8-3c1715bbf3c6.json",
+          "sha256": "6f4f40dce0757f093abf373ecfd03618fe503f5925bd0f8afbb2e6018afef7c8"
+        }
+      ]
+    },
+    "WeylRootPowerOverlapTransfer": {
+      "typeSha256": "8ac69ff79aed190ba1c82f42aadf295bcda72264b60d48eaa2843de21010a8d3",
+      "reviewer-1": [
+        {
+          "path": "formalization-branching/evidence/reviewer-1-13ca857e-19d6-4484-a322-bb67c227259f.json",
+          "sha256": "7793384a29b78bf7f197a5fcd1af712447b8cbb1662e90f7a41b0c2c0f040fd9"
+        }
+      ],
+      "reviewer-2": [
+        {
+          "path": "formalization-branching/evidence/reviewer-2-24e25116-272a-40fb-8ac5-7e3c1ccd431d.json",
+          "sha256": "32277b4dba577132dd7d1a90544f43139b2e5c9804c2da6ba1b3830be45df609"
+        }
+      ]
+    },
+    "RootStringNormMoments": {
+      "typeSha256": "e01b09b988414d48f5730bfbd87b784b188faaf16f15de865ef64d643cd8bd5d",
+      "reviewer-1": [
+        {
+          "path": "formalization-branching/evidence/reviewer-1-cf99c30c-7734-41b3-88ba-cc88a70d11e2.json",
+          "sha256": "6c8e3863ceb4984d7fda47fe5b643e7a0be56c6017ec4bbd3a8086b0125766ed"
+        }
+      ],
+      "reviewer-2": [
+        {
+          "path": "formalization-branching/evidence/reviewer-2-85daa602-22b7-4190-a84d-01a4e549bad9.json",
+          "sha256": "e35377fd8c6bfd5dfcc6bf9a6de2fe003ac12e6048c0d9174b9e27a533913d8f"
+        }
+      ]
+    },
+    "AdmissibleBranchParameters": {
+      "typeSha256": "6c1b219468e44700061bc42d4aa68887ce3adeba76d6cdeb77e4f54f64157fe8",
+      "reviewer-1": [
+        {
+          "path": "formalization-branching/evidence/reviewer-1-4163201e-f6de-4879-9a20-28568bc1a5d0.json",
+          "sha256": "31c1067e35ad0a6c06ad677263bb67afd7c4be507e53038a5b2b7261cba1ca9e"
+        }
+      ],
+      "reviewer-2": [
+        {
+          "path": "formalization-branching/evidence/reviewer-2-8e67de64-f9a0-4d57-800e-e09d38ed3ba6.json",
+          "sha256": "883638d1640db8b290dd3da46d80c4e67c1515632eeb60dbc79ee87734292594"
+        }
+      ]
+    },
+    "RootPowerLeviHighestVectors": {
+      "typeSha256": "bd5923ceb997cd3f028dbd866886f03622abf456d29c6be346149e446b5a7f45",
+      "reviewer-1": [
+        {
+          "path": "formalization-branching/evidence/reviewer-1-755fd2f1-87f5-469e-b65b-40421ca3d2b4.json",
+          "sha256": "6c2be1a823a369d4d78cd38ee86b88454e7fd2126867bc82a7dae7beeff5af6c"
+        }
+      ],
+      "reviewer-2": [
+        {
+          "path": "formalization-branching/evidence/reviewer-2-88145cd5-50c3-4a83-95a4-b1c319f8143f.json",
+          "sha256": "4a1957c97f10659db2f5f84d51315f4deb1b186ec21625d4267ae35f5d103279"
+        }
+      ]
+    },
+    "BranchingMomentDerivative": {
+      "typeSha256": "b7cbc02cc74aa582c90b1684c0a54a2df278afaa4d36c5cf678756455b48469e",
+      "reviewer-1": [
+        {
+          "path": "formalization-branching/evidence/reviewer-1-6746ebfa-6ec4-4879-8c03-69a6c2e232fe.json",
+          "sha256": "abecfc8e83979ff08df8500d7251a7bfee7ae7c81472b6ba8773690b0e09bf23"
+        }
+      ],
+      "reviewer-2": [
+        {
+          "path": "formalization-branching/evidence/reviewer-2-8e6873e1-922f-42d9-a00d-2b02cec64faf.json",
+          "sha256": "0902570d838ce91bae84607544081b278c179a9ab2a371290ad83089f237b4d2"
+        }
+      ]
+    },
+    "InitialWeylRootPowerOverlap": {
+      "typeSha256": "8d15bc66419a954a59da3dc0628f7bfe08173909b2fd1d97260b1dfcd8bd9a8c",
+      "reviewer-1": [
+        {
+          "path": "formalization-branching/evidence/reviewer-1-c75f8367-4741-4f31-9eb7-4b1367e0b0cb.json",
+          "sha256": "e840db0f2df5a429a447fcfc64a71aeef96a1a5f241da6ca6c52c12985615025"
+        }
+      ],
+      "reviewer-2": [
+        {
+          "path": "formalization-branching/evidence/reviewer-2-904d4a1b-2489-4307-9475-26ffdf827a69.json",
+          "sha256": "fb63c46313db77c79cda6682b58266e3ce7384dce5591d6094c8c97d46f5f361"
+        }
+      ]
+    },
+    "RankFourUnitVectorOverlap": {
+      "typeSha256": "ffe3fdd67d018c2f7e3558147137fe5a666c958ca05c61850e6fcf69d1a5b7a4",
+      "reviewer-1": [
+        {
+          "path": "formalization-branching/evidence/reviewer-1-fde2917b-b2b9-4be9-bd3f-1ae44accb037.json",
+          "sha256": "f15a27593a91eb35e51dae5a7bac6bdf4d1846ecdbdf086fb5ba845f742d8264"
+        }
+      ],
+      "reviewer-2": [
+        {
+          "path": "formalization-branching/evidence/reviewer-2-60ce17ae-fec4-4fa1-84f1-d9ba846c1eb7.json",
+          "sha256": "21e2153e0cf8b2e2468d548504d582fcc55ce5499f854800d082a06da86dfa6f"
+        }
+      ]
+    },
+    "RootPowerBranchingNonvanishing": {
+      "typeSha256": "9f48e3dbb48c0748f5b30bf3df4707bdd2b493d766c2161a0844a85831e7b17f",
+      "reviewer-1": [
+        {
+          "path": "formalization-branching/evidence/reviewer-1-20b32b43-98b1-4845-8fb9-0df9bec12531.json",
+          "sha256": "3ecff6753875da8b11eeca93d2c7e90fcef414896982b64dcf74f96398ea70a1"
+        }
+      ],
+      "reviewer-2": [
+        {
+          "path": "formalization-branching/evidence/reviewer-2-a3df2b63-4c87-48a6-bfa5-86a4f173cde2.json",
+          "sha256": "d2f087acc0f408bd77cf8b75e51055a9d92cb3d5b2386bcf7c5f187654fd2cfa"
+        }
+      ]
+    },
+    "AdmissibleBranchingOverlapNonvanishing": {
+      "typeSha256": "f49bf5f0e1146699c4630f46bbfaedc2235d0dc5f9036425f2b5f9abb0d0a5ef",
+      "reviewer-1": [
+        {
+          "path": "formalization-branching/evidence/reviewer-1-745885bb-c90d-4e7f-bcf5-289565b4681d.json",
+          "sha256": "4515f721c94acd72ced65726232d0e33d73aeb75fec919068f2b6f2e6b1b1abf"
+        }
+      ],
+      "reviewer-2": [
+        {
+          "path": "formalization-branching/evidence/reviewer-2-1733c865-113a-49f5-aeb7-59362a705780.json",
+          "sha256": "794f59244275f2fc110257ad6a7221dbc3ebd6033a1391dffb807ffd15e8db89"
+        }
+      ]
+    }
+  }
+}

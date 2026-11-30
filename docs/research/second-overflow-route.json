@@ -1,0 +1,81 @@
+{
+  "task": "Actual Specht-valued second outer-overflow layer for the bounded depth quotient",
+  "status": "Complete English theorem for r=b+2, including relation representation, exact syzygies and an explicit positive classical correction. This is a boundary reduction to smaller-degree Foulkes modules, not a solution of the full all-depth/all-shape positive rule.",
+  "hypotheses": "Over C. Integers a>=3,r>=6,b=r-2; in the owner range a,b>3 these hypotheses hold. Let P_a(r) be the S_r permutation module on no-singleton partitions sigma of[r] with all block sizes<=a, in the bounded zeta basis T_sigma. Since floor(r/2)<=b, its basis already respects the outer cap.",
+  "coefficient_definitions": {
+    "c_sigma": "c_sigma=(-1)^(r-number_of_blocks(sigma)-2)*product_(D in sigma)(|D|-1)!.",
+    "pair_map": "Let M_2(r)=C[{two-subsets P of[r]}]. Define Psi(e_P)=sum_sigma [c_sigma/(|D|-1)]T_sigma, summing those sigma in which P lies in a block D. Coefficients are integers because (|D|-1)! divides c_sigma."
+  },
+  "theorem_exact_resolution": {
+    "statement": "There is an exact S_r sequence0 -> S^(r-1,1) -> M_2(r) -> P_a(r) -> Q_r(a,r-2) ->0. The middle map is Psi. The left map sends a vector(x_1,...,x_r) of sum zero to sum_i x_i R_i, where R_i=sum_(P contains i)e_P. Consequently im(Psi)=S^(r) direct sum S^(r-2,2).",
+    "proof": [
+      "At r=b+2, every bounded parent on r-1 labels with exactly b blocks has one pair P and otherwise singleton blocks, with a distinguished missing label i outside P. These are exactly the outer relations after singleton zeta classes have been killed.",
+      "Fix a final no-singleton sigma. Its coefficient is zero unless the pair P is contained in one sigma block D. If i also lies in D, that block has m_D=|D|-2 parent blocks, and the prefactor m_D in the insertion formula cancels to give(m_D)!=(|D|-2)!. If i lies elsewhere, its own block gets the same cancellation, and D contributes(|D|-2)!. All other blocks contribute(|E|-1)!. In both cases the sign is(-1)^(r-number_of_blocks(sigma)-2). Thus the coefficient is c_sigma/(|D|-1), independent of i, proving that all relations factor through Psi.",
+      "For a fixed sigma and vertex i in its block D, summing coefficients over pairs P containing i gives(|D|-1)*c_sigma/(|D|-1)=c_sigma. Hence Psi(R_i) is independent of i; all R_i-R_j are syzygies. The R_i are independent for r>=3: a relation sum_i x_i R_i=0 says x_i+x_j=0 for every pair, forcing all x_i=0. Their sum-zero span is exactly a copy of S^(r-1,1).",
+      "The pair permutation module has the multiplicity-free Pieri decomposition M_2(r)=S^(r) direct sum S^(r-1,1) direct sum S^(r-2,2).",
+      "The trivial component survives: sum_P Psi(e_P) has coefficient c_sigma*sum_D binomial(|D|,2)/(|D|-1)=(r/2)c_sigma at every sigma, so it is nonzero.",
+      "Let v=e_{12}+e_{34}-e_{13}-e_{24}, a nonzero Specht polytabloid in S^(r-2,2), equivalently in the kernel of the point-incidence map e_ij -> e_i+e_j. Choose sigma with separate pair blocks12 and34 and partition the remaining r-4 labels into blocks of size2 or3. This is possible for r>=6 and a>=3. Its coefficient in Psi(v) is2c_sigma, which is nonzero. Therefore the irreducible S^(r-2,2) also survives.",
+      "Multiplicity-free decomposition now forces the kernel to be exactly S^(r-1,1), and its image exactly the two asserted irreducibles. Since these were all outer relations, the quotient and exact sequence follow."
+    ],
+    "no_rank_substitution": "No arbitrary matrix rank or generic matching is used in this proof. The only decomposition input is the elementary two-row Pieri decomposition, and the nonzero component is certified by an explicit polytabloid coefficient."
+  },
+  "original_marked_parent_syzygies": {
+    "domain": "D=C[{(i,P):i outside P, |P|=2}]=Ind_(S_(r-3) x S_2 x S_1)^(S_r) 1.",
+    "factorization": "The original relation map Phi factors as D -> M_2(r) -> P_a(r), where the first map forgets i. Its fiber has r-2 choices.",
+    "exact_kernel": "The first kernel is Ind_(S_2 x S_(r-2))^(S_r)(1 tensor S^(r-3,1)), the standard augmentation kernel on the complement of P. An equivariant section is e_P ->(1/(r-2))sum_(i outside P)e_(i,P). Therefore ker(Phi) is the direct sum of that induced module and S^(r-1,1).",
+    "Frobenius": "ch ker(Phi)=h_2*s_(r-3,1)+s_(r-1,1). This identifies the relation syzygy representation conceptually through induction/Pieri."
+  },
+  "positive_boundary_complement": {
+    "general_graph_split": "Choose a distinguished inner-basis orbit O as below and write P_a(r)=O direct sum K. Projection of im(Psi) onto the specified classical summand in O is injective on each of its two nonisomorphic irreducibles. Thus the relation submodule is a graph over that summand. Complete reducibility gives Q_r=K direct sum the explicit positive O correction. No unknown rank condition enters the object indexing.",
+    "even_r": {
+      "orbit": "For r=2m choose O to be the all-pair matching orbit, so O=Ind_(S_2 wr S_m)^(S_r)1.",
+      "projection_proof": "The trivial image is nonzero on this orbit, and the polytabloid witness separating pair blocks12 and34 works inside it. Hence both relation components project nontrivially; they are multiplicity one in O.",
+      "classical_decomposition": "O=direct sum_(tau partitioning m) S^(2tau).",
+      "positive_correction": "Replace O by direct sum over tau partitioning m excluding(m) and(m-1,1) of S^(2tau). The two deleted shapes are exactly(r) and(r-2,2)."
+    },
+    "odd_r": {
+      "orbit": "For r=2m+3>=7 choose O of type(3,2^m), with character h_3*sum_(tau partitioning m)s_(2tau).",
+      "forget_matching": "Let F:O->M_3(r), the permutation module on three-subsets, forget the pair matching and retain the triple. Averaging matchings gives a canonical equivariant splitting of F; the M_3 summand is exactly the tau=(m) contribution.",
+      "explicit_projection_witness": "There are Nmatch=(2m-1)!! pair matchings of the complement. Ignoring the common nonzero orbit scalar c_O=2(-1)^m, the matrix(F Psi)(P,T) depends on |P intersection T|: f_2=Nmatch/2, f_1=0, f_0=Nmatch/(r-4). For v=e12+e34-e13-e24 and T={1,2,5}, the value is f_2+f_0>0. Thus S^(r-2,2) projects nontrivially to the distinguished M_3 summand. The trivial projection is also nonzero.",
+      "positive_correction": "M_3=S^(r) direct sum S^(r-1,1) direct sum S^(r-2,2) direct sum S^(r-3,3). Replace its part by S^(r-1,1) direct sum S^(r-3,3), retaining all tau!=(m) contributions h_3*s_(2tau), each expanded by the positive Pieri rule.",
+      "explicit_objects": "The correction multiplicities are indexed by tau partitioning m, tau!=(m), and horizontal3-strips kappa/(2tau), plus the two distinguished shapes(r-1,1),(r-3,3). This removes precisely two explicit Pieri occurrences, not an unknown-dimensional subspace test."
+    },
+    "remaining_orbits": "Every other inner orbit has block-size multiplicities m_j and character product_j h_(m_j)[h_j]. These are products of Foulkes modules of total degree j*m_j<=r. In the owner range r=b+2<ab, all factors have strictly smaller total degree than the original target.",
+    "precise_limit": "This is an actual positive module reduction at the boundary r=b+2. It is not yet a recursive solution for arbitrary depth, because no corresponding uniform positive resolution for all later outer-overflow layers is proved.",
+    "basis_limit": "The corrected factors have ordinary Specht/standard-tableau bases, with nonmonomial S_r action. No claim is made that a subset of the inner zeta basis survives as an S_r-permuted or signed-permuted basis; that would contradict the earlier depth-five obstruction."
+  },
+  "examples_and_known_overlap": {
+    "a4_b4_r6": "P_a(6) consists of orbits(4,2),(3,3),(2,2,2), of dimensions15,10,15. The distinguished matching orbit has S^(6)+S^(4,2)+S^(2,2,2); replacing it by S^(2,2,2) gives Q_6=O_(4,2) direct sum O_(3,3) direct sum S^(2,2,2), dimension30. Equivalently Q_6=2 S^(6)+S^(5,1)+2 S^(4,2)+S^(2,2,2).",
+    "low_two_row_tail": "The trivial tail multiplicity equals the number of integer partitions of r with parts in[2,a], minus1.",
+    "last_part_two_overlap": "For a block type with t distinct block sizes and t_2 sizes repeated at least twice, its orbit module contains S^(r-2,2) with multiplicity binomial(t,2)+t_2. This follows by subtracting point-orbit counts from two-subset-orbit counts. Thus the boundary multiplicity is the sum of those numbers over allowed block types, minus1. This overlaps the already verified three-row-last-part-two Gaussian formula, rather than creating a new priority claim for that family.",
+    "finite_consistency": "45 parameter comparisons(a=4..8,r=6..14,b=r-2) checked both the trivial-tail Gaussian first difference and the last-part-two Gaussian product against these explicit orbit counts. All agreed.",
+    "classical_sources": "The matching decomposition is classical (often called Thrall/Littlewood); the exact formula h_m[h_2]=sum_tau s_(2tau) also appears in Hai Zhu arXiv:2602.12623v1 Introduction equation1.2 at q=1, a primary passage read earlier. The remaining correction uses only Pieri. The block-permutation orbit modules overlap known stable partition/depth-quotient constructions. No worldwide novelty claim is made for this packaging or for the full-target reduction."
+  },
+  "third_layer_regression_a4_b4_r7": {
+    "basis": "Let T_A be the sum of35 type(4,3) zeta basis elements and T_B the sum of105 type(3,2,2) zeta basis elements.",
+    "exact_relations": "The sum of forbidden orbit classes of type(3,1,1,1,1) reduces to R_1=T_B-14T_A. The sum of forbidden classes of type(2,2,1,1,1) reduces to R_2=8T_B-42T_A.",
+    "independent_count_proof": [
+      "For a final(4,3) partition, a forbidden original3-block either equals the3-block, contributing-6, or lies in the4-block in4 ways, each contributing-2. Total-14. A final(3,2,2) partition permits only its3-block as the original3-block, with coefficient1.",
+      "For two original pairs and a final(4,3), both pairs may partition the4-block in3 ways, coefficient-2 each, or one pair lies in each block in6*3 ways, coefficient-2 each. Total-42. For a final(3,2,2), the pairs may be the two2-blocks, coefficient2, or one lies in the3-block and the other equals a2-block in3*2 ways, coefficient1 each. Total8."
+    ],
+    "hidden_relation": "8R_1-R_2=-70T_A, so cancellation of leading block-number pieces produces a lower-block relation. Reversing the order similarly exposes T_B. Both invariant copies are killed at this third layer.",
+    "orbit_basis_conversion": "In the original no-singleton orbit-SUM basis, A=T_A and T_B=B+3A, since each4-block has3 pair matchings. Hence R_1=B-11A and R_2=8B-18A, agreeing with the earlier independently reported hidden relations.",
+    "consistency_limit": "The new theorem applies at r=b+2, which at r7 means b5. It does not assert that the same single-pair resolution suffices at b4. The third-layer regression explicitly shows why such an extrapolation fails."
+  },
+  "additional_exact_power_ideal_model": {
+    "statement": "Let w_1,...,w_b be the simplex directions in W_b=C^b/C*(1,...,1), with sum w_c=0. Let J be the ideal in Sym(W_b tensor V) generated by all degree(a+1) products from each subspace w_c tensor V. Then A_(a,b)(V)=(Sym(W_b tensor V)/J)^(S_b).",
+    "proof": "Before invariants, start with Sym(C^b tensor V), impose the per-color degree cap ideal, and quotient by the diagonal linear V. These two quotient operations commute. The per-color cap generators become the indicated subspace power ideals after diagonal elimination. Since the diagonal forms are invariant, characteristic-zero averaging commutes with passing to the invariant quotient.",
+    "scalar_form": "For V=C this underlying S_b algebra is C[x1,...,x_(b-1)]/(x1^(a+1),...,x_(b-1)^(a+1),(x1+...+x_(b-1))^(a+1)); A is its invariant part.",
+    "literature_limit": "This gives a precise polarized power-ideal/almost-complete-intersection object for further literature checks. No applicable known determinantal/Specht-ideal or generalized diagonal-coinvariant straightening theorem has been verified. In particular this is not relabeled as an ordinary Springer or Grassmannian presentation."
+  },
+  "reproducibility": {
+    "script": "/tmp/foulkes-second-overflow-check.py",
+    "script_sha256": "58265327be346eec78f0d8a8687adeae6fd40cc71d3f0ae280a8a175c10cbbe8",
+    "output": "/tmp/foulkes-second-overflow-check.json",
+    "output_sha256": "32f266848fa9e9ea8517a70045eaae2aef77ca207d371ea316d168276c091d32",
+    "execution": "python3 /tmp/foulkes-second-overflow-check.py; exit code0",
+    "coverage": "All bounded insertion maps, standard syzygies and explicit nonzero Specht witnesses checked at r6,7,8 with a4,5,r; exact third-layer invariant reductions at a4,r7;45 Gaussian consistency pairs. No matrix-rank computation."
+  },
+  "remaining_full_target": "A uniform Specht-valued resolution with explicit surviving basis for all outer-overflow depths remains unproved. The exact second-layer resolution and classical positive correction are local progress toward that target, not a solution of arbitrary a,b>3 and all lambda.",
+  "operational_limits": "No formalization, native Step3 action, repository mutation or additional agents. Root independently checked the second-layer kernel and supplied the positive-complement route; its odd projection calculation was independently verified here."
+}

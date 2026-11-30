@@ -1,0 +1,190 @@
+{
+  "task": "Ten-minute reverse engineering of literature mechanisms for full Foulkes positive cancellation",
+  "deadline_utc": "2026-11-29 22:58:54",
+  "delivery_target_utc": "2026-11-29 22:57:45",
+  "scope": "English research only; no Step 3, accepted Lean proof, remote write, extra agent, or new Q numerical search.",
+  "verdict": {
+    "concrete_full_path_found": false,
+    "all_rank_supported_injection_proved": false,
+    "intrinsic_positive_survivor_objects_constructed": false,
+    "owner_objective_complete": false,
+    "statement": "None of the checked primary proof mechanisms closes both the all-rank capacity gap and the intrinsic positive-object gap. Stop full exploratory research at the owner deadline; retain the strongest exact partials for the parent to select for formalization."
+  },
+  "primary_sources": {
+    "bz": {
+      "url": "https://pages.uoregon.edu/arkadiy/braidedsymmextalg.pdf",
+      "pdf": "/tmp/foulkes-ten-minute-bz.pdf",
+      "sha256": "5c3b478a4f6b77c80053be86dc9be1eea26ddf2270ea6b5548c4a0f4efb84c32",
+      "pages": 44
+    },
+    "zwick": {
+      "url": "https://arxiv.org/pdf/1009.2931",
+      "pdf": "/tmp/foulkes-ten-minute-zwick.pdf",
+      "sha256": "29d80cdb08fb2f10ef9d95cf6bc7178fa0725500a441df181cfa4832439072a3",
+      "pages": 19
+    },
+    "crystals": {
+      "url": "https://arxiv.org/pdf/2412.15006",
+      "pdf": "/tmp/foulkes-ten-minute-crystals.pdf",
+      "sha256": "5e4f0f668df1d67eb79fdcb29437169fccd0cdad26c6847a8835af5becc4f2fb",
+      "pages": 30
+    },
+    "cluster": {
+      "url": "https://arxiv.org/pdf/2608.00963v2",
+      "pdf": "/tmp/foulkes-ten-minute-cluster.pdf",
+      "sha256": "9de5585e715548844071756c9716a5f8638d72e6f945b28c40a67c017da4967a",
+      "pages": 44
+    },
+    "bgg": {
+      "url": "https://pure.mpg.de/rest/items/item_3431846_3/component/file_3432700/content",
+      "pdf": "/tmp/foulkes-ten-minute-bgg.pdf",
+      "sha256": "fbc4677012fd6dc8ca6df0e3d7f43b533928f3c6efaacdf34c4d9fbd8236eeea",
+      "pages": 69
+    },
+    "iqs": {
+      "url": "https://www.cmi.ac.in/~kv/IQS.pdf",
+      "pdf": "/tmp/foulkes-ten-minute-iqs.pdf",
+      "sha256": "5ba18e2a25b434c4272026384b3aec641905843afca263f9b387111333c28e52",
+      "pages": 20
+    },
+    "exact_dimension_comparisons": {
+      "a4_b3": {
+        "braided": 28,
+        "classical": 35
+      },
+      "a4_b4": {
+        "braided": 45,
+        "classical": 70
+      }
+    }
+  },
+  "reverse_engineered_mechanisms": [
+    {
+      "source": "Berenstein-Zwicknagl, Braided Symmetric and Exterior Algebras, Trans. AMS 360 (2008), 3429-3472",
+      "exact_locations": [
+        "Proposition 2.28 and Corollary 2.36, printed pp.3440,3443",
+        "Theorems 3.42 and 3.43, printed p.3461",
+        "Proposition 3.44 and proof of Theorem 3.43, printed pp.3461-3464"
+      ],
+      "actually_read": "The theorem statements, flatness discussion, and unique-leading-term proof of the abstract transversality criterion; not every auxiliary quantum-canonical-basis lemma in the 44-page article.",
+      "mechanism": "Two quantum GL3 Gelfand-Tsetlin bases have opposite triangular expansions in a third basis. Strict monotonicity and strict Monge-type inequalities for q-degrees imply a unique maximal-degree nonzero permutation term in each mixed maximal minor. Thus every such minor is nonzero over C(q). This is an actual determinant noncancellation proof, stronger than just saying generic bases are transverse.",
+      "attempted_adaptation": "Seek a flat q-model of Sym^b(Sym^a V), with allowed weak-root edges and analogous convex q-valuations, so that a supported maximal minor has a unique leading term. Such an adaptation would need both a character-preserving module and an explicit compatible valuation on its root-edge matrices.",
+      "exact_obstruction": "The obvious braided symmetric algebra is not that flat model. Corollary 2.36 says the simple sl2 module V_l is flat exactly for l=0,1,2. Already l=4 has braided cubic dimension28 rather than classical35. Higher powers are checked below directly at target parameters a=b=4.",
+      "missing_steps": [
+        "A different character-preserving quantum deformation with all-rank convex edge valuations.",
+        "An intrinsic, positive interpretation of unmatched basis objects after any resulting injectivity theorem."
+      ],
+      "status": "Useful real local proof template, not an all-rank supplier. No defect in the published theorem is claimed."
+    },
+    {
+      "source": "Sebastian Zwicknagl, Braided Symmetric Algebras of Simple U_q(sl2)-Modules and Their Geometry, arXiv:1009.2931",
+      "exact_locations": [
+        "Theorem 3.1(b)",
+        "Section 3.2 proof of Theorem 3.1(b)",
+        "Corollary 4.1"
+      ],
+      "actually_read": "Main theorem, even-highest-weight proof via quantum Veronese algebra, and semiclassical Poisson-closure interpretation.",
+      "mechanism": "For even l and n>=3, braided Sym^n(V_l) is the multiplicity-free sum of V_(nl-4i), 0<=i<=floor(nl/4). The proof identifies the braided algebra with a quantum Veronese subalgebra using equality in degrees2,3 and the presentation of its kernel.",
+      "exact_target_parameter_obstruction": {
+        "a": 4,
+        "b": 4,
+        "braided_decomposition": [
+          "V16",
+          "V12",
+          "V8",
+          "V4",
+          "V0"
+        ],
+        "braided_dimension": 45,
+        "classical_dimension": 70,
+        "classical_dimension_reason": "dim Sym^4(C^5)=binomial(8,4)=70"
+      },
+      "consequence": "This standard braided construction cannot specialize as a flat basis of the required Foulkes module even at a=b=4. Corollary4.1 explains the loss: its classical limit is a Poisson quotient of the ordinary symmetric algebra. This rules out this direct import, not all conceivable quantum or canonical-basis approaches.",
+      "status": "Exact published counterexample to a proposed adaptation hypothesis, not a counterexample to classical positivity."
+    },
+    {
+      "source": "Dave-Haller, Graded hypoellipticity of BGG sequences, Ann. Global Anal. Geom.62 (2022),721-789",
+      "exact_locations": [
+        "Section4.3, Definition4.6, Lemma4.7",
+        "Theorem4.17 and Corollary4.18"
+      ],
+      "actually_read": "Construction of the splitting projector and cohomology lift, flat-case decoupling statement, and chain-homotopy conclusion.",
+      "mechanism": "A filtration-preserving correction conjugates the original differential into a harmonic complex and an acyclic complement. The induced harmonic differential is obtained after a nontrivial splitting operator; flatness gives a cohomology isomorphism and contracts the complement.",
+      "our_exact_finite_dimensional_analogue": "For CE d=d0+D, the transferred harmonic differential is P D (1+hD)^(-1) P, with a finite higher-order expansion because positive-root height increases. It is not automatically the bare P D P.",
+      "why_full_adaptation_fails": "The theorem supplies higher-root/higher-order compositions rather than a basis-capacity preserving unit-edge injection. Replacing each composite by a weak-root path does not prove that the paths can be selected without competing for internal basis directions. Existing all-rank CE exactness proves positivity of the Euler characteristic but not this required compression.",
+      "rigorous_partial_adapter": "Coordinate weights<=2 force every higher transfer term to vanish by root-height versus spin-degree, giving our exact all-rank bare-Q partial. At bound3 the quadratic A2 correction survives; a coherent all-rank removal or supported factorization is not supplied by the BGG theorem.",
+      "status": "Valid exactness supplier for the partial, not a general unit-support or intrinsic-positive-basis supplier."
+    },
+    {
+      "source": "Ivanyos-Qiao-Subrahmanyam, Non-commutative Edmonds problem and matrix semi-invariants, author primary PDF IQS.pdf",
+      "exact_locations": [
+        "Section1.1 formulations(1),(2)",
+        "Theorem4.8 in this exact 20-page version"
+      ],
+      "actually_read": "Shrunk-space and blow-up definitions, rank augmentation mechanism, and certificate theorem. The numbering is version-specific; no claim that this PDF contains Theorem5.11.",
+      "mechanism": "Tensor blow-ups and Wong-sequence rank augmentation either construct higher rank or certify a shrunk subspace. Full noncommutative rank is equivalent to no shrunk subspace; this is a criterion/algorithm for a supplied matrix space, not automatic semistability.",
+      "legitimate_adaptation": "For single-permutation-edge generators, a shrunk subspace may be replaced by the direct sum of its source-fiber projections without decreasing the defect. An injective blow-up would imply the original combinatorial Hall inequalities because S tensor C^d maps inside N(S) tensor C^d.",
+      "exact_remaining_inequality": "For every family U_p in the odd permutation coefficient weight spaces: sum_odd dim U_p <= sum_even dim(sum_(p adjacent q) E_qp U_p). Single-fiber sl2 arguments are insufficient to control the sum of overlapping images.",
+      "why_not_a_full_positive_rule": "The literature does not establish this inequality for our root-block family. Running the general rank algorithm would be the excluded linear-algebra repackaging and would not define intrinsic positive survivor objects.",
+      "status": "Correct reduction and conditional certificate mechanism only."
+    },
+    {
+      "source": "Fan-Fei, Cluster Algebras for Bosonic Plethysm, arXiv:2608.00963v2 (September2026)",
+      "exact_locations": [
+        "Introduction, PDF pp.2-3",
+        "Theorem2.2 and Section2.4, PDF pp.5-6",
+        "Introduction references to Theorem8.7, Corollary8.8, Theorem8.9"
+      ],
+      "actually_read": "Scope, main formulas, explicit limitation, and proof of the Jacobi-Trudi alternating formula. The cluster-basis proof was not independently audited in full.",
+      "mechanism": "A theta basis and lattice cone give positive counts of multigraded highest-weight multiplicities for Sym(Sym^2 V tensor W)^U. Extracting outer Schur multiplicities uses the Jacobi-Trudi alternating sum over S_m.",
+      "explicit_limit": "The introduction explicitly states that it does not obtain a positive rule for the plethysm coefficient itself. Its developed cluster model specializes the inner partition to(2).",
+      "why_not_supplier": "It retains the same cancellation step and does not cover our inner a>3. Treating its lattice-point weights as positive Specht multiplicities would discard the determinant signs without proof.",
+      "status": "A concrete new positive weight-basis construction, but not the requested full plethysm-positive basis."
+    },
+    {
+      "source": "Alvaro Gutierrez, Towards plethystic sl2 crystals, arXiv:2412.15006",
+      "exact_locations": [
+        "Problems2,3 and Theorem4.17, PDF pp.13-14",
+        "Conjecture4.18, PDF p.14",
+        "Section5 small-n constructions"
+      ],
+      "actually_read": "The conditional crystal-construction theorem and its proof, required seed conditions, stated general conjecture, and scope n<=4.",
+      "mechanism": "Glue top and bottom lowering paths at a controlled balance statistic; seed conditions prohibit collisions and enforce correct highest-to-lowest string lengths. This is a real nonlocal crystal repair, beyond sorting ordinary tensor operators.",
+      "exact_limit": "The existence of suitable seeds for all n is Conjecture4.18, verified there for n<=4. The constructed functor is exterior plethysm for sl2, not our general GL_k outer symmetric power.",
+      "why_not_supplier": "Invoking the construction for arbitrary Foulkes parameters assumes precisely a new seed/coherence theorem rather than deriving one. It does suggest what a combinatorial repair must prove: inverse-path uniqueness and string-length balance simultaneously.",
+      "status": "Constructive small-rank template with an explicit open general step; no full supplier."
+    }
+  ],
+  "strongest_exact_partial_records": [
+    {
+      "path": "/tmp/foulkes-q3-injectivity.json",
+      "scope": "Bare compact Q odd injectivity for every finite polynomial GL3 module with U3-invariant positive Hermitian form; root-support Hall consequence for <=3 rows."
+    },
+    {
+      "path": "/tmp/foulkes-q-weight-bound-two.json",
+      "scope": "All-rank bare compact Q injectivity for modules with coordinate weights in[0,2], via vanishing higher transfer terms."
+    },
+    {
+      "path": "/tmp/foulkes-q-weight-bound-three-simplified.json",
+      "scope": "All-rank generic SCALAR edge-weighted supported injection for modules with coordinate weights in[0,3]. Full written proof candidate and root-checked outline; independent final English review still needed. Does not assert all-one natural Q injectivity or positive survivor objects."
+    },
+    {
+      "path": "/home/lazyinspirit/Projects/foulkes-parabolic-lean/english/gl3-branching-overlap.tex",
+      "sha256": "7426a470fcee6e3c026fe5d7c449133aa552fa2b4132ea02edbaae11d3d28e3e",
+      "review": "/tmp/foulkes-gl3-overlap-english-review-2.json",
+      "scope": "Exact all-parameter local GL3 changed-Levi overlap formula and nonvanishing. Independent English review accepted; no Lean acceptance claim."
+    },
+    {
+      "path": "/tmp/foulkes-q4-weighted-zero-check-results.json",
+      "scope": "Earlier exact obstruction: a proposed positive weighted local coupling is0 at nu8330,lambda4442, although full Q4 is invertible. This was completed before the ten-minute literary-only task; no new Q numeric search was performed here."
+    }
+  ],
+  "necessary_unclosed_steps": [
+    "General all-rank compatible capacity/nonshrinking proof for overlapping root-block images, or an intrinsic local involution with termination and collision freedom.",
+    "A positive survivor set with an explicit combinatorial membership criterion and a proved Specht decomposition. Even a new Hall existence theorem alone does not supply this.",
+    "Any literature-based quantum route must preserve the classical plethysm character; the standard braided symmetric algebra fails this requirement at a=b=4."
+  ],
+  "published_source_defect_policy": "No published-source defect is asserted. Failures above are failures of attempted adaptations. Existing local generated Casimir normalization errors remain corrected in their earlier exact artifacts.",
+  "replay_script": "/tmp/foulkes-ten-minute-cancellation-literature.py",
+  "report_status": "Ready for parent decision before hard stop; no claim that the original full goal is achieved."
+}

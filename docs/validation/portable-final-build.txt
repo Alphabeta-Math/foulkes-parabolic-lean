@@ -1,0 +1,172 @@
+⚠ [7685/7727] Replayed FoulkesThreeRow.MackeyDoubleCosetMultiplicity
+warning: FoulkesThreeRow/MackeyDoubleCosetMultiplicity.lean: imports `Mathlib.GroupTheory.DoubleCoset` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [7686/7727] Ran FoulkesThreeRow.MackeyDoubleCosetMultiplicity:irArts
+warning: FoulkesThreeRow/MackeyDoubleCosetMultiplicity.lean: imports `Mathlib.GroupTheory.DoubleCoset` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [7689/7727] Replayed FoulkesThreeRow.ParabolicIntersectionMatrices
+warning: FoulkesThreeRow/ParabolicIntersectionMatrices.lean: imports `Mathlib.GroupTheory.DoubleCoset` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: FoulkesThreeRow/ParabolicIntersectionMatrices.lean: imports `Mathlib.GroupTheory.Perm.ClosureSwap` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [7690/7727] Ran FoulkesThreeRow.ParabolicIntersectionMatrices:irArts
+warning: FoulkesThreeRow/ParabolicIntersectionMatrices.lean: imports `Mathlib.GroupTheory.DoubleCoset` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: FoulkesThreeRow/ParabolicIntersectionMatrices.lean: imports `Mathlib.GroupTheory.Perm.ClosureSwap` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [7691/7727] Replayed FoulkesThreeRow.UnorderedIntersectionTripleWeights
+warning: FoulkesThreeRow/UnorderedIntersectionTripleWeights.lean: imports `Mathlib.Data.Finset.Sort` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [7692/7727] Ran FoulkesThreeRow.UnorderedIntersectionTripleWeights:irArts
+warning: FoulkesThreeRow/UnorderedIntersectionTripleWeights.lean: imports `Mathlib.Data.Finset.Sort` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+Build completed successfully (7727 jobs).
+⚠ [2693/3182] Replayed FoulkesBranching.RisingFactorial
+warning: FoulkesBranching/RisingFactorial.lean: imports `Mathlib.RingTheory.Polynomial.Pochhammer` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [2694/3182] Ran FoulkesBranching.RisingFactorial:irArts
+warning: FoulkesBranching/RisingFactorial.lean: imports `Mathlib.RingTheory.Polynomial.Pochhammer` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [2697/3182] Replayed FoulkesBranching.VandermondeIdentity
+warning: FoulkesBranching/VandermondeIdentity.lean: imports `Mathlib.Data.Nat.Choose.Vandermonde` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [2698/3182] Ran FoulkesBranching.VandermondeIdentity:irArts
+warning: FoulkesBranching/VandermondeIdentity.lean: imports `Mathlib.Data.Nat.Choose.Vandermonde` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [11535/12023] Replayed FoulkesBranching.FiniteDimensionalSlTwoRepresentations
+warning: FoulkesBranching/FiniteDimensionalSlTwoRepresentations.lean: imports `Mathlib.Analysis.Complex.Polynomial.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [11536/12023] Ran FoulkesBranching.FiniteDimensionalSlTwoRepresentations:irArts
+warning: FoulkesBranching/FiniteDimensionalSlTwoRepresentations.lean: imports `Mathlib.Analysis.Complex.Polynomial.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [11537/12023] Replayed FoulkesBranching.WeylRootPowerOverlapTransfer
+warning: FoulkesBranching/WeylRootPowerOverlapTransfer.lean: imports `Mathlib.LinearAlgebra.UnitaryGroup` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [11538/12023] Ran FoulkesBranching.WeylRootPowerOverlapTransfer:irArts
+warning: FoulkesBranching/WeylRootPowerOverlapTransfer.lean: imports `Mathlib.LinearAlgebra.UnitaryGroup` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [11541/12023] Replayed FoulkesBranching.InitialLeviHighestLine
+warning: FoulkesBranching/InitialLeviHighestLine.lean: imports `Mathlib.RingTheory.Nilpotent.Exp` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: FoulkesBranching/InitialLeviHighestLine.lean:201:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: FoulkesBranching/InitialLeviHighestLine.lean:236:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: FoulkesBranching/InitialLeviHighestLine.lean:237:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: FoulkesBranching/InitialLeviHighestLine.lean:238:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: FoulkesBranching/InitialLeviHighestLine.lean:270:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: FoulkesBranching/InitialLeviHighestLine.lean:271:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: FoulkesBranching/InitialLeviHighestLine.lean:272:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: FoulkesBranching/InitialLeviHighestLine.lean:370:6: Unused tactic linter: `change σ a₀ (transvectionUnit hij.ne t) (f x a₀) = _` does not change the goal.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: FoulkesBranching/InitialLeviHighestLine.lean:625:41: This simp argument is unused:
+  Matrix.single_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Matrix.transvection, Matrix.one_apply]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: FoulkesBranching/InitialLeviHighestLine.lean:625:62: This simp argument is unused:
+  Matrix.one_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Matrix.transvection, Matrix.single_apply]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: FoulkesBranching/InitialLeviHighestLine.lean:626:43: This simp argument is unused:
+  Matrix.single_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Matrix.transvection, Matrix.one_apply, (Fin.castSucc_lt_last i).ne, (Fin.castSucc_lt_last b).ne.symm]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: FoulkesBranching/InitialLeviHighestLine.lean:626:64: This simp argument is unused:
+  Matrix.one_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Matrix.transvection, Matrix.single_apply, (Fin.castSucc_lt_last i).ne, (Fin.castSucc_lt_last b).ne.symm]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: FoulkesBranching/InitialLeviHighestLine.lean:630:41: This simp argument is unused:
+  Matrix.single_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Matrix.transvection, Matrix.one_apply, (Fin.castSucc_lt_last j).ne]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: FoulkesBranching/InitialLeviHighestLine.lean:630:62: This simp argument is unused:
+  Matrix.one_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Matrix.transvection, Matrix.single_apply, (Fin.castSucc_lt_last j).ne]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: FoulkesBranching/InitialLeviHighestLine.lean:860:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: FoulkesBranching/InitialLeviHighestLine.lean:858:2: Try this: intro n γ hγ _ V _ _ _ ρ hIrred hpoly htop B hsym hpos _ dE _ F E H gW W c hc p s S k b a _ μ
+
+Note: This linter can be disabled with `set_option linter.tacticAnalysis.introMerge false`
+⚠ [11542/12023] Ran FoulkesBranching.InitialLeviHighestLine:irArts
+warning: FoulkesBranching/InitialLeviHighestLine.lean: imports `Mathlib.RingTheory.Nilpotent.Exp` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [11543/12023] Replayed FoulkesBranching.IrreducibleSuTwoMomentsAndOverlap
+warning: FoulkesBranching/IrreducibleSuTwoMomentsAndOverlap.lean: imports `Mathlib.LinearAlgebra.UnitaryGroup` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: FoulkesBranching/IrreducibleSuTwoMomentsAndOverlap.lean: imports `Mathlib.RingTheory.Nilpotent.Exp` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+info: FoulkesBranching/IrreducibleSuTwoMomentsAndOverlap.lean:236:4: Try this:
+  [apply] ring_nf
+  
+  The `ring` tactic failed to close the goal. Use `ring_nf` to obtain a normal form.
+    
+  Note that `ring` works primarily in *commutative* rings. If you have a noncommutative ring, abelian group or module, consider using `noncomm_ring`, `abel` or `module` instead.
+⚠ [11544/12023] Ran FoulkesBranching.IrreducibleSuTwoMomentsAndOverlap:irArts
+warning: FoulkesBranching/IrreducibleSuTwoMomentsAndOverlap.lean: imports `Mathlib.LinearAlgebra.UnitaryGroup` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: FoulkesBranching/IrreducibleSuTwoMomentsAndOverlap.lean: imports `Mathlib.RingTheory.Nilpotent.Exp` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [11565/12023] Replayed FoulkesBranching.RisingFactorialRatioPolynomial
+warning: FoulkesBranching/RisingFactorialRatioPolynomial.lean: imports `Mathlib.Basic.Complex.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: FoulkesBranching/RisingFactorialRatioPolynomial.lean: imports `Mathlib.Algebra.Polynomial.BigOperators` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [11566/12023] Ran FoulkesBranching.RisingFactorialRatioPolynomial:irArts
+warning: FoulkesBranching/RisingFactorialRatioPolynomial.lean: imports `Mathlib.Basic.Complex.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: FoulkesBranching/RisingFactorialRatioPolynomial.lean: imports `Mathlib.Algebra.Polynomial.BigOperators` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [12007/12023] Replayed FoulkesBranching.PolynomialFiniteDifferenceIdentity
+warning: FoulkesBranching/PolynomialFiniteDifferenceIdentity.lean: imports `Mathlib.Algebra.Group.ForwardDiff` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: FoulkesBranching/PolynomialFiniteDifferenceIdentity.lean: imports `Mathlib.Tactic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [12008/12023] Ran FoulkesBranching.PolynomialFiniteDifferenceIdentity:irArts
+warning: FoulkesBranching/PolynomialFiniteDifferenceIdentity.lean: imports `Mathlib.Algebra.Group.ForwardDiff` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: FoulkesBranching/PolynomialFiniteDifferenceIdentity.lean: imports `Mathlib.Tactic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+Build completed successfully (12023 jobs).

@@ -1,0 +1,95 @@
+{
+  "input": {
+    "title": "Root-string moments and all-rank branching nonvanishing",
+    "request": "Formalize ALL main and important intermediate results of Ian Xiao's four-page reviewed English note A root-string moment proof of branching nonvanishing; local TeX ../english/general-branching-overlap.tex, exact reviewed original and two independent English acceptances ../docs/reviews/general-overlap-english. This is an established PARTIAL result; the full Foulkes positive decomposition remains unresolved. At the owner's explicit ten-minute research cutoff, stop searching for a full solution and formalize strongest proved partials. Preserve actual irreducible polynomial GL_m module, positive U(m)-invariant Hermitian form, adjoint matrix units, first TWO omitted axes only, W actual Weyl operator, normalized unit highest vector, precise interlacing, signs and nonzero factorial overlap. Do not replace the endpoint by a numerical identity assuming the branching norm formula, SL2 decomposition, or unknown representation bridge. Inventory exact norm input, SU2 moment identity, finite-difference evaluation, actual Levi-highest lines and main theorem. Use existing Mathlib and TauCeti proofs faithfully, checking exact types, hypotheses and axioms. TauCeti b2350004c40546f72a9ed4f47921b94b9517174e with Mathlib048fffa1dbcd080d3058fab41d8c188168595c22 is already installed via compatible source/artifact cache; do not mix parent65d artifacts. Promising exact source modules: TauCeti.RepresentationTheory.ClassicalGroups.Branching.Canonical (actual rationalWeylRep branching, finrank_intertwiningMap_rationalWeylRep_comp_glBlockSucc, existsUnique_subrepresentation_rationalWeylRep_comp_glBlockSucc), WeylModule.ContravariantForm (positive Hermitian weylForm and star action), GelfandTsetlin, Algebra.Lie.Sl2. Source existence alone is not verified proof coverage. Inspect /home/lazyinspirit/Projects/.foulkes-cache/tauceti-b235-cache-map.jsonl for exact cached artifacts and fetch minimal matching closure instead of broad upstream rebuilds. No established explicit Mickelsson norm Lean supplier yet located; prove the actual norm bridge if needed, no axioms or conditional endpoint weakening. Existing English proof cites exact Molev math/0211289v2 factors. Own Mackey/string diagram paper explains application only; do not pretend it proves the local GT norm. Use native Steps1-4, one translator plus TWO independent fresh GPT6.1 Sol/high endpoint reviewers, other roles GPT6.2 Sol/high. Model router globally caps native workers at5 across both child packages, one compilation, two proof teams for this package. Shared helpers reused, at most5 intermediate results per main chain; ordinary proof decomposition local. Preserve strongest faithful English/Lean endpoints and readable proof. No sorry, no unproved axioms, no Foulkes solution or worldwide novelty claim. No publication/push/PR by workers; defer Step5 closeout; keep Ian Xiao authorship and actual AI disclosure. The sibling three-row-family native workflow is independent; do not alter its state or parent state. Import configuration repair: all reviewed TauCeti statement modules and checked proof supplier modules are now configured and cache-preflighted. Reuse the exact retained complete proof/support for WeylRootPowerOverlapTransfer and FiniteDimensionalSlTwoRepresentations; their old blocked reports concerned imports and must not cause re-proving. Re-submit those same candidates with normal external provenance and no obsolete configuration blocker. For the established all-rank raising theorem, missing Mickelsson/Capelli Lean infrastructure is a local formalization obligation, not an article counterexample or an assumed external axiom. Preserve the checked rank-two case, tail positivity, Levi commutator and first-lowering recurrence. Use all four native helper roles for its substantial prerequisite chain, with precise published Molev source statements and local proof structure; independent endpoints continue. The Euler fixed-plan approval rule does not apply to this project. All important new standalone helper endpoints require English–Lean fidelity reviews before final closeout.",
+    "article": "https://raw.githubusercontent.com/Alphabeta-Math/foulkes-parabolic-lean/28c7b0d0a89b0d789460d0dcf6c90b8c47be669d/english/general-branching-overlap.pdf",
+    "portal": "https://github.com/Alphabeta-Math/foulkes-parabolic-lean/blob/28c7b0d0a89b0d789460d0dcf6c90b8c47be669d/english/general-branching-overlap.tex",
+    "defectReport": "https://raw.githubusercontent.com/Alphabeta-Math/foulkes-parabolic-lean/a8819d7d484444e4914a0736dc3ba8b952523fb8/docs/research/literature-error-ledger.json",
+    "directory": "/home/lazyinspirit/Projects/foulkes-parabolic-lean/formalization-branching",
+    "github": "Alphabeta-Math/foulkes-parabolic-lean",
+    "visibility": "public",
+    "lean": "leanprover/lean4:v4.36.0-rc2",
+    "mathlib": "048fffa1dbcd080d3058fab41d8c188168595c22",
+    "moduleRoot": "FoulkesBranching",
+    "existing": true,
+    "deferCloseout": true,
+    "imports": [
+      "TauCeti.RepresentationTheory.ClassicalGroups.Differential.Basic",
+      "TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Transvection",
+      "TauCeti.RepresentationTheory.ClassicalGroups.Weight.Differential",
+      "TauCeti.RepresentationTheory.ClassicalGroups.Branching.Canonical",
+      "TauCeti.RepresentationTheory.ClassicalGroups.Branching.ContravariantForm",
+      "TauCeti.RepresentationTheory.ClassicalGroups.WeylModule.ContravariantForm",
+      "TauCeti.RepresentationTheory.ClassicalGroups.GelfandTsetlin.Basis",
+      "TauCeti.Algebra.Lie.Sl2.Classification",
+      "TauCeti.Algebra.Lie.Sl2.CompleteReducibility"
+    ]
+  },
+  "reviewScope": "Supplemental only. No native proof credit or state mutation. Exact candidate endpoints; compare final native authored types before reusing reviews.",
+  "items": [
+    {
+      "id": "MolevNormalizedLowererHighestness",
+      "title": "Normalized lowering operators preserve the Levi highest condition",
+      "kind": "theorem",
+      "main": false,
+      "article": null,
+      "portal": {
+        "statement": "Let E_ab be the matrix-unit action of gl_m on a complex module. Use one-based coordinates and the upper-left gl_(m−1) Levi. Let v be a simultaneous Levi diagonal eigenvector of integral weight μ and satisfy E_ab v=0 for 1≤a<b<m. For every 1≤i<m, the explicit lowering operator z_(m,i) of (2.10) satisfies E_ab z_(m,i) v=0 for every 1≤a<b<m. In z_(m,i), each increasing chain i<i₁<⋯<i_s<m gives the ordered root product E_(i₁,i) E_(i₂,i₁) ⋯ E_(m,i_s), with E_(m,i) for the empty chain, multiplied on the right by ∏_(j in the complementary subset of {i+1,…,m−1})(h_i−h_j), where h_j=E_jj−j+1. Sum over all chains.",
+        "locator": "A. I. Molev, Gelfand–Tsetlin bases for classical Lie algebras, pp. 10–11, equation (2.10) and the positive-root part of Lemma 2.5.",
+        "url": "https://arxiv.org/pdf/math/0211289v2#page=13"
+      },
+      "deps": [],
+      "external": []
+    },
+    {
+      "id": "MolevCapelliScalarAction",
+      "title": "Ordered Capelli determinant on a cyclic highest-weight module",
+      "kind": "theorem",
+      "main": false,
+      "article": null,
+      "portal": {
+        "statement": "Let E_ab be the matrix-unit action of gl_m on a complex module generated by a highest-weight vector v_top of weight γ in the usual order. Generation means that any linear subspace containing v_top and stable under every E_ab is the whole module. For scalar u, define C_m(u) as the sum over permutations σ of sgn(σ) times the product, in increasing column order j=1,…,m, of E_(σ(j),j)+(u−j+1)δ_(σ(j),j)·1. Then C_m(u) v = (∏_(j=1)^m (u+γ_j−j+1)) v for every v and u.",
+        "locator": "A. I. Molev, Gelfand–Tsetlin bases for classical Lie algebras, p. 16, ordered determinant (2.21), its centrality and the scalar action (2.22).",
+        "url": "https://arxiv.org/pdf/math/0211289v2#page=18"
+      },
+      "deps": [],
+      "external": []
+    },
+    {
+      "id": "MolevCapelliRaiseLowerEvaluation",
+      "title": "Levi evaluation of Capelli at a shifted weight",
+      "kind": "theorem",
+      "main": false,
+      "article": null,
+      "portal": {
+        "statement": "Use the column-ordered C_m(u) of (2.21) and the explicit z_(i,m), z_(m,i) of (2.9) and (2.10), with the complementary shifted diagonal factors on the right. Let v be a highest vector for the upper-left gl_(m−1) Levi, with weakly decreasing integral diagonal row μ. For each 1≤i<m put U_i=1−(μ_i−i+1). Then C_m(U_i) v = (−1)^(m−1) z_(i,m) z_(m,i) v. Substituting U_i uses the diagonal weight of v and corresponds to the coefficients-left convention of (2.25).",
+        "locator": "A. I. Molev, Gelfand–Tsetlin bases for classical Lie algebras, pp. 15–16, equations (2.21), (2.23) and the first identity of (2.25).",
+        "url": "https://arxiv.org/pdf/math/0211289v2#page=19"
+      },
+      "deps": [],
+      "external": []
+    }
+  ],
+  "files": [
+    {
+      "file": "/home/lazyinspirit/Projects/foulkes-parabolic-lean/formalization-branching/evidence/agent-work/proof-main-fe4ce278-cc28-4a5a-9da0-b75f03d28320/PrerequisiteTypes.lean",
+      "sha256": "8cef248dd695a599e7368ec81bbd3fd8104a2187ace1396390b85dced91de040"
+    },
+    {
+      "file": "/home/lazyinspirit/Projects/foulkes-parabolic-lean/docs/research/branching-support/FiniteDifference.lean",
+      "sha256": "c701d78167f451b38ad967138b725ce85f183e3d1c60b58ee8d842b4c0448de5"
+    }
+  ],
+  "finiteDifferenceEnglish": [
+    {
+      "id": "signed_binomial_eval",
+      "statement": "For every commutative ring R, polynomial P over R, and natural n with natDegree(P) at most n, the sum for i=0,...,n of (-1)^(n-i) choose(n,i) P(i) equals n! times the coefficient of X^n."
+    },
+    {
+      "id": "alternating_binomial_eval",
+      "statement": "Under the same hypotheses, the sum for i=0,...,n of (-1)^i choose(n,i) P(i) equals (-1)^n n! times the coefficient of X^n."
+    }
+  ],
+  "sourceText": "/tmp/lts-next-problem-20261130/molev-gt.txt",
+  "sourcePdf": "/tmp/lts-next-problem-20261130/molev-gt.pdf"
+}

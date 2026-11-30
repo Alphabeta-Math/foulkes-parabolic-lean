@@ -1,0 +1,49 @@
+{
+  "date": "2026-11-30",
+  "status": "all-rank local diagonal/offdiagonal resolvent lemma proved independently and matched to exact published projector formula",
+  "proof": "/tmp/foulkes-general-diagonal-resolvent-proof-round8.md",
+  "statement": {
+    "hypotheses": "W\u03b3 finite-dimensional rationalGLn irrep, v nonzero highest forLevi rows1..n\u22121 withweight\u03b1, Eij ordinary generators assembled asE=(Eij)",
+    "diagonal": "[(T\u2212E)^\u22121]00 v = \u03a0_(i1..n\u22121)(T\u2212\u03b1_i\u2212n+i)/\u03a0_(j0..n\u22121)(T\u2212\u03b3_j\u2212n+1+j) v",
+    "offdiagonal": "[(T\u2212E)^\u22121]10 v = \u03a0_(i2..n\u22121)(T\u2212\u03b1_i\u2212n+i)/\u03a0_(j0..n\u22121)(T\u2212\u03b3_j\u2212n+1+j) E10v",
+    "interpretation": "rational-function identity, with absentbranch factors canceled. Positive scalar offdiagonal coefficient forrealT>\u03b30+n\u22121."
+  },
+  "primary_sources": [
+    {
+      "citation": "Isaac\u2013Werry\u2013Gould, Characteristic identities for Lie(super)algebras, arXiv1412.6852v1",
+      "url": "https://arxiv.org/pdf/1412.6852v1",
+      "local_pdf": "/tmp/lts-next-problem-20261130/isaac-werry-gould-characteristic.pdf",
+      "read_extent": "Sections2.1\u20132.7 and3.1\u20133.3 PDFpages2\u20137; referencesp10; p2andp7visuallychecked",
+      "exact_supplier": "Section3.3 PDFp7 firstdisplay diagonalunbarredprojector C_(k,m+1)=\u03a0p\u2260k(bk\u2212bp)^\u22121 \u03a0ell(bk\u2212cell\u22121). Partialfractions gives ourresolvent exactly.",
+      "conventions_checked": "Aij=aij explicitlySection2.1p2; unbarredA isdual-tensor characteristicmatrix; barredmatrix isnegative transpose withdifferentroots andprojectorformula. Reorderrow0last whilekeepingLeviorder. Innerrootcell=\u03b1i+(n\u22121)\u2212i, so+1shift gives\u03b1i+n\u2212i."
+    },
+    {
+      "citation": "Molev, Gelfand\u2013Tsetlin bases for classical Lie algebras",
+      "url": "https://arxiv.org/pdf/math/0211289",
+      "local_pdf": "/tmp/lts-next-problem-20261130/molev-gt.pdf",
+      "exact_supplier": "Section2.4 printedpp19\u201320/PDF21\u201322 Eq2.30\u20132.33: Eij matrix acts on dual tensor, fullcharacteristicroots\u03b3j+n\u22121\u2212j; Casimir/Pieri proof."
+    }
+  ],
+  "independent_proof_route": "Ordinarycofactor ofE restrictedtoLevi-highestmultiplicityspaceA=Ce0v\u2295B; fullspectrum\u03b2\u03b3, compressedB spectrum\u03b1i+n\u2212i byLeviPieri. Absentfull/compressedchannels pair exactly. Offdiagonal identity byhighestcovariance androw1equation.",
+  "boundary_warning": "Do not discard \u03b3\u2212e_last merelybecause \u03b3_last=0: W\u03b3\u2297dual isrational andthatdominantweight canhavenegativelastentry.",
+  "source_defects": [
+    {
+      "source": "Isaac\u2013Werry\u2013Gould arXiv1412.6852v1",
+      "locator": "Section2.3 PDFp2,lastsentence; Section2.4 PDFp3 correspondingdualformula",
+      "passage": "\u03b1_j=\u03bb_j+n\u2212r; correspondingdual\u03b1bar_j=r\u22121\u2212\u03bb_j",
+      "status": "confirmedindexingtypo, visuallycheckedp2",
+      "evidence": "r isunbound in thedefinitions indexedbyj; correctindexedrootsare\u03bb_j+n\u2212j andj\u22121\u2212\u03bb_j, independentlyderivedfromthetensorCasimir andexplicitlygivenMolevEq2.32.",
+      "affected_claim": "Rootnotationonly; p7formulaapplieswithcorrectindexedroots."
+    },
+    {
+      "source": "Isaac\u2013Werry\u2013Gould arXiv1412.6852v1",
+      "locator": "Section3.1 PDFp5 assertionshiftcomponentsarelinearlyindependent; usedagainSection3.3 PDFp6",
+      "status": "confirmedliteralboundaryqualificationneeded; finalprojectionformula notdisproved",
+      "counterexample": "Take theone-dimensionaltrivialGL2 irrep andLeviGL1. \u03c81=E12=0, andthereisonlyoneshiftcomponent\u03c8[1]1=0. Theassertedlinearindependencefailsundergivenfinite-dimensionalirrephypotheses.",
+      "effect": "Cannotcancelallshiftcomponentswithoutgeneric/nonzerochannelqualificationonboundarybranches. Independentmultiplicityspacecofactorproofabovehandlesallabsentchannels andverifiesthefinalformula.",
+      "disposition": "Retainformulaasestablishedviaindependentproof; recordthisasproofstepqualificationratherthanfalsefinaltheorem."
+    }
+  ],
+  "scope_limit": "Doesnotprovehigher-rankcompressedQinverse formula, generalHall, oruniformpositiveFoulkesdecomposition.",
+  "new_contribution_status": "Exact locallemmaisknownfrompublishedcharacteristicprojectorformula. ItsapplicationtotheminimalrowHallresidualisresearchroute, noveltyunconfirmed."
+}

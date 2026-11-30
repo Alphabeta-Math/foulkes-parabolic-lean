@@ -1,0 +1,25 @@
+{
+  "status": "Locally compiled source and artifact; not native endpoint acceptance or full branching theorem proof",
+  "english": [
+    "For every commutative ring R, polynomial P over R, and natural n with degree(P) at most n, the sum over i=0,...,n of (-1)^(n-i) binomial(n,i) P(i) equals n! times the coefficient of X^n.",
+    "With sign (-1)^i instead, the same sum equals (-1)^n n! times the coefficient of X^n."
+  ],
+  "sourceSha256": "c701d78167f451b38ad967138b725ce85f183e3d1c60b58ee8d842b4c0448de5",
+  "artifactSha256": "638d69ea4d6a21146671b18127c9c9961c0e738fc41c10015fed6c52034807b3",
+  "artifact": "/home/lazyinspirit/Projects/.foulkes-cache/branching-probes/FiniteDifference.olean",
+  "logSha256": "c6ccc2a2e8ff77635e6b401af749e612065fc0da3c9bdb92e91b7e215c470780",
+  "lean": "leanprover/lean4:v4.36.0-rc2",
+  "mathlib": "048fffa1dbcd080d3058fab41d8c188168595c22",
+  "exitCode": 0,
+  "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "reusedMathlibDeclarations": [
+    "Polynomial.fwdDiff_iter_degree_eq_factorial",
+    "Polynomial.fwdDiff_iter_eq_zero_of_degree_lt",
+    "fwdDiff_iter_eq_sum_shift"
+  ],
+  "integration": "Native author may adapt this verified proof to the independently reviewed PolynomialFiniteDifferenceIdentity endpoint. Source is generic; no unknown norm or representation bridge assumed."
+}

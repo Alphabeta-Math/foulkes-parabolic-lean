@@ -11,14 +11,14 @@
 \newtheorem{corollary}[theorem]{Corollary}
 \title{Positive counts for three-row Foulkes constituents with last part two}
 \author{Ian Xiao}
-\date{English research draft, \today}
+\date{Research note, \today}
 \hypersetup{pdfauthor={Ian Xiao},pdftitle={Positive counts for three-row Foulkes constituents with last part two}}
 \begin{document}
 \maketitle
 \begin{abstract}
-The general Specht-decomposition problem for Foulkes permutation modules, listed by Heged\"us and Madireddi in \emph{Some Properties of the Generalized Foulkes Module}, remains open. For three-row shapes whose last part is two, we derive a Gaussian-product coefficient formula and a positive count using the marked-tree machinery of Pak, Panova and Swanson. For blocks of size four the answer is an elementary count of integer pairs. Xiao's parabolic double-coset and generalized Mackey methods identify the requisite weight spaces with unordered intersection matrices. Direct enumeration also detects a repeated-weight error in the inspected D\"orfler, Ikenmeyer and Panova preprints. These are results for one family; worldwide novelty and Lean formalization remain under investigation.
+The general Specht-decomposition problem for Foulkes permutation modules, listed by Heged\"us and Madireddi in \emph{Some Properties of the Generalized Foulkes Module}, remains open. For three-row shapes whose last part is two, we derive a Gaussian-product coefficient formula and a positive count using the marked-tree machinery of Pak, Panova and Swanson. For blocks of size four the answer is an elementary count of integer pairs. Xiao's parabolic double-coset and generalized Mackey methods identify the requisite weight spaces with unordered intersection matrices. Direct enumeration also detects a repeated-weight error in the inspected D\"orfler, Ikenmeyer and Panova preprints. The result covers the stated third-row-two family.
 \end{abstract}
-\paragraph{AI disclosure.} Codex was used for ideation and planning the Lean formalization. The proof uses machinery developed by me in \emph{Bimodule String Diagrams and the Generalized Mackey Decomposition}~\cite{Xiao}. I take full responsibility for correctness.
+\paragraph{AI disclosure.} Codex was used for ideation, proof development, drafting, review and Lean formalization. The proof uses machinery developed by me in \emph{Bimodule String Diagrams and the Generalized Mackey Decomposition}~\cite{Xiao}. I take full responsibility for correctness.
 
 \section{Precise scope and the coefficient formula}
 Let $a,b\ge4$ be integers, $N=ab$, and let $F_b^a$ be the complex permutation module of $S_N$ on unordered partitions into $b$ blocks of size $a$. Thus
@@ -172,7 +172,13 @@ The inspected 2020 NSF copy of~\cite{DIP}, Proposition~4.5 on PDF p.~10, counts 
 \]
 whereas that printed formula gives $3$. The correction in Lemma~\ref{lem:weights} gives $1$. Attribution is to the inspected preprint version; the publisher PDF was inaccessible. The error is symmetric in $a,b$ and cancels in their swap difference, so this computation does not refute their comparison proposition or its corollary.
 
-Finite computations, source reading limits and the prior-art search are retained separately in this repository. The tree expansion and marking lemma are existing results of~\cite{PPS}; no priority claim is made for their use here. A rule for this third-row-two family leaves all other shapes in the original uniform decomposition problem to be addressed. The present draft has no completed Lean proof.
+Finite computations, source reading limits and the prior-art search are retained separately in this repository. The tree expansion and marking lemma are existing results of~\cite{PPS}; no priority claim is made for their use here. A rule for this third-row-two family leaves all other shapes in the original uniform decomposition problem to be addressed. The accompanying Lean package formalizes the stated results and their required inputs.
+
+\paragraph{Formal verification.}
+The accompanying \href{https://github.com/Alphabeta-Math/foulkes-parabolic-lean/tree/0b982c202da246140b59bfe8bd0a9ecc5f953724/formalization-three-row}{Lean formalization}
+uses Lean~4.36.0-rc2, Mathlib and TauCeti at the revisions recorded in the repository.
+The repository contains the endpoint reviews, source provenance, dependency graph,
+compiler receipts and standard-axiom audits.
 
 \begin{thebibliography}{9}
 \bibitem{HM} P. Heged\"us and S. P. Madireddi, \emph{Some Properties of the Generalized Foulkes Module}, Algebras and Representation Theory 28 (2025), 1303--1314; \href{https://doi.org/10.1007/s10468-025-10359-0}{DOI}, \href{https://arxiv.org/abs/2110.01055v2}{arXiv v2}.

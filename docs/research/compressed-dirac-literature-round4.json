@@ -1,0 +1,113 @@
+{
+  "date": "2026-11-30",
+  "task": "Compressed CE/Dirac operator general-rank proof attack; exact primary-source boundaries; McKay c3 propagation check",
+  "global_status": "Uniform positive Foulkes multiplicity rule is unresolved. Q3 injectivity has an independently checked English proof. General Q_k injectivity and constructive survivor criterion remain unresolved. No worldwide novelty claim.",
+  "Q3_audit": {
+    "local_proof": "/tmp/foulkes-compact-q-proof-round3.md",
+    "theorem_json": "/tmp/foulkes-q3-injectivity.json",
+    "hypotheses": "Finite-dimensional polynomial GL3(C) module V with positive U(3)-invariant Hermitian form; Eij adjoint=Eji; dominant integral lambda. A globally unitary GL3(C) action is neither assumed nor needed.",
+    "independent_check": "Read complete proof. Exterior signs give Q(x,y,z)=(F_alpha x+F_beta y,E_gamma y+F_alpha z,-E_gamma x+F_beta z). All listed matrix-unit commutators check. They imply F_gamma z=E_alpha y-E_beta x and (F_gamma E_gamma+E_alpha F_alpha+F_beta E_beta)x=0. Taking the positive Hermitian form kills E_gamma x,F_alpha x,E_beta x. H_alpha eigenvalue lambda1-lambda2+2>0 kills x, then positive H_beta kills y, positive H_alpha kills z. No finite-test premise is used.",
+    "consequence": "Injective matrix in unordered monomial bases has support only on consecutive-value unit-root graph; Hall follows by supporting-row count for every subset of columns. This gives Hall existence for all three-row Foulkes parameters, not a local matching or intrinsic positive survivor rule.",
+    "prior_art": "No primary theorem for this exact compressed Q3 statement located. It is closely tied to classical rank-three Kostant harmonic/Dirac structure; absence from bounded searches does not establish novelty."
+  },
+  "primary_sources": [
+    {
+      "source": "Bertram Kostant, A cubic Dirac operator and the emergence of Euler number multiplets of representations for equal rank subgroups, Duke Math J100(1999)447-501",
+      "url": "https://www.math.utah.edu/~ptrapa/math-library/kostant/kostant-cubic-dirac-Duke1999.pdf",
+      "local_pdf": "/tmp/lts-next-problem-20261130/kostant-dirac1999.pdf",
+      "read_scope": "Theorems2.13,2.16,2.21 and adjacent derivation, pp473-474; Theorems4.17 and4.24, pp485-487. Not full55page proof audit.",
+      "exact_theorem": "Theorem2.21: square of full cubic Dirac on irreducible L_nu equals (||nu+rho||^2-||rho_r||^2)I minus diagonal Casimir_r. For r=Cartan, this is scalar ||nu+rho||^2-||mu||^2 on each total spin-shifted weight mu. Theorem4.24 gives full Dirac kernel.",
+      "boundary": "This theorem concerns the full operator. Harmonic compression can have extra kernels unless a complement argument is supplied."
+    },
+    {
+      "source": "Huang-Pandzic, Dirac Operators in Representation Theory (2006), Sections4.1,9.1-9.2",
+      "url": "https://www.math.utah.edu/~ptrapa/math-library/pandzic/HPbook2.pdf",
+      "local_pdf": "/tmp/lts-next-problem-20261130/huang-pandzic.pdf",
+      "read_scope": "Square formula Section4.1, finite-dimensional adjoints Section9.2, identification with nilradical CE Section9.1. This is a monograph source, not a new primary result.",
+      "content": "Proposition9.2.2 gives compact-metric adjoint relation; Theorem9.2.5 Hodge decomposition and Cor9.2.6 identify full Dirac harmonic forms with nilradical cohomology. Their Clifford signs make D skew-adjoint; convert by the stated normalization before comparing self-adjoint CE d+d*."
+    },
+    {
+      "source": "Andreas Cap, The Bernstein-Gelfand-Gelfand Construction: Algebra, Geometry, and Analysis; PartI, arXiv2607.10662v1 (2026)",
+      "url": "https://arxiv.org/pdf/2607.10662",
+      "local_pdf": "/tmp/lts-next-problem-20261130/cap-bgg2026.pdf",
+      "read_scope": "Section7.3-7.4, PDFpp16-17, plus definitions immediately preceding.",
+      "exact_passage": "Starting from harmonic sigma one constructs phi_(ell+1),...,phi_N and L(sigma)=sigma+sum phi_j such that T d_W L(sigma)=0. First correction phi_(ell+1)=-T d_W(sigma); finite Neumann series. BGG D is harmonic projection of d_W L(sigma).",
+      "boundary": "No assertion that d_W sigma itself is determined by bare harmonic projection P d_W sigma. Corrected-lift exactness does not prove the proposed discarded-row factorization for raw Q."
+    },
+    {
+      "source": "Shantanu Dave and Stefan Haller, Graded hypoellipticity of BGG sequences, Ann Global Anal Geom62(2022)721-789",
+      "url": "https://pure.mpg.de/rest/items/item_3431846_3/component/file_3432700/content",
+      "doi": "10.1007/s10455-022-09870-0",
+      "local_pdf": "/tmp/lts-next-problem-20261130/dave-haller-bgg.pdf",
+      "read_scope": "Section4.3 Definition4.6, Lemma4.7, Proposition4.8 and proof, journalpp762-764; Example4.19 and start4.6, pp771-772.",
+      "exact_theorem": "Proposition4.8 constructs unique corrected L with delta L=0, pi L=id, delta A L=0, and compressed D=pi A L. If A^2=0, A L=L D and cohomologies agree.",
+      "boundary": "Their P is a corrected differential projector, not the fixed trivial-coefficient orthogonal P. Universal-enveloping matrix examples contain higher-degree terms. Applying this to raw P(D_action+D_action*)P requires an additional identification theorem."
+    },
+    {
+      "source": "Magnus Goffeng, Solving the index problem for (curved) BGG sequences, arXiv2406.07033 / 2026 journal version",
+      "url": "https://arxiv.org/pdf/2406.07033",
+      "local_pdf": "/tmp/lts-next-problem-20261130/goffeng-bgg-index.pdf",
+      "read_scope": "Lemma5.10, Eq5.8, Definition5.11 aroundPDFpp23-24; abstract/introduction. Not full analysis proof.",
+      "content": "Corrected spectral projector P and graded projector Ptilde are related by invertible L=P Ptilde+(1-P)(1-Ptilde). Definition5.11 uses D_BGG=Ptilde L^-1 nabla L.",
+      "boundary": "Index invariance and corrected compression do not imply kernel preservation of the fixed raw compression. The analytic equivariant-splitting no-go theorem is not an obstruction to finite-dimensional compact Q."
+    },
+    {
+      "source": "Spyridon Afentoulidis-Almpanis, Noncubic Dirac Operators for Finite-Dimensional Modules, JLieTheory31(2021)1113-1140 / arXiv2209.12033v1",
+      "url": "https://arxiv.org/pdf/2209.12033",
+      "journal_url": "https://jolt.centre-mersenne.org/item/10.5802/jolt.1214.pdf",
+      "local_pdf": "/tmp/lts-next-problem-20261130/noncubic-dirac.pdf",
+      "read_scope": "Introduction pp1-5; Section3.3 proof of norm inequality; Theorem3.8 proof pp13-14; Theorem3.11 and start3.5 pp14-16. Not full later classification.",
+      "exact_theorem": "For equal-rank reductive pair, full D^t=D_cubic+(1-t)cubic_part has same kernel as Kostant for 0<t<2 (Theorem3.8); endpoint noncubic operator t=0 can have larger kernel. Theorem3.11 gives a necessary extremal-weight norm equality for endpoint kernels.",
+      "boundary": "No projection to trivial-coefficient harmonics occurs. This cannot justify raw Q or large-penalty t->infinity limit. The interval0<t<2 does not extend automatically to all positive t."
+    },
+    {
+      "source": "Sam-VandeBogert-Weyman, Kostant rho-decomposition of homologyI, arXiv2510.01343v2 (2026)",
+      "url": "https://arxiv.org/pdf/2510.01343",
+      "local_pdf": "/tmp/lts-next-problem-20261130/kostant-rho.pdf",
+      "read_scope": "Introduction and Theorem1.1 scope only.",
+      "boundary": "Computes total graded homology characters for distinguished classical parabolics, not the raw compressed odd/even map or one-unit graph. Does not fill current gap."
+    }
+  ],
+  "substantive_general_targets": {
+    "complement_block": {
+      "setting": "Use canonical self-adjoint CE/Dirac normalization T=D0+DA on L_nu tensor exterior nilradical cochains. P projects to trivial-coefficient harmonics H=kerD0; R=1-P. On fixed total spin weight mu=lambda+rho, full Kostant gives T^2=cI with c=||nu+rho||^2-||lambda+rho||^2 (up to common positive normalization).",
+      "block_identity": "Write T=[[Q,B],[B*,C]], C=R(D0+DA)R. Then Q^2+BB*=cI_H, B*Q+CB*=0, and B*B+C^2=cI_R.",
+      "kernel_transfer": "If c>0 and Qv=0, then u=B*v is nonzero, Cu=0, and ||u||^2=c||v||^2. Conversely Cu=0 sends u by B into kerQ with the same norm scaling. Parity reverses. Hence proving C has no even-parity kernel gives Q_odd injectivity.",
+      "rank3_explanation": "Complement spinors are only {gamma} and {alpha,beta}. They differ by3 root toggles, so R DA R=0; C=D0|R is constant invertible. This explains the exact discarded-row syzygy without asserting it automatically generalizes.",
+      "rank_ge4_gap": "R DA R is nonzero. Need prove appropriate-parity complement injectivity, or show B kills its kernel, or establish a valid coercive identity. Full Kostant T injectivity alone does not imply C injectivity. This is the precise substantive gap."
+    },
+    "discarded_rows": "Root Q3 identity R_discarded=E_gamma Q_empty+F_alpha Q_alpha_gamma-F_beta Q_beta_gamma is an actual U(gl3) left-row-module factorization. Proposed higher-rank analogue: R DA P=L Q on odd harmonics, for explicitly constructed matrix L over U(glk), possibly after permitted positive weight denominators. Ordinary BGG splitting only supplies corrected-lift versions, so this remains a target requiring direct proof or PBW certificate.",
+    "largest_value_split": {
+      "sound_structure": "Partition S_k by position t of largest value k. Internal moves s<k yield lower-rank Q on remaining rows, fixed removed-row weight lambda_t+k-t, modified dominant weight lambda_tprime=(lambda1,...,lambda_(t-1),lambda_(t+1)-1,...,lambda_k-1). Exterior parity shifts by k-t. Cross blocks swap k,k-1 wherever next-largest sits and can jump to ANY removed-row position.",
+      "branching": "On irreducible L_nu, if lower-rank Q theorem holds, each internal highest-weight kernel has dimension<=1 by GLk->GL(k-1) multiplicity-free branching. It occurs iff nu_i>=lambda_i>=nu_(i+1) for i<t and nu_i>=lambda_(i+1)-1>=nu_(i+1) for i>=t.",
+      "root_refinement": "Root checked that admissible positions are at most2 and adjacent: two positions separated by>=2 force contradictory inequalities at lambda_(t+1). For nu!=lambda admitted positions come in an adjacent pair; for nu=lambda only t=k remains. This is a branching fact, not full Q injectivity.",
+      "essential_qualification": "A residual on those <=2 lines is obtained near formal cross-coupling epsilon=0, where internal complement inverses persist. At epsilon=1, cross interactions may alter/singularize complement pivots. Need no-spectral-crossing/complement invertibility and residual determinant, not just lower-rank induction. No triangular-by-t assertion is valid."
+    },
+    "next_tests": "Compute complement block C rather than only Q in small irreducibles; search for a root-triple-based positive identity on its even kernel. For PBW row-generation tests, preserve actual compact adjoints, fixed trivial harmonic projector, and allowed weight denominators. A certificate matching only corrected BGG maps is insufficient."
+  },
+  "c3_McKay_check": {
+    "primary": "Christian Ikenmeyer, On McKay propagation theorem for Foulkes conjecture, arXiv1509.04957v1, Theorems1.3/2.3, Sections3-5 proof",
+    "url": "https://arxiv.org/pdf/1509.04957",
+    "local_pdf": "/tmp/lts-next-problem-20261130/mckay-propagation.pdf",
+    "read_scope": "Entire statement and factor proof Sections3-5, not the routine Section6 verification.",
+    "exact_statement": "If canonical Psi_(a×(b-1)) is injective, then canonical Psi_(a×c) is injective for every c>=b.",
+    "reason_not_applicable": "Positive c3 multiplicity inequalities do not prove canonical-map injectivity, and do not provide injectivity on every irreducible source needed by the left-factor induction. Fixed dim3 version would still need actual full GL3 canonical injection, not just third-row3 comparison.",
+    "familywise_requirement": "The left factor splits by chosen tensor positions Q; restricting to a target partition uses branching to smaller partitions after removing a boxes. A theorem restricted to last part3 is not closed under those removals. One would need compatible canonical injectivity for every resulting branch shape, plus the appropriate seed. No such supplier established.",
+    "fifth_case_correction": "The exact source says one canonical seed Psi_(5×6) injective suffices. Recollection that coefficient inequalities were checked only b6..9 is not the propagation hypothesis here.",
+    "Brion_limit": "Brion eventual results do not assert threshold2a-1 in the primary sources accessed in this round. A later2026 manuscript claims canonical surjectivity for b>=a(a-1), but was not independently audited and, even accepted, leaves the variable-a band 2a-1<=b<a(a-1). No closure of remaining c3 odd-gap range follows.",
+    "current_c3_agent_boundary": "Sibling/root now supply even gaps and odd gaps d<=a-2 via Reiner-Stanton hook quotients. Remaining odd d>=a-1 is not closed by the checked McKay theorem. This report does not independently audit sibling new hook application."
+  },
+  "source_wording_defects_noted": [
+    {
+      "source": "Afentoulidis-Almpanis arXiv2209.12033v1 PDFp6",
+      "exact_passage": "there is a Hermitian form ... operator gamma(X) is self-adjoint for every X in q",
+      "issue": "Literal complex-linear reading needs a real-form qualification: gamma(iX)=i gamma(X), so nonzero gamma(X) and gamma(iX) cannot both be self-adjoint. Compact-real-form adjoints are the intended framework; do not repeat literal all-complex-X wording. This does not refute the theorems using the correct adjoint convention."
+    },
+    {
+      "source": "Same Theorem3.8 proof PDFp13",
+      "exact_passage": "suppose (V tensor S)_mu intersects ker D_cubic nontrivially, i.e. there is index i with eigenvalue D^t equal0",
+      "issue": "Displayed kernel assumption should be ker D^t to begin the claimed inclusion; the following argument and conclusion use that intended premise. This is a proof wording typo, not a counterexample to Theorem3.8."
+    }
+  ],
+  "uncertainties": "No exact bare-compression theorem was found in these primary texts; this is bounded evidence only. Extremal-projector/Mickelsson scalar-residual formulas remain a possible route, not a cited supplier. Generic matrix rank or global maximum matching remains insufficient as the intended positive rule."
+}

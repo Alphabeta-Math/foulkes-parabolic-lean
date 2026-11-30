@@ -1,0 +1,107 @@
+{
+  "route": "Singleton straightening, finite overflow, and block-type/Specht filtration of the actual depth quotient",
+  "full_target": "Uniform useful positive m_lambda(a,b) for every a,b>3 and every partition lambda of ab, without arbitrary rank, maximum matching, or Euler-alternating surrogate counts.",
+  "status": "Full target unresolved. Proved explicit uniform straightening before overflow and a precise counterexample to naive leading-overflow filtrations.",
+  "complete_english_solution": false,
+  "formalization_performed": false,
+  "input_dependencies": [
+    "/tmp/foulkes-actual-depth-quotient-route.json: exact actual-simple depth bridge and bounded insertion presentation, with complete local English proofs",
+    "Bowman–Paget I published Theorem 6.1 and Definitions 7.5/7.8, Proposition 7.9, equation (7.1), Theorem 7.11",
+    "Bowman–Paget–Wildon II published Proposition 6.1, Theorem 5.1, Definition 8.4, Corollary 8.7 and the stable-versus-actual distinction in Theorem C"
+  ],
+  "normalization_reconciliation": {
+    "statement": "Exact orbit-SUM x basis and coarse-incidence/diagram d basis must be distinguished.",
+    "identity": "After inner-repeat classes are killed, d_rho=sum_(pi coarsens rho) x_pi. Thus x_rho=sum_(pi coarsens rho) mu(rho,pi)d_pi, with ordinary partition-lattice Moebius coefficients in this change of basis.",
+    "r5_check": "For no-singleton types, t=x_(5)=d_(5) and u_pi=x_pi=d_pi-d_(5) for pi of type(3,2). The all-singleton orbit has x_discrete=24d_(5)-2 sum_(32)d_pi=4t-2 sum_(32)u_pi. The coefficient 24 is correct in DIAGRAM basis and 4 is correct in ORBIT-SUM basis. They are the same identity, since there are ten type(3,2) partitions.",
+    "r4_check": "Similarly x_discrete=-6d_(4)+sum_(22)d_pi=-3x_(4)+sum_(22)x_pi, since the three d_(22) each equal x_(22)+x_(4).",
+    "coordination": "Parabolic-route agent explicitly agreed that its T basis is d. Both formulas are preserved, with no mathematical repair required. No source defect is attributed to this convention difference."
+  },
+  "new_uniform_straightening_lemma": {
+    "statement": "In the unbounded insertion quotient, let rho have original nonsingleton blocks A_1,...,A_m and a set of original singleton vertices. Expand its exact orbit-SUM class x_rho in the no-singleton orbit-SUM basis x_pi. The coefficient c(rho,pi) is zero unless pi coarsens rho and no block of pi contains two of the A_j. Otherwise it is the product over final pi-blocks B of: (-1)^k if B contains one A_j and k original singleton vertices; or (-1)^(s-1)*(s-1) if B consists entirely of s>=2 original singleton vertices.",
+    "numbered_proof": [
+      "1. If rho has no singleton blocks, this coefficient formula gives precisely the identity basis vector: a final block cannot merge distinct original A_j, and there are no singleton vertices to move. Thus c(rho,pi)=1 when pi=rho and 0 otherwise.",
+      "2. Choose ANY singleton vertex i of rho. The insertion relation rewrites x_rho as minus the sum of x_(rho with i merged into another block). The number of blocks decreases by one, so repeated rewriting terminates.",
+      "3. Fix a no-singleton final pi. If pi fails to coarsen rho, no rewriting term can reach it. If pi merges two original nonsingleton blocks, no rewriting term can reach it either: the rewriting only merges a singleton into another block, never two nonsingleton blocks.",
+      "4. Suppose the final block B containing i contains an original nonsingleton A_j and k original singleton vertices including i. For a first merge to contribute to pi, i must merge directly into A_j. If it first merged with another singleton, it would create a second nonsingleton block that could never merge with A_j. Thus there is exactly one contributing first merge, and the outer minus sign times (-1)^(k-1) gives (-1)^k.",
+      "5. Suppose B contains only s>=2 original singleton vertices. The first merge of i must choose one of its s-1 partners in B. The newly formed pair is now an original nonsingleton for the smaller recursive problem, and the other s-2 singleton vertices attach to it with coefficient (-1)^(s-2). The recursion's minus sign gives (s-1)*(-1)^(s-1).",
+      "6. Other final blocks are unchanged by the selected first merge, so their factors multiply. These cases prove the displayed formula by induction, independently of which singleton i was selected.",
+      "7. The formula therefore defines a symmetric retraction from the free span of all set-partitions onto the free span of no-singleton partitions; it annihilates every insertion relation because the recurrence holds for every distinguished singleton. Together with terminating rewriting, this proves spanning, independence and confluence of this no-singleton normal form in the UNBOUNDED quotient. It is not a confluence proof after imposing finite overflow."
+    ],
+    "scope_and_overlap": "This is a local derived closed form of the pre-overflow straightening map, consistent with the published stable quotient and Moebius change of basis. No worldwide novelty claim is made. Its coefficients are signed integers; it is not yet a positive multiplicity rule.",
+    "finite_inner_cap": "If rho already has an original block larger than a, every nonzero final term still has a block larger than a. Therefore the inner cap reduces simply to deleting all no-singleton basis partitions with block size>a. The difficult extra relations come from outer overflow, namely rho with more than b original blocks."
+  },
+  "explicit_all_parameter_relation_modules": {
+    "statement": "Let V_(a,r) be the direct sum of permutation modules on no-singleton partitions pi of [r] with every block size<=a. Let U_(a,b,r) be the span of the straightened x_rho with rho having more than b blocks and all original blocks<=a. Then the actual Q_r(a,b) equals V_(a,r)/U_(a,b,r). The displayed coefficient formula gives every map from an overflow orbit module to V_(a,r) explicitly.",
+    "strict_degree_reduction": "For a block-size type gamma=(1^m1 2^m2 ...), the source or target orbit module is Ind_(product_s S_s wr S_ms)^(S_r)1. By induction in stages it is induced from the product of Foulkes modules F_ms^s of total degrees s*ms<=r. For an original target lambda partitioning N, r=N-lambda_1<N. Thus EVERY such Foulkes factor has strictly smaller total degree than N. If a positive basis theorem for the quotient/images/intersections of these explicit relation maps were supplied, known lower-degree multiplicities together with Littlewood–Richardson would indeed give a genuine induction for the full target.",
+    "remaining_morphism_gap": "Knowing the decompositions of source and target modules from smaller-degree problems does not determine the image of these specific maps or the intersections of their images. The current construction therefore reduces the outstanding step to a family of explicit weighted incidence maps but does not compute the required quotient multiplicities. Replacing this gap by a rank calculation in each Specht component would violate the requested form of solution."
+  },
+  "precise_candidate_filtration_test": {
+    "candidate": "Filter V_(a,r) by number of blocks or by dominance of the sorted block-size partition, and assert that the associated-graded relation submodule is generated simply by the leading components of the original overflow generators (and their S_r translates).",
+    "verdict": "false for both natural orientations already at a=b=4,r=7",
+    "setup": "After deleting inner-overflow blocks at a=4, the only no-singleton types at r=7 are (4,3), with 35 generators, and (3,2,2), with 105 generators. Write A for the sum of the 35 orbit-SUM generators of type(4,3), and B for the sum of the 105 orbit-SUM generators of type(3,2,2). These are nonzero independent vectors in different permutation summands of V_(4,7).",
+    "two_exact_relations": [
+      {
+        "name": "R_31111",
+        "definition": "Sum x_rho over all 35 partitions rho of type(3,1,1,1,1), followed by inner-cap straightening.",
+        "identity": "R_31111=-11 A+B.",
+        "coefficient_proof": "For a fixed final type(4,3) partition, its original three-block is either one of the four 3-subsets of the four-block, each with coefficient (-1)*2=-2, or the final three-block itself, with coefficient -3 from the pure four-singleton block. Total -8-3=-11. For a final type(3,2,2) partition the original three-block must be exactly its three-block; the two pure two-blocks contribute (-1)^2=1."
+      },
+      {
+        "name": "R_22111",
+        "definition": "Sum x_rho over all 105 partitions rho of type(2,2,1,1,1), followed by inner-cap straightening.",
+        "identity": "R_22111=-18 A+8B.",
+        "coefficient_proof": "For final type(4,3), the two original pairs lie in its two distinct blocks; there are binomial(4,2)*binomial(3,2)=18 choices, and three attached singletons contribute -1, giving -18. For final type(3,2,2), if both original pairs are the final two-blocks the pure three-block contributes 2. Otherwise choose one of three pairs inside the three-block and one of two final two-blocks; each of these six choices contributes (-1)*(-1)=1. Total 2+6=8."
+      }
+    ],
+    "hidden_relation": "Both parent types have five blocks, so both are forbidden at b=4 and the two displayed vectors lie in U_(4,4,7). Their combination 8R_31111-R_22111=-70A is a nonzero relation entirely in the LOWER block-number summand. Every original nonzero overflow generator has a nonzero type(3,2,2) leading component: the possible outer-overflow types are 31111, 22111, 211111 and 1111111, and each has an admissible coarsening of type322 with nonzero coefficient from the explicit formula. Therefore the span of their individual leading components lies entirely in the 322 summand and cannot contain A. The actual associated-graded relation module DOES contain A. The asserted leading-generator description is false.",
+    "dominance_orientation": "Type(4,3) strictly dominates type(3,2,2). If the more dominant component is taken as leading instead, the combination 18R_31111-11R_22111=-70B is a new relation in the other layer. Each original overflow generator has a nonzero type43 component as well. Hence the reverse block-type order has the same failure.",
+    "exact_limit_of_counterexample": "A block-type filtration of the quotient always exists because S_r preserves block type. This example does NOT disprove the existence of a refined Specht filtration. It disproves strictness of the naive filtered presentation and any claimed formula that ignores kernel syzygies or intersections between overflow relation modules. A complete James–Peel/Garnir system would have to generate these extra relations and control all subsequent ones."
+  },
+  "signed_permutation_obstruction": {
+    "parameters": "a=b=4,r=5",
+    "statement": "The actual depth quotient has trace -1 on a 5-cycle, so it is not even a signed permutation module.",
+    "proof": "The previous exact calculation gives Q_5(4,4)=C[{two-subsets of [5]}]/C*sum. A 5-cycle fixes no two-subset, so its trace on the permutation module is zero. Subtracting its trace one on the invariant line gives -1. If a basis were acted on by signed permutation matrices, an element of odd order five could have only +1 on each fixed basis vector: a -1 scalar would have fifth power -1. All nontrivial basis orbits have length five and contribute zero trace. Its trace would therefore be a nonnegative integer, contradiction.",
+    "Morse_limit": "This rules out an equivariant Morse construction whose surviving individual critical generators form a signed permutation basis concentrated in the surviving degree. It does not rule out critical Specht modules, critical blocks with non-monomial action, or a more elaborate equivariant complex."
+  },
+  "James_Peel_Garnir_primary_reading": [
+    {
+      "source": "Paget–Wildon, Minimal and maximal constituents of twisted Foulkes characters, inspected preprint copy",
+      "local_pdf": "/tmp/lts-next-problem-20261130/minimal.pdf",
+      "sha256": "2661a8fbe8a419fdd9ff9ab30a99ed0708635cb5bc1adf186f4173a1aca94977",
+      "actual_reading": "Theorems 1.3 and 1.4, §3.1 column-tabloid/Garnir presentation, and Proposition 5.2 with its closed-set-family hypothesis and the beginning of its involution proof.",
+      "applicable_content": "The Garnir presentation gives exact relations for a specified Specht module, and Proposition 5.2 verifies that certain constructed maps kill those Garnir relations. Their main theorem identifies MINIMAL or MAXIMAL constituents using minimal families.",
+      "boundary": "These statements do not give a basis of Hom spaces for arbitrary constituent shapes and do not identify the full overflow relation module above with a known Garnir kernel. Verifying that maps descend from a Specht module gives candidate embeddings, not an independent spanning and independence theorem for every multiplicity.",
+      "reading_limits": "Not a full article audit. The publisher version was not inspected."
+    },
+    {
+      "source": "Paget–Wildon, Generalized Foulkes modules and maximal and minimal constituents of plethysms of Schur functions",
+      "local_pdf": "/tmp/lts-next-problem-20261130/generalized.pdf",
+      "sha256": "4ebf64acc87aa08c449cd4d07d46aa80b99d55e06b6c6ee4bed8ed170288da6a",
+      "actual_reading": "Introduction scope and the remark following the proof of Proposition 6.6, around printed p.31, concerning the James–Peel filtration by skew Specht modules.",
+      "applicable_content": "The remark says the proof can use the James–Peel filtration of a Specht module to avoid assuming Pieri's rule; Pieri then follows. This is a replacement input in that particular argument.",
+      "boundary": "It is not a theorem that arbitrary finite Foulkes depth quotients have the desired explicit skew-Specht filtration. The original James–Peel paper was not independently read, so no broader theorem is imported from it here.",
+      "reading_limits": "Only the indicated passages were used; no all-parameter filtration supplier located."
+    }
+  ],
+  "consulted_literature_error_records": [
+    {
+      "status": "confirmed adjective/statement typo in inspected preprint, unrelated to the main constructive gap",
+      "source": "Paget–Wildon, Minimal and maximal constituents of twisted Foulkes characters, local minimal.pdf",
+      "locator": "§3.2, PDF p.7, printed p.6: 'By definition P(S^nu) affords the irreducible character phi_nu^(m^n)'.",
+      "evidence": "Rendered and visually verified the exact sentence. At m=n=2 and nu=(2), P(S^nu) is the permutation module on the three unordered pair partitions of four letters. Its fixed all-ones line is a proper nonzero submodule of this three-dimensional module, so the module and its character are not irreducible. The example satisfies the section's m,n in N and nu partitioning n.",
+      "correction": "Remove 'irreducible'; P(S^nu) affords the corresponding twisted/generalized Foulkes character, which is generally reducible.",
+      "affected": "This background sentence only. The paper's decomposition problem and minimal/maximal constituent theorems already concern a generally reducible module; no defect in those main results follows.",
+      "disposition": "Do not use the irreducibility adjective as a supplier. Attribute only to the inspected preprint, not an unread publisher version."
+    }
+  ],
+  "reproducibility": {
+    "code": "/tmp/foulkes-depth-straightening-coefficients.py",
+    "code_sha256": "8796103f75120d6e50a7df82ee5022538d1184dd5970b831b617b1e6e520c1dc",
+    "output": "/tmp/foulkes-depth-straightening-coefficients.json",
+    "output_sha256": "f61d3fbcecb09df2009ac8e2e69d290f5ff40d87ea39ed8db046c4557d83dba3",
+    "checks": "Compared the closed coefficient formula with terminating singleton recursion for EVERY partition at 1<=r<=7; exact r7 orbit-sum coefficients and nonzero leading components checked. No matrix ranks, generic elimination or matching computations.",
+    "proof_role": "Finite checks are corroboration; the general coefficient formula and r7 counterexample have complete local proofs above."
+  },
+  "exact_remaining_gap": "Find a full family of Specht-valued/Garnir straightening relations for U_(a,b,r) that is closed under leading-term cancellations and intersections, with a combinatorial basis of every associated-graded piece. Such a theorem would make the strictly-smaller-degree wreath-module induction into a positive recursion. The r7 example proves that the original overflow leading pieces alone are insufficient; no complete higher-intersection rule or positive recurrence has been established.",
+  "operational_limits": "No new agents, Lean work, publication, frozen-file edits or workflow transitions. Read-only primary-source review and /tmp artifacts only. No full-target or worldwide-novelty claim."
+}

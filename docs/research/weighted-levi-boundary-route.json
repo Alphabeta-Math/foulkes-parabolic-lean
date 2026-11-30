@@ -1,0 +1,342 @@
+{
+  "target": "Denominator-weighted Levi coupling in the actual GL4 compressed-Q Schur coefficient, as a local step toward the full Foulkes target. The full uniform positive multiplicity rule remains unresolved.",
+  "disposition": {
+    "same_phase_claim": "False in general, already false in the minimum-last-row case. Orthogonal channel projectors make the relative channel signs intrinsic up to one global source/target phase.",
+    "minimum_last_row": "Closed: a complete reviewed vector identity multiplies the unweighted overlap by a strictly positive rational scalar, and a separately reviewed harmonic argument proves the unweighted overlap nonzero.",
+    "higher_last_row": "Not proved. Exact lower-layer/fusion/Gram identities are recorded below without inferring positivity or scalar closure.",
+    "general_rank_resolvent": "A complete draft cofactor proof gives a reusable Levi-highest characteristic-matrix resolvent in every rank. This is classical characteristic/Wigner material, not a full higher-rank Q-inverse formula or a novelty claim."
+  },
+  "reviewed_GL4_theorem": {
+    "hypotheses": "V=L_nu irreducible polynomial GL4 module withcompact Hermitian metric. lambda dominant integral, |lambda|=|nu|, lambda3=nu3+1. v0 nonzero ofweight(lambda0+3,lambda1-1,lambda2-1,nu3), highestforLevirows1,2,3. Optionalv1 ishighestforrows0,2,3 ofweight(lambda0,lambda1+2,lambda2-1,nu3). All indices zero based,F01=E10.",
+    "definitions": "gamma=(nu0,nu1,nu2), eta=(lambda0,lambda1,lambda2), rho3=(1,0,-1), c(omega)=sum_i omega_i(omega_i+2rho_i), T=(c(gamma)-c(eta)+3)/2, beta_j=gamma_j+2-j. C_L=(Cas012-c(eta))/2 onrow3=nu3+1.",
+    "vector_identity": "E13 C_L^-1 F01^2 E30 v0 = A F01^3 v0, where A=(T-nu3)(T-lambda2)/product_(j0..2)(T-beta_j)>0.",
+    "positivity": "Source admission impliesgamma0>=lambda0+3>=gamma1+4 andgamma1>=lambda2-1>=gamma2. Everylegalnextprefixgamma-e_j dominatesxi=(lambda0+2,lambda1-1,lambda2-1), whichstrictlydominateseta. ThusC_L ispositive ontheWHOLEnextrowlayer andT>beta0>beta1>beta2. Numeratorsarealsopositive.",
+    "proof_core": [
+      "Minimumrow3spaceW is theuniqueL_gamma byinterlacing andtotaldegree. DefineactualprefixintertwinerR:W tensor dualC3->nextrowlayer byR(w tensor e^j)=E3j w. SinceEi3 killsW, R*R=mathcalE-nu3I, where mathcalE_ij=Eij.",
+      "Thedual tensorCasimir is c(gamma)+3-2mathcalE. DualPieri givescharacteristicrootsbeta_j andC_L R=R(T-mathcalE). Therefore R*C_L^-1R=(T-nu3)(T-mathcalE)^-1-I.",
+      "Thecubiccharacteristicidentitygivesquadraticresolventadjugate. Onv0, (mathcalE^2)10=(alpha0+alpha1+2)F01 becauseE12v0=0 and[E12,E20]=E10. Its offdiagonalnumerator isT-lambda2. FinallyF01 commuteswithE13,E30 andC_L."
+    ],
+    "degeneracies": "Allthreeformaldenominatorsarepositive, evenabsentchannels. Ifgamma1=gamma2, themiddlePierirow isabsent andlambda2=gamma1+1=beta1 cancelsitsfactor. Ifgamma2=nu3, thelastrationalPierirowiskilledbyR andT-nu3 cancelsT-beta2. Both cancellationscanoccur; thenA=1/(T-beta0). Negative-last rows indualPieri mustnotbedroppedmerelyforbeingnonpolynomialrationalmodules.",
+    "proof_file": "/tmp/foulkes-k4-minimal-row-weighted-proof.tex",
+    "sha256": "04ddd98a785e0af4f116cdad1ea83b7e9d5b7266087a72bd85ddcead7f551e5b",
+    "independent_review": "Reviewer1 accepted the exact proof andalltype/order/sign/positivity/degeneracy bridges in /tmp/foulkes-gl3-overlap-english-review-1.json, separate_weighted_GL4_review. Literatureagent independentlyreconstructed R*R/tensorCasimir/adjugate andverified6GT cases includingmissingchannels; globalagent checkedagainstactualQ3 inverse."
+  },
+  "reviewed_GL3_unweighted_overlap": {
+    "scope": "All dominant integral GL3 highestweightsgamma andadmissiblenonnegative rootpowerh between a rows1,2 highestline and a rows0,2 highestline sharingrow2weightc. Inparticularit applieswithh=3 insideW_gamma tothereviewedGL4minimum-rowcase.",
+    "parameters": "p=g0-g1,q=g1-g2, sourceLeviweight(b,c), targetLeviweight(d,c), a=|gamma|-b-c,h=a-d>=0. Interlacingg0>=b,d>=g1>=c>=g2. Seti=b-g1,ell=g1-c,B=c-g2,A=g0-b,j=d-g1=A-B-h.",
+    "formula": "In explicitstandard/dualpolynomialphases, <P m1,F01^h P m0>=(-1)^B A!(p-j)! B!ell!/(p+q+1)fallingB !=0.",
+    "proof_core": "RealizeLgamma asdet^g1 timesharmonicCartancomponentkerDelta inSym^pC3 tensorSym^q(C3)*. LetK=sum x_i y_i,Delta=K*. Thefiniteorthogonalprojection isP=sum_t (-1)^t K^t Delta^t/[t!(p+q+1)fallingt]. Usem0=x0^A x1^i y0^B y2^ell andm1=x0^j x1^(p-j)y1^B y2^ell. Thefirst isE12-highest andthesecondE02-highest. In<m1,P F^hm0>, moveK^t toDelta^t onm1. Onlyt=B canremoveally0 onthefirstderivativeandally1 onthesecond, soonlyonepositive-magnitudetermsurvives. Simplifyingfactorials gives theformula. Hodgey1=-y02 changes thetargetphase by(-1)^B andgivesroot-positive-wedgeformula.",
+    "proof_file": "/tmp/foulkes-gl3-unweighted-overlap-independent.tex",
+    "sha256": "aa7c389ed0803e6c4740643fca92ade1fdabf62a69e461a0910046a3ee6d3fbf",
+    "independent_review": "Reviewer1 accepted this exact dominant-integral repaired text; twoEnglishreviewers separately acceptedrootsequivalentwedge-variableproof atenglish/gl3-branching-overlap.tex. NoLeanorfull-targetacceptanceisclaimed.",
+    "consequence": "Withactualnonzeroadmittedv1, U=<v1,F01^3v0> is nonzero. TheweightedSchurcoefficientA*U isthereforenonzero inallminimum-rowcases. Itsphaseis theglobal source/targetphase, notaseparatelychosensignforeachPieri channel."
+  },
+  "closed_boundary_channel_formula": {
+    "statement": "For kappa_j=gamma-e_j, theactualorthogonalchannelamplitude is a_j=c_j U with c_j=(beta_j-nu3)(beta_j-lambda2)/product_(l!=j)(beta_j-beta_l). IfachannelisabsentorRkillsit,thisformulaautomaticallygiveszero.",
+    "proof": "Thegeneral spectralparameterresolvent has[(t-mathcalE)^-1]10v0=(t-lambda2)/product_l(t-beta_l)*F01v0. Itsresidueatbeta_jistheprojectorP_j(mathcalE)10. IntertwiningR andtheGramscalarbeta_j-nu3 gives thedisplayed channelvectorformula; applyF01^2 andpairwithv1. Thisispolynomialspectralprojectorinterpolation, notananalyticlimitingassumption.",
+    "signs": "Underadmission,c0>0,c1<=0,c2<=0. Indeedlambda2<=beta1,lambda2>=beta2+1,nu3<=beta2, andtheVandermondendenominatorshavesigns+,-,+. Genericallyallthreearenonzero, refutingall-same-phase. Theirsumis1; ordinarypartialfractionsgive sum_j c_j/(T-beta_j)=A.",
+    "independent_review": "Reviewer1 explicitlycheckedthisresiduecorollary andsamplecoefficients bymessage; itisaseparatecorollaryoutsidetheacceptedTeXhash.",
+    "counterexample": "nu=(10,4,2,0),lambda=(6,5,4,1),U=31360 underlitGTnormalization. beta=(12,5,2),T=29. Channelsgamma-e0,gamma-e1,gamma-e2havec=(48/35,-5/21,-2/15), hencea=(43008,-22400/3,-12544/3). Actualc_L=(17,24,27), andsum a/c_L=2842000/1377. TheratioA=725/11016 isstrictlypositive despite mixedchannels. Earlier exploratory14,21,24 denominatorvalueswerecorrectedbeforethisproof; theyarenotused."
+  },
+  "all_rank_characteristic_resolvent_draft": {
+    "hypotheses": "W=Lgamma rationalGLn,n>=2,v highestforLevirows1..n-1 ofinterlacingtype mu, beta_j=gamma_j+n-1-j,a_i=mu_i+n-i,t>beta0.",
+    "identities": "[(t-mathcalE)^-1]00v=product_(i1..n-1)(t-a_i)/product_(j0..n-1)(t-beta_j)*v. The10entry isproduct_(i2..n-1)(t-a_i)/product_j(t-beta_j)*E10v.",
+    "proof_core": [
+      "RestrictmathcalEtothefiniteLevi-highestmultiplicityspaceAofweightmu inW tensorD. OrthogonallysplitA=C(v e0) direct_sumB, whereB usesauxiliarye1..en-1. FullmathcalEeigenvaluesarebeta_j forPieri gamma-e_j containingmu; compressedoperatoronB isLevi characteristicmatrix witheigena_i forbranchesmu+e_i interlacinggamma.",
+      "Fullchannelj<n-1isabsentiffmu_(j+1)=gamma_j; thecorrespondingcompressedchanneli=j+1isabsentandhasmatchingroota_i=beta_j. Thelastfullrationalchannelalways exists. Ordinaryfinite-dimensionaldiagonalresolventcofactorthereforegivesthefirstratio, includingallformalabsentfactorcancellations.",
+      "Forw=(t-mathcalE)^-1(v e0), Levi-highestcovariancegivesE1j wj=w1 forj>=2,andE11w1=(mu1+1)w1. Therow1equationthenreads(t-a1)w1=E10w0, provingoffdiagonalratio. Interlacinga_i<=beta_(i-1)<=beta0 givesfactorpositivity."
+    ],
+    "file": "/tmp/foulkes-characteristic-resolvent-proof.tex",
+    "sha256": "8aed2a3b84d9fc8148db89474f6f7bd77f089d91983810e2a6eaab2aa1608aa3",
+    "status": "Complete localdraftargument supplied; fullnewfileindependentreviewnotyetboundhere. Theunderlyingprojectionformulaisclassical; literatureagentfoundmatchingIsaac-Werry-GouldarXiv1412.6852Section3.3. Noexactprimarysource readingofthatpaperisclaimedhere.",
+    "limit": "Doesnotidentifythegeneralhigher-rankcompressedQinversewithrootpower/Casimir,anddoesnotremovehigher-last-rowKterms."
+  },
+  "nonminimal_exact_structure": {
+    "R_identity": "ForW_d=V[E33=d], defineR_d:W_d tensorD->W_(d+1) byE3j. ThenR_d*R_d=mathcalE-dI+K_d, (K_d)ij=E3jEi3. Thepositive/minimum-layerGramidentitycannotbeusedwithoutthisterm.",
+    "fusion": "WithRprev:W_(d-1) tensorD->W_d, K_d=(Rprev tensorI_D)(I tensorFLIP_(D,D))(Rprev* tensorI_D). Thisexactidentityfollowsoneinputw tensor e_j->sum_i Ei3w tensor e_i tensor e_j->sum_i E3jEi3w tensor e_i. FLIP hasbothsigns, so nopositivityis inferred.",
+    "rankone_target_channels": "Eachtargetprefixkappa inW_(d+1) receivesatmost3sourceprefixgamma=kappa+e_j, bydualPieriandmultiplicity-freeGL4branching. OnthissmallmultiplicityspaceR_kappaisrankone; R_dR_d* onLkappaisthescalar A_kappa=(c4(nu)-c3(kappa)-u^2-|nu|+4u)/2, u=d+1. ThisfollowsbyexpandingCas4=Cas3+u^2+2sum_iE3iEi3+|nu|-4u. Itispositiveforu>nu3: ifallEi3killedaprefixhighestvector,itwouldbeaglobalGL4highestvectorandhaverow3nu3.",
+    "positive_Gram_resolvent": "Forfixeduandeta puttau=(c4(nu)-u^2-|nu|+4u-c3(eta))/2. OnW_u,C_next=tauI-R_dR_d*. ThereforeR_d*C_next^-1R_d=R_d*R_d(tauI-R_d*R_d)^-1 onspectralweightswherethegapsarepositive. ThisavoidsillegallycommutingsourceprefixCasimirthroughK. PositivityofthisGramresolventas anoperator doesnotproveanoffdiagonalmatrixelementpositive.",
+    "boundary_support": "Onv0 tensor e0, K_dhas onlyauxiliaryrow0, involvingE30E03v0; ontargetv1 tensor e1, onlyrow1involvesE31E13v1. Thecrossraisingvectorslieonelast-rowlayerlower andremainhighestfortheirrespectiveLevis. GloballyK_d isnotrankone.",
+    "remaining_gap": "Needphase-coherentfusion/recouplingoraclosedGreen-kernelformulaforactualbranchvectors. Mixedsource-layerandtarget-channelamplitudespreclude simplysummingpositiveboundaryfactors. Nofullnonminimalnonvanishingclaim."
+  },
+  "sources_and_limits": [
+    {
+      "source": "Molev, Gelfand-Tsetlin bases for classical Lie algebras, arXivmath/0211289v2",
+      "local_pdf": "/tmp/lts-next-problem-20261130/molev-gt.pdf",
+      "coverage": "ReadSection2.4equations2.30-2.33, dualPieri,Casimircharacteristicroots,andWignerprojectiondiscussion; readrelatedMickelsson/quantumminorpassageswhilelookingforfusion. Exactcharacteristicmatrixformulaagreestotheproof. Notawholepaperaudit.",
+      "role": "Classicalcharidentity/branchingcontext; theweightedvectoridentityandharmoniccalculationarelocallyprovedandreviewed."
+    }
+  ],
+  "source_findings": [],
+  "novelty_and_full_scope": "No worldwidepriorityclaim. Thelocalminimum-rowweightedgapandGL3unweightedoverlapareclosed, butgeneralGL4layers,allranks,cancellationcompatibility,andintrinsicpositiveFoulkesobjectsremainunresolved. NoStep3,Leancompilation,publication,orsubmissionperformed.",
+  "reproducible_checks": {
+    "cases": [
+      {
+        "nu": [
+          7,
+          3,
+          1,
+          0
+        ],
+        "lambda_": [
+          4,
+          4,
+          2,
+          1
+        ],
+        "T": "17",
+        "beta": [
+          9,
+          4,
+          1
+        ],
+        "channel_coefficients": [
+          "63/40",
+          "-8/15",
+          "-1/24"
+        ],
+        "unweighted": "144",
+        "weighted": "2295/104",
+        "ratio": "255/1664",
+        "passed": true
+      },
+      {
+        "nu": [
+          8,
+          4,
+          1,
+          0
+        ],
+        "lambda_": [
+          5,
+          5,
+          2,
+          1
+        ],
+        "T": "19",
+        "beta": [
+          10,
+          5,
+          1
+        ],
+        "channel_coefficients": [
+          "16/9",
+          "-3/4",
+          "-1/36"
+        ],
+        "unweighted": "144",
+        "weighted": "1292/63",
+        "ratio": "323/2268",
+        "passed": true
+      },
+      {
+        "nu": [
+          9,
+          4,
+          2,
+          0
+        ],
+        "lambda_": [
+          6,
+          5,
+          3,
+          1
+        ],
+        "T": "21",
+        "beta": [
+          11,
+          5,
+          2
+        ],
+        "channel_coefficients": [
+          "44/27",
+          "-5/9",
+          "-2/27"
+        ],
+        "unweighted": "360",
+        "weighted": "1701/38",
+        "ratio": "189/1520",
+        "passed": true
+      },
+      {
+        "nu": [
+          7,
+          2,
+          2,
+          0
+        ],
+        "lambda_": [
+          4,
+          3,
+          3,
+          1
+        ],
+        "T": "17",
+        "beta": [
+          9,
+          3,
+          2
+        ],
+        "channel_coefficients": [
+          "9/7",
+          "0",
+          "-2/7"
+        ],
+        "unweighted": "360",
+        "weighted": "51",
+        "ratio": "17/120",
+        "passed": true
+      },
+      {
+        "nu": [
+          6,
+          2,
+          0,
+          0
+        ],
+        "lambda_": [
+          3,
+          3,
+          1,
+          1
+        ],
+        "T": "16",
+        "beta": [
+          8,
+          3,
+          0
+        ],
+        "channel_coefficients": [
+          "7/5",
+          "-2/5",
+          "0"
+        ],
+        "unweighted": "144",
+        "weighted": "270/13",
+        "ratio": "15/104",
+        "passed": true
+      },
+      {
+        "nu": [
+          4,
+          0,
+          0,
+          0
+        ],
+        "lambda_": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "T": "12",
+        "beta": [
+          6,
+          1,
+          0
+        ],
+        "channel_coefficients": [
+          "1",
+          "0",
+          "0"
+        ],
+        "unweighted": "144",
+        "weighted": "24",
+        "ratio": "1/6",
+        "passed": true
+      },
+      {
+        "nu": [
+          10,
+          4,
+          2,
+          0
+        ],
+        "lambda_": [
+          6,
+          5,
+          4,
+          1
+        ],
+        "T": "29",
+        "beta": [
+          12,
+          5,
+          2
+        ],
+        "channel_coefficients": [
+          "48/35",
+          "-5/21",
+          "-2/15"
+        ],
+        "unweighted": "31360",
+        "weighted": "2842000/1377",
+        "ratio": "725/11016",
+        "passed": true
+      }
+    ],
+    "total_cases": 7,
+    "all_passed": true,
+    "input_hashes": [
+      {
+        "path": "/tmp/foulkes-k4-boundary-formula-independent-checks.json",
+        "sha256": "6f94b7e83045d16cc7b9373f5435e3990a9d07038f65d05b5c577acb04fe7975"
+      },
+      {
+        "path": "/tmp/foulkes-gt-channel-signs-results.json",
+        "sha256": "e304c1317653dbf3291c1a47ab766dd8c874ffebc36902a89ddfe022eaac4ab8"
+      }
+    ]
+  },
+  "provenance": [
+    {
+      "path": "/tmp/foulkes-k4-minimal-row-weighted-proof.tex",
+      "sha256": "04ddd98a785e0af4f116cdad1ea83b7e9d5b7266087a72bd85ddcead7f551e5b"
+    },
+    {
+      "path": "/tmp/foulkes-gl3-unweighted-overlap-independent.tex",
+      "sha256": "aa7c389ed0803e6c4740643fca92ade1fdabf62a69e461a0910046a3ee6d3fbf"
+    },
+    {
+      "path": "/tmp/foulkes-characteristic-resolvent-proof.tex",
+      "sha256": "8aed2a3b84d9fc8148db89474f6f7bd77f089d91983810e2a6eaab2aa1608aa3"
+    },
+    {
+      "path": "/tmp/foulkes-gl3-overlap-english-review-1.json",
+      "sha256": "7c878431ea17d31479137740b5b996328d16d01f47025f80b3c77792ad6f1229"
+    },
+    {
+      "path": "/tmp/foulkes-gl3-overlap-english-review-2.json",
+      "sha256": "b9b9c5efa57e3c20377a81af9a6566a6751e18e873d80192d1f492c37210961e"
+    },
+    {
+      "path": "/tmp/foulkes-k4-boundary-formula-independent-checks.json",
+      "sha256": "6f94b7e83045d16cc7b9373f5435e3990a9d07038f65d05b5c577acb04fe7975"
+    },
+    {
+      "path": "/tmp/foulkes-gt-channel-signs-results.json",
+      "sha256": "e304c1317653dbf3291c1a47ab766dd8c874ffebc36902a89ddfe022eaac4ab8"
+    },
+    {
+      "path": "/tmp/foulkes-gt-channel-signs.py",
+      "sha256": "902ff56cdd2d005ba4ee8c6e59d8590686f71560870f1faeeeedb660e8a00d15"
+    },
+    {
+      "path": "/tmp/foulkes-gt-coupling.py",
+      "sha256": "cdd149539da454d35e83510eb2403f32a076e25278c3b2b1eb6326160a063e9e"
+    },
+    {
+      "path": "/tmp/lts-next-problem-20261130/molev-gt.pdf",
+      "sha256": "0bc32869eef4d31c4700ed80b0feda574a737dee014ca5b59b68080c041391b8"
+    },
+    {
+      "path": "/tmp/foulkes-weighted-levi/check_closed_channels.py",
+      "sha256": "c6f068df80800f8ab4d3990136e2505e0a059c5b88833b7a9a185e6c8432b42b"
+    },
+    {
+      "path": "/tmp/foulkes-weighted-levi/closed-channel-results.json",
+      "sha256": "a94769883d9398e072c8bd457dea552512ba75ede1f13078363d2a7e870ed670"
+    }
+  ],
+  "replay": "python3 /tmp/foulkes-weighted-levi/check_closed_channels.py > /tmp/foulkes-weighted-levi/closed-channel-results.json"
+}

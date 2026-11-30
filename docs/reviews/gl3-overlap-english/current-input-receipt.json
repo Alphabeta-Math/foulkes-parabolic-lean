@@ -1,0 +1,9 @@
+{
+  "reviewScope": "Independent English mathematical proof reviews only; not native Step3 or Lean acceptance",
+  "acceptedTexSha256": "7426a470fcee6e3c026fe5d7c449133aa552fa2b4132ea02edbaae11d3d28e3e",
+  "currentTexSha256": "d7c5611eebd2a30cde1b78dfe0d5678738e24b4d5aae2eeb3cb3c0aa47df1196",
+  "currentPdfSha256": "e47f52c23faa58251dcbe4bd9b979441d62d3c85ff2e1b5cc973a455dd843265",
+  "onlySubsequentChange": "AI disclosure expanded to list actual proof development, review and drafting. Exact mathematical text unchanged; accepted source retained.",
+  "nativeStep3Running": false,
+  "fullProblemSolved": false
+}

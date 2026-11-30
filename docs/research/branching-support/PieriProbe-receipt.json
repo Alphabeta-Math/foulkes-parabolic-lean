@@ -1,0 +1,11 @@
+{
+  "status": "Exact imported declarations and standard-axiom checks passed; candidate endpoint connection not proved",
+  "lean": "leanprover/lean4:v4.36.0-rc2",
+  "mathlib": "048fffa1dbcd080d3058fab41d8c188168595c22",
+  "tauceti": "b2350004c40546f72a9ed4f47921b94b9517174e",
+  "files": {
+    "PieriProbe.lean": "74fc00f2a2f949f04161d12bd69abece9b1909f0bf3b899b77e2184c4c18f7ff",
+    "PieriProbe.log": "7dc8631f2547d50eca6ea55be4221c6e8c86d731e64841f008eba7b60d8047de",
+    "PIERI_CASIMIR_ROUTE.md": "b0c790634c9d48813a521b914283337953aec37feb6cf428fb14934316a03f23"
+  }
+}

@@ -1,0 +1,87 @@
+{
+  "status": "Independent exact multiset calculation agrees with the English note and reviewed Lean termIndices; no correction or proof credit",
+  "a": 4,
+  "b": 4,
+  "shape": [
+    11,
+    3,
+    2
+  ],
+  "termIndices_c_s": [
+    [
+      2,
+      3
+    ],
+    [
+      1,
+      4
+    ],
+    [
+      2,
+      2
+    ],
+    [
+      0,
+      4
+    ],
+    [
+      1,
+      2
+    ],
+    [
+      0,
+      3
+    ]
+  ],
+  "weights": [
+    [
+      11,
+      3,
+      2
+    ],
+    [
+      11,
+      4,
+      1
+    ],
+    [
+      12,
+      2,
+      2
+    ],
+    [
+      12,
+      4,
+      0
+    ],
+    [
+      13,
+      2,
+      1
+    ],
+    [
+      13,
+      3,
+      0
+    ]
+  ],
+  "counts": [
+    14,
+    10,
+    9,
+    5,
+    4,
+    3
+  ],
+  "alternatingSigns": [
+    1,
+    -1,
+    -1,
+    1,
+    1,
+    -1
+  ],
+  "alternatingSum": 1,
+  "objectsEnumerated": 3060,
+  "method": "All multisets of four degree-four nonnegative triples; no character or signed-formula result assumed for the raw weight counts."
+}

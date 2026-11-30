@@ -1,0 +1,10 @@
+{
+  "id": "VandermondeIdentity",
+  "workspace": "/home/lazyinspirit/Projects/foulkes-parabolic-lean/formalization-branching",
+  "lean": "leanprover/lean4:v4.36.0-rc2",
+  "mathlib": "048fffa1dbcd080d3058fab41d8c188168595c22",
+  "imports": [
+    "Mathlib.Data.Nat.Choose.Vandermonde"
+  ],
+  "proof": "by\n  intro m n k\n  simpa only [Finset.Nat.sum_antidiagonal_eq_sum_range_succ_mk] using Nat.add_choose_eq m n k"
+}

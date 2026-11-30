@@ -1,0 +1,145 @@
+{
+  "status": "no-defensible-full-positive-path",
+  "scope": "Ten-minute source/proof-mechanism pass; no nativeStep3, no agents, no new numerical tests, no publication",
+  "time_limit": {
+    "authorized_start_UTC": "2026-11-29 22:48:54",
+    "deadline_UTC": "2026-11-29 22:58:54",
+    "requested_delivery_before_UTC": "2026-11-29 22:57:45"
+  },
+  "full_target": "Uniform explicit positive Specht multiplicity objects for F_b^a=Ind_(S_a wr S_b)^(S_ab)1 for arbitrarya,b>3; remains unresolved.",
+  "sources": [
+    {
+      "id": "PPS",
+      "citation": "Pak\u2013Panova\u2013Swanson, A combinatorial interpretation for certain plethysm and Kronecker coefficients",
+      "version": "arXiv2511.02312v3,27Jul2026; PDFdated28Jul2026",
+      "url": "https://arxiv.org/pdf/2511.02312v3",
+      "local": "/tmp/lts-next-problem-20261130/two-row.pdf",
+      "sha256": "613040c2ec259527bfe4b45e5b8f67fbd4a12b468fefc1428b38ebafa0a3f360",
+      "read_extent": "Re-readTheorems1.1\u20131.2,Lemma1.3andproofsetupPDFpp1\u20133;KOHDefinition3.2,Remark3.3,Proposition3.4p6;Lemma4.1proofandLemma4.2p9;markedtreeTheorem4.5p10;Theorem5.2p11. PreviouslyreadGOSconfigurationconstruction; notreauditedallKR/GOSexternalproofsthispass.",
+      "exact_scope": "Theorem1.2 givesmarkedGOStreesforANYouter\u00b5,inner(k),butOUTPUT\u03bb=(k|\u00b5|\u2212r,r) only. Theorem5.2 assumes0\u2264r\u2264k|\u00b5|/2. Lemma4.1/4.2 fusesFIRSTsuccessivedifferencesofsymmetricunimodalONE-VARIABLEpolynomials, beforethecommoncenter.",
+      "mechanism": "Expandthecharacterasashiftedsumofproductsq-integerswithCOMMONCENTER; qintegerfusiongivestreeleafmarksandpositivefirstdifferences.",
+      "audit": "No new defect found in re-readv3passages. NonleafKOHconditionb\u22652isexplicitlypresent; useexactv3definitionratherthanearliergeneratedomissions."
+    },
+    {
+      "id": "BPI",
+      "citation": "Bowman\u2013Paget, The partition algebra and the plethysm coefficients I: stability and Foulkes conjecture, J.Algebra655(2024)110\u2013138",
+      "version": "PublishedjournalPDF fromWhiteRose",
+      "url": "https://eprints.whiterose.ac.uk/id/eprint/202731/",
+      "local": "/tmp/foulkes-diagram-bpi.pdf",
+      "sha256": "c26ce52c02ce051e15296eeb24096ac15dcfd76e6db7a425fe52d6fd5805c3c5",
+      "read_extent": "Re-readTheoremA/Bintro,Theorem6.1proof,depthquotientDefinition7.8,Theorem7.11andTheorem8.1proof. Notfull30-pagejournalproofauditedthispass.",
+      "exact_scope": "Theorem6.1 canonicaldiagrammodule\u2192actualFoulkestensorsurjectionisinjectiveIFFm,n\u2265r. Theorem8.1 computesactualp((n),(m),\u03ba[mn])bythestabledepthquotientONLYwhenm,n\u2265|\u03ba|=r.",
+      "mechanism": "Stablemodulefiltration; depthquotientisSn-permutationmoduleonno-singletonsetpartitionsofr; decomposebyblocktypeintoproductsofsmallerFoulkesmodules. Finiteparametermoduleisquotientbykernel\u0398; no unconditionalclaimthatthestablefiltrationdescendswiththesamefactors."
+    },
+    {
+      "id": "BPW",
+      "citation": "Bowman\u2013Paget\u2013Wildon, The partition algebra and the plethysm coefficients II: Ramified plethysm",
+      "version": "arXiv2311.02721v2,15Dec2024",
+      "url": "https://arxiv.org/pdf/2311.02721v2",
+      "local": "/tmp/lts-next-problem-20261130/ramified.pdf",
+      "sha256": "26edf81134b987e609d6ccfa72e10f07d59655985432e06fc03856974c130ca9",
+      "read_extent": "Re-readTheoremsA\u2013DintroPDFpp1\u20134,Theorem7.1andorbit-liftconstructionpp27\u201328,depth-standardfiltrationproofp33,Proposition10.11andRemark10.12pp46\u201347,Corollary11.3statementp51andproofpp52,Corollaries11.4\u201311.5pp52\u201353. No full54-pageproofauditthispass.",
+      "exact_scope": "Forinner(m),outer\u03b2[n],tail\u03basize r, TheoremA/C equalityrequiresm\u2265r\u2212|\u03b2|+[\u03b2nonempty] andn\u2265r+\u03b21. FororiginalFoulkes\u03b2empty,thisism,n\u2265r. GeneralTheoremBrecastsarbitrarycoefficientsasrestrictedSIMPLEmodulemultiplicity; TheoremDdecomposesSTANDARDmoduleandgivesonlyupperboundoutsideequalityrange.",
+      "mechanism": "Buildindependenttensororbit-liftmapsuntilcapacitybounds; thenstandardramifiedmoduleissimple. Outsideboundsunknownsimplehead/radicalreappears. Proposition10.11/Remark10.12stillcontainplethysmsandwreathinductionmultiplicitiesofsmallerdegrees, explicitlyacknowledgedafterProposition10.11."
+    }
+  ],
+  "attempts_and_closing_gaps": [
+    {
+      "route": "ExtendPPSpositivefusiontoeverySchurshape",
+      "actual_progress": "Thefusionmachinerycorrectlyhandlesknown2-rowandthelocallyprovedthird-row-twoGaussianproductfamily. ItalsocomputespositiveprincipalSU2branchingaggregates, butthatdoesnotseparateGL_kSchurtypes.",
+      "exact_information_loss_counterexample": "InGL3totaldegree24 (ownerparametersa4,b6), L_(12,6,6)=det^6\u2297Sym^6(C3) andL_(10,10,4)=det^10\u2297Sym^6((C3)*) aredistinctirreducibleswithIDENTICALprincipalSL2characters. UnderprincipalSL2,C3=Sym\u00b2(C2)isselfdual,anddetrestrictstrivially; bothrestrictionsareSym^6(Sym\u00b2(C2)). Thisisanalgebraicidentity,notatest.",
+      "closing_bridge": "Needamultiroot/Levi-compatiblepositiveSCDorbranchingfiltrationthatpreserveseachSchurlabelandcontrolsallrootintersections. OnevariableKOH/GOSmarkingaloneprovidesnosuchidentity. Thecounterexampleisfixed-rankinformationloss,notaclaimthatallotherusesofspecializationareimpossible."
+    },
+    {
+      "route": "ReplacefiniteFoulkesbythestablepositiveformula",
+      "exact_failure": "BPWCor11.3(iii), r5, givesinner4,outer5,\u03bb15,5 multiplicity1,whilethestablevalueis2. Elementarypartitioncheck: partitionsof5in4\u00d75rectangleareall7partitionsof5except(5),so6; partitionsof4allfit,so5; actualdifference1. Stablepartitionsof5withoutonesare(5),(3,2),giving2. Parametersa4,b5arewithintheownerregion.",
+      "closing_bridge": "NeedexplicitpositiveSpecht-valuedstraighteningofthefinite\u0398-kerneloractualsimplehead. Ignoringcapacityboundsisfalse;theoremstandard-modulefiltrationcannotbesubstitutedforactualsimplemodule."
+    },
+    {
+      "route": "Well-foundedpositiveinductiononsmallerplethysmsinstableformula",
+      "actual_progress": "Whenastablehypothesisholds,blocktypefactorshaveTOTALDEGREE\u2264r<ab, sotheformulagivesagenuineproper-degreepositiveREDUCTIONplusLR.",
+      "closing_bridge": "Thegeneratedsmallerfactorscanbeoutsideeachownstablerangeandcanincludeorientationinner3,arbitraryouter,notcoveredbyDentouter3theorem. No all-parameterstepfornonstableinputsissupplied. Stronginductioncannotassumethatmissingcaseaway."
+    },
+    {
+      "route": "Useboundedzetabasisandindividualboundary-leadingterms",
+      "existing_exact_obstruction": "Localartifact /tmp/foulkes-depth-filtration-addendum.json containsa=b4,r7: A=sumtype43T\u03c0, B=sumtype322T\u03c0; boundaryrelationsR31111=\u221214A+B andR22111=\u221242A+8B. Hence8R31111\u2212R22111=\u221270A and3R31111\u2212R22111=\u22125B. Individualleadingpiecesmissrelationintersectionsinbothblocknumberorientations. No newtestwasrun.",
+      "closing_bridge": "Needacompletesubmodule/straighteningbasisforALLboundaryrelationintersections,notjustthefirstboundarygeneratorleadingterms."
+    },
+    {
+      "route": "Promoteall-rankunweightedchanged-LevioverlaptonaturallyweightedQinjection",
+      "actual_progress": "TheunweightedoverlaptheoremisEnglish-reviewedandnonzeroinallranks; itcanbeusedasalocalprovedinput. Minimal-rowGL4weightedresolventhasapositivefactoridentity.",
+      "closing_bridge": "GeneralSchurcomplementcontainsoperator-valuedinversesandhigher-layerchannelcouplings. Nonzerounweightedoverlapdoesnotidentifytheweightedresidual. Existingmixed-signchannelcounterexample /tmp/foulkes-gt-channel-mixed-counterexample.json refutesthesimpleall-positive-channelshortcut. No exact literaturetheoremwasverifiedclosingthisgap."
+    }
+  ],
+  "strongest_partial_English_inputs_for_future_Lean": [
+    {
+      "result": "ExactFoulkesYoung-parabolicorbitsascolumn-multisetsandWeylalternantmultiplicityidentity",
+      "status": "Establishedclassicalmachinery, source-checked; usefulfoundationalbridgebutNOTapositiveopen-problemsolution.",
+      "limit": "Signedalternantmustnotbeadvertisedasfullpositivecount."
+    },
+    {
+      "result": "Wholethird-row-twofamily",
+      "statement": "Fora,b\u22654and2\u2264r\u2264floor((ab\u22122)/2), multiplicity\u03bb=(ab\u2212r\u22122,r,2) equals[q^(r\u22122)](1\u2212q)Gaussian(b\u22121,2)Gaussian(a+b\u22122,b), henceapositiveKOH/fusionmarked-objectcount.",
+      "status": "LocallycompleteEnglishproofalreadyreviewed; PPSfusionisanexactpublishedsupplier. UseapprovedfrozenEnglishforprecisemarkdefinitionsandbindings.",
+      "limit": "Nounconfirmednoveltyorfulluniformclaim."
+    },
+    {
+      "result": "All-rankunweightedchanged-Levihighest-lineoverlap",
+      "status": "FullindependentEnglishacceptanceatexact /tmp/foulkes-general-changed-levi-overlap.tex SHA256d168d9003b78612de79829b75402a3b83ecbb39d4f3cac0c6b4935c8d9920b96; detailedreview /tmp/foulkes-general-overlap-english-review-2.json.",
+      "mechanism": "Molevstepnorm\u2192SU2momentpolynomial\u2192finite-differenceproduct. Compactform,interlacing,andliteralW/Fnormalizationmustremainexplicit.",
+      "limit": "Unweightedlocaltheoremonly; no weightedgeneralQ/HallorfullSpechtcount."
+    },
+    {
+      "result": "Generalcharacteristicmatrixdiagonal/offdiagonalresolvent",
+      "status": "Exactknownprojectorformulaandindependentordinarycofactorproof /tmp/foulkes-general-diagonal-resolvent-proof-round8.md; sourceaudit /tmp/foulkes-general-resolvent-source-round8.json.",
+      "limit": "Knownlocallemma; actualhigher-rankQinverseidentificationnotproved."
+    },
+    {
+      "result": "Stableandboundedouterdepthbases",
+      "status": "BPI/BPWwithallboundsretained; boundedzetabasisforouterb\u2265rhasanexplicitlocalEnglishproofin /tmp/foulkes-depth-filtration-addendum.json.",
+      "limit": "Laterouterboundariesrequireadditionalrelations; do not extendthebasisunconditionally. Latestnewr=b+2agentproofwasnotindependentlyreviewedthispassandisnotbeingcertifiedhere."
+    }
+  ],
+  "new_consulted_source_defects": [
+    {
+      "source": "BPWarXiv2311.02721v2",
+      "locator": "PDFp52Cor11.3(i)prooffirstdisplay;visual /tmp/bpw-ramified-p52.png",
+      "status": "confirmedindexingtypo",
+      "printed_claim": "Targetplethysmpartitionis(mn\u2212b,b),whiletherighthandsidecountsT_rminusT_(r\u22121).",
+      "counterexample": "b0,r6,n6,m6satisfiesn\u2265r+b. Printedleftsidep((6),(6),(36,0))=1 (trivialconstituent). Printedrightsideispartition6minuspartition5=11\u22127=4; allpartitionsfit6\u00d76.",
+      "correction": "Replaceoutput(mn\u2212b,b)by(mn\u2212r,r). MainCor11.3statementalreadyhasr."
+    },
+    {
+      "source": "BPWarXiv2311.02721v2",
+      "locator": "PDFp52Cor11.3(ii)proof,cap-equalityphrase",
+      "status": "confirmedtypo",
+      "printed_claim": "MP_b^(r\u2212b)(r)=MP_b(r) inthesentenceaboutauniquemissingpair.",
+      "counterexample": "r5,b1:unrestrictedMP1(5)contains((5),empty); capm4excludesit. ThusMP1^4(5)\u2260MP1(5).",
+      "correction": "UnrestrictedsetequalsMP_b^(r\u2212b+1)(r),notthesmaller-capset."
+    },
+    {
+      "source": "BPWarXiv2311.02721v2",
+      "locator": "PDFp52Cor11.3(iii)proof,displayeduniquemissingpair",
+      "status": "confirmedcoordinate-order typo",
+      "printed_claim": "Missingpairis((r),empty)forb0.",
+      "counterexample": "Bydefinitionthefirstmarkedpartitionhaslengthb0,so((r),empty)haswrongfirstlength1. Forr5itdoesnotbelongtoMP0(5).",
+      "correction": "Thepairis(empty,(r)), whichhasemptyfirstpartitionandnosingletonsecondpartition."
+    },
+    {
+      "source": "BPWarXiv2311.02721v2",
+      "locator": "PDFp52Cor11.4proofirstplethysm",
+      "status": "confirmeddegree/index typo",
+      "printed_claim": "Innerpartition(r\u2212b)butoutputfirstpartm(r+b)\u2212r withfree m.",
+      "counterexample": "r5,b1andm5:outerpartition(5,1)size6,inner(4)size4,givingdegree24;printedoutput(25,5)hasdegree30. Thetermdoesnotformavalidplethysmcoefficient.",
+      "correction": "Replace m(r+b)by(r\u2212b)(r+b),asinthecorrectCor11.3(ii)statement."
+    }
+  ],
+  "retained_previous_source_defect_records": [
+    "/tmp/foulkes-literature-route.json",
+    "/tmp/foulkes-thirdrow-two-prior-art.json",
+    "/tmp/foulkes-novelty-resume.json",
+    "/tmp/foulkes-orbit-harmonics-route-round9.json",
+    "/tmp/foulkes-general-resolvent-source-round8.json"
+  ],
+  "conclusion": "No defensible complete positive proof path emerges from these actual literature mechanisms within the authorized pass. The closing finite-boundary/module-filtration and compatible-multiroot steps remain mathematical gaps. Preserve the complete reviewed partial English theorems for future formalization; do not startStep3orclaimthefulluniformgoalcomplete."
+}

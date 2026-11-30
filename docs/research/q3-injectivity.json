@@ -1,0 +1,91 @@
+{
+  "status": "Complete local English proof of compact-metric Q injectivity in k<=3; not a full positive combinatorial Specht rule. No Lean acceptance or worldwide novelty asserted.",
+  "theorem": {
+    "hypotheses": [
+      "V is a finite-dimensional polynomial GL(3,C) module.",
+      "V has a positive U(3)-invariant Hermitian form, so E_ij^dagger=E_ji.",
+      "lambda is a dominant integral GL(3) weight, lambda_0>=lambda_1>=lambda_2."
+    ],
+    "conclusion": "The compact-metric compressed Chevalley-Eilenberg action operator Q=P(d_action+d_action^dagger)P is injective from the odd to the even transitive-tournament spinor weight-lambda space."
+  },
+  "warning": "A positive U(3)-invariant form is not a GL(3,C)-invariant positive form. The theorem does not require a globally unitary GL(3,C) representation.",
+  "metric_correction": "Earlier /tmp/foulkes-global-ce-compression-round2.py used the Euclidean transpose in the raw orbit-monomial basis, a different metric. The new natural operator uses actual lowering E_ji. Full CE Hodge injectivity holds for either metric, but naturalness and the proof below concern the compact metric.",
+  "conventions": {
+    "rows": "0,1,2",
+    "roots": "alpha=(1,-1,0), beta=(0,1,-1), gamma=alpha+beta; ordered alpha,gamma,beta.",
+    "permutation_spinor": "For p in S3, eta_p is the ordered root wedge with root set S(p)={(i,j):i<j and p_i>p_j}. Its parity is inversion(p) mod2.",
+    "coefficient_weight": "V_(lambda+p-id), with id=(0,1,2).",
+    "exterior_sign": "Adding/removing root R contributes (-1)^(number of roots preceding R in S(p)); addition acts by E_ij, removal by E_ji.",
+    "projection": "P is orthogonal projection onto the transitive-tournament root wedges, the trivial-coefficient harmonic root-wedge basis.",
+    "odd_order": [
+      "102",
+      "021",
+      "210"
+    ],
+    "odd_weights": [
+      "lambda+alpha",
+      "lambda+beta",
+      "lambda+2gamma"
+    ],
+    "even_order": [
+      "012",
+      "120",
+      "201"
+    ],
+    "even_weights": [
+      "lambda",
+      "lambda+gamma+beta",
+      "lambda+alpha+gamma"
+    ]
+  },
+  "operator_matrix": [
+    [
+      "F_alpha",
+      "F_beta",
+      "0"
+    ],
+    [
+      "0",
+      "E_gamma",
+      "F_alpha"
+    ],
+    [
+      "-E_gamma",
+      "0",
+      "F_beta"
+    ]
+  ],
+  "complete_proof": [
+    "Suppose Q(x,y,z)=0. Thus F_alpha x+F_beta y=0, E_gamma y=-F_alpha z, and E_gamma x=F_beta z.",
+    "The matrix-unit commutators are [E_gamma,F_alpha]=-E_beta, [E_gamma,F_beta]=E_alpha, [F_alpha,F_beta]=-F_gamma, [F_gamma,F_beta]=0 and [F_beta,E_alpha]=0.",
+    "Apply E_gamma to F_alpha x+F_beta y=0 and use the next two kernel equations. The result is -F_gamma z-E_beta x+E_alpha y=0, or F_gamma z=E_alpha y-E_beta x.",
+    "Then F_gamma E_gamma x=F_gamma F_beta z=F_beta F_gamma z=F_beta(E_alpha y-E_beta x)=E_alpha F_beta y-F_beta E_beta x=-E_alpha F_alpha x-F_beta E_beta x.",
+    "Consequently (F_gamma E_gamma+E_alpha F_alpha+F_beta E_beta)x=0. Taking inner product with x gives ||E_gamma x||^2+||F_alpha x||^2+||E_beta x||^2=0, because E_r^dagger=F_r.",
+    "In particular F_alpha x=0. The H_alpha=[E_alpha,F_alpha] eigenvalue on x of weight lambda+alpha is lambda_0-lambda_1+2>0. The identity ||F_alpha x||^2=||E_alpha x||^2+(lambda_0-lambda_1+2)||x||^2 implies x=0.",
+    "The first kernel equation now gives F_beta y=0. On y the H_beta eigenvalue is lambda_1-lambda_2+2>0, hence y=0 by the same norm identity.",
+    "The second equation now gives F_alpha z=0. On z of weight lambda+2gamma the H_alpha eigenvalue is lambda_0-lambda_1+2>0, hence z=0. This proves injectivity."
+  ],
+  "k2_case": "The odd-to-even map is F_alpha:V_(lambda+alpha)->V_lambda; its source H_alpha weight is lambda_alpha+2>0, so the same norm identity proves injectivity. At k1 the odd space is zero.",
+  "hall_support_consequence": {
+    "statement": "For every a,b>=1, every partition lambda of ab with at most3 rows, and every subset S of negative determinant/orbit objects, the consecutive-value one-column unit-transfer graph satisfies |N(S)|>=|S|.",
+    "proof": [
+      "Set V=Sym^b(Sym^a C3), and use its unordered orbit-monomial basis. Such monomials are multisets M of b nonnegative degree-a column vectors c.",
+      "E_ij acts by replacing one c by c+e_i-e_j with coefficient n_c*c_j, where n_c is its multiplicity. E_ji acts analogously with coefficient n_c*c_i. Every eligible move has positive coefficient.",
+      "Between transitive root wedges, a root insertion/removal is possible exactly when it swaps consecutive permutation values; the corresponding action changes exactly one column by one unit. Every coefficient for a fixed root carries one exterior sign, so positive orbit coefficients do not cancel. Thus the matrix support is exactly the stated unit-root graph.",
+      "The proved Q injectivity implies every subset of odd-domain basis columns is linearly independent. Those columns lie in the span of their supporting positive rows N(S), which has dimension |N(S)|. Hence |N(S)|>=|S|."
+    ],
+    "limit": "This is a rigorous support-Hall theorem obtained by a positive-operator argument. It does not construct a combinatorial involution or intrinsic surviving objects; a generic maximum-matching definition is not presented as the target nice rule."
+  },
+  "sources": {
+    "local_derivation": "The proof is the explicit matrix-unit and positive-norm calculation above; no primary source is asserted to contain this exact compressed-Q theorem.",
+    "harmonic_spinor_identification": "Kostant, Lie Algebra Cohomology and the Generalized Borel-Weil Theorem, Annals74(1961), Theorem5.14, printed pp362-363, original scanned PDF /tmp/foulkes-global-kostant61.pdf. Those two pages were visually read; not a complete audit.",
+    "source_defects": "None identified in this primary-source reading."
+  },
+  "artifacts": [
+    {
+      "path": "/tmp/foulkes-compact-q-proof-round3.md",
+      "sha256": "740bec79c96ff5a2678009669eb247e96f48a0872d2785abf0bbe932bead23e0"
+    }
+  ],
+  "remaining_general_gap": "No proof or counterexample for compact Q injectivity in k>=4. Full CE injectivity does not imply compression; transitive-tournament blocks couple through nontransitive-spinor effects. No full uniform positive plethysm rule is established."
+}

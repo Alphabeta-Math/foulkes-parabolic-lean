@@ -1,0 +1,22 @@
+[
+  {
+    "file": "foulkes-q-complement-bound.py",
+    "sha256": "a167949ed31c11d750469d6144e8d5245726aa73ba54f9ea726ac36c9cce011b",
+    "provenance": "/tmp/foulkes-q-complement-bound.py"
+  },
+  {
+    "file": "foulkes-q-universal-rows.py",
+    "sha256": "cec933f7f2814908fb869b89c45af14513f55952119fdb1d316f06609024d621",
+    "provenance": "/tmp/foulkes-q-universal-rows.py"
+  },
+  {
+    "file": "foulkes-global-cancellation-round2.py",
+    "sha256": "467ef53e6bc1b8b65776f569c96a49c636bf8381e00b51584e90cfae940f0c0e",
+    "provenance": "/tmp/foulkes-global-cancellation-round2.py"
+  },
+  {
+    "file": "foulkes-q-complement-even-bound-counterexample-simple.json",
+    "sha256": "3654afa906d4b5d300359538079cad906f2bd7ee36a99f1bda4357762fa11704",
+    "provenance": "/tmp/foulkes-q-complement-even-bound-counterexample-simple.json"
+  }
+]

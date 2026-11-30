@@ -19,10 +19,10 @@
     },
     {
       "status": "confirmed",
-      "source": "Langley–Remmel, EJC11(2004)#R11 p2, displayed indicator definition and following basis/Frobenius assertions",
-      "exact_passage": "χ(A)={0 if A is true; 1 if A is false}.",
-      "claim": "Defines 1_λ(σ)=χ(σ∈C_λ), then asserts these form a basis and F(1_λ)=p_λ/z_λ with irreducible characters mapping to Schur functions.",
-      "counterexample": "For n=1 the only class is all S1, hence printed 1_(1) is the zero function. It cannot form a basis, and no linear map sends it to p1≠0. For n=2 the sign character equals printed 1_(2)−1_(1,1), so the printed map gives (p2−p1²)/2=−s_(1,1), contradicting the asserted Frobenius property.",
+      "source": "Langley\u2013Remmel, EJC11(2004)#R11 p2, displayed indicator definition and following basis/Frobenius assertions",
+      "exact_passage": "\u03c7(A)={0 if A is true; 1 if A is false}.",
+      "claim": "Defines 1_\u03bb(\u03c3)=\u03c7(\u03c3\u2208C_\u03bb), then asserts these form a basis and F(1_\u03bb)=p_\u03bb/z_\u03bb with irreducible characters mapping to Schur functions.",
+      "counterexample": "For n=1 the only class is all S1, hence printed 1_(1) is the zero function. It cannot form a basis, and no linear map sends it to p1\u22600. For n=2 the sign character equals printed 1_(2)\u22121_(1,1), so the printed map gives (p2\u2212p1\u00b2)/2=\u2212s_(1,1), contradicting the asserted Frobenius property.",
       "verification": "Inspected the original PDF page visually, not only extracted text.",
       "correction": "Swap the0 and1 in the indicator definition.",
       "affectedScope": "Introductory convention; no inference that the main hook/near-hook formulas are false.",
@@ -31,19 +31,20 @@
     },
     {
       "status": "confirmed_minor_clarification_defect",
-      "source": "HM arXivv2 p1 paragraph defining Ω_k",
+      "source": "HM arXivv2 p1 paragraph defining \u03a9_k",
       "exact_passage": "all parts are of size less than or equal to a",
-      "claim": "The parenthetical gives this as equivalent to being a subpartition of (a^b), without mentioning length≤b.",
-      "counterexample": "a=b=2,k=3: (1,1,1) has all parts≤2 but is not contained in (2,2) and cannot describe intersections of three marked letters with only two blocks.",
-      "correction": "Require both largest part≤a and length≤b.",
+      "claim": "The parenthetical gives this as equivalent to being a subpartition of (a^b), without mentioning length\u2264b.",
+      "counterexample": "a=b=2,k=3: (1,1,1) has all parts\u22642 but is not contained in (2,2) and cannot describe intersections of three marked letters with only two blocks.",
+      "correction": "Require both largest part\u2264a and length\u2264b.",
       "affectedScope": "Keep subpartition as the actual definition. If larger index set is intended, impossible types contribute zero, so this does not by itself invalidate the orbit decomposition."
     },
     {
       "status": "dismissed_as_unverified",
       "source": "HM arXivv2 p1 sentence attributing decompositions for both F_3^a and F_a^3 to Dent",
-      "claim": "The scope of the claimed full decomposition in both directions may be overstated; familiar Dent–Siemons result proves the Foulkes comparison for parameter3.",
-      "evidence": "Only literature-scope concern, no verified counterexample or direct audit of the full Dent–Siemons paper performed.",
-      "disposition": "Do not report as an established source error. Retain only this internal uncertainty."
+      "claim": "The scope of the claimed full decomposition in both directions may be overstated; familiar Dent\u2013Siemons result proves the Foulkes comparison for parameter3.",
+      "evidence": "Only literature-scope concern, no verified counterexample or direct audit of the full Dent\u2013Siemons paper performed.",
+      "disposition": "Do not report as an established source error. Retain only this internal uncertainty.",
+      "historical_status": "Retained initial uncertainty. Later primary-source scope comparison appears below; this older reading limit is not the current evidence boundary."
     },
     {
       "status": "source_identity_mismatch_not_mathematical_defect",
@@ -55,18 +56,18 @@
     {
       "status": "confirmed_proof_prose_error",
       "source": "HM arXivv2 p6, proof of Thm1, paragraph after equation(8)",
-      "exact_passage": "we need to find the number of permutations τ and standard tableau t",
+      "exact_passage": "we need to find the number of permutations \u03c4 and standard tableau t",
       "claim": "The prose treats the character value as the number of basis terms occurring in their own images, although equation(8) correctly records general coefficients.",
-      "counterexample": "b=2,ν=(1,1),g1=g2=(1,2) after identifying the two factors. The two basis vectors both map to their negatives, so two basis vectors occur in their own images, but χ(g1,g2)=−2. Equivalently |C_S2(g1)|χ^ν(g1)=2·(−1).",
-      "correction": "For each τ satisfying g2τg3^{-1}=τ, sum the diagonal coefficients d_t from equation(8); their sum is χ^ν(g1). Multiply by the number |C_Sb(g1)| of such τ.",
+      "counterexample": "b=2,\u03bd=(1,1),g1=g2=(1,2) after identifying the two factors. The two basis vectors both map to their negatives, so two basis vectors occur in their own images, but \u03c7(g1,g2)=\u22122. Equivalently |C_S2(g1)|\u03c7^\u03bd(g1)=2\u00b7(\u22121).",
+      "correction": "For each \u03c4 satisfying g2\u03c4g3^{-1}=\u03c4, sum the diagonal coefficients d_t from equation(8); their sum is \u03c7^\u03bd(g1). Multiply by the number |C_Sb(g1)| of such \u03c4.",
       "affectedScope": "Only counting wording in the character proof; displayed character formula and theorem remain valid via this immediate weighted-trace repair."
     },
     {
       "status": "confirmed_in_two_public_preprints",
-      "exact_passage": "In the first case we have b_i α^i_3=2 – either b_i=2",
-      "display_locator": "2020 p10 Prop4.5 first term [n choose1]_q [n+d−2 choose n]_q; same erroneous term in repeated-monomial paragraph near bottom of p10.",
+      "exact_passage": "In the first case we have b_i \u03b1^i_3=2 \u2013 either b_i=2",
+      "display_locator": "2020 p10 Prop4.5 first term [n choose1]_q [n+d\u22122 choose n]_q; same erroneous term in repeated-monomial paragraph near bottom of p10.",
       "visual_evidence": "/tmp/lts-next-problem-20261130/gct-prop45-verify.png",
-      "mathematical_issue": "When a degree-n monomial has third exponent1 and multiplicity2, its middle exponent r contributes q^{2r}, not q^r. Thus the repeated-monomial term must be [n]_{q²}P_(d−2,n). The distinct pair term q[n choose2]_q is correct; their sum is [n+1 choose2]_q P_(d−2,n).",
+      "mathematical_issue": "When a degree-n monomial has third exponent1 and multiplicity2, its middle exponent r contributes q^{2r}, not q^r. Thus the repeated-monomial term must be [n]_{q\u00b2}P_(d\u22122,n). The distinct pair term q[n choose2]_q is correct; their sum is [n+1 choose2]_q P_(d\u22122,n).",
       "counterexamples": [
         {
           "a": 4,
@@ -129,19 +130,20 @@
           "correct_product": 0
         }
       ],
-      "counterexample_hand_check": "For n=d=4, weight(11,3,2): one z² monomial contributes6; two z¹ monomials contribute8 (unordered middle exponents (0,0),(0,1),(0,2),(0,3),(1,1),(1,2) contribute2,2,1,1,1,1). Total14. Printed expression contributes17. The six Jacobi–Trudi weight counts14,10,9,5,4,3 give1, while the printed individual Specht formula gives3. All hypotheses hold: λ=(11,3,2)⊢16 and inner/outer4>3.",
-      "independent_small_counterexample": "n=2,d=4,λ=(3,3,2): printed individual formula gives1; true coefficient is0 by Thrall even-row decomposition of h4[h2]. Direct independent weight counts6,4,6,3,3,2 also give0.",
+      "counterexample_hand_check": "For n=d=4, weight(11,3,2): one z\u00b2 monomial contributes6; two z\u00b9 monomials contribute8 (unordered middle exponents (0,0),(0,1),(0,2),(0,3),(1,1),(1,2) contribute2,2,1,1,1,1). Total14. Printed expression contributes17. The six Jacobi\u2013Trudi weight counts14,10,9,5,4,3 give1, while the printed individual Specht formula gives3. All hypotheses hold: \u03bb=(11,3,2)\u22a216 and inner/outer4>3.",
+      "independent_small_counterexample": "n=2,d=4,\u03bb=(3,3,2): printed individual formula gives1; true coefficient is0 by Thrall even-row decomposition of h4[h2]. Direct independent weight counts6,4,6,3,3,2 also give0.",
       "script": "/tmp/foulkes-thirdrow-check.py",
       "affected_scope": "Prop4.5 third-weight2 and Prop4.8 individual coefficient are false as printed (2019 Prop4.6 is the latter). The defect alone does not refute the swapped comparison or Cor4.10: their errors cancel.",
-      "symmetric_error_cancellation": "Printed−correct individual generating expression E_ab=(1−q)([a]_q−[a]_{q²})Gaussian(a+b−2,a)=q(q;q)_(a+b−2)/((1−q²)(q;q)_(a−2)(q;q)_(b−2)), symmetric in a,b. Hence Prop4.9 and its comparison corollary survive this repair at the identity level.",
-      "correction": "Use M0=P_(b,a),M1=[a]_q P_(b−1,a),M2=[a−1]_q P_(b−1,a)+Gaussian(a+1,2)P_(b−2,a); then apply the same six-term determinant."
+      "symmetric_error_cancellation": "Printed\u2212correct individual generating expression E_ab=(1\u2212q)([a]_q\u2212[a]_{q\u00b2})Gaussian(a+b\u22122,a)=q(1\u2212q)(q;q)_(a+b\u22122)/((1\u2212q\u00b2)(q;q)_(a\u22122)(q;q)_(b\u22122)), symmetric in a,b. Hence Prop4.9 and its comparison corollary survive this repair at the identity level.",
+      "correction": "Use M0=P_(b,a),M1=[a]_q P_(b\u22121,a),M2=[a\u22121]_q P_(b\u22121,a)+Gaussian(a+1,2)P_(b\u22122,a); then apply the same six-term determinant.",
+      "secondary_note_repair": "The earlier local factored expression omitted a factor(1\u2212q). Corrected here; the symmetric-error conclusion is unchanged. Native planner independently identified this secondary transcription error."
     },
     {
       "status": "confirmed_in_two_public_preprints",
-      "exact_passage": "In the first case we have b_i α^i_3=2 – either b_i=2",
-      "display_locator": "2020 p10 Prop4.5 first term [n choose1]_q [n+d−2 choose n]_q; same erroneous term in repeated-monomial paragraph near bottom of p10.",
+      "exact_passage": "In the first case we have b_i \u03b1^i_3=2 \u2013 either b_i=2",
+      "display_locator": "2020 p10 Prop4.5 first term [n choose1]_q [n+d\u22122 choose n]_q; same erroneous term in repeated-monomial paragraph near bottom of p10.",
       "visual_evidence": "/tmp/lts-next-problem-20261130/gct-prop45-verify.png",
-      "mathematical_issue": "When a degree-n monomial has third exponent1 and multiplicity2, its middle exponent r contributes q^{2r}, not q^r. Thus the repeated-monomial term must be [n]_{q²}P_(d−2,n). The distinct pair term q[n choose2]_q is correct; their sum is [n+1 choose2]_q P_(d−2,n).",
+      "mathematical_issue": "When a degree-n monomial has third exponent1 and multiplicity2, its middle exponent r contributes q^{2r}, not q^r. Thus the repeated-monomial term must be [n]_{q\u00b2}P_(d\u22122,n). The distinct pair term q[n choose2]_q is correct; their sum is [n+1 choose2]_q P_(d\u22122,n).",
       "counterexamples": [
         {
           "a": 4,
@@ -204,12 +206,201 @@
           "correct_product": 0
         }
       ],
-      "counterexample_hand_check": "For n=d=4, weight(11,3,2): one z² monomial contributes6; two z¹ monomials contribute8 (unordered middle exponents (0,0),(0,1),(0,2),(0,3),(1,1),(1,2) contribute2,2,1,1,1,1). Total14. Printed expression contributes17. The six Jacobi–Trudi weight counts14,10,9,5,4,3 give1, while the printed individual Specht formula gives3. All hypotheses hold: λ=(11,3,2)⊢16 and inner/outer4>3.",
-      "independent_small_counterexample": "n=2,d=4,λ=(3,3,2): printed individual formula gives1; true coefficient is0 by Thrall even-row decomposition of h4[h2]. Direct independent weight counts6,4,6,3,3,2 also give0.",
+      "counterexample_hand_check": "For n=d=4, weight(11,3,2): one z\u00b2 monomial contributes6; two z\u00b9 monomials contribute8 (unordered middle exponents (0,0),(0,1),(0,2),(0,3),(1,1),(1,2) contribute2,2,1,1,1,1). Total14. Printed expression contributes17. The six Jacobi\u2013Trudi weight counts14,10,9,5,4,3 give1, while the printed individual Specht formula gives3. All hypotheses hold: \u03bb=(11,3,2)\u22a216 and inner/outer4>3.",
+      "independent_small_counterexample": "n=2,d=4,\u03bb=(3,3,2): printed individual formula gives1; true coefficient is0 by Thrall even-row decomposition of h4[h2]. Direct independent weight counts6,4,6,3,3,2 also give0.",
       "script": "/tmp/foulkes-thirdrow-check.py",
       "affected_scope": "Prop4.5 third-weight2 and Prop4.8 individual coefficient are false as printed (2019 Prop4.6 is the latter). The defect alone does not refute the swapped comparison or Cor4.10: their errors cancel.",
-      "symmetric_error_cancellation": "Printed−correct individual generating expression E_ab=(1−q)([a]_q−[a]_{q²})Gaussian(a+b−2,a)=q(q;q)_(a+b−2)/((1−q²)(q;q)_(a−2)(q;q)_(b−2)), symmetric in a,b. Hence Prop4.9 and its comparison corollary survive this repair at the identity level.",
-      "correction": "Use M0=P_(b,a),M1=[a]_q P_(b−1,a),M2=[a−1]_q P_(b−1,a)+Gaussian(a+1,2)P_(b−2,a); then apply the same six-term determinant."
+      "symmetric_error_cancellation": "Printed\u2212correct individual generating expression E_ab=(1\u2212q)([a]_q\u2212[a]_{q\u00b2})Gaussian(a+b\u22122,a)=q(1\u2212q)(q;q)_(a+b\u22122)/((1\u2212q\u00b2)(q;q)_(a\u22122)(q;q)_(b\u22122)), symmetric in a,b. Hence Prop4.9 and its comparison corollary survive this repair at the identity level.",
+      "correction": "Use M0=P_(b,a),M1=[a]_q P_(b\u22121,a),M2=[a\u22121]_q P_(b\u22121,a)+Gaussian(a+1,2)P_(b\u22122,a); then apply the same six-term determinant.",
+      "secondary_note_repair": "The earlier local factored expression omitted a factor(1\u2212q). Corrected here; the symmetric-error conclusion is unchanged. Native planner independently identified this secondary transcription error."
+    },
+    {
+      "status": "confirmed",
+      "source": "HaiZhu, Plethysm and orbit harmonics,arXiv2602.12623v1,p3Remark2.1",
+      "exact_passage": "the equality holds if g_1,...,g_m form a Gr\u00f6bner basis of I",
+      "local_pdf": "/tmp/lts-next-problem-20261130/orbit-harmonics.pdf",
+      "visual_evidence": "/tmp/lts-next-problem-20261130/orbit-harmonics-remark21.png",
+      "claim": "States grI=<\u03c4(g_i)> for a Gr\u00f6bner basis without restricting the monomial order to be degree-compatible; \u00a72.1 defines arbitrary monomial orders.",
+      "counterexample": "C[x,y],lex x>y. g1=x\u2212y\u00b2,g2=y\u2074\u2212y is a Gr\u00f6bner basis because its leading monomialsx,y\u2074 are coprime. Top-degree parts generate(y\u00b2). But h=x\u00b2\u2212y=(x+y\u00b2)g1+g2\u2208I,so \u03c4(h)=x\u00b2\u2208grI and x\u00b2\u2209(y\u00b2).",
+      "correction": "Require a degree-compatible Gr\u00f6bner basis/order (or a suitable standard basis for the degree filtration).",
+      "scope": "Local background remark. No claim that the inspected main orbit-harmonic character theorems are invalid."
+    },
+    {
+      "status": "confirmed_attribution_scope_overstatement",
+      "source": "Hegedus\u2013Madireddi arXiv2110.01055v2,p1Dent attribution sentence; compare Dent\u2013Siemons2000p236,\u00a74Thm4.1 and\u00a75Thms5.2\u20135.3",
+      "claim": "HM attributes full Specht decompositions for both orientations with parameter3 to Dent.",
+      "evidence": "Dent introduction explicitly identifies CP(3,k)decomposition as Thrall and gives its newproof in\u00a74. The target CP(k,3)has lower bounds in\u00a75 used for embedding, not a full-decomposition theorem.",
+      "disposition": "Use exact primary Dent scope; do not treat arbitrary-outer inner3 decomposition as solved on this citation. This is a bibliographic scope finding, not a counterexample to a coefficient identity."
+    },
+    {
+      "status": "confirmed_minor_explanatory_bound_typo",
+      "source": "deBoeck\u2013Paget\u2013Wildon inspected34pagepreprint,\u00a72.5p17paragraph beforeLemma2.13",
+      "claim": "After defining X(c)for c\u2208{2,...,d}, says the strictly upper-triangular Lie algebra is generated by X(2),...,X(c),where d is required for full algebra.",
+      "counterexample": "d=3,c=2: X(2)=E12 alone cannot generate E23.",
+      "correction": "Replace final boundc by d.",
+      "scope": "AdjacentLemma2.13 correctly quantifies everyc\u2208{2,...,d}; no impact on using that lemma."
+    },
+    {
+      "source": "Reiner-Stanton preprint Proposition2 PDFp3",
+      "url": "https://www-users.cse.umn.edu/~stant001/PAPERS/vicunim.pdf",
+      "local_pdf": "/tmp/lts-next-problem-20261130/reiner-stanton-differences.pdf",
+      "visual": "/tmp/lts-next-problem-20261130/reiner-stanton-prop2.png",
+      "exact_passage": "Fix w in wedge^2(V), fix k, 2k<=m+2 ... Then phi is an injection from wedge^(k-2)V to wedge^kV if, and only if, w corresponds to a non-degenerate (skew-symmetric) bilinear form.",
+      "counterexample": "m=4,k=2,w=e1 wedge e2. Map wedge^0 V=C -> wedge^2 V sends1 to nonzero w, so injective; w has rank2 and is degenerate. The nondegenerate=>injective implication used for the theorem remains valid. Do not repeat the false converse for a fixed k.",
+      "journal_limit": "Also checked actual journal version: both defects persist on journal p93. VOR PDF from TCD EMIS mirror, local /tmp/lts-next-problem-20261130/reiner-stanton-journal-1.pdf."
+    },
+    {
+      "source": "Reiner-Stanton preprint PDFp3 last line of displayed sl2 character calculation",
+      "defect": "Eq(2.1) gives rawdifference=q^k B(q), hence B(q^2)=q^(-2k) rawdifference(q^2). Their final display drops this q^(-2k) factor relative to the preceding line. Correct final prefactor is q^(k(k-m-2)), not q^(k(k-m)).",
+      "counterexample": "m=4,k=2: quotient character is q^-4+q^-2+1+q^2+q^4. Printed last expression has exponents0,2,4,6,8. This scalar/centering typo does not refute SU theorem, since they repeatedly work up to rescaling.",
+      "journal_limit": "Also checked actual journal version: both defects persist on journal p93. VOR PDF from TCD EMIS mirror, local /tmp/lts-next-problem-20261130/reiner-stanton-journal-1.pdf."
+    },
+    {
+      "source": "Stucky arXiv1812.04578v3 PDFp3 example alpha=(3,4)",
+      "local_pdf": "/tmp/lts-next-problem-20261130/stucky-parity.pdf",
+      "exact_passage": "Both displayed numerical evaluations use 1/2(C(alpha;1)+C(alpha;-1)); first equals4, second equals1.",
+      "counterexample": "C=1+q^2+q^3+q^4+q^6 gives C(1)=5,C(-1)=3, so plus expression is4 in both occurrences. Second sign must be minus to obtain1. The preceding Theorem1.3 correctly has minus for asymmetric bracelets."
+    },
+    {
+      "source": "Afentoulidis-Almpanis arXiv2209.12033v1 PDFp6",
+      "exact_passage": "there is a Hermitian form ... operator gamma(X) is self-adjoint for every X in q",
+      "issue": "Literal complex-linear reading needs a real-form qualification: gamma(iX)=i gamma(X), so nonzero gamma(X) and gamma(iX) cannot both be self-adjoint. Compact-real-form adjoints are the intended framework; do not repeat literal all-complex-X wording. This does not refute the theorems using the correct adjoint convention."
+    },
+    {
+      "source": "Same Theorem3.8 proof PDFp13",
+      "exact_passage": "suppose (V tensor S)_mu intersects ker D_cubic nontrivially, i.e. there is index i with eigenvalue D^t equal0",
+      "issue": "Displayed kernel assumption should be ker D^t to begin the claimed inclusion; the following argument and conclusion use that intended premise. This is a proof wording typo, not a counterexample to Theorem3.8."
+    },
+    {
+      "status": "confirmed typographical result-label error in inspected preprint only",
+      "source": "Kimoto\u2013Lee arXiv:1905.01414v1",
+      "locator": "Corollary 5.8(ii), PDF p.16; corresponding last sentence following the Main Theorem on p.3",
+      "claim": "Corollary 5.8(ii) correctly defines B_sgn but then prints the symmetric invariant space and Sym^3(Sym^m C^n) on its left-hand sides, rather than the sign component and Lambda^3(Sym^m C^n). The p.3 consequence sentence repeats B_inv in its second cardinality.",
+      "evidence": "Visually verified Corollary 5.8(ii) against PDF p.16. For m=1,n>=3,D=(1,1,1), gamma_1=det(x_ij) belongs to B_sgn(1,D), so its cardinality is 1; but Sym^3(C^n) is irreducible of highest weight (3) and has no (1,1,1) constituent. Thus the printed symmetric-space equality is false. Lambda^3(C^n) has the intended constituent once.",
+      "correction": "Replace symmetric-invariant space by the sign component and Sym^3 by Lambda^3 in Cor.5.8(ii); replace second B_inv cardinality by B_sgn in the p.3 sentence.",
+      "affected": "Printed sign-case consequence labels only; the actual Main Theorem's two bases and the matrix model used in this route are distinct and consistent.",
+      "disposition": "Do not use the mislabeled sign-case corollary as a supplier. No claim about the publisher version or a general failure of the paper is made."
+    },
+    {
+      "source": "Huang-Pandzic monograph2006 Section9.4 first paragraph, printed169",
+      "local_pdf": "/tmp/lts-next-problem-20261130/huang-pandzic.pdf",
+      "exact_passage": "r1 subset r, and hence s superset s1, where s=r-perp and s1=r1-perp.",
+      "counterexample": "In sl3 take r=sl2 plus its central Cartan direction (dimension4) and r1=Cartan (dimension2). Then dim s=4, dim s1=6, so s cannot contain s1. Orthogonal complements reverse inclusion: s subset s1. Their subsequent decomposition g=r1 plus s plus(r intersect s1) uses the correct direction, so this is an explanatory inclusion typo."
+    },
+    {
+      "status": "confirmed adjective/statement typo in inspected preprint, unrelated to the main constructive gap",
+      "source": "Paget\u2013Wildon, Minimal and maximal constituents of twisted Foulkes characters, local minimal.pdf",
+      "locator": "\u00a73.2, PDF p.7, printed p.6: 'By definition P(S^nu) affords the irreducible character phi_nu^(m^n)'.",
+      "evidence": "Rendered and visually verified the exact sentence. At m=n=2 and nu=(2), P(S^nu) is the permutation module on the three unordered pair partitions of four letters. Its fixed all-ones line is a proper nonzero submodule of this three-dimensional module, so the module and its character are not irreducible. The example satisfies the section's m,n in N and nu partitioning n.",
+      "correction": "Remove 'irreducible'; P(S^nu) affords the corresponding twisted/generalized Foulkes character, which is generally reducible.",
+      "affected": "This background sentence only. The paper's decomposition problem and minimal/maximal constituent theorems already concern a generally reducible module; no defect in those main results follows.",
+      "disposition": "Do not use the irreducibility adjective as a supplier. Attribute only to the inspected preprint, not an unread publisher version."
+    },
+    {
+      "status": "confirmedlocalstatementomissionintheauditpreprint; mainstatementalreadyhasexception",
+      "source": "Friedman-Hanlon, On the Betti Numbers of Chessboard Complexes, authorpreprintdatedMay14,1997, Theorem4.1 PDFp10.",
+      "claim": "b_(r-1)=0 iff(m-r)(n-r)>r, withoutexcludingm=n=r.",
+      "counterexample": "m=n=r=2: Delta_(2,2) istwodisjointedges, soH1=0, while(2-2)(2-2)>2 isfalse.",
+      "correction": "Include m=n=r asavanishingexception, orrestrictawayfromthatcase. ThemainTheorem1.2states theconditionn>r or m>r, andTheorem4.4explicitlyhandlestheexception.",
+      "affected_scope": "OnlythelocalTheorem4.1omission; noobjectiontotheclassicaltop-homologydecompositionusedabove."
+    },
+    {
+      "source": "Isaac\u2013Werry\u2013Gould arXiv1412.6852v1",
+      "locator": "Section2.3 PDFp2,lastsentence; Section2.4 PDFp3 correspondingdualformula",
+      "passage": "\u03b1_j=\u03bb_j+n\u2212r; correspondingdual\u03b1bar_j=r\u22121\u2212\u03bb_j",
+      "status": "confirmedindexingtypo, visuallycheckedp2",
+      "evidence": "r isunbound in thedefinitions indexedbyj; correctindexedrootsare\u03bb_j+n\u2212j andj\u22121\u2212\u03bb_j, independentlyderivedfromthetensorCasimir andexplicitlygivenMolevEq2.32.",
+      "affected_claim": "Rootnotationonly; p7formulaapplieswithcorrectindexedroots."
+    },
+    {
+      "source": "Isaac\u2013Werry\u2013Gould arXiv1412.6852v1",
+      "locator": "Section3.1 PDFp5 assertionshiftcomponentsarelinearlyindependent; usedagainSection3.3 PDFp6",
+      "status": "confirmedliteralboundaryqualificationneeded; finalprojectionformula notdisproved",
+      "counterexample": "Take theone-dimensionaltrivialGL2 irrep andLeviGL1. \u03c81=E12=0, andthereisonlyoneshiftcomponent\u03c8[1]1=0. Theassertedlinearindependencefailsundergivenfinite-dimensionalirrephypotheses.",
+      "effect": "Cannotcancelallshiftcomponentswithoutgeneric/nonzerochannelqualificationonboundarybranches. Independentmultiplicityspacecofactorproofabovehandlesallabsentchannels andverifiesthefinalformula.",
+      "disposition": "Retainformulaasestablishedviaindependentproof; recordthisasproofstepqualificationratherthanfalsefinaltheorem."
+    },
+    {
+      "id": "KL-gamma-index-discriminant",
+      "status": "confirmed in inspected arXiv v1",
+      "locator": "PDF p.12 displayed Phi(Delta); PDF p.13 Lemma5.4 sign-covariant formula and equation5.2",
+      "printed_claim": "Phi(Delta)=27alpha1 gamma1; (R2)^sgn=alpha1 gamma1 C[alpha2,alpha3]; 27alpha1^2 gamma1^2=4alpha2^3-alpha3^2.",
+      "error": "With the source's definitions gamma1 is the full three-row determinant, while beta2,beta3 and their discriminant use only the first two rows. The correct factor is gamma2=delta12 delta13 delta23.",
+      "verified_counterexample": "Take the actual three-by-three matrix with rows(1,1,1),(0,1,2),(0,0,0). Then alpha1=1,beta2=1,beta3=2,alpha2=3,alpha3=0,gamma1=0,gamma2=2. Thus the printed equation5.2 says0=108, while replacing gamma1 by gamma2 gives27*4=108. Also T=(3,0,-3), so Phi(Delta)=54 whereas27alpha1 gamma1=0.",
+      "correction": "Replace gamma1 by gamma2 in those three displayed claims. The Main Theorem proof on p.15 already uses the correct gamma2 identity and the correct sign factor appears in the subsequent invariant calculation.",
+      "disposition": "Confirmed mislabeling affecting auxiliary printed statements; the corrected identity is independently verified by direct expansion. This does not refute the Main Theorem, whose spanning/leading-term proof uses the corrected factor. Publisher version not inspected; do not attribute beyond this exact preprint.",
+      "boundedReport": "docs/research/ten-minute-literature-pass/foulkes-ten-minute-invariant-literature.json"
+    },
+    {
+      "id": "KL-sign-corollary-labels",
+      "status": "confirmed in inspected arXiv v1, retained from earlier independent review",
+      "locator": "PDF p.16 Corollary5.8(ii); corresponding consequence sentence on p.3",
+      "printed_claim": "The sign-basis cardinality is paired with the symmetric-invariant space and Sym^3(Sym^m V), rather than the sign component and Lambda^3(Sym^m V); p.3 repeats B_inv for the second cardinality.",
+      "verified_counterexample": "For m=1,n>=3 and highest weight(1,1,1), gamma1=det belongs to B_sgn and gives cardinality one. Sym^3 V has highest weight(3) only and has no determinant constituent. Lambda^3 V has the intended determinant once.",
+      "correction": "Use the sign-isotypic space and Lambda^3 in Corollary5.8(ii), and B_sgn for the second p.3 cardinality.",
+      "disposition": "Copied consequence labels only. Do not use the incorrectly labeled displayed corollary as a supplier; the actual distinct Main Theorem bases remain the source's intended result. Publisher version not inspected.",
+      "boundedReport": "docs/research/ten-minute-literature-pass/foulkes-ten-minute-invariant-literature.json"
+    },
+    {
+      "id": "KL-beta2-beta3-name-swap",
+      "status": "dismissed as a substantive defect; retained notation concern",
+      "locator": "Proposition5.1 displayed generator list compared with introduction and its proof",
+      "observation": "One list interchanges the names beta2 and beta3. Both polynomial generators remain present; alpha2,alpha3 and the algebra they generate are symmetric under this exchange. This harmless label exchange does not obstruct the generation or leading-monomial argument.",
+      "boundedReport": "docs/research/ten-minute-literature-pass/foulkes-ten-minute-invariant-literature.json"
+    },
+    {
+      "source": "BPWarXiv2311.02721v2",
+      "locator": "PDFp52Cor11.3(i)prooffirstdisplay;visual /tmp/bpw-ramified-p52.png",
+      "status": "confirmedindexingtypo",
+      "printed_claim": "Targetplethysmpartitionis(mn\u2212b,b),whiletherighthandsidecountsT_rminusT_(r\u22121).",
+      "counterexample": "b0,r6,n6,m6satisfiesn\u2265r+b. Printedleftsidep((6),(6),(36,0))=1 (trivialconstituent). Printedrightsideispartition6minuspartition5=11\u22127=4; allpartitionsfit6\u00d76.",
+      "correction": "Replaceoutput(mn\u2212b,b)by(mn\u2212r,r). MainCor11.3statementalreadyhasr.",
+      "boundedReport": "docs/research/ten-minute-literature-pass/foulkes-ten-minute-positive-literature.json"
+    },
+    {
+      "source": "BPWarXiv2311.02721v2",
+      "locator": "PDFp52Cor11.3(ii)proof,cap-equalityphrase",
+      "status": "confirmedtypo",
+      "printed_claim": "MP_b^(r\u2212b)(r)=MP_b(r) inthesentenceaboutauniquemissingpair.",
+      "counterexample": "r5,b1:unrestrictedMP1(5)contains((5),empty); capm4excludesit. ThusMP1^4(5)\u2260MP1(5).",
+      "correction": "UnrestrictedsetequalsMP_b^(r\u2212b+1)(r),notthesmaller-capset.",
+      "boundedReport": "docs/research/ten-minute-literature-pass/foulkes-ten-minute-positive-literature.json"
+    },
+    {
+      "source": "BPWarXiv2311.02721v2",
+      "locator": "PDFp52Cor11.3(iii)proof,displayeduniquemissingpair",
+      "status": "confirmedcoordinate-order typo",
+      "printed_claim": "Missingpairis((r),empty)forb0.",
+      "counterexample": "Bydefinitionthefirstmarkedpartitionhaslengthb0,so((r),empty)haswrongfirstlength1. Forr5itdoesnotbelongtoMP0(5).",
+      "correction": "Thepairis(empty,(r)), whichhasemptyfirstpartitionandnosingletonsecondpartition.",
+      "boundedReport": "docs/research/ten-minute-literature-pass/foulkes-ten-minute-positive-literature.json"
+    },
+    {
+      "source": "BPWarXiv2311.02721v2",
+      "locator": "PDFp52Cor11.4proofirstplethysm",
+      "status": "confirmeddegree/index typo",
+      "printed_claim": "Innerpartition(r\u2212b)butoutputfirstpartm(r+b)\u2212r withfree m.",
+      "counterexample": "r5,b1andm5:outerpartition(5,1)size6,inner(4)size4,givingdegree24;printedoutput(25,5)hasdegree30. Thetermdoesnotformavalidplethysmcoefficient.",
+      "correction": "Replace m(r+b)by(r\u2212b)(r+b),asinthecorrectCor11.3(ii)statement.",
+      "boundedReport": "docs/research/ten-minute-literature-pass/foulkes-ten-minute-positive-literature.json"
+    },
+    {
+      "source": "Gillespie-Rhoades arXiv:2005.02110v3, all-shape semistandard higher-Specht basis conjecture; restated as Conjecture2.11 in CGH2609.12255v1",
+      "status": "confirmed counterexample to a conjecture, not a false proved theorem",
+      "locator": "CGH Section2.5, PDFp8, visually checked",
+      "counterexample": "mu=(2,2,2,2,2). In French rows from bottom to top, S has rows[1,1,2,4],[2,3,4,5],[3],[5]. Its cocharge rows are[0,0,0,2],[1,1,1,3],[2],[2]. This is a valid semistandard filling of the stated content. The top two singleton rows lie in the same first column and both carry exponent2. Their transposition fixes the monomial and commutes with row symmetrization, while column antisymmetrization changes sign. Thus every proposed F_T^S is zero.",
+      "disposition": "Do not import that conjecture as an all-shape basis supplier. The proved two-row and later three-row/hook theorems are unaffected.",
+      "boundedReport": "docs/research/ten-minute-literature-pass/foulkes-ten-minute-specht-literature.json"
+    },
+    {
+      "source": "Liu arXiv:0812.0435v1",
+      "status": "confirmed local index typo, not failure of the main result",
+      "locator": "Proposition4.3 proof, PDFp10, visually checked",
+      "claim": "The transposition tau is described as switching(i2,j1) and(i2,j2) in C_D, immediately after(i2,j1) was declared absent from D. These would also be in one row rather than a column.",
+      "correction": "The intended tau switches(i1,j2) and(i2,j2), the two present boxes in column j2. Conjugation by sigma then gives the two boxes that occupy row i2 after the row move. This repairs the displayed sign-cancellation argument.",
+      "disposition": "Retain the theorem with this local proof correction; no broader source defect is asserted.",
+      "boundedReport": "docs/research/ten-minute-literature-pass/foulkes-ten-minute-specht-literature.json"
     }
-  ]
+  ],
+  "reportingNote": "Version-bound source defects and reading limits remain distinct from generated research errors. A Casimir row-shift error in an intermediate computation was corrected by direct Q3 inversion; it does not affect the proved GL3 theorem. Apparent singleton-coefficient disagreement was resolved as an orbit/diagram basis change. No full Foulkes solution or novelty certification is claimed."
 }

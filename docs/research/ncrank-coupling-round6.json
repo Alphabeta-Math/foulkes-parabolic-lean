@@ -1,0 +1,89 @@
+{
+  "date": "2026-11-30",
+  "task": "Actual no-shrunk base theorem and projected-overlap attack",
+  "proved_partial_theorem": "/tmp/foulkes-ncrank-partial-theorem-round6.md",
+  "theorem_scope": "Every k, every Sym^N irreducible and every dominant integral coefficient target of its degree; all determinant twists and dual-complement end-node irreducibles. Explicit fixed-consecutive-value supported injection proves the full block-subspace inequality. No tensor/Cartan closure proved, so arbitrary irreducibles and Foulkes modules remain open.",
+  "new_exact_operator_formula": {
+    "source": "Etingof-Varchenko, Dynamical Weyl Groups and Applications, arXivmath/0011001, Cor8(iii), Prop12 andProp14, PDF11-13",
+    "url": "https://arxiv.org/pdf/math/0011001",
+    "local_pdf": "/tmp/lts-next-problem-20261130/etingof-varchenko-dynamical.pdf",
+    "read_scope": "Sections3.2-3.6 and start4.1; not full45page audit.",
+    "formula": "On root weightw=m+h, g^-1 F^h = (-1)^m(h!/m!) F^m B(h-1), where g v_r=(-1)^r v_(L-r) in divided-power basis and B(h-1)=sum_(r>=0) (-1)^r F^rE^r/(r!(m+1)_r). For residual h=k-1-t,m=lambda_t-lambda_(t+1)+1. All denominators nonzero. Initial internal message had an inverse orientation, then corrected immediately; this artifact states the corrected checked formula.",
+    "proof_check": "On sl2 summand highestw+2L, EV B(m-1) has eigenvalue (-1)^L(m+1)_L/(h+1)_L, and B(h-1) is its inverse on that weight. Compare E^m g andF^h divided-power coefficients, then conjugate E by g.",
+    "missing": "Need show the changed-Levi highest-line projection of F^m B(h-1) is nonzero. B invertibility alone does not imply this; ordinary Mickelsson F^m chain nonzero is insufficient.",
+    "regular_series": "Proposition14 at q=1 gives B(Λ)=sum_r F^rE^r/(r! prod_(j=0)^(r-1)(Λ-H-j)); on weightw=m+h, B(h-1)=sum_r (-1)^rF^rE^r/(r!(m+1)_r)."
+  },
+  "GT_experiments": [
+    {
+      "rank": 4,
+      "highest_weights": "nu4=0,totaldegree4..18,dim<=15000",
+      "admissible_adjacent_pairs": 2872,
+      "outcome": "Every exact projected F^(k-1-t) overlap nonzero; with deterministic nullspace phase all were positive.",
+      "data": "/tmp/foulkes-gt-coupling-results.json",
+      "log": "/tmp/foulkes-gt-coupling-log.txt",
+      "phase_count_by_t": {
+        "0": 973,
+        "1": 1177,
+        "2": 722
+      }
+    },
+    {
+      "rank": 5,
+      "highest_weights": "nu5=0,totaldegree5..15,dim<=15000",
+      "admissible_adjacent_pairs": 1090,
+      "outcome": "Every exact projected overlap nonzero; deterministic phase positive.",
+      "data": "/tmp/foulkes-gt-coupling-k5-results.json",
+      "log": "/tmp/foulkes-gt-coupling-k5-log.txt",
+      "phase_count_by_t": {
+        "0": 245,
+        "1": 242,
+        "2": 317,
+        "3": 286
+      }
+    }
+  ],
+  "GT_validation": "/tmp/foulkes-gt-coupling.py uses Molev Theorem2.3 rational generator formulas, exact Fraction arithmetic, root commutators, and nullspaces of all remaining-row raising roots. Eij*=Eji checked exactly for every simple-root matrix entry against Molev Prop2.4 orthogonal factorial norm before testing each irrep. Both branching-highest kernels asserted dimension1 from actual nullspace computation. Not a proof of nonvanishing in general.",
+  "primary_common_Levi": {
+    "Kim": {
+      "title": "Tiling branching multiplicity spaces with GL2 pattern blocks",
+      "url": "https://arxiv.org/pdf/1210.8206",
+      "local_pdf": "/tmp/lts-next-problem-20261130/kim-gl2-tiling.pdf",
+      "read_scope": "Introduction, Thm3.3,Cor3.4,Thm3.5 proof pp4-6, references.",
+      "theorem": "For double-interlacing nu,tau, GLk->GL(k-2) multiplicity space as GL2 module is det^(-|tau|) tensor product_i V_(x_i,z_i), where sorting combinednu,tau givesx1>=z1>=... . Thm3.3 gives interlacing-pattern bijection; Thm3.5 proof compares characters only. No identification of individual GT lines with product weight lines stated."
+    },
+    "Yacobi": {
+      "title": "An analysis of multiplicity spaces in branching of symplectic groups",
+      "url": "https://arxiv.org/pdf/0907.3247",
+      "local_pdf": "/tmp/lts-next-problem-20261130/yacobi-multiplicity.pdf",
+      "read_scope": "Intro, Prop3.2,Thm3.5 and adjacent explanation pp8-10 only.",
+      "boundary": "Prop3.2 gives corresponding GLn+1->GLn-1 SL2 tensor character/module factorization. Thm3.5 constructs hidden productSL2 action on symplectic branching algebra whose diagonal recovers naturalSL2. Source explicitly warns hidden product is not productinsideSp. This does not identify our changed-Levi orthogonal branch vectors or their metric."
+    },
+    "KimYacobi": {
+      "title": "A basis for the symplectic group branching algebra",
+      "url": "https://arxiv.org/pdf/1005.2320",
+      "local_pdf": "/tmp/lts-next-problem-20261130/kim-yacobi-basis.pdf",
+      "read_scope": "Targeted search and intro scope only; no complete proof audit.",
+      "boundary": "Standard monomial basis/hidden torus construction. No compact-metric orthogonality or required changed-Levi line identity extracted."
+    }
+  },
+  "precise_false_bridge": {
+    "claim_refuted": "The Kim pattern bijection identifies individual GT lines with independent product-factor weight lines under a GL2 intertwiner up to diagonal scaling.",
+    "counterexample": "GL3topnu=(4,2,0),commonGL1tau=2,middlemu=(2,0),shiftedl=(2,-1),P(x)=(x-4)(x-1)(x+2). By MolevE23 formulas,c1=8/3,c2=10/3,c2afterraisingfirst=5/2,c1afterraisingsecond=4. Legal square paths produce20/3 vs40/3. Their ratio1/2 survives diagonal rescaling, while independent product-factor raising maps commute, so products must agree.",
+    "origin_and_check": "Global agent derived; independently checked all four coefficients and legality against Molev Theorem2.3.",
+    "logical_limit": "This refutes the naive basis-compatible proof, not Kim theorem, the existence of an abstract GL2 tensor-product isomorphism, or the projected F^h nonzero conjecture. Genuine non-diagonal transition/recoupling information remains necessary."
+  },
+  "Zhelobenko_source_limit": {
+    "source": "Khoroshkin-Ogievetsky, Mickelsson algebras and Zhelobenko operators, JAlgebra319(2008)2113-2165 / arXivmath/0606259",
+    "url": "https://arxiv.org/pdf/math/0606259",
+    "local_pdf": "/tmp/lts-next-problem-20261130/khoroshkin-ogievetsky.pdf",
+    "read_scope": "Section8.1-8.3 pp35-38 and intro scope; not whole45page proof.",
+    "exact": "Cor8.3 and Lemma8.4 work at generic weights with all root coroot pairings nonintegral, in localized double-coset/Mickelsson modules. Formula8.12 gives shifted-extremal-projector/Weyl action on intertwining vectors; Section8.3 relates it to dynamicalWeyl action.",
+    "missing": "Our dominant integral target is not within generic hypothesis. Rank-one EV series specializes regularly as checked, but a full Levi-projected intertwiner identification/regularization at our weight is not supplied merely by this generic theorem."
+  },
+  "general_nc_rank_status": "The block-family no-shrunk inequality remains unproved beyond proved rank<=3 and the exact one-row/dual base families. Neither total positivity, genericedgeweights, nor known relativeBGG/Dirac theorems have been shown to imply it. No injection counterexample located. Full uniform positive Specht decomposition remains unresolved.",
+  "author_reported_correction": {
+    "source": "Etingof-Varchenko math/0011001, Remark1 afterProposition9, PDFp11",
+    "exact": "We take this opportunity to correct the statement of Theorem50 of[EV1]. First ... |q|<1 should be replaced with |q|>1 ... Second,n± should be replaced byb± in the line preceding the theorem.",
+    "limit": "This is the authors own correction cited in the primary text read. EV1 theorem itself was not re-audited here, so no independent counterexample is asserted."
+  }
+}

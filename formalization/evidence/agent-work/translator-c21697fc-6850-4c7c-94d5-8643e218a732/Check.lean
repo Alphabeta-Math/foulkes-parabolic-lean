@@ -1,0 +1,182 @@
+import TauCeti.RepresentationTheory.Symmetric.Specht.Module
+import Mathlib.Basic.Complex.Basic
+import Mathlib.GroupTheory.Perm.Fin
+import Mathlib.Order.Interval.Finset.Nat
+
+noncomputable def ComplexSpechtModule :
+  (n : Nat) → (shape : Nat.Partition n) →
+    let D := YoungDiagram.ofPartition shape
+    let G := Equiv.Perm (Fin D.card)
+    let T := TauCeti.YoungTableau D
+    let L := Set.Icc (1 : Nat) n
+    let inversions {A : Type} [Fintype A] [LinearOrder A] (σ : Equiv.Perm A) :=
+      Finset.univ.filter (fun p : A × A => p.1 < p.2 ∧ σ p.2 < σ p.1)
+    let M := TauCeti.permutationModule (R := Complex) (TauCeti.shapePartition D)
+    let B := G ⧸ TauCeti.youngSubgroup (TauCeti.shapePartition D)
+    letI _decCol (t : T) : DecidablePred (fun g : G => g ∈ TauCeti.YoungTableau.colSubgroup t) :=
+      Classical.decPred _
+    Σ V : FDRep Complex (Equiv.Perm (Fin n)),
+    Σ S : Subrepresentation M.ρ,
+    Σ κ : T → MonoidAlgebra Complex G,
+    Σ e : T → M.V,
+    { ι : L ≃o Fin n //
+      (∀ i : L, (ι i).val = i.val - 1) ∧
+      (∀ σ : Equiv.Perm L,
+        (inversions σ).map (ι.toEquiv.prodCongr ι.toEquiv).toEmbedding =
+          inversions (ι.toEquiv.permCongr σ)) ∧
+      (∀ σ : Equiv.Perm L,
+        Equiv.Perm.sign (ι.toEquiv.permCongr σ) =
+          (-1 : Intˣ) ^ (inversions σ).card) ∧
+      (∀ σ : G, Equiv.Perm.sign σ = (-1 : Intˣ) ^ (inversions σ).card) ∧
+      (∀ (σ : G) (t : T),
+        TauCeti.YoungTableau.tabloid (TauCeti.YoungTableau.relabel σ t) =
+          σ • TauCeti.YoungTableau.tabloid t) ∧
+      (∀ (σ : G) (b : B),
+        M.ρ σ (MonoidAlgebra.single b (1 : Complex)) =
+          MonoidAlgebra.single (σ • b) (1 : Complex)) ∧
+      (∀ t : T, κ t =
+        Finset.sum Finset.univ (fun γ : TauCeti.YoungTableau.colSubgroup t =>
+          ((Equiv.Perm.sign (γ : G) : Int) : Complex) • MonoidAlgebra.of Complex G (γ : G))) ∧
+      (∀ t : T, e t =
+        M.ρ.asAlgebraHom (κ t) (MonoidAlgebra.single (TauCeti.YoungTableau.tabloid t) 1)) ∧
+      S.toSubmodule = Submodule.span Complex (Set.range e) ∧
+      V = FDRep.of (S.toRepresentation.comp
+        (finCongr (YoungDiagram.card_ofPartition shape).symm).permCongrHom.toMonoidHom) ∧
+      (∀ t : T, TauCeti.YoungTableau.colSubgroup t ⊓ TauCeti.YoungTableau.rowSubgroup t = ⊥) ∧
+      (∀ t : T, Function.Injective (fun γ : TauCeti.YoungTableau.colSubgroup t =>
+        (γ : G) • TauCeti.YoungTableau.tabloid t)) ∧
+      (∀ t : T, (MonoidAlgebra.coeff (e t) (TauCeti.YoungTableau.tabloid t) : Complex) = 1) ∧
+      (∀ t : T, e t ≠ 0) ∧
+      (n = 0 →
+        (∀ σ : Equiv.Perm L, σ = 1) ∧
+        (∀ σ : Equiv.Perm (Fin n), σ = 1 ∧ Equiv.Perm.sign σ = 1) ∧
+        (∀ t u : T, t = u) ∧
+        (∀ t : T, TauCeti.YoungTableau.colSubgroup t = ⊥ ∧ κ t = 1 ∧
+          e t = MonoidAlgebra.single (TauCeti.YoungTableau.tabloid t) (1 : Complex)) ∧
+        Nonempty (S.toSubmodule ≃ₗ[Complex] Complex)) }
+:=
+  fun n shape => by
+    classical
+    let D := YoungDiagram.ofPartition shape
+    let G := Equiv.Perm (Fin D.card)
+    let T := TauCeti.YoungTableau D
+    let L := Set.Icc (1 : Nat) n
+    let inversions {A : Type} [Fintype A] [LinearOrder A] (σ : Equiv.Perm A) :=
+      Finset.univ.filter (fun p : A × A => p.1 < p.2 ∧ σ p.2 < σ p.1)
+    let ι : L ≃o Fin n := {
+      toEquiv := {
+        toFun := fun i => ⟨i.val - 1, by
+          have hi : 1 ≤ i.val ∧ i.val ≤ n := i.property
+          omega⟩
+        invFun := fun j => ⟨j.val + 1, by
+          change 1 ≤ j.val + 1 ∧ j.val + 1 ≤ n
+          have hj := j.isLt
+          omega⟩
+        left_inv := fun i => Subtype.ext (by
+          change i.val - 1 + 1 = i.val
+          have hi : 1 ≤ i.val ∧ i.val ≤ n := i.property
+          omega)
+        right_inv := fun j => Fin.ext (by simp) }
+      map_rel_iff' := by
+        intro i j
+        change i.val - 1 ≤ j.val - 1 ↔ i.val ≤ j.val
+        have hi : 1 ≤ i.val ∧ i.val ≤ n := i.property
+        have hj : 1 ≤ j.val ∧ j.val ≤ n := j.property
+        omega }
+    have inversionMap (σ : Equiv.Perm L) :
+        (inversions σ).map (ι.toEquiv.prodCongr ι.toEquiv).toEmbedding =
+          inversions (ι.toEquiv.permCongr σ) := by
+      apply Finset.ext
+      intro p
+      obtain ⟨⟨i, j⟩, rfl⟩ := (ι.toEquiv.prodCongr ι.toEquiv).surjective p
+      simp [inversions, Finset.mem_map_equiv, Equiv.permCongr_apply, ι.lt_iff_lt]
+    have signInversions (m : Nat) (σ : Equiv.Perm (Fin m)) :
+        Equiv.Perm.sign σ = (-1 : Intˣ) ^ (inversions σ).card := by
+      have upperSet (i : Fin m) :
+          Finset.Ioi i = Finset.univ.filter (fun j => i < j) := by
+        ext j
+        simp
+      have signProduct :
+          Finset.prod Finset.univ (fun i : Fin m =>
+            Finset.prod (Finset.Ioi i) (fun j => if σ i < σ j then (1 : Intˣ) else -1)) =
+          Finset.prod (Finset.univ.filter (fun p : Fin m × Fin m => p.1 < p.2))
+            (fun p => if σ p.1 < σ p.2 then (1 : Intˣ) else -1) := by
+        rw [Finset.prod_filter, Fintype.prod_prod_type]
+        exact Finset.prod_congr rfl (fun i _ => by rw [upperSet i, Finset.prod_filter])
+      have signFilter :
+          (Finset.univ.filter (fun p : Fin m × Fin m => p.1 < p.2)).filter
+            (fun p => ¬ σ p.1 < σ p.2) = inversions σ := by
+        rw [Finset.filter_filter]
+        refine Finset.filter_congr (fun p _ => ?_)
+        constructor
+        · rintro ⟨hlt, hnot⟩
+          have hne : σ p.1 ≠ σ p.2 := fun h => (ne_of_lt hlt) (σ.injective h)
+          exact ⟨hlt, lt_of_le_of_ne (not_lt.mp hnot) (Ne.symm hne)⟩
+        · rintro ⟨hlt, hgt⟩
+          exact ⟨hlt, not_lt.mpr (le_of_lt hgt)⟩
+      rw [Equiv.Perm.sign_eq_prod_prod_Ioi, signProduct, Finset.prod_ite]
+      simp only [Finset.prod_const_one, Finset.prod_const, one_mul]
+      rw [signFilter]
+    let κ : T → MonoidAlgebra Complex G :=
+      TauCeti.YoungTableau.columnAntisymmetrizer (R := Complex)
+    let e := TauCeti.YoungTableau.polytabloid (R := Complex) (μ := D)
+    let S := TauCeti.spechtSubrepresentation (R := Complex) D
+    let V := TauCeti.spechtModule (R := Complex) shape
+    have eCoeff (t : T) : MonoidAlgebra.coeff (e t) (TauCeti.YoungTableau.tabloid t) = 1 :=
+      TauCeti.YoungTableau.polytabloid_coeff_tabloid (R := Complex) t
+    have eNonzero (t : T) : e t ≠ 0 :=
+      TauCeti.YoungTableau.polytabloid_ne_zero (R := Complex) t
+    refine ⟨V, S, κ, e, ι, fun _ => rfl, inversionMap, ?_,
+      signInversions D.card, TauCeti.YoungTableau.tabloid_relabel,
+      ?_, ?_, TauCeti.YoungTableau.polytabloid_def, TauCeti.spechtSubrepresentation_toSubmodule D,
+      rfl, ?_, TauCeti.YoungTableau.smul_tabloid_injective, eCoeff, eNonzero, ?_⟩
+    · intro σ
+      rw [signInversions n, ← inversionMap σ, Finset.card_map]
+    · intro σ b
+      exact Representation.ofMulAction_single σ b (1 : Complex)
+    · intro t
+      exact TauCeti.YoungTableau.columnAntisymmetrizer_def (R := Complex) t
+    · intro t
+      rw [inf_comm]
+      exact TauCeti.YoungTableau.rowSubgroup_inf_colSubgroup_eq_bot t
+    · intro hn
+      have allPerm (σ : G) : σ = 1 := by
+        apply Equiv.ext
+        intro i
+        have hc : D.card = n := YoungDiagram.card_ofPartition shape
+        have hi := i.isLt
+        omega
+      have sameTableau (t u : T) : t = u := by
+        obtain ⟨σ, hσ⟩ := TauCeti.YoungTableau.exists_relabel_eq t u
+        simpa only [allPerm σ, TauCeti.YoungTableau.relabel_one] using hσ
+      refine ⟨?_, ?_, sameTableau, ?_, ?_⟩
+      · intro σ
+        apply Equiv.ext
+        intro i
+        have hi : 1 ≤ i.val ∧ i.val ≤ n := i.property
+        omega
+      · intro σ
+        have hs : σ = 1 := by
+          apply Equiv.ext
+          intro i
+          have hi := i.isLt
+          omega
+        exact ⟨hs, by rw [hs, map_one]⟩
+      · intro t
+        have hcol : TauCeti.YoungTableau.colSubgroup t = ⊥ := by
+          apply le_antisymm _ bot_le
+          intro σ _
+          exact Subgroup.mem_bot.mpr (allPerm σ)
+        exact ⟨hcol, TauCeti.YoungTableau.columnAntisymmetrizer_eq_one (R := Complex) t hcol,
+          TauCeti.YoungTableau.polytabloid_eq_single_of_colSubgroup_eq_bot (R := Complex) t hcol⟩
+      · obtain ⟨t⟩ := TauCeti.YoungTableau.nonempty D
+        let _ : Nonempty T := ⟨t⟩
+        have hrange : Set.range e = {e t} :=
+          Set.range_eq_singleton (fun u => congrArg e (sameTableau u t))
+        apply FiniteDimensional.nonempty_linearEquiv_of_finrank_eq
+        rw [Module.finrank_self]
+        change Module.finrank Complex (Submodule.span Complex (Set.range e)) = 1
+        rw [hrange]
+        exact _root_.finrank_span_singleton (eNonzero t)
+
+#print axioms ComplexSpechtModule

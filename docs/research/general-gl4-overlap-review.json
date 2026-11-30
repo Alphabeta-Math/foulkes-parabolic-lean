@@ -1,0 +1,443 @@
+{
+  "task": "Targeted general GL4 changed-Levi highest overlap counterexample search, beyond the residual-lambda/fixed-h family",
+  "verdict": "No zero found in the stated bounded tests; no all-parameter nonvanishing theorem is asserted.",
+  "exact_target": {
+    "nu": "nu=(nu0>=nu1>=nu2>=nu3), a polynomial GL4 highest weight.",
+    "old": "Old Levi uses rows(1,2,3), highest weight mu=(B,C,D), nu0>=B>=nu1>=C>=nu2>=D>=nu3. The excluded-row weight is A=|nu|-B-C-D, so source weight(A,B,C,D).",
+    "new": "New Levi uses rows(0,2,3), highest weight mu-prime=(Aprime,C,D), with nu0>=Aprime>=nu1. Set h=A-Aprime>=0. The target excluded-row weight is B+h, so target(Aprime,B+h,C,D).",
+    "operator": "F01 means E10 in zero-based rows. The tested quantity is inner product(v1,E10^h v0). h=0 is included.",
+    "no_dominance_restriction": "Neither the complete source weight nor target weight was required to be dominant. Only the two Levi highest weights must interlace nu."
+  },
+  "parameter_reduction": {
+    "determinant_shift": "Subtracting nu3 from all four highest-weight components, and the same scalar from A,B,C,D,Aprime, leaves off-diagonal operators and h unchanged up to tensoring by a determinant character. Hence zero/nonzero is unchanged. Normalizing nu3=0 loses no determinant-shifted cases in the stated normalized degree range.",
+    "simplex": "Writing u=B-nu1,v=Aprime-nu1,w=C-nu2,z=D-nu3 gives h=(nu0-nu1)-u-v-w-z>=0. Bounds are u,v<=nu0-nu1,w<=nu1-nu2,z<=nu2-nu3. Large first gaps are needed to test simultaneous variation of lower branching parameters beyond tiny balanced cases."
+  },
+  "helper_and_conventions": {
+    "path": "/tmp/foulkes-gt-coupling.py",
+    "sha256": "cdd149539da454d35e83510eb2403f32a076e25278c3b2b1eb6326160a063e9e",
+    "functions": "GT(nu); highest(weight,0) for old Levi and highest(weight,1) for new Levi; action(1,0,vector) is E10; norm(pattern_index) is the positive diagonal compact metric.",
+    "arithmetic": "Python Fraction exact arithmetic throughout; no tolerance-based zero test.",
+    "checks": "Each tested representation passed check_adjoint on every simple raising/lowering matrix entry. Each requested Levi highest space was asserted one-dimensional.",
+    "source_reading_limit": "The helper code was read in full and conventions confirmed directly with its owning literature agent. Its cited GT formulas (Molev Theorem2.3/Proposition2.4) were not newly audited from the primary paper here. An independent adjoint-model calculation is supplied below."
+  },
+  "bounded_complete_parameter_search": {
+    "normalized_highest_weights": "Every normalized nu3=0 with total degree0..12;102 representations. The script cap was dimension2000; the actual maximum encountered was1540.",
+    "overlaps": 2910,
+    "h_counts": {
+      "0": 922,
+      "1": 661,
+      "2": 465,
+      "3": 319,
+      "4": 213,
+      "5": 138,
+      "6": 86,
+      "7": 51,
+      "8": 29,
+      "9": 15,
+      "10": 7,
+      "11": 3,
+      "12": 1
+    },
+    "zero_count": 0,
+    "domain": "All B,C,D and Aprime satisfying the stated interlacings and h>=0, not just residual-lambda cases."
+  },
+  "larger_representatives": {
+    "balanced": [
+      {
+        "nu": [
+          6,
+          4,
+          2,
+          0
+        ],
+        "dimension": 729,
+        "tested": 15,
+        "h_counts": {
+          "2": 1,
+          "1": 4,
+          "0": 10
+        },
+        "adjoint_verified": true
+      },
+      {
+        "nu": [
+          7,
+          5,
+          3,
+          0
+        ],
+        "dimension": 1260,
+        "tested": 15,
+        "h_counts": {
+          "2": 1,
+          "1": 4,
+          "0": 10
+        },
+        "adjoint_verified": true
+      },
+      {
+        "nu": [
+          8,
+          4,
+          2,
+          0
+        ],
+        "dimension": 1980,
+        "tested": 60,
+        "h_counts": {
+          "4": 1,
+          "3": 4,
+          "2": 10,
+          "1": 18,
+          "0": 27
+        },
+        "adjoint_verified": true
+      },
+      {
+        "nu": [
+          8,
+          6,
+          2,
+          0
+        ],
+        "dimension": 2640,
+        "tested": 15,
+        "h_counts": {
+          "2": 1,
+          "1": 4,
+          "0": 10
+        },
+        "adjoint_verified": true
+      },
+      {
+        "nu": [
+          8,
+          6,
+          4,
+          0
+        ],
+        "dimension": 1980,
+        "tested": 15,
+        "h_counts": {
+          "2": 1,
+          "1": 4,
+          "0": 10
+        },
+        "adjoint_verified": true
+      },
+      {
+        "nu": [
+          9,
+          6,
+          3,
+          0
+        ],
+        "dimension": 4096,
+        "tested": 35,
+        "h_counts": {
+          "3": 1,
+          "2": 4,
+          "1": 10,
+          "0": 20
+        },
+        "adjoint_verified": true
+      }
+    ],
+    "large_first_gap": [
+      {
+        "nu": [
+          10,
+          3,
+          1,
+          0
+        ],
+        "dimension": 2860,
+        "tested": 149,
+        "h_counts": {
+          "7": 1,
+          "6": 4,
+          "5": 9,
+          "4": 15,
+          "3": 21,
+          "2": 27,
+          "1": 33,
+          "0": 39
+        },
+        "adjoint_verified": true
+      },
+      {
+        "nu": [
+          12,
+          4,
+          2,
+          0
+        ],
+        "dimension": 7290,
+        "tested": 258,
+        "h_counts": {
+          "8": 1,
+          "7": 4,
+          "6": 10,
+          "5": 18,
+          "4": 27,
+          "3": 36,
+          "2": 45,
+          "1": 54,
+          "0": 63
+        },
+        "adjoint_verified": true
+      },
+      {
+        "nu": [
+          12,
+          6,
+          3,
+          0
+        ],
+        "dimension": 12320,
+        "tested": 180,
+        "h_counts": {
+          "6": 1,
+          "5": 4,
+          "4": 10,
+          "3": 20,
+          "2": 33,
+          "1": 48,
+          "0": 64
+        },
+        "adjoint_verified": true
+      }
+    ],
+    "zero_count": 0,
+    "counts": "155 checks in six balanced representatives and587 in three larger-first-gap representatives. The15 checks for nu=(6,4,2,0) duplicate the degree<=12 search; all other added cases are distinct.",
+    "total": "Main searches:3652 checked evaluations,3637 distinct parameter cases, including1165 distinct h=0 cases. The six selected cases were additionally rerun for exact normalized values. Largest representation dimension12320.",
+    "interpretation": "These finite tests are evidence for the hoped-for nonvanishing statement and do not prove it."
+  },
+  "selected_exact_values": [
+    {
+      "nu": [
+        2,
+        1,
+        1,
+        0
+      ],
+      "source": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "target": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "h": 0,
+      "raw_overlap": "1",
+      "squared_normalized_overlap": "1/9",
+      "v0_support": 3,
+      "v1_support": 3,
+      "F_power_support": 3
+    },
+    {
+      "nu": [
+        12,
+        4,
+        2,
+        0
+      ],
+      "source": [
+        6,
+        6,
+        4,
+        2
+      ],
+      "target": [
+        6,
+        6,
+        4,
+        2
+      ],
+      "h": 0,
+      "raw_overlap": "8513637580800/13",
+      "squared_normalized_overlap": "81/784",
+      "v0_support": 12,
+      "v1_support": 12,
+      "F_power_support": 12
+    },
+    {
+      "nu": [
+        12,
+        4,
+        2,
+        0
+      ],
+      "source": [
+        9,
+        5,
+        3,
+        1
+      ],
+      "target": [
+        5,
+        9,
+        3,
+        1
+      ],
+      "h": 4,
+      "raw_overlap": "564350976000/11",
+      "squared_normalized_overlap": "9/88",
+      "v0_support": 7,
+      "v1_support": 7,
+      "F_power_support": 7
+    },
+    {
+      "nu": [
+        10,
+        3,
+        1,
+        0
+      ],
+      "source": [
+        6,
+        5,
+        2,
+        1
+      ],
+      "target": [
+        4,
+        7,
+        2,
+        1
+      ],
+      "h": 2,
+      "raw_overlap": "352719360",
+      "squared_normalized_overlap": "5/42",
+      "v0_support": 7,
+      "v1_support": 7,
+      "F_power_support": 7
+    },
+    {
+      "nu": [
+        12,
+        6,
+        3,
+        0
+      ],
+      "source": [
+        9,
+        7,
+        4,
+        1
+      ],
+      "target": [
+        7,
+        9,
+        4,
+        1
+      ],
+      "h": 2,
+      "raw_overlap": "33177600",
+      "squared_normalized_overlap": "8/231",
+      "v0_support": 7,
+      "v1_support": 7,
+      "F_power_support": 7
+    },
+    {
+      "nu": [
+        12,
+        4,
+        2,
+        0
+      ],
+      "source": [
+        7,
+        8,
+        2,
+        1
+      ],
+      "target": [
+        6,
+        9,
+        2,
+        1
+      ],
+      "h": 1,
+      "raw_overlap": "302330880",
+      "squared_normalized_overlap": "9/44",
+      "v0_support": 4,
+      "v1_support": 4,
+      "F_power_support": 4
+    }
+  ],
+  "independent_analytic_h0_case": {
+    "nu": [
+      2,
+      1,
+      1,
+      0
+    ],
+    "weight": [
+      1,
+      1,
+      1,
+      1
+    ],
+    "description": "This is det tensor the traceless adjoint representation of GL4. For the old Levi, choose X0=diag(-3,1,1,1); for the new Levi choose X1=diag(1,-3,1,1). These are their invariant/highest lines at the stated central weight.",
+    "metric": "The Hilbert-Schmidt compact metric gives inner product(X1,X0)=-4 and both norms squared12. Thus the squared normalized overlap is1/9, agreeing exactly with the GT result. Raw signs differ under the independent nullspace phase choices and are not an invariant."
+  },
+  "artifacts": [
+    {
+      "path": "/tmp/foulkes-general-gl4-overlap-search.py",
+      "sha256": "c2b4437a3445a6c1b45fac0cfbb2ad4c991bf2aba834feda2d78e189fccd37c2"
+    },
+    {
+      "path": "/tmp/foulkes-general-gl4-overlap-search.json",
+      "sha256": "fc843a10d2da2600636f805e190294ee56d1ff7829c2f4f2068b771c4632ca4d"
+    },
+    {
+      "path": "/tmp/foulkes-general-gl4-overlap-search.log",
+      "sha256": "14a43f8554478a044e5aee4c1d0e0ded026bd6b591335fd29dc07abb1705484e"
+    },
+    {
+      "path": "/tmp/foulkes-general-gl4-balanced-overlaps.py",
+      "sha256": "07ec20452398cd55fbd6c7b040471365dff7c5128fb046997cc4b2a612192494"
+    },
+    {
+      "path": "/tmp/foulkes-general-gl4-balanced-overlaps.json",
+      "sha256": "737e947ad2a912d920a3af020718c5a27c0c1a4ddd2e405023a6fa4cf18dbff2"
+    },
+    {
+      "path": "/tmp/foulkes-general-gl4-balanced-overlaps.log",
+      "sha256": "a31cc35d9c2799fb52bce43ae9fdaba31e574ba639af6d1e36ed00b9db9af415"
+    },
+    {
+      "path": "/tmp/foulkes-general-gl4-large-gap-overlaps.py",
+      "sha256": "704c9f23a5e26e1e0476c2abba3da0112daccea55b3d3481bd6ea0154fbeed62"
+    },
+    {
+      "path": "/tmp/foulkes-general-gl4-large-gap-overlaps.json",
+      "sha256": "47108b04ca254ff48d8a68e95df1adccce05724cd81fef4d90f902398a2af3bc"
+    },
+    {
+      "path": "/tmp/foulkes-general-gl4-large-gap-overlaps.log",
+      "sha256": "94ba123864c24b787602076d0059f0926229ed5ba0c3b59ebfcb0c7a8ca4cb18"
+    },
+    {
+      "path": "/tmp/foulkes-general-gl4-selected-overlaps.py",
+      "sha256": "a38444791258fafd02d6caa4c5757ab23de3498f148938c61fc289d2f38317a6"
+    },
+    {
+      "path": "/tmp/foulkes-general-gl4-selected-overlaps.json",
+      "sha256": "ba9d9d002312aa21fd82450349ffd60a0a902e9a432f43c93f6338b21955fc23"
+    },
+    {
+      "path": "/tmp/foulkes-general-gl4-selected-overlaps.log",
+      "sha256": "ba9d9d002312aa21fd82450349ffd60a0a902e9a432f43c93f6338b21955fc23"
+    }
+  ],
+  "operational_limits": "Reused the supplied GT helper. No new GL4 implementation, full generic capacity-matrix enumeration, native workflow changes, formalization, repository mutation, or additional agents.",
+  "remaining_gap": "The general GL4 all-h nonvanishing claim remains unproved here. The proved GL3 lemma was not extrapolated as a supplier. No counterexample was found to obstruct the proposed multi-trace/Cartan-projection proof.",
+  "next_check_for_proposed_proof": "The proof must cover h=0, source weights with A<B, and simultaneous positive lower shifts w,z. Concrete regression data include nu=(12,4,2,0), source(7,8,2,1), target(6,9,2,1), h1, squared overlap9/44; and source=target(6,6,4,2), h0, squared overlap81/784."
+}

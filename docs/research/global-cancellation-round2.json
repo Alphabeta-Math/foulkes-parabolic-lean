@@ -1,0 +1,1123 @@
+{
+  "status": "Full uniform positive Specht decomposition remains unresolved. This scratch report proves limited obstructions and one graph lemma, and states an exact finitely tested cancellation conjecture. No accepted Lean proof, mathematical acceptance, or worldwide novelty is claimed.",
+  "scope": {
+    "representation": "F_b^a=Ind_(S_a wr S_b)^(S_ab) 1; equivalently polynomial character h_b[h_a].",
+    "a_b_target": "a,b>3. Auxiliary smaller cases are explicitly identified.",
+    "repository_writes": "None; scratch files only."
+  },
+  "signed_objects": {
+    "definition": "Fix k>=length(lambda), pad lambda by zeros, and index rows 0,...,k-1. An object is (p,M), where p is a permutation of 0,...,k-1 and M is a multiset of b vectors c in Z_>=0^k with sum_i c_i=a. Require sum_(c in M)c_i=lambda_i+p_i-i for every i. Its sign is (-1)^inv(p).",
+    "justification": "The monomial coefficient of h_b[h_a] at a weight alpha is exactly the number of such multisets of weight alpha. Jacobi-Trudi plus Hall inner product gives multiplicity=sum_p (-1)^inv(p) #{M:wt(M)_i=lambda_i+p_i-i}. This is an established signed starting point, not the claimed target positive rule.",
+    "full_root_edge": "Swap p_i and p_j, with d=p_j-p_i. Replace ONE column c by c+d e_i-d e_j, if its entries stay nonnegative. Sort columns only to canonicalize the multiset. The sign changes.",
+    "unit_root_edge": "Restrict to |p_i-p_j|=1. These edges transfer exactly one unit inside one column and swap consecutive permutation values. They are automatically Bruhat-cover edges, although i,j need not be adjacent rows.",
+    "local_edge_membership": "Given two objects explicitly as multisets, verify a permutation transposition and one replacement column with the prescribed transfer. This is polynomial in the encoded object size (sort/multiset comparison plus O(k^2 b) candidate local moves); it uses neither ranks nor multiplicity queries."
+  },
+  "proved_results": [
+    {
+      "name": "Whole-column reflection obstruction",
+      "statement": "For all a,b>=4, direct determinant cancellation using only swaps of row coordinates of complete columns cannot handle every negative object.",
+      "example": "Take k=2, lambda=(ab-a-1,a+1), p=(1,0), and M containing b-1 copies of (a,0) and one copy of (0,a).",
+      "proof": [
+        "The specified negative object has weight (a(b-1),a)=lambda+(1,-1). The identity permutation is the only positive determinant term in two rows.",
+        "Every row coordinate of every column remains divisible by a under any sequence of complete-column coordinate swaps, even if columns are reordered. Consequently every row total remains divisible by a.",
+        "The positive weight lambda has row residues (-1,1) modulo a, so no such sequence reaches a positive object. This rules out that particular reflection mechanism, not all possible involutions."
+      ]
+    },
+    {
+      "name": "Adjacent-row one-column obstruction",
+      "statement": "For all a,b>=4, the graph restricted to adjacent ROW swaps has an isolated negative object at lambda=((a-1)b-1,b-2,2,1).",
+      "example": "Take p=(1,3,0,2) and b identical columns c=(a-1,1,0,0). Its weight is ((a-1)b,b,0,0).",
+      "proof": [
+        "The displayed lambda is a partition for b>=4, its size is ab, and lambda_i+p_i-i gives the claimed weight. The permutation has three inversions.",
+        "For row pair (0,1), d=2 requires two units from coordinate 1 of one column, but that coordinate is 1. For pair (1,2), d=-3 requires three units from coordinate 1, again impossible. For pair (2,3), d=2 requires two units from coordinate 3, which is 0. These exhaust adjacent rows.",
+        "The obstruction disappears when arbitrary row positions are permitted: swapping the consecutive values at rows (0,2) gives p=(0,3,1,2) and replaces one column by (a-2,1,1,0). This is a positive unit-root neighbor."
+      ]
+    },
+    {
+      "name": "Every nonidentity vertex has a length-decreasing unit-root neighbor",
+      "statement": "For every partition lambda and every valid object (p,M) with p nonidentity, there is a unit-root neighbor (q,N) with inversion length exactly one less. Thus every vertex has a monotone path to an identity-permutation positive object.",
+      "proof": [
+        "Since p is nonidentity, the position sequence p^{-1}(0),...,p^{-1}(k-1) is not increasing. Choose consecutive values s,s-1 with i=p^{-1}(s)<j=p^{-1}(s-1).",
+        "Let alpha_i=lambda_i+p_i-i. Dominance gives alpha_i-alpha_j=lambda_i-lambda_j+(j-i)+1>=2. In particular alpha_i>0, so some column has positive coordinate i.",
+        "Transfer one unit from row i to row j in such a column, and swap the consecutive permutation values s,s-1. The resulting object is valid and inversion length decreases by one.",
+        "Repeat until inversion length zero. The argument uses neither rank computations nor Schur positivity."
+      ],
+      "limitation": "Monotone reachability does not give a matching: paths may merge, and a complete cancellation may require some permutation-length-increasing edges, as shown by the next exact example."
+    },
+    {
+      "name": "Nonnegative highest-weight-kernel obstruction",
+      "statement": "In the orbit-monomial basis of Sym^b(Sym^a C^k), the intersection of the joint raising-operator kernel with the nonnegative real coefficient cone is exactly the ray spanned by z_(a,0,...,0)^b.",
+      "proof": [
+        "Write a basis vector as a product of degree-a monomial generators z_c. The raising operator E_(i,i+1) sends z_c to c_(i+1) z_(c+e_i-e_(i+1)) and obeys the product rule. All its nonzero matrix coefficients in this basis are positive.",
+        "A nonnegative linear combination cannot cancel any nonzero image term. Thus if every raising operator annihilates such a combination, every supported basis monomial must have zero mass in every row 1,...,k-1.",
+        "The only such orbit monomial is z_(a,0,...,0)^b, and it is indeed annihilated.",
+        "Therefore any nontrivial highest-weight vector requires signs in its orbit-monomial expansion. This does not forbid positive indexing objects or signed polytabloid/Garnir realizations."
+      ]
+    },
+    {
+      "name": "Explicit tournament denominator involution",
+      "statement": "For root subsets S of type A_(k-1), define d_i=i+sum_((u,v) in S)(1_(i=u)-1_(i=v)). There is an explicit sign-reversing involution preserving d on all root subsets whose score vector d has a repeated entry. The unpaired subsets have d a permutation of 0,...,k-1 and are exactly transitive tournaments.",
+      "proof": [
+        "Encode each i<j by a tournament edge: its winner is i if (i,j) is in S, otherwise j. Then d_i is its outdegree.",
+        "If a tournament has pairwise distinct outdegrees, those integers must be 0,...,k-1. Remove the degree-zero vertex, reducing every other degree by one; induction proves transitivity. Conversely a transitive tournament has exactly those distinct degrees.",
+        "For a repeated-score tournament choose the lexicographically first equal-score pair i<j and transpose their vertex labels. The outdegree vector is unchanged, since the two interchanged degrees agree. Hence the selected pair remains the same and the operation is an involution without fixed points.",
+        "The sign (-1)^|S| changes: the edge between i,j reverses; edges involving a vertex outside [i,j] merely interchange their selected statuses; each intermediate vertex contributes two orientation reversals modulo two. Thus the parity change is one.",
+        "With an orbit multiset M satisfying wt(M)_i=lambda_i+d_i-i, keep M fixed. The involution preserves that condition and cancels exactly the non-permutation terms of the Weyl denominator expansion."
+      ],
+      "novelty": "Elementary denominator cancellation; worldwide novelty not claimed.",
+      "finite_check": "All tournaments for k=1,...,6 were checked for score preservation, parity change, involutivity, and exactly k! unpaired transitive tournaments."
+    },
+    {
+      "name": "Uniform ten-vertex unit-root rerouting gadget and obstruction to descent-only cancellation",
+      "statement": "For all a,b>=4 and lambda=(ab-3,2,1), there are exactly five positive and five negative determinant/orbit objects. Every negative permutation has inversion length1; four positive objects have permutation id and one has length2. Consequently a negative-saturating cancellation must use a permutation-length-increasing pair. An explicit five-pair unit-root cancellation is given below.",
+      "notation": "P=(a,0,0), D=(a-1,1,0), E=(a-1,0,1), C=(a-2,1,1), B=(a-2,2,0), A=(a-3,2,1), T=(a-3,3,0). A word such as BDP denotes its column multiset, and append K=P^(b-3) to every displayed multiset. Permutations are written in zero-based one-line notation.",
+      "complete_signed_inventory": {
+        "positive": [
+          "(012,APP+K)",
+          "(012,BEP+K)",
+          "(012,CDP+K)",
+          "(012,DDE+K)",
+          "(201,DPP+K)"
+        ],
+        "negative": [
+          "(021,TPP+K)",
+          "(021,BDP+K)",
+          "(021,DDD+K)",
+          "(102,CPP+K)",
+          "(102,DEP+K)"
+        ]
+      },
+      "exhaustion_proof": [
+        "For p=012 the lower two row totals are(2,1). Distributing the two identical row1 units and one row2 unit among columns gives exactly four possibilities: all three in one column; the two row1 units together and row2 separate; row1 units split and row2 joins one; or all three separate. These are APP,BEP,CDP,DDE.",
+        "For p=201 the lower row totals are(1,0), giving the unique multiset DPP. The remaining even permutation120 gives negative row2 total-1 and contributes nothing.",
+        "For p=021 the lower row totals are(3,0); partitions3,21,111 give TPP,BDP,DDD. For p=102 the lower row totals are(1,1); joined or split gives CPP,DEP. The remaining odd permutation210 gives negative row2 total-1.",
+        "Since a,b>=4, every displayed column is nonnegative and each pattern fits within b columns. All unnamed columns must be P. This proves the inventory.",
+        "All negative permutations021,102 have length1. The positive201 has length2 and no length-decreasing negative-to-positive pair can cover it. Since positive and negative totals are both5, every saturating matching must use an increasing pair."
+      ],
+      "explicit_matching": [
+        [
+          "(021,TPP+K)",
+          "(012,APP+K)"
+        ],
+        [
+          "(021,BDP+K)",
+          "(012,BEP+K)"
+        ],
+        [
+          "(021,DDD+K)",
+          "(012,DDE+K)"
+        ],
+        [
+          "(102,CPP+K)",
+          "(012,CDP+K)"
+        ],
+        [
+          "(102,DEP+K)",
+          "(201,DPP+K)"
+        ]
+      ],
+      "edge_verification": [
+        "The first three swaps exchange labels1,2 at rows1,2 and transfer row1 to row2 in T,D,D respectively. The transformed columns are A,E,E.",
+        "The fourth swaps labels0,1 at rows0,1 and transfers row0 to row1 in P, transforming P into D.",
+        "The fifth swaps labels1,2 at rows0,2 and transfers row2 to row0 in E, transforming E into P.",
+        "Every pair changes one column by one unit; signs reverse. All five positive endpoints are distinct and exhaust the positive set."
+      ],
+      "context_independence": "The same ten-vertex matching remains valid if ANY common multiset K of degree-a columns is appended to all ten vertices. Their common identity-permutation weight becomes wt(K)+(3a-3,2,1); whenever that is a partition, they are a balanced locally matched subset of its signed fiber. The inventory need not exhaust that larger fiber. This is a local rerouting relation, not a complete global algorithm.",
+      "novelty_limit": "The special-family vanishing itself is not claimed novel. The gadget is a concrete local calculation illustrating mandatory nonmonotone rerouting. A globally consistent/terminating selection of overlapping gadgets remains unproved."
+    }
+  ],
+  "tested_conjecture": {
+    "name": "Unit-root orbit cancellation Hall conjecture",
+    "statement": "For every a,b>=1, every k>=1, every partition lambda of ab of length <=k, and every subset S of negative signed objects above, the unit-root graph has |N(S)|>=|S|.",
+    "status": "Unproved; no source for this exact conjecture was verified. Novelty unassessed. The all-a,b formulation includes explicitly auxiliary finite tests below. The a,b>3 part remains the owner target.",
+    "strength": "The conjecture would provide a negative-saturating matching using only unit transfers inside one column and arbitrary-row transpositions of consecutive permutation values. It is stronger than the equality of total signed counts and gives precise local support for a candidate involution.",
+    "missing_step": "Prove Hall expansion for every subset by an explicit combinatorial injection/compression, then give a canonical constructive matching or a directly defined involution whose surviving positive objects admit intrinsic membership. Neither step is proved.",
+    "no_algorithm_substitution": "The maximum-matching script is a finite conjecture test. Defining survivors using that generic algorithm is not submitted as a solution, and known Schur positivity is not used as a proof of this constrained graph conjecture.",
+    "failed_simple_construction": "Process negative objects lexicographically by p and sorted column list; match to the least unused positive neighbor. At a=b=4,k=4, the full-root graph has a saturating matching in all 64 partitions, but this greedy rule fails on 47. For lambda=(11,2,2,1), it finds 54 of 55 required matches; for lambda=(11,3,2,0), 21 of 22. Hence simple first-available choices need rerouting or another invariant.",
+    "possible_next_mathematical_step": "Analyze alternating-path rerouting using permutation-value order and donor-column multiplicities, aiming to prove a structural Hall bound. Any proof must control collisions between different roots and different columns, rather than merely prove existence of individual neighbors."
+  },
+  "crystal_route": {
+    "source": "Independent local calculation using the standard tensor-product convention; no external crystal paper was read for this report.",
+    "convention": "A factor is B(a) with k=#2, epsilon=k, phi=a-k. On B tensor C, e acts left if phi(B)>=epsilon(C); f acts left if phi(B)>epsilon(C). Canonical representatives are weakly descending k-tuples.",
+    "sorting_failure": "Already a=b=2: e then sort sends (1,1) to (1,0), but f then sort sends (1,0) to (2,0). Thus sort-after-operator destroys inverse e/f. For a=b=4 the embedded example is (1,1,0,0) -> (1,0,0,0) -> (2,0,0,0).",
+    "restriction_failure": "Deleting edges that leave the sorted subset happens to give normal sl2 crystals for tested (a,b)=(2,2),(3,2). At (2,3), (1,1,0) is isolated with weight +2 and so cannot be a normal sl2 crystal. At (4,4), (1,1,0,0) has restricted epsilon=0,phi=4 but weight=12, again violating phi-epsilon=weight.",
+    "implication": "A valid plethysm crystal on column multisets requires operators beyond ordinary tensor e/f followed by sorting or simple restriction. No such operator is supplied."
+  },
+  "finite_evidence": {
+    "checks": [
+      {
+        "a": 4,
+        "b": 4,
+        "rows": 3,
+        "only_adjacent_row_transpositions": true,
+        "bruhat_cover_only": false,
+        "unit_transfer_only": false,
+        "partitions_tested": 30,
+        "negative_vertices": 1152,
+        "hall_failures": 0,
+        "lex_greedy_failures": 20
+      },
+      {
+        "a": 4,
+        "b": 4,
+        "rows": 3,
+        "only_adjacent_row_transpositions": false,
+        "bruhat_cover_only": false,
+        "unit_transfer_only": false,
+        "partitions_tested": 30,
+        "negative_vertices": 1152,
+        "hall_failures": 0,
+        "lex_greedy_failures": 16
+      },
+      {
+        "a": 4,
+        "b": 5,
+        "rows": 3,
+        "only_adjacent_row_transpositions": true,
+        "bruhat_cover_only": false,
+        "unit_transfer_only": false,
+        "partitions_tested": 44,
+        "negative_vertices": 4549,
+        "hall_failures": 0,
+        "lex_greedy_failures": 32
+      },
+      {
+        "a": 4,
+        "b": 5,
+        "rows": 3,
+        "only_adjacent_row_transpositions": false,
+        "bruhat_cover_only": false,
+        "unit_transfer_only": false,
+        "partitions_tested": 44,
+        "negative_vertices": 4549,
+        "hall_failures": 0,
+        "lex_greedy_failures": 28
+      },
+      {
+        "a": 5,
+        "b": 4,
+        "rows": 3,
+        "only_adjacent_row_transpositions": false,
+        "bruhat_cover_only": false,
+        "unit_transfer_only": false,
+        "partitions_tested": 44,
+        "negative_vertices": 4185,
+        "hall_failures": 0,
+        "lex_greedy_failures": 27
+      },
+      {
+        "a": 4,
+        "b": 4,
+        "rows": 4,
+        "only_adjacent_row_transpositions": true,
+        "bruhat_cover_only": false,
+        "unit_transfer_only": false,
+        "partitions_tested": 64,
+        "negative_vertices": 20737,
+        "hall_failures": 5,
+        "lex_greedy_failures": 54
+      },
+      {
+        "a": 4,
+        "b": 4,
+        "rows": 4,
+        "only_adjacent_row_transpositions": false,
+        "bruhat_cover_only": false,
+        "unit_transfer_only": false,
+        "partitions_tested": 64,
+        "negative_vertices": 20737,
+        "hall_failures": 0,
+        "lex_greedy_failures": 47
+      },
+      {
+        "a": 2,
+        "b": 3,
+        "rows": 4,
+        "only_adjacent_row_transpositions": false,
+        "bruhat_cover_only": false,
+        "unit_transfer_only": false,
+        "partitions_tested": 9,
+        "negative_vertices": 41,
+        "hall_failures": 0,
+        "lex_greedy_failures": 0
+      },
+      {
+        "a": 2,
+        "b": 4,
+        "rows": 4,
+        "only_adjacent_row_transpositions": false,
+        "bruhat_cover_only": false,
+        "unit_transfer_only": false,
+        "partitions_tested": 15,
+        "negative_vertices": 171,
+        "hall_failures": 0,
+        "lex_greedy_failures": 3
+      },
+      {
+        "a": 3,
+        "b": 3,
+        "rows": 4,
+        "only_adjacent_row_transpositions": false,
+        "bruhat_cover_only": false,
+        "unit_transfer_only": false,
+        "partitions_tested": 18,
+        "negative_vertices": 311,
+        "hall_failures": 0,
+        "lex_greedy_failures": 6
+      },
+      {
+        "a": 3,
+        "b": 4,
+        "rows": 4,
+        "only_adjacent_row_transpositions": false,
+        "bruhat_cover_only": false,
+        "unit_transfer_only": false,
+        "partitions_tested": 34,
+        "negative_vertices": 2306,
+        "hall_failures": 0,
+        "lex_greedy_failures": 19
+      },
+      {
+        "a": 4,
+        "b": 5,
+        "rows": 4,
+        "only_adjacent_row_transpositions": false,
+        "bruhat_cover_only": false,
+        "unit_transfer_only": false,
+        "partitions_tested": 108,
+        "negative_vertices": 170199,
+        "hall_failures": 0,
+        "lex_greedy_failures": 89
+      },
+      {
+        "a": 5,
+        "b": 4,
+        "rows": 4,
+        "only_adjacent_row_transpositions": false,
+        "bruhat_cover_only": false,
+        "unit_transfer_only": false,
+        "partitions_tested": 108,
+        "negative_vertices": 136414,
+        "hall_failures": 0,
+        "lex_greedy_failures": 88
+      },
+      {
+        "a": 2,
+        "b": 3,
+        "rows": 5,
+        "only_adjacent_row_transpositions": false,
+        "bruhat_cover_only": false,
+        "unit_transfer_only": false,
+        "partitions_tested": 10,
+        "negative_vertices": 70,
+        "hall_failures": 0,
+        "lex_greedy_failures": 0
+      },
+      {
+        "a": 2,
+        "b": 4,
+        "rows": 5,
+        "only_adjacent_row_transpositions": false,
+        "bruhat_cover_only": false,
+        "unit_transfer_only": false,
+        "partitions_tested": 18,
+        "negative_vertices": 352,
+        "hall_failures": 0,
+        "lex_greedy_failures": 4
+      },
+      {
+        "a": 3,
+        "b": 3,
+        "rows": 5,
+        "only_adjacent_row_transpositions": false,
+        "bruhat_cover_only": false,
+        "unit_transfer_only": false,
+        "partitions_tested": 23,
+        "negative_vertices": 926,
+        "hall_failures": 0,
+        "lex_greedy_failures": 8
+      },
+      {
+        "a": 3,
+        "b": 4,
+        "rows": 5,
+        "only_adjacent_row_transpositions": false,
+        "bruhat_cover_only": false,
+        "unit_transfer_only": false,
+        "partitions_tested": 47,
+        "negative_vertices": 9718,
+        "hall_failures": 0,
+        "lex_greedy_failures": 28
+      },
+      {
+        "a": 4,
+        "b": 4,
+        "rows": 5,
+        "only_adjacent_row_transpositions": false,
+        "bruhat_cover_only": false,
+        "unit_transfer_only": false,
+        "partitions_tested": 101,
+        "negative_vertices": 167251,
+        "hall_failures": 0,
+        "lex_greedy_failures": 78
+      },
+      {
+        "a": 3,
+        "b": 5,
+        "rows": 5,
+        "only_adjacent_row_transpositions": false,
+        "bruhat_cover_only": false,
+        "unit_transfer_only": false,
+        "partitions_tested": 84,
+        "negative_vertices": 90440,
+        "hall_failures": 0,
+        "lex_greedy_failures": 63
+      },
+      {
+        "a": 2,
+        "b": 4,
+        "rows": 6,
+        "only_adjacent_row_transpositions": false,
+        "bruhat_cover_only": false,
+        "unit_transfer_only": false,
+        "partitions_tested": 20,
+        "negative_vertices": 646,
+        "hall_failures": 0,
+        "lex_greedy_failures": 4
+      },
+      {
+        "a": 3,
+        "b": 3,
+        "rows": 6,
+        "only_adjacent_row_transpositions": false,
+        "bruhat_cover_only": false,
+        "unit_transfer_only": false,
+        "partitions_tested": 26,
+        "negative_vertices": 1841,
+        "hall_failures": 0,
+        "lex_greedy_failures": 9
+      },
+      {
+        "a": 2,
+        "b": 5,
+        "rows": 6,
+        "only_adjacent_row_transpositions": false,
+        "bruhat_cover_only": false,
+        "unit_transfer_only": false,
+        "partitions_tested": 35,
+        "negative_vertices": 3624,
+        "hall_failures": 0,
+        "lex_greedy_failures": 14
+      },
+      {
+        "a": 3,
+        "b": 4,
+        "rows": 6,
+        "only_adjacent_row_transpositions": false,
+        "bruhat_cover_only": false,
+        "unit_transfer_only": false,
+        "partitions_tested": 58,
+        "negative_vertices": 37325,
+        "hall_failures": 0,
+        "lex_greedy_failures": 34
+      },
+      {
+        "a": 2,
+        "b": 3,
+        "rows": 7,
+        "only_adjacent_row_transpositions": false,
+        "bruhat_cover_only": false,
+        "unit_transfer_only": false,
+        "partitions_tested": 11,
+        "negative_vertices": 145,
+        "hall_failures": 0,
+        "lex_greedy_failures": 0
+      },
+      {
+        "a": 4,
+        "b": 4,
+        "rows": 4,
+        "only_adjacent_row_transpositions": false,
+        "bruhat_cover_only": true,
+        "unit_transfer_only": false,
+        "partitions_tested": 64,
+        "negative_vertices": 20737,
+        "hall_failures": 0,
+        "lex_greedy_failures": 47
+      },
+      {
+        "a": 4,
+        "b": 4,
+        "rows": 5,
+        "only_adjacent_row_transpositions": false,
+        "bruhat_cover_only": true,
+        "unit_transfer_only": false,
+        "partitions_tested": 101,
+        "negative_vertices": 167251,
+        "hall_failures": 0,
+        "lex_greedy_failures": 78
+      },
+      {
+        "a": 3,
+        "b": 4,
+        "rows": 6,
+        "only_adjacent_row_transpositions": false,
+        "bruhat_cover_only": true,
+        "unit_transfer_only": false,
+        "partitions_tested": 58,
+        "negative_vertices": 37325,
+        "hall_failures": 0,
+        "lex_greedy_failures": 34
+      },
+      {
+        "a": 4,
+        "b": 5,
+        "rows": 4,
+        "only_adjacent_row_transpositions": false,
+        "bruhat_cover_only": true,
+        "unit_transfer_only": false,
+        "partitions_tested": 108,
+        "negative_vertices": 170199,
+        "hall_failures": 0,
+        "lex_greedy_failures": 89
+      },
+      {
+        "a": 5,
+        "b": 4,
+        "rows": 4,
+        "only_adjacent_row_transpositions": false,
+        "bruhat_cover_only": true,
+        "unit_transfer_only": false,
+        "partitions_tested": 108,
+        "negative_vertices": 136414,
+        "hall_failures": 0,
+        "lex_greedy_failures": 88
+      },
+      {
+        "a": 4,
+        "b": 4,
+        "rows": 3,
+        "only_adjacent_row_transpositions": false,
+        "bruhat_cover_only": true,
+        "unit_transfer_only": true,
+        "partitions_tested": 30,
+        "negative_vertices": 1152,
+        "hall_failures": 0,
+        "lex_greedy_failures": 15
+      },
+      {
+        "a": 4,
+        "b": 4,
+        "rows": 4,
+        "only_adjacent_row_transpositions": false,
+        "bruhat_cover_only": true,
+        "unit_transfer_only": true,
+        "partitions_tested": 64,
+        "negative_vertices": 20737,
+        "hall_failures": 0,
+        "lex_greedy_failures": 45
+      },
+      {
+        "a": 4,
+        "b": 4,
+        "rows": 5,
+        "only_adjacent_row_transpositions": false,
+        "bruhat_cover_only": true,
+        "unit_transfer_only": true,
+        "partitions_tested": 101,
+        "negative_vertices": 167251,
+        "hall_failures": 0,
+        "lex_greedy_failures": 76
+      },
+      {
+        "a": 3,
+        "b": 4,
+        "rows": 6,
+        "only_adjacent_row_transpositions": false,
+        "bruhat_cover_only": true,
+        "unit_transfer_only": true,
+        "partitions_tested": 58,
+        "negative_vertices": 37325,
+        "hall_failures": 0,
+        "lex_greedy_failures": 34
+      },
+      {
+        "a": 4,
+        "b": 5,
+        "rows": 4,
+        "only_adjacent_row_transpositions": false,
+        "bruhat_cover_only": true,
+        "unit_transfer_only": true,
+        "partitions_tested": 108,
+        "negative_vertices": 170199,
+        "hall_failures": 0,
+        "lex_greedy_failures": 87
+      },
+      {
+        "a": 5,
+        "b": 4,
+        "rows": 4,
+        "only_adjacent_row_transpositions": false,
+        "bruhat_cover_only": true,
+        "unit_transfer_only": true,
+        "partitions_tested": 108,
+        "negative_vertices": 136414,
+        "hall_failures": 0,
+        "lex_greedy_failures": 86
+      }
+    ],
+    "interpretation": "Each entry enumerates every partition lambda of ab with at most the stated number of rows, all determinant permutations with nonnegative weight, and every multiset of b degree-a columns. Exact Hopcroft-Karp matching is run on the finite local-move graph. Every returned pair is checked for edge membership and positive endpoint distinctness. Failed graphs record an explicit Hall-deficient set, verified against its complete neighbor set.",
+    "strongest_target_domain_unit_tests": "All partitions for (a,b,k)=(4,4,3),(4,4,4),(4,4,5),(4,5,4),(5,4,4) pass. The respective aggregate negative-vertex counts are 1152,20737,167251,170199,136414. These finite checks do not prove the conjecture.",
+    "tournament_checks": [
+      {
+        "rows": 1,
+        "tournaments": 1,
+        "unmatched_transitive": 1
+      },
+      {
+        "rows": 2,
+        "tournaments": 2,
+        "unmatched_transitive": 2
+      },
+      {
+        "rows": 3,
+        "tournaments": 8,
+        "unmatched_transitive": 6
+      },
+      {
+        "rows": 4,
+        "tournaments": 64,
+        "unmatched_transitive": 24
+      },
+      {
+        "rows": 5,
+        "tournaments": 1024,
+        "unmatched_transitive": 120
+      },
+      {
+        "rows": 6,
+        "tournaments": 32768,
+        "unmatched_transitive": 720
+      }
+    ]
+  },
+  "source_defects": {
+    "new_literature_defects": [],
+    "source_checked": "Kostant Theorem5.14, printed pp362-363. No defect was identified in this reading.",
+    "local_failed_constructions": "The explicit CE transport, crystal sorting/restriction, adjacent-row cancellation and greedy matching failures above are defects of proposed local routes, not attributed defects of the consulted paper."
+  },
+  "reproducibility": {
+    "commands": [
+      "python3 /tmp/foulkes-global-cancellation-round2.py > /tmp/foulkes-global-cancellation-round2-run.log",
+      "python3 /tmp/foulkes-global-crystal-round2.py > /tmp/foulkes-global-crystal-round2-results.json",
+      "python3 /tmp/foulkes-global-cancellation-round2-report.py",
+      "python3 /tmp/foulkes-global-tournament-round2.py > /tmp/foulkes-global-tournament-round2-results.json",
+      "python3 /tmp/foulkes-global-ce-compression-round2.py",
+      "python3 /tmp/foulkes-global-cancellation-round2-ce-addendum.py",
+      "python3 /tmp/foulkes-global-normalform-round2.py",
+      "python3 /tmp/foulkes-global-augmenting-round2.py",
+      "python3 /tmp/foulkes-global-rerouting-gadget-round2.py > /tmp/foulkes-global-rerouting-gadget-round2-results.json",
+      "python3 /tmp/foulkes-global-targeted-six-round2.py",
+      "python3 /tmp/foulkes-global-cancellation-round2-normalform-addendum.py"
+    ],
+    "artifacts": [
+      {
+        "path": "/tmp/foulkes-global-cancellation-round2.py",
+        "sha256": "467ef53e6bc1b8b65776f569c96a49c636bf8381e00b51584e90cfae940f0c0e"
+      },
+      {
+        "path": "/tmp/foulkes-global-cancellation-round2-cases.json",
+        "sha256": "19e3b3c1b60975982a39ab0dadffa35936520ee7b14dc76eb8f426186afe5ef1"
+      },
+      {
+        "path": "/tmp/foulkes-global-cancellation-round2-computation.json",
+        "sha256": "48309a25fdc392831edf639a6b3eb92d6e3825012803b453ef39adf71e1ee5d6"
+      },
+      {
+        "path": "/tmp/foulkes-global-crystal-round2.py",
+        "sha256": "60cd27ace07b673466a363ed4749ecdeb9e075a79f87c1fbaea9a2775546c7f2"
+      },
+      {
+        "path": "/tmp/foulkes-global-crystal-round2-results.json",
+        "sha256": "22bf3b2b2acdbf9b702ade5b214b3708bd25984a1e6da19da41f02889b1bf6e1"
+      },
+      {
+        "path": "/tmp/foulkes-global-tournament-round2.py",
+        "sha256": "d59e692e43fe36d4b97aebcd5fa3e4ebd8e860e8581e518cdc6dab9c412eb2a5"
+      },
+      {
+        "path": "/tmp/foulkes-global-tournament-round2-results.json",
+        "sha256": "efdddde402543b45e687818ea34dbe31384c044f9f4dfe9050844d929aeca7b7"
+      },
+      {
+        "path": "/tmp/foulkes-global-ce-compression-round2.py",
+        "sha256": "5e479e17d551e3a64a944e7305b264101f91ec636a89b6ac7d3e2728ccb80a0f"
+      },
+      {
+        "path": "/tmp/foulkes-global-ce-compression-round2-results.json",
+        "sha256": "e06084610773bfad43325bf8199d0d7f74ac9c79bd29122935eae61741f1b8b1"
+      },
+      {
+        "path": "/tmp/foulkes-global-kostant61.pdf",
+        "sha256": "72c2799109e38d68c0095347a4831df88e20a71d11ae14500a7102e9a60b35fd"
+      },
+      {
+        "path": "/tmp/foulkes-kostant-page35.png",
+        "sha256": "f553689dcd840eaa2099311acce94652cb679190e1bc03a9f51bf5d067c4ad36"
+      },
+      {
+        "path": "/tmp/foulkes-kostant-page36.png",
+        "sha256": "c384ccfc3adfdac67c6736e5e5bc74156f825d04c3ef1b2c65972232b0deb3ab"
+      },
+      {
+        "path": "/tmp/foulkes-global-cancellation-round2-report.py",
+        "sha256": "273c94e5bb103ec20f7283342c16f174843f688372475ad36f04ad83fa5a18ae"
+      },
+      {
+        "path": "/tmp/foulkes-global-cancellation-round2-ce-addendum.py",
+        "sha256": "0256d1748405f1bdaf522ca1b524238039638297b6b66dea29799be17a00b6e8"
+      },
+      {
+        "path": "/tmp/foulkes-global-cancellation-round2-normalform-addendum.py",
+        "sha256": "d7b818ab09a75604e0140c571ee32530306d64b476280b54ebf955e1e624c771"
+      },
+      {
+        "path": "/tmp/foulkes-global-targeted-six-round2.py",
+        "sha256": "d1bbf493e1ccbe52c747ca0dbf0c13268f97322d7930f6c4991c6752f0ff5bbe"
+      },
+      {
+        "path": "/tmp/foulkes-global-targeted-six-round2-results.json",
+        "sha256": "427c2f14845c8be8a042b73b3028a2211256e191d3052e10667c5a5179a4baa1"
+      },
+      {
+        "path": "/tmp/foulkes-global-augmenting-round2.py",
+        "sha256": "1a05b8e5e881f1b645e3a0aa03dba3227c01577d05ba7bfc23780f6267d0a417"
+      },
+      {
+        "path": "/tmp/foulkes-global-normalform-round2.py",
+        "sha256": "b529d09c5318ce5a519ded6ab0b7bc0b2de6b8ca56b2010e60e6fecd50c37825"
+      },
+      {
+        "path": "/tmp/foulkes-global-normalform-round2-results.json",
+        "sha256": "d49396da2a10166d5f7310c9e6775d14d919da29752f8fcefb35a64375ce97bc"
+      },
+      {
+        "path": "/tmp/foulkes-global-rerouting-gadget-round2.py",
+        "sha256": "42d4988ff7c2bc9dad195133f6b4114d0870ccc8e69f71ad4fc1716e845ade04"
+      },
+      {
+        "path": "/tmp/foulkes-global-rerouting-gadget-round2-results.json",
+        "sha256": "5326f219ec1e15ca83205f402b4ee3a0799f248b489ce2b71a6fc758098e45ec"
+      },
+      {
+        "path": "/tmp/foulkes-global-augmenting-round2-results.json",
+        "sha256": "034425ea0641b7a5f3c88e9bedffaa3dd3f88df336e7facdba2be6e2bfcf068e"
+      }
+    ]
+  },
+  "chevalley_eilenberg_route": {
+    "external_supplier": {
+      "author": "Bertram Kostant",
+      "title": "Lie Algebra Cohomology and the Generalized Borel-Weil Theorem",
+      "journal": "Annals of Mathematics 74 (1961), 329-387",
+      "exact_locator": "Theorem 5.14, printed pp362-363; PDF pages35-36",
+      "url": "https://people.tamu.edu/~jml/kostant61.pdf",
+      "reading_limit": "Downloaded original scanned primary PDF and visually read Theorem5.14 on printed p362 and its proof on p363. This was not a full audit of the paper or reconstruction of its earlier propositions. Theorem5.14 supplies cohomology weights and their degrees.",
+      "specialization": "For a finite-dimensional irreducible highest-weight module V_mu of sl_k over C, H^q(n_+,V_mu) has weights w(mu+rho)-rho with length(w)=q, each once. The GL_k center is retained by fixing total weight ab."
+    },
+    "rigorous_consequence": [
+      "Let V=Sym^b(Sym^a C^k). For any dominant lambda, Kostant Theorem5.14 and complete reducibility imply H^q(n_+,V)_lambda=0 for q>0. Indeed mu+rho is strictly dominant, so w(mu+rho)-rho is dominant only when w=id.",
+      "Choose the finite orbit-monomial basis of V and root-wedge basis of the CE complex, with any positive definite inner product making this basis orthonormal. D=d+d* is injective from the odd to the even weight-lambda cochains: Dv=0 implies v is harmonic and hence gives odd cohomology, which vanishes.",
+      "Consequently the FULL expanded CE support graph obeys Hall for its odd vertices. This follows from injectivity, since any subset of columns of an injective matrix has at least as many supporting rows. This is an existence result, not an explicit combinatorial cancellation rule."
+    ],
+    "exact_support": "Action terms move one unit from row j to i in one orbit column and insert root(i,j); adjoint action reverses that move and removes the root. Bracket terms replace one selected root(i,k) by the pair(i,j),(j,k), or conversely for the adjoint, retaining M.",
+    "transport_gap": "Combining an unspecified expanded support matching with the explicit tournament cancellation by the involution principle can pair determinant endpoints through alternating paths. Those paths can change multiple columns. Their endpoint pairs need not be edges of the unit-root graph. Thus this argument DOES NOT prove the tested unit-root Hall conjecture, nor supply intrinsic positive objects.",
+    "verified_transport_counterexample": {
+      "a": 4,
+      "b": 4,
+      "lambda": [
+        8,
+        4,
+        4
+      ],
+      "initial": {
+        "p": [
+          0,
+          1,
+          2
+        ],
+        "M": [
+          [
+            4,
+            0,
+            0
+          ],
+          [
+            4,
+            0,
+            0
+          ],
+          [
+            0,
+            4,
+            0
+          ],
+          [
+            0,
+            0,
+            4
+          ]
+        ],
+        "root_subset": []
+      },
+      "steps": [
+        "Insert root(0,2), changing column(0,0,4) to(1,0,3). The tournament has all outdegrees equal to1.",
+        "Apply the equal-score involution at pair(0,1). Root subset{(0,2)} becomes{(0,1),(1,2)}; M is unchanged. In this three-row example this is also a bracket-support edge.",
+        "Remove root(0,1) using the adjoint action, changing a DIFFERENT column(4,0,0) to(3,1,0)."
+      ],
+      "final": {
+        "p": [
+          0,
+          2,
+          1
+        ],
+        "M": [
+          [
+            4,
+            0,
+            0
+          ],
+          [
+            0,
+            4,
+            0
+          ],
+          [
+            1,
+            0,
+            3
+          ],
+          [
+            3,
+            1,
+            0
+          ]
+        ],
+        "weight": [
+          8,
+          5,
+          3
+        ],
+        "root_subset": [
+          [
+            1,
+            2
+          ]
+        ]
+      },
+      "why_no_direct_edge": "A direct unit edge between these permutations transfers row2 to row1 in one column. Applied to the initial M, the only possible result replaces(0,0,4) by(0,1,3). The displayed final M changes two columns and is different.",
+      "meaning": "This disproves automatic preservation of one-column support under this natural transport. It does not disprove existence of a different normalized matching."
+    },
+    "compressed_operator_candidate": {
+      "definition": "Let P project onto the transitive-tournament root-wedge basis (the trivial-coefficient harmonic classes). Form Q=P(d_action+d_action*)P. Its odd-to-even support is exactly the unit-root graph, because reversing one tournament edge stays transitive precisely when the endpoint scores are consecutive. Exterior signs are the usual root insertion signs; orbit coefficients are explicitly n_c*c_j.",
+      "unproved_claim": "Q is injective on odd dominant-weight vectors for V=Sym^b(Sym^a C^k). This is a separate unproved strengthening that would imply unit Hall. It has not been imported as a theorem.",
+      "finite_diagnostics": "All completed configurations in the separate CE compression results file have full odd-column rank modulo1000003, which certifies rational injectivity in those finite cases. Configurations include a=b=4 at3 rows and a=3,b=4 at4 rows. The a=b=4,4-row diagnostic was interrupted for runtime before completion and is excluded.",
+      "logical_obstacle": "Full D injectivity does not imply P D P injectivity. A vector in ker(Q) may map into discarded nontransitive tournaments. A new combinatorial argument or quantitative positivity bound would have to rule that out.",
+      "status": "Diagnostic matrices are not definitions of final positive objects and are not presented as a substitute for the owner target."
+    },
+    "next_precise_obligation": "Find an uncrossing/path-normalization argument that converts expanded CE support matchings into unit-root matchings while preserving endpoints as a matching, or prove compressed-operator injectivity independently. Then construct a canonical matching with intrinsic survivor membership. Neither obligation is complete."
+  },
+  "normal_form_failure": {
+    "rule": "At each step choose the smallest s with p^{-1}(s)<p^{-1}(s-1); transfer one unit from row p^{-1}(s) to row p^{-1}(s-1) in the lexicographically least available donor column, and swap the two labels. Repeat to p=id.",
+    "uniform_counterexample": "For all a,b>=4 at lambda=(ab-3,2,1), the normal form CDP+K has exactly one positive preimage, (012,CDP+K), but two negative preimages, (021,BDP+K) and(102,DEP+K). Therefore individual normal-form fibers can have negative signed cardinality.",
+    "proof": "In the first negative, B is the least donor column and changes to C. In the second, E is the least donor and changes to C. The only other positive permutation201 has multiset DPP+K; the rule sends it first to(102,CPP+K), then to(012,APP+K), so it does not enter CDP. The complete inventory above shows there are no other preimages of either sign.",
+    "finite_tests": [
+      {
+        "a": 4,
+        "b": 4,
+        "rows": 3,
+        "donor_choice": "lex_first",
+        "failed_partitions": 24
+      },
+      {
+        "a": 4,
+        "b": 4,
+        "rows": 3,
+        "donor_choice": "lex_last",
+        "failed_partitions": 20
+      },
+      {
+        "a": 4,
+        "b": 4,
+        "rows": 4,
+        "donor_choice": "lex_first",
+        "failed_partitions": 57
+      },
+      {
+        "a": 4,
+        "b": 4,
+        "rows": 4,
+        "donor_choice": "lex_last",
+        "failed_partitions": 47
+      }
+    ],
+    "meaning": "A deterministic descent normal form is easy to define but its fibers cannot be independently interpreted as nonnegative multiplicities. Cross-fiber rerouting is necessary."
+  },
+  "augmenting_path_diagnostics": {
+    "definition": "The finite Hopcroft-Karp test matcher records augmenting-path lengths in its fixed lexicographic vertex order. These lengths describe this diagnostic algorithm, not a lower bound on all possible matching rules.",
+    "max_lengths": [
+      {
+        "a": 4,
+        "b": 4,
+        "rows": 3,
+        "max_augmenting_path_length": 11
+      },
+      {
+        "a": 4,
+        "b": 4,
+        "rows": 4,
+        "max_augmenting_path_length": 13
+      },
+      {
+        "a": 4,
+        "b": 4,
+        "rows": 5,
+        "max_augmenting_path_length": 19
+      },
+      {
+        "a": 4,
+        "b": 5,
+        "rows": 4,
+        "max_augmenting_path_length": 17
+      },
+      {
+        "a": 5,
+        "b": 4,
+        "rows": 4,
+        "max_augmenting_path_length": 19
+      },
+      {
+        "a": 3,
+        "b": 4,
+        "rows": 6,
+        "max_augmenting_path_length": 15
+      }
+    ],
+    "interpretation": "At a=b=4 the maxima already reach11,13,19 for3,4,5 rows. Thus a successful bounded local rewriting system is not supplied by the current canonical matching implementation; these finite values do not prove any intrinsic unboundedness."
+  },
+  "targeted_six_row_unit_tests": {
+    "a": 4,
+    "b": 4,
+    "rows": 6,
+    "only_adjacent_row_transpositions": false,
+    "bruhat_cover_only": true,
+    "unit_transfer_only": true,
+    "targeted_partition_list": [
+      [
+        6,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      [
+        4,
+        3,
+        3,
+        2,
+        2,
+        2
+      ],
+      [
+        3,
+        3,
+        3,
+        3,
+        2,
+        2
+      ],
+      [
+        5,
+        3,
+        2,
+        2,
+        2,
+        2
+      ],
+      [
+        4,
+        4,
+        2,
+        2,
+        2,
+        2
+      ],
+      [
+        6,
+        3,
+        2,
+        2,
+        2,
+        1
+      ]
+    ],
+    "cases": [
+      {
+        "lambda": [
+          6,
+          2,
+          2,
+          2,
+          2,
+          2
+        ],
+        "negative": 32097,
+        "positive": 32097,
+        "matching": 32097,
+        "isolated": 0,
+        "lex_greedy_matching": 31934,
+        "augmenting_path_length_histogram": {
+          "1": 31934,
+          "11": 14,
+          "9": 56,
+          "7": 53,
+          "5": 27,
+          "13": 7,
+          "3": 1,
+          "15": 4,
+          "17": 1
+        }
+      },
+      {
+        "lambda": [
+          4,
+          3,
+          3,
+          2,
+          2,
+          2
+        ],
+        "negative": 75110,
+        "positive": 75110,
+        "matching": 75110,
+        "isolated": 0,
+        "lex_greedy_matching": 74789,
+        "augmenting_path_length_histogram": {
+          "1": 74789,
+          "11": 17,
+          "7": 127,
+          "9": 93,
+          "13": 13,
+          "5": 50,
+          "3": 7,
+          "15": 11,
+          "17": 3
+        }
+      },
+      {
+        "lambda": [
+          3,
+          3,
+          3,
+          3,
+          2,
+          2
+        ],
+        "negative": 121090,
+        "positive": 121090,
+        "matching": 121090,
+        "isolated": 0,
+        "lex_greedy_matching": 120711,
+        "augmenting_path_length_histogram": {
+          "1": 120711,
+          "7": 124,
+          "9": 169,
+          "5": 41,
+          "11": 25,
+          "3": 2,
+          "13": 16,
+          "15": 2
+        }
+      },
+      {
+        "lambda": [
+          5,
+          3,
+          2,
+          2,
+          2,
+          2
+        ],
+        "negative": 47698,
+        "positive": 47698,
+        "matching": 47698,
+        "isolated": 0,
+        "lex_greedy_matching": 47486,
+        "augmenting_path_length_histogram": {
+          "1": 47486,
+          "11": 12,
+          "7": 73,
+          "9": 72,
+          "5": 31,
+          "13": 15,
+          "3": 2,
+          "15": 4,
+          "17": 2,
+          "23": 1
+        }
+      },
+      {
+        "lambda": [
+          4,
+          4,
+          2,
+          2,
+          2,
+          2
+        ],
+        "negative": 57940,
+        "positive": 57940,
+        "matching": 57940,
+        "isolated": 0,
+        "lex_greedy_matching": 57679,
+        "augmenting_path_length_histogram": {
+          "1": 57679,
+          "11": 15,
+          "7": 85,
+          "9": 89,
+          "5": 46,
+          "3": 1,
+          "15": 8,
+          "13": 16,
+          "21": 1
+        }
+      },
+      {
+        "lambda": [
+          6,
+          3,
+          2,
+          2,
+          2,
+          1
+        ],
+        "negative": 17313,
+        "positive": 17313,
+        "matching": 17313,
+        "isolated": 0,
+        "lex_greedy_matching": 17259,
+        "augmenting_path_length_histogram": {
+          "1": 17259,
+          "11": 17,
+          "9": 24,
+          "7": 8,
+          "5": 4,
+          "13": 1
+        }
+      }
+    ],
+    "failure_count": 0,
+    "scope_note": "Exactly these six partitions were tested at a=b=4,k=6; this was not an enumeration of every six-row partition."
+  }
+}

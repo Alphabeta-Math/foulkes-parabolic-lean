@@ -9,6 +9,7 @@
 \title{A root-string moment proof of branching nonvanishing}
 \author{Ian Xiao}
 \date{Research note, \today}
+\hypersetup{pdfauthor={Ian Xiao},pdftitle={A root-string moment proof of branching nonvanishing}}
 \begin{document}
 \maketitle
 \begin{abstract}
@@ -21,11 +22,11 @@ of the general Foulkes-module decomposition problem of Heged\"us and
 Madireddi~\cite{HM}; that full problem remains unresolved.
 Xiao's parabolic and generalized Mackey machinery~\cite{Xiao} supplies the
 weight-orbit reduction in the application, while the local norm input is
-classical. No worldwide novelty or completed Lean formalization is claimed.
+classical.
 \end{abstract}
 \paragraph{AI disclosure.}
 Codex was used for ideation, proof development and review, drafting, and
-planning Lean formalization. The Foulkes application uses machinery developed
+Lean formalization. The Foulkes application uses machinery developed
 by me in \emph{Bimodule String Diagrams and the Generalized Mackey
 Decomposition}~\cite{Xiao}. I take full responsibility for correctness.
 
@@ -226,12 +227,16 @@ highest weight for this unweighted first-two-omission pair. It does not identify
 independently chosen GT bases with a rescaled tensor-product basis.
 In the full-flag regression $\gamma=(8,2,1,0)$ with common tail $(2,1)$,
 we have $p=6$, $S=2$, $k=4$, $(b_2,b_3)=(2,4)$, and (6) gives
-$\langle Ww,F^4w\rangle=90$ for unit $w$. The different canonical flag
-normalization previously gave the $h=3$ overlap $1080$; no normalization
-independence of absolute pairings is asserted. Exact rank-$3,4,5,6$
+$\langle Ww,F^4w\rangle=90$ for unit $w$. Exact rank-$3,4,5,6$
 checks are retained separately. This does not by itself prove the weighted
 higher-layer nonvanishing needed for a general compressed cancellation
 operator, nor a uniform positive Foulkes multiplicity rule.
+
+\paragraph{Formal verification.}
+The accompanying \href{https://github.com/Alphabeta-Math/foulkes-parabolic-lean/tree/0b982c202da246140b59bfe8bd0a9ecc5f953724/formalization-branching}{Lean formalization}
+uses Lean~4.36.0-rc2, Mathlib and TauCeti at the revisions recorded in the repository.
+The repository contains the endpoint reviews, source provenance, dependency graph,
+compiler receipts and standard-axiom audits.
 
 \begin{thebibliography}{9}
 \bibitem{Molev} A. I. Molev, \emph{Gelfand--Tsetlin bases for classical Lie

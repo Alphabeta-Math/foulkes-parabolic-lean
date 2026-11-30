@@ -1,0 +1,132 @@
+{
+  "status": "Complete English proof of a general GL3 changed-Levi lowering coefficient; no Lean acceptance or worldwide novelty claimed. This does not solve the full Foulkes positive-rule problem.",
+  "hypotheses": "Integers gamma0>=gamma1>=d>=0, gamma0>=B,D>=gamma1>=C>=d, A=gamma0+gamma1+d-B-C and h=A-D>=0.",
+  "representation": "Let p=gamma0-gamma1,q=gamma1-d. In Sym^p(C3) tensor Sym^q(Lambda\u00b2C3) tensor det^d use x0,x1,x2 and y01,y02,y12. The Cartan component S^gamma(C3) is the harmonic kernel of Delta=partial_x0 partial_y12-partial_x1 partial_y02+partial_x2 partial_y01.",
+  "inner_product": "Fischer Hermitian form: distinct monomials are orthogonal; monomial x^u y^v has squared norm product u_i! product v_j!. Det^d has norm1. This is U3-invariant up to an overall positive scalar.",
+  "operators": {
+    "r": "x0*y12-x1*y02+x2*y01",
+    "Delta": "partial_x0 partial_y12-partial_x1 partial_y02+partial_x2 partial_y01",
+    "F01": "x1 partial_x0+y12 partial_y02",
+    "projector": "P=sum_(j=0)^min(p,q) (-1)^j (p+q+1-j)!/[j!(p+q+1)!] r^j Delta^j"
+  },
+  "vectors": {
+    "m0": "x0^(gamma0-B) x1^(B-gamma1) y01^(gamma1-C) y12^(C-d)",
+    "m1": "x1^(gamma0-D) x0^(D-gamma1) y01^(gamma1-C) y02^(C-d)",
+    "source": "v0=P m0 has weight(A,B,C), and is highest for GL2 on rows1,2.",
+    "target": "v1=P m1 has weight(D,A+B-D,C), and is highest for GL2 on rows0,2."
+  },
+  "exact_coefficient": "coeff_(m1)(P F01^h m0) = [(gamma0-B)!(gamma0-C+1)!]/[(D-gamma1)!(gamma0-d+1)!] > 0.",
+  "exact_pairing": "<P m1,F01^h P m0> = [(gamma0-B)!(gamma0-C+1)!(gamma0-D)!(gamma1-C)!(C-d)!]/[(gamma0-d+1)!] > 0.",
+  "complete_numbered_argument": [
+    "The adjoint of Delta is multiplication by r. Hence every r^j Delta^j is selfadjoint. Also [Delta,r]=Euler_x+Euler_y+3. On bidegree(p,q), the displayed coefficient recurrence a_(j+1)=-a_j/[(j+1)(p+q-j+1)] gives Delta P=0. On kerDelta, P is the identity. Therefore P is the orthogonal harmonic projection. Each r^j Delta^j commutes with GL3 because r and Delta transform by opposite determinant characters.",
+    "The harmonic kernel is the irreducible Cartan component S^gamma: x0^p y01^q is a highest vector of type(p+q,q,0). The decomposition into the harmonic kernel and r times the lower bidegree follows from P, and its dimension is binom(p+2,2)binom(q+2,2)-binom(p+1,2)binom(q+1,2)=(p+1)(q+1)(p+q+2)/2, the dimension of that highest-weight component. Twisting by det^d gives gamma.",
+    "The indicated monomials have weights(A,B,C) and(D,A+B-D,C). E12 annihilates m0 and E02 annihilates m1 by direct variable action. The same holds after P. The standard GL3-to-GL2 interlacing conditions in the hypotheses give the corresponding unique highest lines once these projected vectors are shown nonzero.",
+    "Set s=C-d. Since m0 contains no y02, F01^h acts only on x0, with factor (gamma0-B)!/(gamma0-B-h)!. Put X=gamma0-B-h=D-gamma1+s and Y=B-gamma1+h. The result is that positive factor times x0^X x1^Y y01^(gamma1-C) y12^s.",
+    "Every Delta derivative of this polynomial can only use partial_x0 partial_y12: there is no y02 or x2. Thus Delta^j vanishes for j>s. For j<s, r^j Delta^j still has a positive y12 exponent and cannot contribute to m1. The only possible term is j=s.",
+    "For j=s, Delta^s contributes X!/(X-s)! times s!, and r^s must select the single monomial(-x1*y02)^s. Its sign(-1)^s cancels the projector sign. The surviving powers are exactly m1, since X-s=D-gamma1 and Y+s=gamma0-D.",
+    "Multiplying factors and cancelling X! and s! gives the asserted coefficient. All factorial arguments are nonnegative: X-s=D-gamma1>=0, s<=q by C<=gamma1, and h>=0 with D>=gamma1 implies s<=p.",
+    "Because P is selfadjoint, idempotent, and commutes with F01, <P m1,F01^h P m0>=<m1,P F01^h m0>. Monomial orthogonality multiplies the coefficient by ||m1||\u00b2=(gamma0-D)!(D-gamma1)!(gamma1-C)!(C-d)!, yielding the displayed positive product. In particular both projected highest vectors are nonzero and the changed-Levi coefficient is nonzero."
+  ],
+  "application_limit": "This proves the unweighted GL3 lemma used by the minimal-row k4 Schur-coupling route. It does not handle a general GL4 coefficient irrep when source/target lie above the minimal omitted-row layer, nor generic path capacity or arbitrary-rank Hall.",
+  "sources_and_origin": "Root proposed the harmonic unique-projector-index argument. This agent independently checked the projector recurrence, metric, weights, surviving index and coefficient, and derived the simplified factorial product. The proof is local algebra; no exact published occurrence or worldwide novelty is asserted.",
+  "finite_replay": {
+    "scope": "Exact polynomial replay of the proved uniform harmonic-coupling identity; tests do not replace the symbolic proof.",
+    "all_passed": true,
+    "cases": [
+      {
+        "gamma": [
+          4,
+          2,
+          0
+        ],
+        "B": 3,
+        "C": 1,
+        "D": 2,
+        "h": 0,
+        "projector_index": 1,
+        "coefficient": "1/5",
+        "pairing": "2/5"
+      },
+      {
+        "gamma": [
+          7,
+          2,
+          1
+        ],
+        "B": 2,
+        "C": 2,
+        "D": 3,
+        "h": 3,
+        "projector_index": 1,
+        "coefficient": "120/7",
+        "pairing": "2880/7"
+      },
+      {
+        "gamma": [
+          5,
+          3,
+          1
+        ],
+        "B": 3,
+        "C": 1,
+        "D": 3,
+        "h": 2,
+        "projector_index": 0,
+        "coefficient": "2",
+        "pairing": "8"
+      },
+      {
+        "gamma": [
+          6,
+          3,
+          0
+        ],
+        "B": 3,
+        "C": 3,
+        "D": 3,
+        "h": 0,
+        "projector_index": 3,
+        "coefficient": "1/35",
+        "pairing": "36/35"
+      },
+      {
+        "gamma": [
+          8,
+          4,
+          1
+        ],
+        "B": 4,
+        "C": 3,
+        "D": 4,
+        "h": 2,
+        "projector_index": 2,
+        "coefficient": "3/7",
+        "pairing": "144/7"
+      },
+      {
+        "gamma": [
+          2,
+          2,
+          2
+        ],
+        "B": 2,
+        "C": 2,
+        "D": 2,
+        "h": 0,
+        "projector_index": 0,
+        "coefficient": "1",
+        "pairing": "1"
+      }
+    ]
+  },
+  "artifacts": [
+    {
+      "path": "/tmp/foulkes-gl3-harmonic-coupling.py",
+      "sha256": "ecf3c1260560eccdf614b33df0c7a30e54f5cb26b3c31d33f747917baf28ada3"
+    },
+    {
+      "path": "/tmp/foulkes-gl3-harmonic-coupling-results.json",
+      "sha256": "abfb885599ab7e7187021dbc190f0ed2fc3f053430cc8d720746633e7e68eeda"
+    }
+  ]
+}

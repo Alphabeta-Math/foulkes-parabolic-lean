@@ -1,5 +1,5 @@
 {
-  "status": "Unused requirements removed and manifests refreshed; original proof sources and all three toolchain/dependency pins preserved. Native final build/audit pending.",
+  "status": "Complete: unused requirements removed, exact pins and proof sources preserved, native complete-library build and final artifact/axiom audit passed; portable build wrapper passed.",
   "time": "2026-11-30T03:03:43.843167+00:00",
   "keptPins": {
     "mathlib": "048fffa1dbcd080d3058fab41d8c188168595c22",
@@ -13,5 +13,8 @@
   },
   "proofSourceChanges": false,
   "afterLakefileSha256": "2788d3c7daacbdc6c5c3e5402ba27d493f10d3b9ace9b4ced5237ee8af92c279",
-  "afterManifestSha256": "e3c78e9e20e894794bd13de276e0fde51d875e2f37ec43ca67978d4f68e238ec"
+  "afterManifestSha256": "e3c78e9e20e894794bd13de276e0fde51d875e2f37ec43ca67978d4f68e238ec",
+  "finalBuildSha256": "433454c7add7c7e942187f91dc1d47c9d183337aaddea122b4a826d63f9e563a",
+  "finalAxiomAuditSha256": "144ac7eff735809f408a88ee34c9ff6b9e8d29c1e8a3220d2535e5ed44bddc4e",
+  "parentFingerprintsRechecked": true
 }

@@ -1,0 +1,42 @@
+[
+  {
+    "reviews": [
+      {
+        "id": "left_capelli_normalization",
+        "accept": true,
+        "reasons": "Clarified English statement 5 agrees with the compiled declaration MolevCapelliEvaluationSupport.left_capelli_normalization and its conclusion CapelliLeftType. Both fix m=n+2 and an arbitrary complex vector space V, then assume conversion uniformly for every complex-linear matrix Lie action Dprime on that same V, every prefix index j, and every complex u. The premise is equality of endomorphisms for precisely the leftRow/leftColumn axes, not merely equality on one vector or for the eventual D. MatrixAction is a complex-linear Lie homomorphism from gl_(n+2) to Module.End Complex V; no finite dimensionality, irreducibility, positivity, nonzero-space, or nonzero-vector hypothesis occurs. LeviHighest requires exactly all first m-1 diagonal eigenvalue equations and positive Levi-root annihilation equations. The row mu is integer-valued, with no dominance assumption. The conclusion is exactly L_i(1-mu_i+i)(Z_i v)=(-1)^i Y_i(Z_i v), with no normalization scalar or extra condition. Definitions agree literally: root is D(E_ab), shift is T_jj-j Id, entry is T_ab+delta_ab t Id, columnMinor multiplies in increasing slot order, and rowMinor reverses the factors while retaining each slot's u-j shift. Arbitrary Fin k axis functions allow repeated entries and k=0; list empty products are identity. The lowerer uses increasing chains, the raiser decreasing chains, their empty-chain root factors are respectively T_(m-1,i) and T_(i,m-1), and both place increasing-index Cartan complement products on the right. The axes give exactly the English moved column and left/right blocks. CapelliMovedType has sign (-1)^(m-1-i); CapelliCutType has the right minor acting first at parameter -mu_i, without an additional sign; CapelliRightType identifies that minor with the literal lowerer; CapelliLeftType has exactly sign (-1)^i. These other interfaces were inspected as definitions for this decision, not separately approved endpoints. No domain mismatch or repair is needed. Importing the existing compiled module and checking a fully expanded assumptions/conclusion connection to the named theorem succeeded through the required shared compilation slot."
+      }
+    ],
+    "readingLimits": "Independent endpoint-only review of the supplied English definitions and statement 5 against the named compiled Lean declaration, CapelliMovedType, CapelliCutType, CapelliRightType, CapelliLeftType, and their defining axes/operators. Inspected compiled definition bodies and declaration types, with proof printing disabled; did not assess proof steps, source authority, or other endpoints, and did not consult another reviewer. Used existing compiled outputs without upstream rebuilds. Project sources and native state were not modified; only temporary review files were written. Reuse is limited to unchanged bound English and compiled source statements/definitions.",
+    "files": [
+      {
+        "file": "/home/lazyinspirit/Projects/foulkes-parabolic-lean/docs/research/branching-support/CAPELLI_SUPPORT_ENGLISH.md",
+        "sha256": "c5f8ee123c2b99c601240aaa30ec5bafbbb91fe881880d775629d4713e21b37e"
+      },
+      {
+        "file": "/home/lazyinspirit/Projects/foulkes-parabolic-lean/formalization-branching/FoulkesBranching/MolevCapelliRaiseLowerEvaluation.lean",
+        "sha256": "952804808dcee37d974d8581d24d80bbd50a8e57949a2bcd19fb05ed0b08388b"
+      }
+    ]
+  },
+  {
+    "reviews": [
+      {
+        "id": "left_capelli_normalization",
+        "accept": true,
+        "reasons": "Clarified English statement 5 faithfully matches the compiled declaration MolevCapelliEvaluationSupport.left_capelli_normalization and its expanded CapelliLeftType. Both fix m=n+2 (n natural, hence m>=2) and an arbitrary complex vector space V, with no finite-dimensionality or nonzero-space assumption. MatrixAction is exactly a complex-linear Lie homomorphism from the full matrix Lie algebra to complex-linear endomorphisms; no polynomial, irreducibility, faithfulness, unitarity, or group-integration hypothesis is present. The explicit hconvert premise is uniform over every MatrixAction n V on that same V, every j in Fin(n+1), and every complex u, equating columnMinor and rowMinor on leftRow j and leftColumn j as operators. It is not merely a premise for the eventual action, weight, vector, or spectral value. The conclusion quantifies over every such action D, every integral row mu of length m-1, every vector v, and every i in 0,...,m-2. LeviHighest requires exactly the stated first m-1 diagonal eigenvalue equations and all strictly upper-triangular Levi annihilation equations. There is no dominance condition, nonzero-vector condition, or nonvanishing-lowered-vector condition. atWeight is 1-(mu_i-i), and the conclusion is precisely L_i(U_i)(Z_i v)=(-1)^i Y_i(Z_i v), with no rescaling or changed operator order. The compiled lowerer and raiser enumerate respectively increasing and decreasing chains via subsets; their empty-chain root words, literal root-factor order, shifted h_i-h_j factors, and increasing complement products on the right match the English definitions. columnMinor and rowMinor allow arbitrary finite lists represented by functions Fin k, including repeated entries and k=0. The former permutes rows and multiplies in increasing slot order; the latter permutes columns and reverses the product while retaining u-j on each original slot. Empty products are identity endomorphisms. The compiled entry, signC, capelli, movedColumn, left/right axes and minors match the stated conventions. CapelliMovedType has sign (-1)^(m-1-i); CapelliCutType has no extra sign and applies the right minor at -mu_i before the left minor at U_i; CapelliRightType identifies that right minor with the literal lowerer. These definitions introduce no extra assumptions into statement 5. No endpoint or relevant definition domain mismatch was found; no repair is required."
+      }
+    ],
+    "readingLimits": "Independent endpoint-and-definition review of the supplied English definitions and numbered statement 5 against the named compiled Lean declaration, with CapelliMovedType, CapelliCutType, CapelliRightType, CapelliLeftType and their defining axes/operators read as context. Imported the existing compiled FoulkesBranching.MolevCapelliRaiseLowerEvaluation module in a temporary check file; Lean #check and #print inspected the endpoint types and definition bodies successfully through the required shared compilation-slot wrapper (exit 0). Compared the bound source statements/definitions with those compiled outputs. No proof-step correctness, external source authority, other endpoint acceptance, or other reviewer result was assessed. No upstream rebuild or source/native-state modification was performed. This review is reusable only while the bound English and compiled source statements/definitions remain unchanged.",
+    "files": [
+      {
+        "file": "/home/lazyinspirit/Projects/foulkes-parabolic-lean/docs/research/branching-support/CAPELLI_SUPPORT_ENGLISH.md",
+        "sha256": "c5f8ee123c2b99c601240aaa30ec5bafbbb91fe881880d775629d4713e21b37e"
+      },
+      {
+        "file": "/home/lazyinspirit/Projects/foulkes-parabolic-lean/formalization-branching/FoulkesBranching/MolevCapelliRaiseLowerEvaluation.lean",
+        "sha256": "952804808dcee37d974d8581d24d80bbd50a8e57949a2bcd19fb05ed0b08388b"
+      }
+    ]
+  }
+]

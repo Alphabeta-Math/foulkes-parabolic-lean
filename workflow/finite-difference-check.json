@@ -1,0 +1,14 @@
+{
+  "id": "PolynomialFiniteDifferenceIdentity",
+  "workspace": "/home/lazyinspirit/Projects/foulkes-parabolic-lean/formalization-branching",
+  "lean": "leanprover/lean4:v4.36.0-rc2",
+  "mathlib": "048fffa1dbcd080d3058fab41d8c188168595c22",
+  "imports": [
+    "Mathlib.Algebra.Group.ForwardDiff",
+    "FiniteDifference"
+  ],
+  "searchPaths": [
+    "/home/lazyinspirit/Projects/.foulkes-cache/branching-probes"
+  ],
+  "proof": "by\n  intro S Q hQ\n  exact FoulkesBranchingProbe.alternating_binomial_eval Q S (Polynomial.natDegree_le_of_degree_le hQ)"
+}

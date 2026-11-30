@@ -1,0 +1,392 @@
+{
+  "schemaVersion": 2,
+  "date": "2026-11-30",
+  "task": "Least-cost exact usable Specht/Frobenius/Weyl stack and concrete child workspace setup",
+  "objective": {
+    "partialArticle": "english/three-row-two.tex at owner public commit a8819d7d484444e4914a0736dc3ba8b952523fb8",
+    "target": "Theorem1 actual complex Specht multiplicity of Ind_(Sa wr Sb)^(Sab)1 equals coefficient of Gaussian product for lambda=(ab-r-2,r,2).",
+    "fullOpenProblem": "Still active and unresolved. This environment does not claim a complete Lean proof or uniform rule for other shapes."
+  },
+  "choice": {
+    "status": "Ready: exact source/artifact import and axiom probe passed",
+    "workspace": "/home/lazyinspirit/Projects/foulkes-parabolic-lean/formalization",
+    "package": "foulkes_three_row",
+    "moduleRoot": "FoulkesThreeRow",
+    "lean": "leanprover/lean4:v4.36.0-rc2",
+    "TauCeti": {
+      "revision": "b2350004c40546f72a9ed4f47921b94b9517174e",
+      "repository": "https://github.com/TauCetiProject/TauCeti",
+      "license": "Apache-2.0",
+      "source": "/home/lazyinspirit/Projects/.foulkes-cache/package/TauCeti-b2350004c40546f72a9ed4f47921b94b9517174e"
+    },
+    "mathlib": {
+      "revision": "048fffa1dbcd080d3058fab41d8c188168595c22",
+      "source": "/home/lazyinspirit/Projects/.foulkes-cache/package/TauCeti-b2350004c40546f72a9ed4f47921b94b9517174e/.lake/packages/mathlib"
+    },
+    "why": "Installed native toolchain, complete required exact artifact cache, mathematical Specht and Frobenius bridge available. There is no TauCeti manifest commit pinned exactly to native mathlib65d730 in the inspected complete manifest history; do not mix artifacts.",
+    "parentDependency": {
+      "path": "..",
+      "accepted": true,
+      "explicitChildMathlibTakesPrecedence": true,
+      "verifiedBy": "Actual lake env lean ExactSupplierProbe succeeds without warnings from child context. Parent65d cache unchanged.",
+      "ownerDependency": "formal_proofs inherited from parent uses an exact source-only e365 archive under .foulkes-cache/owner-e365-source. No65d .olean is present on that source copy."
+    }
+  },
+  "createdFiles": [
+    "formalization/lakefile.toml",
+    "formalization/lake-manifest.json",
+    "formalization/lean-toolchain",
+    "formalization/.lake dependency links/cache"
+  ],
+  "ownership": "No state.json, proof files, native workflow transition, root project files, or remote write performed. Root owns workflow initialization and authoring.",
+  "verification": {
+    "receipt": "/home/lazyinspirit/Projects/.foulkes-cache/environment-receipt.json",
+    "probe": "/home/lazyinspirit/Projects/.foulkes-cache/ExactSupplierProbe.lean",
+    "probeLog": "/home/lazyinspirit/Projects/.foulkes-cache/exact-supplier-probe.log",
+    "probeExitCode": 0,
+    "axiomAuditedDeclarations": [
+      "TauCeti.spechtModuleℂ",
+      "TauCeti.instSimpleSpechtModuleℂ",
+      "TauCeti.sum_characterPairing_smul_schurPoly",
+      "TauCeti.schurPoly_mul_alternant",
+      "TauCeti.coeff_alternant",
+      "TauCeti.coeff_alternant_of_injective",
+      "YoungDiagram.eq_of_betaNumber_eq",
+      "TauCeti.coeff_psumPart_eq_card_fixedPoints",
+      "TauCeti.indTrivialEquiv",
+      "TauCeti.quotientHomEquivInvariants",
+      "TauCeti.ClassFunction.characterPairing_ofFDRep_eq_finrank",
+      "TauCeti.ClassFunction.characterPairing_symm",
+      "TauCeti.WreathProduct.imprimitiveToPerm_injective",
+      "FDRep.indResFDRepHomEquiv",
+      "FDRep.resIndFDRepHomEquiv"
+    ],
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "upstreamSourceRebuilt": false,
+    "cacheOnlyCommand": "lake --no-build --try-cache build <five exact imports>",
+    "cacheOnlyExitCode": 0,
+    "cacheLog": "/home/lazyinspirit/Projects/.foulkes-cache/tauceti-cache-only-restored.log",
+    "mathlibCacheLog": "/home/lazyinspirit/Projects/.foulkes-cache/mathlib-cache-get.log",
+    "cachedTauModules": 213,
+    "mathlibRequestedClosure": 3610,
+    "cacheOnlyLakeJobs": 7661,
+    "mathlibCacheTool": "Reused existing native compiled cache executable only after byte comparison showed every Cache/*.lean source identical between048 and65d. It downloaded artifacts into048 scratch; no65d mathlib mathematical .olean was reused.",
+    "sourceAndArtifactHashes": "/home/lazyinspirit/Projects/.foulkes-cache/environment-receipt.json",
+    "limits": "Axiom probe audited15 target declarations including their transitive axioms. This is not an independent mathematical review or a recheck of every unrelated TauCeti result."
+  },
+  "minimalCheckedImports": [
+    "TauCeti.RepresentationTheory.Symmetric.FrobeniusCharacteristic",
+    "TauCeti.RingTheory.MvPolynomial.Symmetric.Schur.Bialternant",
+    "TauCeti.RepresentationTheory.Induction.Permutation",
+    "TauCeti.RepresentationTheory.Induction.FiniteDimensional.Adjunction",
+    "TauCeti.GroupTheory.Perm.WreathProduct.Basic"
+  ],
+  "completeImportClosure": "/home/lazyinspirit/Projects/.foulkes-cache/closure.json",
+  "weylBridge": {
+    "exactMeaning": "Define m(lambda,V)=Module.finrank Complex (TauCeti.spechtModuleℂ lambda ⟶ V). Never define m to be the six-weight expression. Prove the expression from the actual Hom definition.",
+    "rootImports": [
+      "TauCeti.RepresentationTheory.Symmetric.FrobeniusCharacteristic",
+      "TauCeti.RingTheory.MvPolynomial.Symmetric.Schur.Bialternant"
+    ],
+    "exactSuppliers": [
+      {
+        "name": "TauCeti.spechtModuleℂ",
+        "module": "TauCeti.RepresentationTheory.Symmetric.Specht.Complex",
+        "role": "Actual complex Specht FDRep via scalar extension of the polytabloid model; simplicity instance checked."
+      },
+      {
+        "name": "TauCeti.ClassFunction.characterPairing_ofFDRep_eq_finrank",
+        "module": "TauCeti.RepresentationTheory.CharacterTable.Pairing",
+        "role": "IMPORTANT: pairing(V,W)=finrank Hom(W,V), not Hom(V,W)."
+      },
+      {
+        "name": "TauCeti.ClassFunction.characterPairing_symm",
+        "module": "TauCeti.RepresentationTheory.CharacterTable.Pairing",
+        "role": "Reverse pairing to identify intended finrank Hom(Specht,V)."
+      },
+      {
+        "name": "TauCeti.sum_characterPairing_smul_schurPoly",
+        "module": "TauCeti.RepresentationTheory.Symmetric.FrobeniusCharacteristic",
+        "role": "Schur sum = (1/N!) sum_g character(V)(g)*p_cycle(g) in EVERY finite alphabet, including Fin3. The separate frobeniusCharacteristic linear equivalence requires N<=alphabet size and is inapplicable directly at Fin3 for N>3."
+      },
+      {
+        "name": "TauCeti.schurPoly_mul_alternant",
+        "module": "TauCeti.RingTheory.MvPolynomial.Symmetric.Schur.Bialternant",
+        "role": "Schur times staircase alternant equals beta-number alternant for shapes of length<=3."
+      },
+      {
+        "name": "TauCeti.schurPoly_eq_zero_of_card_lt",
+        "module": "TauCeti.RingTheory.MvPolynomial.Symmetric.Schur.Basic",
+        "role": "Longer partitions specialize to zero."
+      },
+      {
+        "name": "TauCeti.coeff_alternant",
+        "module": "TauCeti.RingTheory.MvPolynomial.Symmetric.Alternant",
+        "role": "Exact permutation-sign coefficient formula."
+      },
+      {
+        "name": "TauCeti.coeff_alternant_of_injective",
+        "module": "TauCeti.RingTheory.MvPolynomial.Symmetric.Alternant",
+        "role": "Coefficient on own injective exponent orbit equals sign."
+      },
+      {
+        "name": "YoungDiagram.strictAnti_betaNumber",
+        "module": "TauCeti.Combinatorics.Young.BetaNumbers",
+        "role": "Beta numbers strictly decreasing."
+      },
+      {
+        "name": "YoungDiagram.eq_of_betaNumber_eq",
+        "module": "TauCeti.Combinatorics.Young.BetaNumbers",
+        "role": "Unique dominant shape for beta-number exponents, so coefficient isolates lambda."
+      }
+    ],
+    "localProofSteps": [
+      "For V:FDRep Complex S_N, define F_V^(3)=(N!)^-1 sum_g chi_V(g)*p_cycle(g) in MvPolynomial(Fin3)Complex.",
+      "Use sum_characterPairing_smul_schurPoly, pairing symmetry and characterPairing_ofFDRep_eq_finrank to prove F_V^(3)=sum_lambda (m(lambda,V):Complex)*s_lambda.",
+      "Multiply by alternant(2,1,0). Kill shapes longer than3; extract exponent lambda+(2,1,0). Strict beta-number order and uniqueness leave exactly m(lambda,V).",
+      "Expand the 6 permutations of Fin3, giving the six ordered weight coefficients. For lambda=(N-r-2,r,2), prove the displayed shifts by Fin3 arithmetic and signed Int coefficients.",
+      "Only after this bridge instantiate V=actual Foulkes module and rewrite each coefficient as its combinatorial orbit count. Natural subtraction is not an acceptable replacement for the signed Int formula."
+    ],
+    "notYetAuthored": "The15 supplier probe statements compile; the universal Weyl coefficient lemma and its Foulkes specialization still need native translation reviews and proof authoring."
+  },
+  "actualFoulkesBridge": {
+    "rootImports": [
+      "TauCeti.RepresentationTheory.Induction.Permutation",
+      "TauCeti.RepresentationTheory.Induction.FiniteDimensional.Adjunction",
+      "TauCeti.GroupTheory.Perm.WreathProduct.Basic"
+    ],
+    "modelChoice": "Define G=Perm(Fin(ab)), embed TauCeti.WreathProduct(Perm(Fin a))(Fin b) via imprimitiveToPerm on Fin b x Fin a and explicit carrier reindexing to Fin(ab), and set H=its image. Define F=TauCeti.indFDRep(FDRep.of(Representation.trivial Complex H Complex)). The alternate finite equal-block-partition permutation model requires a proved equivariant orbit/stabilizer comparison.",
+    "multiplicity": "m_lambda=finrank Complex (TauCeti.spechtModuleℂ lambda ⟶ F). This definition is the article endpoint.",
+    "exactSuppliers": [
+      {
+        "name": "TauCeti.WreathProduct.imprimitiveToPerm",
+        "role": "Concrete imprimitive wreath embedding."
+      },
+      {
+        "name": "TauCeti.WreathProduct.imprimitiveToPerm_injective",
+        "role": "Faithfulness, with base point type nonempty; a>=4 suffices."
+      },
+      {
+        "name": "TauCeti.indTrivialEquiv",
+        "role": "Induced trivial representation equivalently the coset permutation representation."
+      },
+      {
+        "name": "TauCeti.indFDRep",
+        "role": "Finite-dimensional induced representation; requires finite index, automatic for subgroup of finite G."
+      },
+      {
+        "name": "FDRep.indResFDRepHomEquiv",
+        "role": "Linear Frobenius map (Ind A ⟶ B) equiv (A ⟶ Res B)."
+      },
+      {
+        "name": "FDRep.resIndFDRepHomEquiv",
+        "role": "Reverse linear Frobenius map (Res B ⟶ A) equiv (B ⟶ Ind A)."
+      },
+      {
+        "name": "TauCeti.coeff_psumPart_eq_card_fixedPoints",
+        "role": "Power-sum coefficient for exponent d of total degreeN is the character of the Young permutation module with weightPartition d."
+      },
+      {
+        "name": "TauCeti.quotientHomEquivInvariants",
+        "role": "Hom from coset permutation module to Y = invariants of Res Y."
+      }
+    ],
+    "coefficientToOrbitProofSteps": [
+      "Take coefficient d=[N-s-c,s,c] in the actual cycle average.",
+      "Use TauCeti.coeff_psumPart_partition (ordered Fin3 colorings) and TauCeti.card_fixedPoints_quotient_fiberSubgroup for orderedColour; after elementary fiber-cardinality formulas, coefficients are the ordered Young coset permutation character pairing. Empty fibers are allowed, including c=0.",
+      "Use exact character pairing/Hom or Frobenius to obtain orderedWeightMultiplicity. This avoids sorted weightPartition entirely; there is no sorting/conjugacy gap in the preferred route.",
+      "Use the actual inducedCosetEquiv and an invariant orbit basis or Burnside count to obtain #K\\G/H. This link still requires local proof.",
+      "Apply ordered parabolic matrix classification and descend by column Sb permutations. For c=0 use the two nonempty color classes, not a three-block family containing an empty block."
+    ],
+    "newProofObligations": [
+      "Elementary fiber cardinalities for orderedColour; the resulting coefficient-to-pairing calculation.",
+      "Permutation invariant orbit basis/Burnside as applied to actual Foulkes cosets.",
+      "Column-Sb quotient of ordered intersection matrices.",
+      "Nonempty-row handling at native parabolic boundary, using2rows when c=0."
+    ],
+    "noNeed": "General wreath tensor powers or arbitrary-V,W Question15 refinement are not needed for this ordinary trivial-coefficient partial theorem.",
+    "preferredExactOrderedSuppliers": [
+      "TauCeti.coeff_psumPart_partition",
+      "TauCeti.card_fixedPoints_quotient_fiberSubgroup",
+      "TauCeti.quotientFiberSubgroupEquiv",
+      "TauCeti.fiberSubgroupMulEquivPiPerm"
+    ]
+  },
+  "ownerProofReuse": {
+    "rootImports": [
+      "Proofs.ParabolicDoubleCosetRepresentatives",
+      "Proofs.GeneralizedMackeyDecomposition",
+      "Proofs.InductionBimoduleOrbitSumBasis"
+    ],
+    "sourceRoot": "/home/lazyinspirit/Projects/.foulkes-cache/owner-e365-source",
+    "ownerClosure": [
+      "MackeyDiagrams",
+      "MackeyDiagrams.AlgebraDot",
+      "MackeyDiagrams.Associator",
+      "MackeyDiagrams.Balanced",
+      "MackeyDiagrams.BentVertices",
+      "MackeyDiagrams.Biset",
+      "MackeyDiagrams.BlockAlgebra",
+      "MackeyDiagrams.Boundary",
+      "MackeyDiagrams.BoundaryEvaluation",
+      "MackeyDiagrams.CupCapIdentities",
+      "MackeyDiagrams.Diagram",
+      "MackeyDiagrams.DiagramAlgebra",
+      "MackeyDiagrams.DiagramComposition",
+      "MackeyDiagrams.DiagramVectorSpace",
+      "MackeyDiagrams.Dot",
+      "MackeyDiagrams.DotChain",
+      "MackeyDiagrams.DotLabels",
+      "MackeyDiagrams.DotSlideObstruction",
+      "MackeyDiagrams.DrawingShape",
+      "MackeyDiagrams.Embedding",
+      "MackeyDiagrams.Generators",
+      "MackeyDiagrams.HorizontalComposition",
+      "MackeyDiagrams.Identities",
+      "MackeyDiagrams.IndexedDrawing",
+      "MackeyDiagrams.IndexedQuotient",
+      "MackeyDiagrams.LanguageChecks",
+      "MackeyDiagrams.Linear",
+      "MackeyDiagrams.LinearDotComposition",
+      "MackeyDiagrams.LinearDots",
+      "MackeyDiagrams.MackeyDirectSum",
+      "MackeyDiagrams.MackeyOrthogonality",
+      "MackeyDiagrams.MackeySummand",
+      "MackeyDiagrams.Mixed",
+      "MackeyDiagrams.MixedIdentities",
+      "MackeyDiagrams.MixedProjectionExpansion",
+      "MackeyDiagrams.OrdinaryCupTrace",
+      "MackeyDiagrams.Parallel",
+      "MackeyDiagrams.ParallelComposition",
+      "MackeyDiagrams.ParallelDotChain",
+      "MackeyDiagrams.ParallelDown",
+      "MackeyDiagrams.ParallelUnit",
+      "MackeyDiagrams.PlanarShape",
+      "MackeyDiagrams.PointwiseIndexedBimodule",
+      "MackeyDiagrams.PointwiseIndexedDrawing",
+      "MackeyDiagrams.ProjectionDotChain",
+      "MackeyDiagrams.ProjectionFiber",
+      "MackeyDiagrams.Replacement",
+      "MackeyDiagrams.RightCurlLabels",
+      "MackeyDiagrams.ScopedCup",
+      "MackeyDiagrams.ScopedCupEquivariance",
+      "MackeyDiagrams.ScopedCupFinite",
+      "MackeyDiagrams.StructuralBasis",
+      "MackeyDiagrams.Trace",
+      "MackeyDiagrams.Transfer",
+      "MackeyDiagrams.Trivalent",
+      "MackeyDiagrams.Unitors",
+      "Proofs.Bimodule",
+      "Proofs.ConjugationEmbeddingCentralizerCoset",
+      "Proofs.FiniteParabolicIntersectionBlocks",
+      "Proofs.GeneralizedMackeyDecomposition",
+      "Proofs.GroupElementDotCriterion",
+      "Proofs.InductionBimoduleOrbitSumBasis",
+      "Proofs.InductionRestrictionAdjunction",
+      "Proofs.InductionRestrictionBimoduleStrands",
+      "Proofs.MackeyIdentityDiagram",
+      "Proofs.MackeyInclusionAndProjectionCrossings",
+      "Proofs.MackeyOrthogonalityDiagram",
+      "Proofs.MackeySummandProjection",
+      "Proofs.MixedCrossingFiberMaps",
+      "Proofs.ModuleTensorUniversalProperty",
+      "Proofs.ParabolicDoubleCosetRepresentatives",
+      "Proofs.SurvivingCosetRepresentative"
+    ],
+    "externalImports": [
+      "Mathlib.Algebra.Algebra.Subalgebra.Basic",
+      "Mathlib.Algebra.Algebra.TransferInstance",
+      "Mathlib.Algebra.BigOperators.Finprod",
+      "Mathlib.Algebra.Category.ModuleCat.ChangeOfRings",
+      "Mathlib.Algebra.FreeAlgebra",
+      "Mathlib.Algebra.Module.Opposite",
+      "Mathlib.Algebra.MonoidAlgebra.Basic",
+      "Mathlib.Algebra.MonoidAlgebra.Module",
+      "Mathlib.Basic.Complex.Basic",
+      "Mathlib.CategoryTheory.Adjunction.Unique",
+      "Mathlib.CategoryTheory.Limits.Preserves.FunctorCategory",
+      "Mathlib.Data.Finset.Sort",
+      "Mathlib.Data.Set.Card",
+      "Mathlib.GroupTheory.Coset.Basic",
+      "Mathlib.GroupTheory.DoubleCoset",
+      "Mathlib.GroupTheory.GroupAction.Basic",
+      "Mathlib.GroupTheory.Index",
+      "Mathlib.GroupTheory.Perm.ClosureSwap",
+      "Mathlib.GroupTheory.Perm.Support",
+      "Mathlib.GroupTheory.Subgroup.Centralizer",
+      "Mathlib.LinearAlgebra.BilinearMap",
+      "Mathlib.LinearAlgebra.DFinsupp",
+      "Mathlib.LinearAlgebra.Finsupp.LSum",
+      "Mathlib.LinearAlgebra.Isomorphisms",
+      "Mathlib.LinearAlgebra.Span.Basic",
+      "Mathlib.RepresentationTheory.Induced",
+      "Mathlib.RepresentationTheory.Rep.Iso",
+      "Mathlib.RingTheory.Congruence.Hom",
+      "Mathlib.Tactic.Group"
+    ],
+    "missing": [],
+    "note": "No owner module compiled under Mathlib048. Source-only exacte365 checkout; all old65d artifacts excluded.",
+    "exactStatementHeaders": {
+      "GeneralizedMackeyDecomposition": "theorem GeneralizedMackeyDecomposition : (\n∀ {U : Type u} [Group U] (K H G : Subgroup U) (α β : U),\n  let Kα := Subgroup.map (MulEquiv.toMonoidHom (MulAut.conj α)) K\n  let Hβ := Subgroup.map (MulEquiv.toMonoidHom (MulAut.conj β)) H\n  ∀ (hK : Kα ≤ G) (hH : Hβ ≤ G),\n    let a := MackeyDiagrams.ConjEmbedding.ofConjugator (H := K) (G := G) α\n      (fun k => hK ⟨(k : U), k.property, rfl⟩)\n    let b := MackeyDiagrams.ConjEmbedding.ofConjugator (H := H) (G := G) β\n      (fun h => hH ⟨(h : U), h.property, rfl⟩)\n    let A := Subgroup.comap (Subgroup.subtype G) Kα\n    let B := Subgroup.comap (Subgroup.subtype G) Hβ\n    let J := DoubleCoset.Quotient (A : Set G) (B : Set G)\n    ∀ (σ : J → G) (_ : ∀ j : J, DoubleCoset.mk A B (σ j) = j),\n      let L := fun j : J =>\n        Kα ⊓ Subgroup.map (MulEquiv.toMonoidHom (MulAut.conj ((σ j : U) * β))) H\n      let l := fun j : J =>\n        MackeyDiagrams.ConjEmbedding.ofConjugator (H := L j) (G := K) α⁻¹\n          (by\n            intro ℓ\n            obtain ⟨k, hk, h⟩ := ℓ.property.1\n            change α * k * α⁻¹ = (ℓ : U) at h\n            change k ∈ K at hk\n            rw [← h]\n            convert hk using 1\n            group)\n      let r := fun j : J =>\n        let s := σ j\n        MackeyDiagrams.ConjEmbedding.ofConjugator (H := L j) (G := H)\n          (β⁻¹ * (s : U)⁻¹)\n          (by\n            intro ℓ\n            obtain ⟨h, hh, e⟩ := ℓ.property.2\n            change (s : U) * β * h * ((s : U) * β)⁻¹ = (ℓ : U) at e\n            change h ∈ H at hh\n            rw [← e]\n            convert hh using 1\n            group)\n      let down := MackeyDiagrams.Word.down a\n      let up := MackeyDiagrams.Word.up b\n      let M := MackeyDiagrams.Word.tensor down up\n      let Mj := fun j : J =>\n        MackeyDiagrams.Word.tensor (MackeyDiagrams.Word.up (l j)) (MackeyDiagrams.Word.down (r j))\n      let W := MackeyDiagrams.Word.basis M\n      let Wj := fun j : J => MackeyDiagrams.Word.basis (Mj j)\n      let V := Finsupp W.carrier Complex\n      let Vj := fun j : J => Finsupp (Wj j).carrier Complex\n      let groupAlgebra := MonoidAlgebra Complex G\n      let coordinates : LinearEquiv (RingHom.id Complex) V groupAlgebra :=\n        LinearEquiv.trans\n          (Finsupp.domLCongr (MackeyDiagrams.Generator.mixedEquiv a b))\n          (MonoidAlgebra.coeffLinearEquiv Complex).symm\n      let groupAlgebraAction := fun (g : K × H) (x : groupAlgebra) =>\n        MonoidAlgebra.of Complex G (MackeyDiagrams.ConjEmbedding.toHom a g.1) * x *\n          MonoidAlgebra.of Complex G ((MackeyDiagrams.ConjEmbedding.toHom b g.2)⁻¹)\n      let Mod := fun S : Subgroup U => ModuleCat.{max u v} (MonoidAlgebra Complex S)\n      let Res := fun {S T : Subgroup U} (f : MackeyDiagrams.ConjEmbedding S T) =>\n        (ModuleCat.restrictScalars\n          (MonoidAlgebra.mapDomainAlgHom Complex Complex\n            (MackeyDiagrams.ConjEmbedding.toHom f)).toRingHom :\n          CategoryTheory.Functor (Mod T) (Mod S))\n      let Ind := fun {S T : Subgroup U} (f : MackeyDiagrams.ConjEmbedding S T) =>\n        (CategoryTheory.Functor.comp\n          (CategoryTheory.Functor.comp\n            (Rep.ofModuleMonoidAlgebra (k := Complex) (G := S))\n            (Rep.indFunctor Complex (MackeyDiagrams.ConjEmbedding.toHom f)))\n          (Rep.toModuleMonoidAlgebra (k := Complex) (G := T)) :\n          CategoryTheory.Functor (Mod S) (Mod T))\n      let summand := fun j : J => CategoryTheory.Functor.comp (Res (r j)) (Ind (l j))\n      (∀ (g : K × H) (x : V),\n        coordinates (MackeyDiagrams.Biset.actLinear Complex W g x) =\n          groupAlgebraAction g (coordinates x)) ∧\n      ∃ (projection : ∀ j : J, MackeyDiagrams.Diagram Complex M (Mj j))\n        (inclusion : ∀ j : J, MackeyDiagrams.Diagram Complex (Mj j) M),\n        let straight : MackeyDiagrams.Diagram Complex M M :=\n          MackeyDiagrams.Diagram.horizontal\n            (MackeyDiagrams.Diagram.id down) (MackeyDiagrams.Diagram.id up)\n        let term := fun (x : V) (j : J) =>\n          MackeyDiagrams.Biset.Hom.toLinearMap\n            (MackeyDiagrams.Diagram.eval\n              (MackeyDiagrams.Diagram.vertical (projection j) (inclusion j))) x\n        (∃ finite : ∀ x : V, Set.Finite (Function.support (term x)),\n          ∀ x : V, MackeyDiagrams.Biset.Hom.toLinearMap (MackeyDiagrams.Diagram.eval straight) x =\n            Finset.sum (Set.Finite.toFinset (finite x)) (term x)) ∧\n        (∀ j : J,\n          MackeyDiagrams.Diagram.eval (MackeyDiagrams.Diagram.vertical (inclusion j) (projection j)) =\n            MackeyDiagrams.Diagram.eval (MackeyDiagrams.Diagram.id (Mj j))) ∧\n        (∀ (i j : J), i ≠ j →\n          MackeyDiagrams.Diagram.eval (MackeyDiagrams.Diagram.vertical (inclusion i) (projection j)) =\n            MackeyDiagrams.Diagram.eval (MackeyDiagrams.Diagram.zero (Mj i) (Mj j))) ∧\n        (∃ e : LinearEquiv (RingHom.id Complex) groupAlgebra (DFinsupp Vj),\n          (∀ (x : V) (j : J),\n            e (coordinates x) j = MackeyDiagrams.Biset.Hom.toLinearMap\n              (MackeyDiagrams.Diagram.eval (projection j)) x) ∧\n          (∀ (g : K × H) (x : groupAlgebra) (j : J),\n            e (groupAlgebraAction g x) j =\n              MackeyDiagrams.Biset.actLinear Complex (Wj j) g (e x j))) ∧\n        Nonempty (CategoryTheory.Iso (CategoryTheory.Functor.comp (Ind b) (Res a))\n          (CategoryTheory.Limits.sigmaObj summand))\n)",
+      "ParabolicDoubleCosetRepresentatives": "theorem ParabolicDoubleCosetRepresentatives : (∀ (X : Finset Nat) (r c : Nat) (A : Fin r → Finset ↥X) (B : Fin c → Finset ↥X),\n  (∀ i, Finset.Nonempty (A i)) →\n  (∀ j, Finset.Nonempty (B j)) →\n  Pairwise (fun i i' => Disjoint (A i) (A i')) →\n  Pairwise (fun j j' => Disjoint (B j) (B j')) →\n  (∀ x : ↥X, ∃ i, x ∈ A i) →\n  (∀ x : ↥X, ∃ j, x ∈ B j) →\n  let G := Equiv.Perm ↥X\n  let blockSym := fun S : Finset ↥X =>\n    MonoidHom.range (Equiv.Perm.ofSubtype (p := fun x : ↥X => x ∈ S))\n  let K : Subgroup G := iSup (fun i => blockSym (A i))\n  let H : Subgroup G := iSup (fun j => blockSym (B j))\n  let Mat := {R : Fin r → Fin c → Nat //\n    (∀ i, Finset.sum Finset.univ (R i) = Finset.card (A i)) ∧\n    (∀ j, Finset.sum Finset.univ (fun i => R i j) = Finset.card (B j))}\n  let rank := fun (S : Finset ↥X) (x : ↥S) =>\n    ((Finset.orderIsoOfFin S rfl).symm x).val\n  ∃ classify : DoubleCoset.Quotient (K : Set G) (H : Set G) ≃ Mat,\n    (∀ (σ : G) i j, (classify (DoubleCoset.mk K H σ)).val i j =\n      Finset.card (A i ∩ Finset.map (Equiv.toEmbedding σ) (B j))) ∧\n    ∀ R : Mat, ∃ σ : G,\n      DoubleCoset.mk K H σ = classify.symm R ∧\n      ∀ (i : Fin r) (j : Fin c) (x : ↥(A i)) (y : ↥(B j)),\n        σ y.val = x.val ↔\n          ∃ k : Fin (R.val i j),\n            rank (A i) x =\n              Finset.sum (Finset.Iio j) (fun j' => R.val i j') + k.val ∧\n            rank (B j) y =\n              Finset.sum (Finset.Iio i) (fun i' => R.val i' j) + k.val)",
+      "FiniteParabolicIntersectionBlocks": "theorem FiniteParabolicIntersectionBlocks : (∀ {ι κ : Type*} [Finite ι] [Finite κ] (X : Finset Nat)\n    (A : ι → Finset Nat) (B : κ → Finset Nat),\n  (∀ i, Finset.Nonempty (A i)) →\n  (∀ j, Finset.Nonempty (B j)) →\n  Pairwise (fun i i' => Disjoint (A i) (A i')) →\n  Pairwise (fun j j' => Disjoint (B j) (B j')) →\n  (∀ n : Nat, n ∈ X ↔ ∃ i, n ∈ A i) →\n  (∀ n : Nat, n ∈ X ↔ ∃ j, n ∈ B j) →\n  let blockSym : Finset Nat → Subgroup (Equiv.Perm Nat) :=\n    fun S => MonoidHom.range (Equiv.Perm.ofSubtype (p := fun n : Nat => n ∈ S))\n  (iSup (fun i => blockSym (A i))) ⊓ (iSup (fun j => blockSym (B j))) =\n    iSup (fun i => iSup (fun j => blockSym (A i ∩ B j))))",
+      "InductionBimoduleOrbitSumBasis": "theorem InductionBimoduleOrbitSumBasis : (\n∀ {U : Type*} [Group U] (H G : Subgroup U) (α β : U)\n  (hα : ∀ h : H, α * (h : U) * α⁻¹ ∈ G)\n  (hβ : ∀ h : H, β * (h : U) * β⁻¹ ∈ G),\n  let A := MonoidAlgebra Complex H\n  let B := MonoidAlgebra Complex G\n  let a := MackeyDiagrams.ConjEmbedding.ofConjugator α hα\n  let b := MackeyDiagrams.ConjEmbedding.ofConjugator β hβ\n  let φ := MonoidAlgebra.mapDomainAlgHom Complex Complex (MackeyDiagrams.ConjEmbedding.toHom a)\n  let ψ := MonoidAlgebra.mapDomainAlgHom Complex Complex (MackeyDiagrams.ConjEmbedding.toHom b)\n  let orbit := fun g : G =>\n    Set.range (fun h : H =>\n      MackeyDiagrams.ConjEmbedding.toHom a h * g * (MackeyDiagrams.ConjEmbedding.toHom b h)⁻¹)\n  let OrbitIndex := {s : Finset G // ∃ g : G, (s : Set G) = orbit g}\n  let orbitSum := fun i : OrbitIndex =>\n    Finset.sum (Subtype.val i) (fun g => MonoidAlgebra.single g (1 : Complex))\n  let HomSpace : Submodule Complex (LinearMap (RingHom.id Complex) B B) :=\n    { carrier := { f |\n        (∀ s x : B, f (s * x) = s * f x) ∧\n        (∀ (r : A) (x : B), f (x * φ r) = f x * ψ r) }\n      zero_mem' := by\n        simp\n      add_mem' := by\n        rintro f g ⟨hfL, hfR⟩ ⟨hgL, hgR⟩\n        exact ⟨fun s x => by simp [hfL, hgL, mul_add],\n          fun r x => by simp [hfR, hgR, add_mul]⟩\n      smul_mem' := by\n        rintro c f ⟨hfL, hfR⟩\n        exact ⟨fun s x => by simp [hfL],\n          fun r x => by simp [hfR]⟩ }\n  ∃ basis : Module.Basis OrbitIndex Complex HomSpace,\n    (∀ (i : OrbitIndex) (x : B), Subtype.val (basis i) x = x * orbitSum i) ∧\n    (∀ g : G, (∃ d : MackeyDiagrams.Dot a b, MackeyDiagrams.Dot.element d = g) ↔ orbit g = {g}) ∧\n    (Finite H → ∀ i : OrbitIndex,\n      ∃ d : MackeyDiagrams.Diagram Complex (MackeyDiagrams.Word.up a) (MackeyDiagrams.Word.up b),\n        ∀ x : B,\n          MackeyDiagrams.Biset.Hom.toLinearMap (MackeyDiagrams.Diagram.eval d) (MonoidAlgebra.coeff x) =\n            MonoidAlgebra.coeff (Subtype.val (basis i) x))\n)"
+    }
+  },
+  "otherCandidate": {
+    "repository": "blake-holman/SymmetricGroupRep",
+    "revision": "741182c40fc3a561ef44da4a7994dd49c665e5f0",
+    "lean": "v4.32.2",
+    "mathlib": "905b95818eb32af7874a58b427f50c1711a5e96c",
+    "sourceInspected": [
+      "Bialternant",
+      "Alternant",
+      "Stembridge",
+      "SchurKostka",
+      "KostkaInverse",
+      "Kostka",
+      "Induction",
+      "YoungPermutation",
+      "AxiomAudit"
+    ],
+    "coverage": "Actual complex Specht model/YoungRule, FDRep Frobenius, integral alternants and Schur Kostka comparison. Could reconstruct desired bridge, but entails separate toolchain and missing license resolution.",
+    "importantCorrection": "docs/axiom-elimination-status.md contains stale7remaining-axioms narrative. Current pinned AxiomAudit.lean has guarded standard-axiom closures for YoungRule, tableaux/Pieri/LR and other converted targets. Do not treat stale prose as evidence that those current theorems still assume custom axioms.",
+    "ci": "No statuses or check-runs returned for exact pinned commit; full tree contains no .github workflow directory. No usable compiled artifacts inspected.",
+    "license": "No license file in the exact complete tree. Direct code reuse unresolved; not selected.",
+    "disposition": "Reject as lower-cost active route relative to exact cached Apache-licensed TauCeti stack."
+  },
+  "nextActionsForCoordinator": [
+    "Initialize child native workflow using preserved reviewed English endpoints; declare actual Specht Hom multiplicity before six-term arithmetic.",
+    "Use two Weyl root imports and the three Foulkes model imports listed above; closure already cached and target declarations axiom-checked.",
+    "If using Xiao owner proofs, compile only selected needed source closure under childmathlib048, then audit. Old65d compiled evidence remains historical evidence but is not an importable artifact in child.",
+    "Keep combinatorial Gaussian/tree suppliers separate; this report supplies the representation bridge route, not a completed main theorem."
+  ],
+  "limits": [
+    "No native proof authoring or source statement review performed in this task.",
+    "The selected English partial family leaves the general open problem unchanged.",
+    "Cache restore/import+axiom checks establish exact supplier usability; they do not prove the new universal Weyl/Foulkes bridge."
+  ],
+  "newLiteratureErrors": [],
+  "workspaceFileHashes": {
+    "lakefile.toml": "9e9456ca3eeb7a3610a9d640e527e9542b291ae374b6d9a5c6ecd4dfff61a83d",
+    "lake-manifest.json": "86d444ed645738861eb7d079784684a8e8bbf5a8ba2d6688061eafefedb8f479",
+    "lean-toolchain": "11c697aebe5b539d74f5069e497a588e7dfab1c4eeb74313f28357e351c55ca3"
+  },
+  "previousVersion": {
+    "path": "/tmp/foulkes-lean-resume-route.v1.json",
+    "sha256": "692c54baf402f4400f34bc20886342f8384370e2f51032ca2c4e1a0edbcb41c6"
+  },
+  "latestPreferredEndpointProbe": {
+    "report": "/tmp/foulkes-exact-endpoint-probe.json",
+    "source": "/home/lazyinspirit/Projects/.foulkes-cache/endpoint-probe/ExactEndpointProbe.lean",
+    "log": "/home/lazyinspirit/Projects/.foulkes-cache/endpoint-probe/ExactEndpointProbe.log",
+    "sourceSha256": "a1ca1d7039dfc2808867362bdb390ab6992f8010e29b7fe34bf0033404b934bf",
+    "reportSha256": "8aafbe7a9ebe911d5d19e884de082df4c73662f630362b163cd617b094ee5e8b",
+    "compilerExitCode": 0,
+    "meaning": "Actual Foulkes/Specht definitions and exact ordered-coloring supplier applications checked; no new article theorem proved."
+  }
+}

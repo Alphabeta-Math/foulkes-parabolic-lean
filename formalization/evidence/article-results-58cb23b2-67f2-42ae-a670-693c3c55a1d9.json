@@ -1,0 +1,261 @@
+{
+  "role": "article-results",
+  "context": {
+    "title": "Three-row Foulkes constituents: faithful formalization of an intermediate family",
+    "request": "Continue the owner's research on the FULL unsolved uniform Specht decomposition problem arxiv-2110.01055. THIS native package formalizes the reviewed INTERMEDIATE family with shape(ab-r-2,r,2); completing it does not solve the full target. Read the entire five-page English article at the exact pinned URL and its TeX in ../english/three-row-two.tex (SHA256437502b83ab0999c7b9ac80d5ffcf628af3a7f32c52c09136b92ce41ede1669a). Two English-only reviews accepted that repaired input; they are not Step3 translation acceptance. Native Step3 must use one translator and TWO fresh independent GPT6.1 Sol/high endpoint reviewers for every main statement and important definition, then the continuing native coordinator and Step4. Other native roles GPT6.2 Sol/high. Project wrapper selects these models and caps native workers at4; one author team, max one compilation, at most5 agents across native and research work. Keep full target and novelty uncertainty explicit. Native Steps1-2 must inventory ALL important definitions/results in THIS English article, not the16 established results in the parent's unrelated original-source prerequisite plan. Preserve parent state.json and all existing repositories. Preserve the rich generic a,b>=4 family, all supporting weight/Weyl/Gaussian identities, exact positive KOH-tree-pair object count, and elementary a=4 integer-pair corollary. The original actual multiplicity is dim_C Hom_(S_ab)(S^lambda,Ind_(S_a wr S_b)^(S_ab)1). Use an ACTUAL complex Specht module and actual permutation/induced module; defining multiplicity as six signed weight counts without proving their correspondence is an endpoint weakening and forbidden. Use reputable exact external Specht/character/Frobenius suppliers where possible; inspect exact definitions, hypotheses and axiom closures. Current preferred stack TauCetiProject/TauCeti b2350004c40546f72a9ed4f47921b94b9517174e, Lean4.36.0-rc2, Mathlib048fffa1dbcd080d3058fab41d8c188168595c22, with downloaded matching cached artifacts when available. Root/owner cached65d730 artifacts belong to a different Mathlib pin: never mix them. Exact earlier Lean proof evidence is mathematically useful but not an importable native module. Investigate source reports ../docs/research/lean-supplier-inventory.json, ../docs/research/three-row-two-prior-art.json and /tmp/foulkes-lean-resume-route.json if available. Older SymmetricGroupRep has unverified residual-axiom/license concerns; prefer inspected TauCeti and actual axiom checks. Do not run broad upstream rebuilds; fetch compatible artifacts and check/import minimal required source closure. Owner's generalized Mackey, parabolic double-coset and intersection constructions explain the weight-orbit reduction; reuse exact verified source declarations at e365e037251b6961dd46aad7dd37066d28745dcf where applicable, compiling only necessary connections if pin adaptation is required. P=S_a^b is parabolic, H=P semidirect S_b generally is not: explicitly justify forgetting column order. The imprimitive permutation wreath uses Fin b positions, not RegularWreathProduct indexed by underlying outer group. State all Nat inequalities faithfully: a,b>=4,r>=2,2*r+2<=a*b; construct partition(ab-r-2,r,2) with these proofs. Gaussian expressions are actual polynomials with intended coefficient ring/indices; counts are actual finite objects. The KOH definition MUST require d>=2 at every nonleaf, d=1 only at leaves, and all child parameters correct. Omitting this condition made the old draft count infinite; both final English reviews bind the repaired source. Prove finiteness and shift parity/nonnegativity rather than taking arbitrary data as assumptions. Do not replace the positive main count by a conditional algebraic relation that assumes its unknown Specht/weight or KOH bridge. English algebra lives in Q(q) only during simplification; final identities are polynomial/coefficient assertions. The source2020 Dörfler-Ikenmeyer-Panova PDF individual formulas have a confirmed repeated-weight error: correct term uses[a]_(q^2). At a=b4,lambda(11,3,2), actual6term sum14-10-9+5+4-3=1 versus printed3. Use corrected owner English statement, retain exact original-source attribution and evidence; do not extend defect to their swap-difference formula or inaccessible publisher version. KOH expansion and marking lemma are established Pak-Panova-Swanson2511.02312v3 Def3.2/Prop3.4/Lemma4.2; use a verified Lean supplier if one exists, otherwise plan and prove them as substantial prerequisites, never import an unproved axiom. Up to5 intermediate results per main chain, shared prerequisites reused. Ordinary local proof decomposition stays internal; important new endpoint statements must receive the owner's requested review. All main/intermediate mathematical statements must have exact English/Lean correspondence and clean standard-axiom checks. No sorry/axiom cheating, no circular novelty/positivity assumptions. Do not publish, push or open PRs. Defer Step5 closeout. Preserve Ian Xiao authorship, AI disclosure/responsibility and precise own-paper citations. Exact compatible environment is ready in this package. The child-context import/axiom probe passed15 critical declarations with only propext,Classical.choice,Quot.sound; receipt /home/lazyinspirit/Projects/.foulkes-cache/environment-receipt.json binds213 source/olean files. Inspect /tmp/foulkes-lean-resume-route.json for actionable bridge details when present. In particular TauCeti.sum_characterPairing_smul_schurPoly works for every alphabet and schurPoly_mul_alternant plus coeff_alternant/beta-number uniqueness yields the genuine Specht coefficient. characterPairing_ofFDRep_eq_finrank V W returns finrank(W→V); explicitly use symmetry/duality to match intended Hom(Specht,F). Never reverse Hom silently. Do not overwrite these exact cache artifacts with another pin.",
+    "article": "https://raw.githubusercontent.com/Alphabeta-Math/foulkes-parabolic-lean/a8819d7d484444e4914a0736dc3ba8b952523fb8/english/three-row-two.pdf",
+    "portal": "https://github.com/Alphabeta-Math/foulkes-parabolic-lean/blob/a8819d7d484444e4914a0736dc3ba8b952523fb8/english/three-row-two.tex",
+    "defectReport": "https://raw.githubusercontent.com/Alphabeta-Math/foulkes-parabolic-lean/a8819d7d484444e4914a0736dc3ba8b952523fb8/docs/research/literature-error-ledger.json",
+    "directory": "/home/lazyinspirit/Projects/foulkes-parabolic-lean/formalization",
+    "github": "Alphabeta-Math/foulkes-parabolic-lean",
+    "visibility": "public",
+    "lean": "leanprover/lean4:v4.36.0-rc2",
+    "mathlib": "048fffa1dbcd080d3058fab41d8c188168595c22",
+    "moduleRoot": "FoulkesThreeRow",
+    "existing": true,
+    "deferCloseout": true,
+    "imports": [
+      "TauCeti.RepresentationTheory.Symmetric.FrobeniusCharacteristic",
+      "TauCeti.RingTheory.MvPolynomial.Symmetric.Schur.Bialternant",
+      "TauCeti.RepresentationTheory.Induction.Permutation",
+      "TauCeti.RepresentationTheory.Induction.FiniteDimensional.Adjunction",
+      "TauCeti.GroupTheory.Perm.WreathProduct.Basic"
+    ]
+  },
+  "answer": [
+    {
+      "id": "FoulkesPermutationModule",
+      "title": "Foulkes permutation module and Specht multiplicity",
+      "article": {
+        "statement": "Let $a,b\\ge4$ be integers, $N=ab$, and let $F_b^a$ be the complex permutation module of $S_N$ on unordered partitions into $b$ blocks of size $a$. Thus\n$F_b^a=\\operatorname{Ind}_{S_a\\wr S_b}^{S_N}\\mathbf1$.\nFor a partition $\\lambda$ of $N$, write $m_\\lambda(a,b)$ for the multiplicity of the complex Specht module $S^\\lambda$ in $F_b^a$.",
+        "locator": "p. 1, §1, opening paragraph",
+        "url": "https://raw.githubusercontent.com/Alphabeta-Math/foulkes-parabolic-lean/a8819d7d484444e4914a0736dc3ba8b952523fb8/english/three-row-two.pdf"
+      }
+    },
+    {
+      "id": "GaussianRectangleEnumeration",
+      "title": "Gaussian polynomial and rectangle enumeration",
+      "article": {
+        "statement": "Write $[s]_q=1+q+\\cdots+q^{s-1}$ and\n\\[\n \\begin{bmatrix}u\\\\v\\end{bmatrix}_q=\\prod_{i=1}^{v}\\frac{1-q^{u-v+i}}{1-q^i}\\quad(0\\le v\\le u).\n\\]\nThis Gaussian polynomial enumerates partitions in a $v\\times(u-v)$ rectangle by size. Put $P_{b,a}=\\begin{bmatrix}a+b\\\\b\\end{bmatrix}_q$.",
+        "locator": "p. 1, §1, conventions before Theorem 1",
+        "url": "https://raw.githubusercontent.com/Alphabeta-Math/foulkes-parabolic-lean/a8819d7d484444e4914a0736dc3ba8b952523fb8/english/three-row-two.pdf"
+      }
+    },
+    {
+      "id": "GaussianProductMultiplicity",
+      "title": "Gaussian-product coefficient formula",
+      "article": {
+        "statement": "If $2\\le r\\le\\lfloor(N-2)/2\\rfloor$ and $\\lambda=(N-r-2,r,2)$, then\n\\[\n \\boxed{\\displaystyle\n m_\\lambda(a,b)=[q^{r-2}](1-q)\\begin{bmatrix}b-1\\\\2\\end{bmatrix}_q\\begin{bmatrix}a+b-2\\\\b\\end{bmatrix}_q.}\n\\]",
+        "locator": "p. 1, §1, Theorem 1 (thm:product), with §1 opening conventions",
+        "url": "https://raw.githubusercontent.com/Alphabeta-Math/foulkes-parabolic-lean/a8819d7d484444e4914a0736dc3ba8b952523fb8/english/three-row-two.pdf"
+      }
+    },
+    {
+      "id": "FoulkesFrobeniusCharacteristic",
+      "title": "Frobenius characteristic of the Foulkes module",
+      "article": {
+        "statement": "The Frobenius characteristic of $F_b^a$ is $h_b[h_a]$.",
+        "locator": "p. 2, §2, opening paragraph",
+        "url": "https://raw.githubusercontent.com/Alphabeta-Math/foulkes-parabolic-lean/a8819d7d484444e4914a0736dc3ba8b952523fb8/english/three-row-two.pdf"
+      }
+    },
+    {
+      "id": "ThirdWeightPolynomials",
+      "title": "Monomial coefficients and third-weight generating polynomials",
+      "article": {
+        "statement": "The Frobenius characteristic of $F_b^a$ is $h_b[h_a]$. In three variables, let $M_c(s)$ be the coefficient of $x_1^{N-s-c}x_2^s x_3^c$, with a negative exponent giving zero, and set $M_c(q)=\\sum_s M_c(s)q^s$.",
+        "locator": "p. 2, §2, opening paragraph",
+        "url": "https://raw.githubusercontent.com/Alphabeta-Math/foulkes-parabolic-lean/a8819d7d484444e4914a0736dc3ba8b952523fb8/english/three-row-two.pdf"
+      }
+    },
+    {
+      "id": "MackeyDoubleCosetMultiplicity",
+      "title": "Permutation character multiplicity as a double-coset count",
+      "article": {
+        "statement": "Fix a partition of the letters into three color classes and let $K$ be its Young subgroup. The multiplicity of its permutation character against $F_b^a$ is the number of double cosets $K\\backslash S_N/(S_a\\wr S_b)$, by finite-group Mackey theory and Frobenius reciprocity.",
+        "locator": "p. 2, §2, orbit description preceding Lemma 2",
+        "url": "https://raw.githubusercontent.com/Alphabeta-Math/foulkes-parabolic-lean/a8819d7d484444e4914a0736dc3ba8b952523fb8/english/three-row-two.pdf"
+      }
+    },
+    {
+      "id": "ParabolicIntersectionMatrices",
+      "title": "Intersection matrices and forgetting column order",
+      "article": {
+        "statement": "Start with the ordered parabolic base $P=S_a^b$. Its double cosets are nonnegative intersection matrices with prescribed row and column sums. Passing to $P\\rtimes S_b$ forgets column order.",
+        "locator": "p. 2, §2, orbit description preceding Lemma 2",
+        "url": "https://raw.githubusercontent.com/Alphabeta-Math/foulkes-parabolic-lean/a8819d7d484444e4914a0736dc3ba8b952523fb8/english/three-row-two.pdf"
+      }
+    },
+    {
+      "id": "UnorderedIntersectionTripleWeights",
+      "title": "Multiset description of the monomial coefficients",
+      "article": {
+        "statement": "Consequently $M_c(s)$ counts multisets of $b$ triples\n\\[\n (a-j-k,j,k),\\qquad j,k\\ge0,\\quad j+k\\le a,\n\\]\nwhose second and third coordinates sum to $s,c$.",
+        "locator": "p. 2, §2, orbit description preceding Lemma 2",
+        "url": "https://raw.githubusercontent.com/Alphabeta-Math/foulkes-parabolic-lean/a8819d7d484444e4914a0736dc3ba8b952523fb8/english/three-row-two.pdf"
+      }
+    },
+    {
+      "id": "LowThirdWeightFormulas",
+      "title": "The first three third-weight polynomials",
+      "article": {
+        "statement": "The first three third-weight polynomials are\n\\begin{align*}\n M_0(q)&=P_{b,a},\\\\\n M_1(q)&=[a]_qP_{b-1,a},\\\\\n M_2(q)&=[a-1]_qP_{b-1,a}+\\begin{bmatrix}a+1\\\\2\\end{bmatrix}_qP_{b-2,a}.\n\\end{align*}",
+        "locator": "p. 2, §2, Lemma 2 (lem:weights), with the §1 and §2 conventions",
+        "url": "https://raw.githubusercontent.com/Alphabeta-Math/foulkes-parabolic-lean/a8819d7d484444e4914a0736dc3ba8b952523fb8/english/three-row-two.pdf"
+      }
+    },
+    {
+      "id": "UnorderedCoordinatePairGeneratingFunction",
+      "title": "Sum generating function of unordered second-coordinate pairs",
+      "article": {
+        "statement": "For third weight two, either one triple has third coordinate two, contributing $[a-1]_qP_{b-1,a}$, or two triples have third coordinate one. Their second coordinates are an unordered pair $0\\le j_1\\le j_2\\le a-1$, whose sum generating function is $\\begin{bmatrix}a+1\\\\2\\end{bmatrix}_q$. The remaining $b-2$ triples give $P_{b-2,a}$. In particular, a repeated second coordinate contributes $q^{2j}$, not $q^j$.",
+        "locator": "p. 2, §2, proof of Lemma 2, third weight two",
+        "url": "https://raw.githubusercontent.com/Alphabeta-Math/foulkes-parabolic-lean/a8819d7d484444e4914a0736dc3ba8b952523fb8/english/three-row-two.pdf"
+      }
+    },
+    {
+      "id": "WeylAlternation",
+      "title": "Weyl alternation",
+      "article": {
+        "statement": "Under the hypotheses of Theorem 1,\n\\[\n m_\\lambda(a,b)=[q^r](1-q)\n \\bigl(M_2(q)-(1+q^{-1})M_1(q)+q^{-1}M_0(q)\\bigr).\n\\]",
+        "locator": "p. 2, §2, Lemma 3 (lem:weyl)",
+        "url": "https://raw.githubusercontent.com/Alphabeta-Math/foulkes-parabolic-lean/a8819d7d484444e4914a0736dc3ba8b952523fb8/english/three-row-two.pdf"
+      }
+    },
+    {
+      "id": "SixTermWeylExpansion",
+      "title": "Six-term Weyl weight expansion",
+      "article": {
+        "statement": "In three variables the Schur coefficient is obtained by the Weyl alternant. Its six weight terms are\n\\[\n M_2(r)-M_2(r-1)-M_1(r+1)+M_1(r-1)\n   +M_0(r+1)-M_0(r).\n\\]\nThey are the shifts $\\lambda+(\\sigma(1)-1,\\sigma(2)-2,\\sigma(3)-3)$, with the sign of $\\sigma\\in S_3$.",
+        "locator": "p. 2, §2, proof of Lemma 3, under the hypotheses of Theorem 1",
+        "url": "https://raw.githubusercontent.com/Alphabeta-Math/foulkes-parabolic-lean/a8819d7d484444e4914a0736dc3ba8b952523fb8/english/three-row-two.pdf"
+      }
+    },
+    {
+      "id": "ThreeVariableSchurSpecialization",
+      "title": "Preservation of Schur coefficients in three variables",
+      "article": {
+        "statement": "Specialization to three variables preserves coefficients of partitions with at most three parts, since their Schur polynomials remain linearly independent and longer partitions specialize to zero.",
+        "locator": "p. 2, §2, end of the proof of Lemma 3",
+        "url": "https://raw.githubusercontent.com/Alphabeta-Math/foulkes-parabolic-lean/a8819d7d484444e4914a0736dc3ba8b952523fb8/english/three-row-two.pdf"
+      }
+    },
+    {
+      "id": "GaussianSimplification",
+      "title": "Gaussian simplification",
+      "article": {
+        "statement": "For $a,b\\ge4$,\n\\[\n M_2-(1+q^{-1})M_1+q^{-1}M_0\n   =q^2\\begin{bmatrix}b-1\\\\2\\end{bmatrix}_q\\begin{bmatrix}a+b-2\\\\b\\end{bmatrix}_q.\n\\]",
+        "locator": "p. 2, §2, Lemma 4 (lem:factor); polynomial and rational-function conventions in its proof on p. 3",
+        "url": "https://raw.githubusercontent.com/Alphabeta-Math/foulkes-parabolic-lean/a8819d7d484444e4914a0736dc3ba8b952523fb8/english/three-row-two.pdf"
+      }
+    },
+    {
+      "id": "GaussianRationalIdentities",
+      "title": "Rational identities in the Gaussian simplification",
+      "article": {
+        "statement": "The identity $[a-1]_q-(1+q^{-1})[a]_q=-q^{-1}[a+1]_q$ reduces the left side to\n\\[\n q^{-1}(P_{b,a}-[a+1]_qP_{b-1,a})\n       +\\begin{bmatrix}a+1\\\\2\\end{bmatrix}_qP_{b-2,a}.\n\\]\nHere is an explicit rational calculation verifying the simplification. Put $x=q^a$, $y=q^b$, $B=P_{b-2,a}$. Then\n\\[\n \\frac{P_{b,a}}B=\\frac{(q-xy)(1-xy)}{(q-y)(1-y)},\n \\qquad \\frac{P_{b-1,a}}B=\\frac{q-xy}{q-y}.\n\\]\nThe bracket\n$(1-xy)/(1-y)-(1-qx)/(1-q)$ equals\n$-(1-x)(q-y)/((1-y)(1-q))$. After collecting terms, the reduced left side divided by $B$ is\n\\[\n \\frac{1-x}{(1-q)(1-q^2)(1-y)}\n \\left(-(1-xy/q)(1-q^2)+(1-qx)(1-y)\\right).\n\\]\nThe parenthesis is $q^2(1-x/q)(1-y/q^2)$. Substituting $x=q^a,y=q^b$ and the Gaussian products gives the claimed right side. This calculation takes place in $\\mathbb Q(q)$; both resulting expressions are the displayed polynomials.",
+        "locator": "p. 3, §2, proof of Lemma 4, for the hypotheses and notation of Lemma 4",
+        "url": "https://raw.githubusercontent.com/Alphabeta-Math/foulkes-parabolic-lean/a8819d7d484444e4914a0736dc3ba8b952523fb8/english/three-row-two.pdf"
+      }
+    },
+    {
+      "id": "KohTreeType",
+      "title": "KOH-tree labels and child parameters",
+      "article": {
+        "statement": "A tree of type $(n,k)$ is a finite rooted tree with ordered children and vertex labels $(\\mu,c,d)$, where $c\\ge0$, $d\\ge1$, $\\mu\\vdash d$, and the root has $c=n,d=k$. A leaf has $d=1,\\mu=(1)$ and leaf label $c$. At a nonleaf, require $d\\ge2$ and let $j_1<\\cdots<j_t$ be the distinct part sizes in $\\mu$. Its ordered children have parameters\n\\[\n c_i=(c+2)j_i-2\\sum_{h=1}^{j_i}\\mu'_h,\n \\qquad d_i=\\#\\{\\text{parts of }\\mu\\text{ equal to }j_i\\}.\n\\]\nEach child chooses its partition of $d_i$ and follows the same rule; negative $c_i$ is disallowed.",
+        "locator": "p. 3, §3, KOH-tree definition, citing Pak–Panova–Swanson [4, Definition 3.2]",
+        "url": "https://raw.githubusercontent.com/Alphabeta-Math/foulkes-parabolic-lean/a8819d7d484444e4914a0736dc3ba8b952523fb8/english/three-row-two.pdf"
+      }
+    },
+    {
+      "id": "KohTreeExpansion",
+      "title": "KOH-tree expansion with finite sums and integral nonnegative shifts",
+      "article": {
+        "statement": "For the multiset of leaf labels $L(T)$ one has\n\\[\n \\begin{bmatrix}n+k\\\\k\\end{bmatrix}_q\n =\\sum_T q^{(nk-\\sum_{d\\in L(T)}d)/2}\n                \\prod_{d\\in L(T)}[d+1]_q.\n\\]\nThe cited expansion includes finiteness, integrality and nonnegativity of these shifts.",
+        "locator": "p. 3, §3, following the KOH-tree definition, citing Pak–Panova–Swanson [4, Proposition 3.4]",
+        "url": "https://raw.githubusercontent.com/Alphabeta-Math/foulkes-parabolic-lean/a8819d7d484444e4914a0736dc3ba8b952523fb8/english/three-row-two.pdf"
+      }
+    },
+    {
+      "id": "MarkedKohTreePairs",
+      "title": "Definition of the marked KOH-tree pairs",
+      "article": {
+        "statement": "For $a,b,r$ as in Theorem 1, define $\\mathcal C(a,b,r)$ as follows. Choose two KOH trees of types $(b-3,2)$ and $(a-2,b)$. List all their leaves in depth-first order, taking the first tree first, with labels $d_1,\\ldots,d_\\ell$. Set\n\\[\n D=ab-6,\\qquad \\delta=\\frac{D-\\sum_i d_i}{2},\\qquad t=r-2.\n\\]\nAttach integer marks satisfying\n\\[\n 0=k_1\\le k_2\\le\\cdots\\le k_\\ell=t-\\delta,\n \\qquad\n k_{i+1}-k_i\\le\n \\min\\left(\\sum_{j\\le i}d_j-2k_i,d_{i+1}\\right)\n \\quad(i<\\ell).\n\\]\nThere are no admissible marks if the conditions cannot hold. This defines the objects using finite trees and explicit integer inequalities, without a rank or coefficient test.",
+        "locator": "p. 3, §3, definition of the counted objects immediately before Theorem 5",
+        "url": "https://raw.githubusercontent.com/Alphabeta-Math/foulkes-parabolic-lean/a8819d7d484444e4914a0736dc3ba8b952523fb8/english/three-row-two.pdf"
+      }
+    },
+    {
+      "id": "PositiveCountingRule",
+      "title": "Positive counting rule",
+      "article": {
+        "statement": "For $a,b\\ge4$ and $2\\le r\\le\\lfloor(ab-2)/2\\rfloor$,\n\\[\n m_{(ab-r-2,r,2)}(a,b)=|\\mathcal C(a,b,r)|.\n\\]",
+        "locator": "p. 4, §3, Theorem 5 (thm:positive); counted objects defined on p. 3",
+        "url": "https://raw.githubusercontent.com/Alphabeta-Math/foulkes-parabolic-lean/a8819d7d484444e4914a0736dc3ba8b952523fb8/english/three-row-two.pdf"
+      }
+    },
+    {
+      "id": "QIntegerProductMarkingIdentity",
+      "title": "First-difference coefficients count the admissible markings",
+      "article": {
+        "statement": "A pair of trees contributes $q^\\delta\\prod_i[d_i+1]_q$. Its center is $D/2$, since $2\\delta+\\sum_i d_i=D$. If $t-\\delta<0$ it contributes zero. Otherwise $t\\le D/2$ gives $t-\\delta\\le(\\sum_i d_i)/2$. The product-of-$q$-integers difference identity [4, Lemma 4.2] says that the coefficient of $q^{t-\\delta}$ in $(1-q)\\prod_i[d_i+1]_q$ is exactly the number of the displayed markings.",
+        "locator": "p. 4, §3, proof of Theorem 5, using the marks on p. 3 and Pak–Panova–Swanson [4, Lemma 4.2]",
+        "url": "https://raw.githubusercontent.com/Alphabeta-Math/foulkes-parabolic-lean/a8819d7d484444e4914a0736dc3ba8b952523fb8/english/three-row-two.pdf"
+      }
+    },
+    {
+      "id": "BlockSizeFourPairCount",
+      "title": "Elementary two-integer rule for blocks of size four",
+      "article": {
+        "statement": "Let $b\\ge4$ and $2\\le r\\le2b-1$. Then $m_{(4b-r-2,r,2)}(4,b)$ is the number of pairs $(j,k)\\in\\mathbb Z_{\\ge0}^2$ satisfying\n\\[\n 2j\\le b-3,\\qquad 2k\\le b,\\qquad\n 0\\le r-2-2j-2k\\le\\min(2b-6-4j,2b-4k).\n\\]",
+        "locator": "p. 4, §4, Corollary 6 (cor:four)",
+        "url": "https://raw.githubusercontent.com/Alphabeta-Math/foulkes-parabolic-lean/a8819d7d484444e4914a0736dc3ba8b952523fb8/english/three-row-two.pdf"
+      }
+    },
+    {
+      "id": "TwoRowRectangleChainDecomposition",
+      "title": "Chain decomposition and Gaussian enumeration of a two-row rectangle",
+      "article": {
+        "statement": "For $c\\ge0$, partitions $(x,y)$ with $0\\le y\\le x\\le c$ split into chains indexed by $0\\le j\\le\\lfloor c/2\\rfloor$. The chain starts at $(j,j)$, follows $(x,j)$ to $(c-j,j)$ and then follows $(c-j,y)$ to $(c-j,c-j)$. A pair belongs to chain $j=\\min(y,c-x)$, proving disjointness and coverage. Its rank generating function is $q^{2j}[2c-4j+1]_q$. Thus\n\\[\n \\begin{bmatrix}c+2\\\\2\\end{bmatrix}_q=\\sum_{j=0}^{\\lfloor c/2\\rfloor}q^{2j}[2c-4j+1]_q.\n\\]",
+        "locator": "p. 4, §4, proof of Corollary 6",
+        "url": "https://raw.githubusercontent.com/Alphabeta-Math/foulkes-parabolic-lean/a8819d7d484444e4914a0736dc3ba8b952523fb8/english/three-row-two.pdf"
+      }
+    },
+    {
+      "id": "QIntegerProductDecomposition",
+      "title": "Product of two q-integers",
+      "article": {
+        "statement": "The elementary identity\n\\[\n [L+1]_q[M+1]_q\n =\\sum_{i=0}^{\\min(L,M)}q^i[L+M-2i+1]_q\n\\]\nfollows by counting each coefficient on both sides.",
+        "locator": "p. 4, §4, elementary identity in the proof of Corollary 6",
+        "url": "https://raw.githubusercontent.com/Alphabeta-Math/foulkes-parabolic-lean/a8819d7d484444e4914a0736dc3ba8b952523fb8/english/three-row-two.pdf"
+      }
+    },
+    {
+      "id": "RepeatedThirdWeightCorrection",
+      "title": "Correction for a repeated third-weight-one monomial",
+      "article": {
+        "statement": "The inspected 2020 NSF copy of [3], Proposition 4.5 on PDF p. 10, counts a repeated third-weight-one monomial using $[a]_q$; its second-coordinate contribution is $\\sum_{j=0}^{a-1}q^{2j}=[a]_{q^2}$. The propagated individual formula in Proposition 4.8, PDF p. 12, differs accordingly.",
+        "locator": "p. 4, §5, source correction to the inspected NSF preprint [3], Propositions 4.5 and 4.8 on that PDF's pp. 10 and 12",
+        "url": "https://raw.githubusercontent.com/Alphabeta-Math/foulkes-parabolic-lean/a8819d7d484444e4914a0736dc3ba8b952523fb8/english/three-row-two.pdf"
+      }
+    },
+    {
+      "id": "RepeatedWeightCounterexample",
+      "title": "Multiplicity at a = b = 4 and shape (11,3,2)",
+      "article": {
+        "statement": "At $a=b=4$, $\\lambda=(11,3,2)$, direct multiset enumeration gives the six Weyl terms $14,10,9,5,4,3$ and hence\n\\[\n m_{(11,3,2)}(4,4)=14-10-9+5+4-3=1,\n\\]\nwhereas that printed formula gives $3$. The correction in Lemma 2 gives $1$.",
+        "locator": "p. 4, §5, numerical discrepancy with the inspected NSF preprint [3]",
+        "url": "https://raw.githubusercontent.com/Alphabeta-Math/foulkes-parabolic-lean/a8819d7d484444e4914a0736dc3ba8b952523fb8/english/three-row-two.pdf"
+      }
+    },
+    {
+      "id": "SwapDifferenceCancellation",
+      "title": "Cancellation of the repeated-weight error in the swap difference",
+      "article": {
+        "statement": "Attribution is to the inspected preprint version; the publisher PDF was inaccessible. The error is symmetric in $a,b$ and cancels in their swap difference, so this computation does not refute their comparison proposition or its corollary.",
+        "locator": "p. 4, §5, limits of the correction to the inspected preprint",
+        "url": "https://raw.githubusercontent.com/Alphabeta-Math/foulkes-parabolic-lean/a8819d7d484444e4914a0736dc3ba8b952523fb8/english/three-row-two.pdf"
+      }
+    }
+  ]
+}

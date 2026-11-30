@@ -1,0 +1,94 @@
+{
+  "target": "Full uniform positive Foulkes Specht multiplicities. This report supplies exact topology, a positive first-unstable-layer module decomposition, and a structural overflow-intersection theorem; it does not solve the full target.",
+  "notation": "Q_r(a,b) has generators x_pi for setpartitionspi of[r] withblocksize<=a andnumberofblocks<=b. For eachi andboundedpartitionrho of[r]\\{i}, impose R_(i,rho)=sum_(bounded pi restrictingtorho)x_pi=0. All sums are unweighted. Use reduced cohomology andworkoverC.",
+  "exact_chessboard_topology": {
+    "complex": "LetDelta(r;a,b) have vertices(i,c), i in[r],c in[b], andfaces partialfunctions f:S->[b] with|f^-1(c)|<=a. LetS_b permutecolors andS_r permuterows. Colororbitfaces are exactly boundedpartialsetpartitions ofS. Theirquotientisaregular simplicial cellcomplexK_r(a,b), whose lowerfaceintervals areBoolean.",
+    "ordinary_board_cover": "LetDelta_(r,N) be theordinarychessboardcomplex ofpartialinjections[r]->[N], N=ab. Partition[N] intob labeleda-blocks. Quotient byP=S_a^b givesDelta(r;a,b); quotient byH=P semidirectS_b givesK_r(a,b). Stabilizersfix everyoccupiedrow-slotvertex, so there are no orientation inversions or identifications between distinct faces within one simplex.",
+    "orientation": "Orient eachcell by increasingrowlabels. In topdegree theS_r actionis theunorientedpermutationaction onboundedpartitions tensoredwithsgn_r. A codimension-one cell on[r]\\{i} hascoboundary(-1)^(i-1) times theunweighted sumofalladmissible insertionsofi. Thus Q_r(a,b) tensor sgn_r iscanonicallyHtilde^(r-1)(K_r(a,b);C).",
+    "averaging": "Cellularcochains onthequotientare theH-invariant cochainsontheordinaryboard: a quotientbasiscochainpullsback to theindicatorofitsorbit. This explains whyinsertionshavecoefficient1 evenwhencellorbitstabilizersdiffer. Finite-groupinvariantsareexactoverC, hence Htilde^(r-1)(K_r(a,b))=Htilde^(r-1)(Delta_(r,N))^H. No freenessassumption onunusedslotsisneeded.",
+    "known_Specht_bridge": "Garst/Friedman-Hanlon give topH(Delta_(r,N))=direct_sum_(mu partition r,mu1<=N-r) S_r^(mu_conjugate) external_tensor S_N^(N-r,mu). All complexSpechtmodulesareself-dual, so the same decomposition holdsforcohomology. TakingH-invariants andundoingtheorientationtwist gives Q_r(a,b)=direct_sum_mu m_(N-r,mu)(a,b) S_r^mu.",
+    "why_this_is_not_a_solution": "The known ordinary-board Spechtformula leaves(S_N^(N-r,mu))^H, precisely the original Foulkes multiplicityspaces. The RSKcycle/cochainbasis isnot anH-permutationbasis. Taking itsorbitaveragesstillrequiresstraightening andcanproducezero/dependentvectors. Thus merelyquotingthisdecompositioniscircular forpositivecounts."
+  },
+  "explicit_unbounded_zeta_basis": {
+    "labels": "x_pi is theEXACTpartitionbasis. d_rho=sum_(sigma coarserthanrho)x_sigma is theCOARSE-INCIDENCE/zeta basis. Theinverseis x_rho=sum_(sigma>=rho)mu(rho,sigma)d_sigma, withmu(rho,sigma)=product_(B in sigma)(-1)^(k_B-1)(k_B-1)!, k_B=numberofrho-blocksinsideB.",
+    "singleton_lemma": "In theunbounded insertionquotient, the relation space is exactly thespanofd_rho withatleastonesingletonblock. Indeed d_(rho union{i})=sum_(sigma>=rho)R_(i,sigma); M\u00f6biusinversion reverses this triangular identity. Therefore thed_rho withnosingletonblocksformanS_r-permutationbasis ofQ_r(infinity,infinity).",
+    "finite_bounds_presentation": "Projection killingforbidden exactpartitions takesunbounded insertionrelations toboundedones; a forbiddenlowerface hasonlyforbiddenextensions, so there arenoextrarelations. Hence Q_r(a,b) isQ_r(infinity,infinity) modulo theclassesofallforbiddenx_pi. In thed-basis these areexactly sum_(sigma>=pi,sigma no singleton)mu(pi,sigma)d_sigma.",
+    "inner_overflow_elimination": "Forbiddeninnerpartitions (someblock>a) formanupperidealundercoarsening. Theirspaninthequotientisexactlythespanofnosingletond_sigma withsomeblock>a. Thusinneroverflowcanbeeliminatedwithoutnewrelations amongtheremainingd_sigma. Whatremainsareouter-overflowM\u00f6biusrelations from#blocks(pi)>b, projectedtonosingletonsigma withallblocks<=a.",
+    "limit": "This is a uniformpresentation, notaglobalpositivebasis: outer-overflowrelationshaveessentialdependencies andoverlaps. They mustnotbe replacedbyindividuallyforbiddenmonomials or bymatrix-rank survivors."
+  },
+  "first_unstable_layer_global_decomposition": {
+    "parameters": "a=b=t>=4, r=t+1>=5.",
+    "statement": "Q_r(t,t) is isomorphicto S^(r-1,1) direct_sum S^(r-2,2) direct_sum thepermutationmodules onnosingletonpartitionsofeachblocktypealpha ofr otherthan(r) and(r-2,2).",
+    "complete_proof": [
+      "Everypartitionof[r-1] isallowed, whiletheonlyforbiddentop partitionsarediscrete0 andindiscrete1. ThereforeQ_r(t,t)=Q_r(infinity,infinity)/span([x_0],[x_1]). ThisargumentisexactonthepresentationanddoesnotrequireaCohen-Macaulayassumption.",
+      "In thezeta quotientbasis,x_1=d_1. Killingit removes thefixedorbit(r). Theotherrelationis sum_(rho nosingleton,rho!=1)mu(0,rho)d_rho, withcoefficientdependingonlyonblocktype. Itscoefficientontheorbit(r-2,2)is(-1)^(r-2)(r-3)!, nonzero.",
+      "LetP be thepermutationmoduleonthisorbit, naturallythepermutationmoduleon2-subsetsof[r], andletA(P) beitsaugmentationkernel. SplitP=C*u direct_sum A(P),u=sum oforbitbasisvectors. LetR be thedirectsumofallremainingnosingletonorbitmodules. Therelationhasformc*u+v withc nonzero andv inR invariant. Themap A(P) direct_sum R ->(P direct_sum R)/C(cu+v) givenbyinclusionis anexplicitS_r-equivariantisomorphism: injectivityfollowsfromtheu-coefficient, andsurjectivityusesu=-v/c.",
+      "Finally P hasFrobeniuscharacterh_(r-2)h_2=s_(r)+s_(r-1,1)+s_(r-2,2), bythetwo-rowPieri rule. ThereforeA(P)=S^(r-1,1) direct_sum S^(r-2,2)."
+    ],
+    "r4_r5_normalization_reconciliation": "ThefactorialM\u00f6biuscoefficientsareinthe d-basis, notinthe x-nosingletonbasis. At r4: x_discrete=-6d4+sum d22=-3x4+sum x22. At r5: x_discrete=24d5-2sum d32=4x5-2sum x32, becauseeachd32=x32+x5 andthereare10 suchpartitions. Thusroot/agent1 coefficientsagreeexactly; theearlierconcernwasadismissednormalizationconcern, notaprooferror orsourcefinding.",
+    "full_target_limit": "Eachremainingorbitmodulehascharacterproduct_j h_(m_j)[h_j], anhonestpositive structuralrecursioninsmallertotaldegreer<N. ItsSpechtdecompositionmaystillcontainotherFoulkesproblems; thisisnotafulluniformnumericalrule. Almostalltailsinthefirstlayeralreadyfallwithinknownstabilityscopes, so no noveltyclaim."
+  },
+  "infinite_signed_permutation_obstruction": {
+    "parameters": "p oddprime, 4<=a,b<p andN=ab>=2p-1. Inparticulara=b=p-1 worksforallp>=5.",
+    "statement": "ThecharacterofQ_p(a,b) atap-cycleis-1. ConsequentlyQ_p(a,b) isnotasignedpermutationrepresentation.",
+    "proof": [
+      "Theordinaryp-by-N chessboardcomplexhasonlytopreducedhomologywhenN>=2p-1, bytheclassicalconnectivity/Cohen-Macaulayrange. ExactH-invariantcohomologygives thesamevanishingforK_p(a,b).",
+      "A p-cycle fixesno nonemptyproperrowsupport. A full-supportpartitionfixedbyatransitivegroupofprimeorderisdiscreteorindiscrete: blockorbitsareeitherfixed, forcingoneblock, orhavep blocks, forcingsingletons. Bothareexcludedbya,b<p. Thusits traceoneveryordinarynonnegative-degreecellcochaingroupis0. Theaugmentedemptycellhastrace1, givingreducedEulertrace-1.",
+      "Onlytopdegreep-1remains, andp-1iseven, sothetraceontopcohomologyis-1. Theorientationtwistsgn_p is+1onap-cycle, hence thetraceonQ_p isalso-1.",
+      "Inasignedpermutationrepresentation, anodd-ordergroup elementhasnonnegative trace: basislinesinanorbitoflength>1contribute0, whileafixedbasislinehas sign+1because itsorderisodd. ThereforeQ_p cannotbesignedpermutation."
+    ],
+    "Morse_consequence": "NoS_p-equivariantdiscreteMorsemodelconcentratedintopdegreewithordinaryorientedcritical-cellbasis canprovide thedesiredpositivebasis. A validtopologicalroutewouldneednontrivialSpecht-valuedcriticalmodules, non-equivariantbasiswithcontrolledaction, orreal differentialstraightening.",
+    "r5_check": "At a=b4,p5 thecellcounts bysupportsize0..5are1,5,20,50,75,50. ThereducedEulercharacteristicis-1+5-20+50-75+50=9, andthe5-cycletraceis-1. ThisindependentlymatchesQ5=S41 direct_sum S32 andHtop=S2111 direct_sum S221."
+  },
+  "overflow_Cech_intersection_theorem": {
+    "ambient": "LetK_r be theunboundedpartialpartitioncellcomplex. ThegoodboundedsubcomplexisK_r(a,b). ItsopencomplementU_bad iscoveredbyopenstarsoftheminimalbadfaces: one(a+1)-blockonaselected(a+1)-subset, ordiscretepartitiononaselected(b+1)-subset.",
+    "intersection_components": "ForacollectionI ofminimalbadfacesrho_i supportedonS_i, putS=union S_i. Afaceaboveallrho_i hasauniquerestriction sigma toS satisfying sigma|S_i=rho_i. Converselyeverycofaceofsuchsigma liesintheintersection. Hence intersection_(i inI)openstar(rho_i) is theDISJOINTunionofopenstar(sigma) overallcompatiblepartitionssigma ofS. This is anexactcellular/topologicaldecomposition; incompatibilitygivesemptyintersection.",
+    "ordinary_contractibility": "Eachopenstar(sigma) contractstothebarycenterofsigma byscalingcoordinatesoutsideS to0 andmixingcoordinatesonS withtheuniformpositivebarycenter. Thecontractionrespectsallcellgluingsandthestabilizerofsigma. Consequentlyanintersectionhasordinaryhomologyonlyindegree0, withonebasisvectorpercompatiblepartition.",
+    "important_support_distinction": "RelativeoverflowcohomologyH^*(K_r,K_r(a,b)) isH_c^*(U_bad), becauseK_r iscompact. OrdinarycontractibilityoftheopenstarsdoesNOTmake theircompact-supportcohomologytrivial; linksmustbecomputed.",
+    "anchored_links": "Ifs=|S|,t=r-s,k=#blocks(sigma), thelinkofsigma istheanchoredpartitioncomplexL_(t,k). ItsfacesarepartialpartitionsofthenewverticesT withk distinguishedexistinganchors: eachnewblockmayattachtooneanchor, orbeafreeunanchoredblock; distinctanchorsnevermerge. Therearenoblockorcolorboundsintheambientcomplex.",
+    "link_homology_and_basis": [
+      "RealizeL_(t,k) as thequotientofajoinoftcopiesofadiscretesetofk+B colors, withS_B permutingtheB freecolors, B>=t. Itsfacesarethesameanchoredpartialpartitions. Thejoinhasonlytopreducedhomology; finite-groupinvariantsexactlypreservethis. ThusL_(t,k) hasonlytopreducedcohomologyindegreet-1.",
+      "Thereisanexplicitbasisaftertheorientationsgn_t twist: anchoredpartitionsofT inwhichfreeunanchoredblocksallhavesizeatleast2, whilethek anchoredblocksmayreceiveanysubsetandmaybeempty. Thisfollowsfromtheanchoredzeta transform: sumexactcoarseningspreservingdistinctanchors; d-objectswithafreesingletonspanexactlytheinsertionrelations, bythesametriangularM\u00f6biusargument. Thestabilizerofsigma permutesanchorsandhencethesebasisobjects."
+    ],
+    "compact_support_conclusion": "Openstar(sigma) ishomeomorphicto(intsigma) times opencone(link(sigma)). ThereforeH_c^j(openstar(sigma))=Htilde^(j-s)(L_(t,k)), andisconcentratedinj=r-1. Aftertheglobalorientationsgn_r twist, thisgroup has theexplicitpermutationbasis justdescribed. ThisholdsforeachcomponentofeveryCechintersection, notmerelyforasingleoverflowtype.",
+    "actual_spectral_collapse": "Thefinitecompact-supportCech/Mayer-Vietorisspectral sequence hasE1_(p,q)=direct_sum_(|I|=p+1)H_c^q(U_I), withtotaldegreeq-p. Onlyq=r-1occurs, so itcollapsesatE2andcomputesH_c^(r-1-p)(U_bad) asthehomologyofanexplicitone-rowhorizontalcomplex. Equivarianceincludestheusualorientation/signofpermutingthecoverindexsetI; one mustnotdropit.",
+    "why_not_already_positive_recursion": "Thehorizontalmapsstillidentifyandrecombinecomponent/linkbasisvectors. TheirhomologyisnotobtainedbyjustretaininganadmissiblesubsetofE1objects. Positivityofindividualintersectionmodulesandone-rowspectralcollapse donotgiveapositivebasisforthecokernel. Theoverlaprelationsremainmathematicalwork, notamatrixrankacceptedassolution.",
+    "concrete_non_good_cover": "Forb4,r6, takeouterbadfacesdiscreteon{1,2,3,4,5} and{1,2,3,4,6}. Theirintersectionhastwocontractiblecomponents: fullpartitionwithall6distinct, andfullpartitionwith5,6togetherwhile1..4areseparate. Thusit isnotacyclic/contractible; itsreducedordinaryH0 isC. Thisrefutesanordinarygood-cover/oneintersection-onegeneratorcollapse. Compact-supportcohomologyistwo-dimensionalindegree5, exactlyas thetheorem predicts.",
+    "next_real_gap": "Construct explicit straighteningoracyclicmatchingfortheone-rowCechcomplex, withSpechtcontrolunderS_r. GenericTaylorcomplexEulercharacteristicsorchoosinghomologybylinearalgebradonotcloseit."
+  },
+  "known_filtration_boundary": {
+    "independently_read": "Shareshian-Wachs torsionpaperSection6, Theorem6.1/Corollary6.2 andthebeginningofitsRSKcycle/cochainbasisconstruction, PDFpp33-36. Friedman-HanlonauthorpreprintmainstatementscopesandTheorem4.4; nofullcorrectnessauditofthepapers.",
+    "coordinator_agent_report": "Agentreview2checkedJVZ arXiv1412.0386v3 Theorem4.4: itsmultiplechessboardshellingconditionmapsheretor>=ab+b-1, impossibleinr<=ab. ItalsoreadReiner-Roberts2000 multiplicity-complexTheorem3.3 andexplicitwarningthatrepeated-coordinatepermutationsleadbacktoplethysm. Theseareagent-reportedreadinglimits, notnewindependentreadingsclaimedhere.",
+    "conclusion": "NoexistinggeneralpositiveSpechtfiltrationfortheboundedquotientwasestablished. Classicalordinary-boardhomologyandgenericmultiplicity-complexformulasdonotbythemselvesextracttheH-invariantbasis."
+  },
+  "source_findings": [
+    {
+      "status": "confirmedlocalstatementomissionintheauditpreprint; mainstatementalreadyhasexception",
+      "source": "Friedman-Hanlon, On the Betti Numbers of Chessboard Complexes, authorpreprintdatedMay14,1997, Theorem4.1 PDFp10.",
+      "claim": "b_(r-1)=0 iff(m-r)(n-r)>r, withoutexcludingm=n=r.",
+      "counterexample": "m=n=r=2: Delta_(2,2) istwodisjointedges, soH1=0, while(2-2)(2-2)>2 isfalse.",
+      "correction": "Include m=n=r asavanishingexception, orrestrictawayfromthatcase. ThemainTheorem1.2states theconditionn>r or m>r, andTheorem4.4explicitlyhandlestheexception.",
+      "affected_scope": "OnlythelocalTheorem4.1omission; noobjectiontotheclassicaltop-homologydecompositionusedabove."
+    }
+  ],
+  "normalization_concern_disposition": "Thefactorialvs(s-1) singletoncoefficientswereadiscardedbasis-normalizationconcern. Bothformulaearecorrectaftertheexplicitx/d conversion; no sourceerrororproofrepairisattributed.",
+  "full_problem_limit": "Thetopologicalandnormal-formstructuresareexactproofs, buttheglobalpositiveSpecht-basisproblemremains. NofullFoulkesdecompositionorworldwidenoveltyisclaimed.",
+  "provenance": [
+    {
+      "path": "/tmp/foulkes-dq-topology/friedman-hanlon.pdf",
+      "sha256": "5e421480c800442ab19eda3e263c49f24dffb04b6d71c47a297c72d9f8cce51f"
+    },
+    {
+      "path": "/tmp/foulkes-dq-topology/friedman-hanlon.txt",
+      "sha256": "c76e86cfb13eb0be34b8e3f5ad1357099cab4431630ef7f0027fba7be97a2ab9"
+    },
+    {
+      "path": "/tmp/foulkes-dq-topology/shareshian-wachs.pdf",
+      "sha256": "9c59d89b59f3597f37337e914fdbb7e1f04e246c52bf29a782934f77b4108ad9"
+    },
+    {
+      "path": "/tmp/foulkes-dq-topology/shareshian-wachs.txt",
+      "sha256": "1ad355455a1c51af4c1b639da956a3ea41136a403196036d575b27a223151d50"
+    }
+  ]
+}

@@ -1,0 +1,929 @@
+{
+  "role": "translator",
+  "context": {
+    "input": {
+      "title": "Three-row Foulkes constituents: faithful formalization of an intermediate family",
+      "request": "The owner's ten-minute final literature pass ended without a concrete full proof route. Stop full-target research and now formalize the strongest established PARTIAL results to completion; the full arxiv-2110.01055 problem remains unresolved. THIS native package formalizes the reviewed INTERMEDIATE family with shape(ab-r-2,r,2); completing it does not solve the full target. Read the entire five-page English article at the exact pinned URL and its TeX in ../english/three-row-two.tex (SHA256437502b83ab0999c7b9ac80d5ffcf628af3a7f32c52c09136b92ce41ede1669a). Two English-only reviews accepted that repaired input; they are not Step3 translation acceptance. Native Step3 must use one translator and TWO fresh independent GPT6.1 Sol/high endpoint reviewers for every main statement and important definition, then the continuing native coordinator and Step4. Other native roles GPT6.2 Sol/high. Project wrapper selects these models and caps native workers at5; one author team, max one compilation, at most5 agents across native and research work. Keep full target and novelty uncertainty explicit. Native Steps1-2 must inventory ALL important definitions/results in THIS English article, not the16 established results in the parent's unrelated original-source prerequisite plan. Preserve parent state.json and all existing repositories. Preserve the rich generic a,b>=4 family, all supporting weight/Weyl/Gaussian identities, exact positive KOH-tree-pair object count, and elementary a=4 integer-pair corollary. The original actual multiplicity is dim_C Hom_(S_ab)(S^lambda,Ind_(S_a wr S_b)^(S_ab)1). Use an ACTUAL complex Specht module and actual permutation/induced module; defining multiplicity as six signed weight counts without proving their correspondence is an endpoint weakening and forbidden. Use reputable exact external Specht/character/Frobenius suppliers where possible; inspect exact definitions, hypotheses and axiom closures. Current preferred stack TauCetiProject/TauCeti b2350004c40546f72a9ed4f47921b94b9517174e, Lean4.36.0-rc2, Mathlib048fffa1dbcd080d3058fab41d8c188168595c22, with downloaded matching cached artifacts when available. Root/owner cached65d730 artifacts belong to a different Mathlib pin: never mix them. Exact earlier Lean proof evidence is mathematically useful but not an importable native module. Investigate source reports ../docs/research/lean-supplier-inventory.json, ../docs/research/three-row-two-prior-art.json and /tmp/foulkes-lean-resume-route.json if available. Older SymmetricGroupRep has unverified residual-axiom/license concerns; prefer inspected TauCeti and actual axiom checks. Do not run broad upstream rebuilds; fetch compatible artifacts and check/import minimal required source closure. Owner's generalized Mackey, parabolic double-coset and intersection constructions explain the weight-orbit reduction; reuse exact verified source declarations at e365e037251b6961dd46aad7dd37066d28745dcf where applicable, compiling only necessary connections if pin adaptation is required. P=S_a^b is parabolic, H=P semidirect S_b generally is not: explicitly justify forgetting column order. The imprimitive permutation wreath uses Fin b positions, not RegularWreathProduct indexed by underlying outer group. State all Nat inequalities faithfully: a,b>=4,r>=2,2*r+2<=a*b; construct partition(ab-r-2,r,2) with these proofs. Gaussian expressions are actual polynomials with intended coefficient ring/indices; counts are actual finite objects. The KOH definition MUST require d>=2 at every nonleaf, d=1 only at leaves, and all child parameters correct. Omitting this condition made the old draft count infinite; both final English reviews bind the repaired source. Prove finiteness and shift parity/nonnegativity rather than taking arbitrary data as assumptions. Do not replace the positive main count by a conditional algebraic relation that assumes its unknown Specht/weight or KOH bridge. English algebra lives in Q(q) only during simplification; final identities are polynomial/coefficient assertions. The source2020 Dörfler-Ikenmeyer-Panova PDF individual formulas have a confirmed repeated-weight error: correct term uses[a]_(q^2). At a=b4,lambda(11,3,2), actual6term sum14-10-9+5+4-3=1 versus printed3. Use corrected owner English statement, retain exact original-source attribution and evidence; do not extend defect to their swap-difference formula or inaccessible publisher version. KOH expansion and marking lemma are established Pak-Panova-Swanson2511.02312v3 Def3.2/Prop3.4/Lemma4.2; use a verified Lean supplier if one exists, otherwise plan and prove them as substantial prerequisites, never import an unproved axiom. Up to5 intermediate results per main chain, shared prerequisites reused. Ordinary local proof decomposition stays internal; important new endpoint statements must receive the owner's requested review. All main/intermediate mathematical statements must have exact English/Lean correspondence and clean standard-axiom checks. No sorry/axiom cheating, no circular novelty/positivity assumptions. Do not publish, push or open PRs. Defer Step5 closeout. Preserve Ian Xiao authorship, AI disclosure/responsibility and precise own-paper citations. Exact compatible environment is ready in this package. The child-context import/axiom probe passed15 critical declarations with only propext,Classical.choice,Quot.sound; receipt /home/lazyinspirit/Projects/.foulkes-cache/environment-receipt.json binds213 source/olean files. Inspect /tmp/foulkes-lean-resume-route.json for actionable bridge details when present. In particular TauCeti.sum_characterPairing_smul_schurPoly works for every alphabet and schurPoly_mul_alternant plus coeff_alternant/beta-number uniqueness yields the genuine Specht coefficient. characterPairing_ofFDRep_eq_finrank V W returns finrank(W→V); explicitly use symmetry/duality to match intended Hom(Specht,F). Never reverse Hom silently. Do not overwrite these exact cache artifacts with another pin. Owner fallback authorization on 2026-11-29 22:58:54 UTC supersedes the earlier full-proof-before-Step3 hold. Scoped source issue: selected FrobeniusCharacteristicMap helper explicitly says no choice principle is used, while concrete complex arithmetic and checked suppliers depend on Classical.choice. Do not waive this policy or suppress source wording. The main article has no no-choice restriction; coordinator should use exact available actual-character suppliers directly where appropriate and retire an unnecessary helper only through native graph/retirement controls, or constructively prove it if genuinely needed. Do not let this scoped helper block independent work.",
+      "article": "https://raw.githubusercontent.com/Alphabeta-Math/foulkes-parabolic-lean/a8819d7d484444e4914a0736dc3ba8b952523fb8/english/three-row-two.pdf",
+      "portal": "https://github.com/Alphabeta-Math/foulkes-parabolic-lean/blob/a8819d7d484444e4914a0736dc3ba8b952523fb8/english/three-row-two.tex",
+      "defectReport": "https://raw.githubusercontent.com/Alphabeta-Math/foulkes-parabolic-lean/a8819d7d484444e4914a0736dc3ba8b952523fb8/docs/research/literature-error-ledger.json",
+      "directory": "/home/lazyinspirit/Projects/foulkes-parabolic-lean/formalization",
+      "github": "Alphabeta-Math/foulkes-parabolic-lean",
+      "visibility": "public",
+      "lean": "leanprover/lean4:v4.36.0-rc2",
+      "mathlib": "048fffa1dbcd080d3058fab41d8c188168595c22",
+      "moduleRoot": "FoulkesThreeRow",
+      "existing": true,
+      "deferCloseout": true,
+      "imports": [
+        "TauCeti.RepresentationTheory.Symmetric.FrobeniusCharacteristic",
+        "TauCeti.RingTheory.MvPolynomial.Symmetric.Schur.Bialternant",
+        "TauCeti.RepresentationTheory.Induction.Permutation",
+        "TauCeti.RepresentationTheory.Induction.FiniteDimensional.Adjunction",
+        "TauCeti.GroupTheory.Perm.WreathProduct.Basic"
+      ]
+    },
+    "item": {
+      "id": "ComplexSpechtModule",
+      "title": "Complex polytabloid Specht module",
+      "kind": "definition",
+      "main": false,
+      "article": null,
+      "portal": {
+        "statement": "Let $n\\ge 0$, let $\\lambda\\vdash n$, and let $t$ be a $\\lambda$-tableau\n([[def-partition-young-diagram-and-conjugate-partition]],\n[[def-young-tableau-standard-tableau-and-shape]]). Use the left action of\n$S_n$ on tableaux, tabloids, and $M^\\lambda$\n([[def-young-subgroup-tabloid-and-permutation-module]]). For each\n$\\gamma\\in C_t$, let $\\operatorname{sgn}(\\gamma)$ be its inversion sign in\n$S_n$. The order-preserving relabelling\n$\\iota_n:\\{1,\\ldots,n\\}\\to\\{0,\\ldots,n-1\\}$, $i\\mapsto i-1$, carries each\ninversion pair $(i,j)$ bijectively to $(i-1,j-1)$; thus this sign is exactly\nthe published inversion sign on the finite ordinal\n([[def-inversions-inversion-number-and-sign]]). For $n=0$, both groups are\ntrivial and the sign is $1$.\n\nThe **column antisymmetrizer**, **polytabloid**, and **Specht space** are\n$$\\kappa_t:=\\sum_{\\gamma\\in C_t}\\operatorname{sgn}(\\gamma)\\gamma\\quad\\in\\mathbb C[S_n],\\qquad e_t:=\\kappa_t\\cdot\\{t\\}\\quad\\in M^\\lambda,\\qquad S^\\lambda:=\\operatorname{span}_{\\mathbb C}\\{e_s:s\\text{ is a }\\lambda\\text{-tableau}\\}.$$\nThe elements of the sum are in the finite subgroup $C_t$, and each acts by the\ndeclared left action on the tabloid basis, so these are well-defined finite\nexpressions.\n\nFor every tableau, $C_t\\cap R_t=\\{1\\}$: a permutation in both stabilizers\npreserves the row and column of each entry, and each row-column intersection\ncontains at most one node. Thus $\\gamma\\{t\\}$ are distinct as $\\gamma$ ranges\nover $C_t$, and the coefficient of $\\{t\\}$ in $e_t$ is $1$. In particular,\n$e_t\\ne0$. When $n=0$, the empty tableau has $C_t=\\{1\\}$, so\n$\\kappa_t=1$, $e_t=\\{\\varnothing\\}$, and $S^\\varnothing=\\mathbb C$.",
+        "locator": "Alphabeta Math Library, Definition",
+        "url": "https://github.com/Alphabeta-Math/alphabetamath/blob/4790dfb4c8e98c6f0239da1ed091f7530d32d465/items/def-column-antisymmetrizer-polytabloid-and-specht-module.md#L33-L57"
+      },
+      "deps": [],
+      "external": [
+        "TauComplexSpecht"
+      ]
+    },
+    "plan": {
+      "items": [
+        {
+          "id": "FoulkesPermutationModule",
+          "title": "Foulkes permutation module and Specht multiplicity",
+          "kind": "theorem",
+          "main": true,
+          "article": {
+            "statement": "Let $a,b\\ge4$ be integers, $N=ab$, and let $F_b^a$ be the complex permutation module of $S_N$ on unordered partitions into $b$ blocks of size $a$. Thus\n$F_b^a=\\operatorname{Ind}_{S_a\\wr S_b}^{S_N}\\mathbf1$.\nFor a partition $\\lambda$ of $N$, write $m_\\lambda(a,b)$ for the multiplicity of the complex Specht module $S^\\lambda$ in $F_b^a$.",
+            "locator": "p. 1, §1, opening paragraph",
+            "url": "https://raw.githubusercontent.com/Alphabeta-Math/foulkes-parabolic-lean/a8819d7d484444e4914a0736dc3ba8b952523fb8/english/three-row-two.pdf"
+          },
+          "portal": null,
+          "deps": [
+            "ComplexSpechtModule",
+            "TrivialInductionCosetPermutation"
+          ],
+          "external": [
+            "TauImprimitiveWreath",
+            "MathlibOrbitStabilizer"
+          ]
+        },
+        {
+          "id": "GaussianRectangleEnumeration",
+          "title": "Gaussian polynomial and rectangle enumeration",
+          "kind": "theorem",
+          "main": true,
+          "article": {
+            "statement": "Write $[s]_q=1+q+\\cdots+q^{s-1}$ and\n\\[\n \\begin{bmatrix}u\\\\v\\end{bmatrix}_q=\\prod_{i=1}^{v}\\frac{1-q^{u-v+i}}{1-q^i}\\quad(0\\le v\\le u).\n\\]\nThis Gaussian polynomial enumerates partitions in a $v\\times(u-v)$ rectangle by size. Put $P_{b,a}=\\begin{bmatrix}a+b\\\\b\\end{bmatrix}_q$.",
+            "locator": "p. 1, §1, conventions before Theorem 1",
+            "url": "https://raw.githubusercontent.com/Alphabeta-Math/foulkes-parabolic-lean/a8819d7d484444e4914a0736dc3ba8b952523fb8/english/three-row-two.pdf"
+          },
+          "portal": null,
+          "deps": [],
+          "external": [
+            "AxiomMathGaussianPolynomial",
+            "MathlibFractionField"
+          ]
+        },
+        {
+          "id": "GaussianProductMultiplicity",
+          "title": "Gaussian-product coefficient formula",
+          "kind": "theorem",
+          "main": true,
+          "article": {
+            "statement": "If $2\\le r\\le\\lfloor(N-2)/2\\rfloor$ and $\\lambda=(N-r-2,r,2)$, then\n\\[\n \\boxed{\\displaystyle\n m_\\lambda(a,b)=[q^{r-2}](1-q)\\begin{bmatrix}b-1\\\\2\\end{bmatrix}_q\\begin{bmatrix}a+b-2\\\\b\\end{bmatrix}_q.}\n\\]",
+            "locator": "p. 1, §1, Theorem 1 (thm:product), with §1 opening conventions",
+            "url": "https://raw.githubusercontent.com/Alphabeta-Math/foulkes-parabolic-lean/a8819d7d484444e4914a0736dc3ba8b952523fb8/english/three-row-two.pdf"
+          },
+          "portal": null,
+          "deps": [
+            "WeylAlternation",
+            "GaussianSimplification"
+          ],
+          "external": [
+            "MathlibPolyCoeffShift"
+          ]
+        },
+        {
+          "id": "FoulkesFrobeniusCharacteristic",
+          "title": "Frobenius characteristic of the Foulkes module",
+          "kind": "theorem",
+          "main": true,
+          "article": {
+            "statement": "The Frobenius characteristic of $F_b^a$ is $h_b[h_a]$.",
+            "locator": "p. 2, §2, opening paragraph",
+            "url": "https://raw.githubusercontent.com/Alphabeta-Math/foulkes-parabolic-lean/a8819d7d484444e4914a0736dc3ba8b952523fb8/english/three-row-two.pdf"
+          },
+          "portal": null,
+          "deps": [
+            "FoulkesPermutationModule",
+            "FrobeniusCharacteristicMap",
+            "CompleteHomogeneousPowerSumExpansion"
+          ],
+          "external": [
+            "TauPermCharacter",
+            "TauImprimitiveWreath"
+          ]
+        },
+        {
+          "id": "ThirdWeightPolynomials",
+          "title": "Monomial coefficients and third-weight generating polynomials",
+          "kind": "theorem",
+          "main": true,
+          "article": {
+            "statement": "The Frobenius characteristic of $F_b^a$ is $h_b[h_a]$. In three variables, let $M_c(s)$ be the coefficient of $x_1^{N-s-c}x_2^s x_3^c$, with a negative exponent giving zero, and set $M_c(q)=\\sum_s M_c(s)q^s$.",
+            "locator": "p. 2, §2, opening paragraph",
+            "url": "https://raw.githubusercontent.com/Alphabeta-Math/foulkes-parabolic-lean/a8819d7d484444e4914a0736dc3ba8b952523fb8/english/three-row-two.pdf"
+          },
+          "portal": null,
+          "deps": [
+            "FoulkesFrobeniusCharacteristic",
+            "FrobeniusCharacteristicMap"
+          ],
+          "external": []
+        },
+        {
+          "id": "MackeyDoubleCosetMultiplicity",
+          "title": "Permutation character multiplicity as a double-coset count",
+          "kind": "theorem",
+          "main": true,
+          "article": {
+            "statement": "Fix a partition of the letters into three color classes and let $K$ be its Young subgroup. The multiplicity of its permutation character against $F_b^a$ is the number of double cosets $K\\backslash S_N/(S_a\\wr S_b)$, by finite-group Mackey theory and Frobenius reciprocity.",
+            "locator": "p. 2, §2, orbit description preceding Lemma 2",
+            "url": "https://raw.githubusercontent.com/Alphabeta-Math/foulkes-parabolic-lean/a8819d7d484444e4914a0736dc3ba8b952523fb8/english/three-row-two.pdf"
+          },
+          "portal": null,
+          "deps": [
+            "FoulkesPermutationModule",
+            "ComplexCharacterFrobeniusReciprocity",
+            "MackeyRestrictionFormula"
+          ],
+          "external": []
+        },
+        {
+          "id": "ParabolicIntersectionMatrices",
+          "title": "Intersection matrices and forgetting column order",
+          "kind": "theorem",
+          "main": true,
+          "article": {
+            "statement": "Start with the ordered parabolic base $P=S_a^b$. Its double cosets are nonnegative intersection matrices with prescribed row and column sums. Passing to $P\\rtimes S_b$ forgets column order.",
+            "locator": "p. 2, §2, orbit description preceding Lemma 2",
+            "url": "https://raw.githubusercontent.com/Alphabeta-Math/foulkes-parabolic-lean/a8819d7d484444e4914a0736dc3ba8b952523fb8/english/three-row-two.pdf"
+          },
+          "portal": null,
+          "deps": [
+            "FoulkesPermutationModule"
+          ],
+          "external": [
+            "OwnerOrderedParabolicMatrices",
+            "TauImprimitiveWreath",
+            "TauColourFibreGroup"
+          ]
+        },
+        {
+          "id": "UnorderedIntersectionTripleWeights",
+          "title": "Multiset description of the monomial coefficients",
+          "kind": "theorem",
+          "main": true,
+          "article": {
+            "statement": "Consequently $M_c(s)$ counts multisets of $b$ triples\n\\[\n (a-j-k,j,k),\\qquad j,k\\ge0,\\quad j+k\\le a,\n\\]\nwhose second and third coordinates sum to $s,c$.",
+            "locator": "p. 2, §2, orbit description preceding Lemma 2",
+            "url": "https://raw.githubusercontent.com/Alphabeta-Math/foulkes-parabolic-lean/a8819d7d484444e4914a0736dc3ba8b952523fb8/english/three-row-two.pdf"
+          },
+          "portal": null,
+          "deps": [
+            "ThirdWeightPolynomials",
+            "MackeyDoubleCosetMultiplicity",
+            "ParabolicIntersectionMatrices"
+          ],
+          "external": [
+            "TauOrderedColourPowerSum",
+            "TauColourCosetCharacter",
+            "TauPermCharacter"
+          ]
+        },
+        {
+          "id": "LowThirdWeightFormulas",
+          "title": "The first three third-weight polynomials",
+          "kind": "theorem",
+          "main": true,
+          "article": {
+            "statement": "The first three third-weight polynomials are\n\\begin{align*}\n M_0(q)&=P_{b,a},\\\\\n M_1(q)&=[a]_qP_{b-1,a},\\\\\n M_2(q)&=[a-1]_qP_{b-1,a}+\\begin{bmatrix}a+1\\\\2\\end{bmatrix}_qP_{b-2,a}.\n\\end{align*}",
+            "locator": "p. 2, §2, Lemma 2 (lem:weights), with the §1 and §2 conventions",
+            "url": "https://raw.githubusercontent.com/Alphabeta-Math/foulkes-parabolic-lean/a8819d7d484444e4914a0736dc3ba8b952523fb8/english/three-row-two.pdf"
+          },
+          "portal": null,
+          "deps": [
+            "ThirdWeightPolynomials",
+            "UnorderedIntersectionTripleWeights",
+            "GaussianRectangleEnumeration",
+            "UnorderedCoordinatePairGeneratingFunction"
+          ],
+          "external": []
+        },
+        {
+          "id": "UnorderedCoordinatePairGeneratingFunction",
+          "title": "Sum generating function of unordered second-coordinate pairs",
+          "kind": "theorem",
+          "main": true,
+          "article": {
+            "statement": "For third weight two, either one triple has third coordinate two, contributing $[a-1]_qP_{b-1,a}$, or two triples have third coordinate one. Their second coordinates are an unordered pair $0\\le j_1\\le j_2\\le a-1$, whose sum generating function is $\\begin{bmatrix}a+1\\\\2\\end{bmatrix}_q$. The remaining $b-2$ triples give $P_{b-2,a}$. In particular, a repeated second coordinate contributes $q^{2j}$, not $q^j$.",
+            "locator": "p. 2, §2, proof of Lemma 2, third weight two",
+            "url": "https://raw.githubusercontent.com/Alphabeta-Math/foulkes-parabolic-lean/a8819d7d484444e4914a0736dc3ba8b952523fb8/english/three-row-two.pdf"
+          },
+          "portal": null,
+          "deps": [
+            "GaussianRectangleEnumeration",
+            "UnorderedIntersectionTripleWeights"
+          ],
+          "external": []
+        },
+        {
+          "id": "WeylAlternation",
+          "title": "Weyl alternation",
+          "kind": "theorem",
+          "main": true,
+          "article": {
+            "statement": "Under the hypotheses of Theorem 1,\n\\[\n m_\\lambda(a,b)=[q^r](1-q)\n \\bigl(M_2(q)-(1+q^{-1})M_1(q)+q^{-1}M_0(q)\\bigr).\n\\]",
+            "locator": "p. 2, §2, Lemma 3 (lem:weyl)",
+            "url": "https://raw.githubusercontent.com/Alphabeta-Math/foulkes-parabolic-lean/a8819d7d484444e4914a0736dc3ba8b952523fb8/english/three-row-two.pdf"
+          },
+          "portal": null,
+          "deps": [
+            "SixTermWeylExpansion"
+          ],
+          "external": [
+            "MathlibPolyCoeffSub",
+            "MathlibPolyCoeffShift"
+          ]
+        },
+        {
+          "id": "SixTermWeylExpansion",
+          "title": "Six-term Weyl weight expansion",
+          "kind": "theorem",
+          "main": true,
+          "article": {
+            "statement": "In three variables the Schur coefficient is obtained by the Weyl alternant. Its six weight terms are\n\\[\n M_2(r)-M_2(r-1)-M_1(r+1)+M_1(r-1)\n   +M_0(r+1)-M_0(r).\n\\]\nThey are the shifts $\\lambda+(\\sigma(1)-1,\\sigma(2)-2,\\sigma(3)-3)$, with the sign of $\\sigma\\in S_3$.",
+            "locator": "p. 2, §2, proof of Lemma 3, under the hypotheses of Theorem 1",
+            "url": "https://raw.githubusercontent.com/Alphabeta-Math/foulkes-parabolic-lean/a8819d7d484444e4914a0736dc3ba8b952523fb8/english/three-row-two.pdf"
+          },
+          "portal": null,
+          "deps": [
+            "FoulkesPermutationModule",
+            "ThirdWeightPolynomials",
+            "ThreeVariableSchurSpecialization"
+          ],
+          "external": [
+            "TauFrobeniusCycleAverage",
+            "TauCharacterHomPairing",
+            "TauCharacterPairingSymmetry",
+            "TauAlternantCoefficients",
+            "TauBetaNumbers",
+            "MathlibPartitionFromParts"
+          ]
+        },
+        {
+          "id": "ThreeVariableSchurSpecialization",
+          "title": "Preservation of Schur coefficients in three variables",
+          "kind": "theorem",
+          "main": true,
+          "article": {
+            "statement": "Specialization to three variables preserves coefficients of partitions with at most three parts, since their Schur polynomials remain linearly independent and longer partitions specialize to zero.",
+            "locator": "p. 2, §2, end of the proof of Lemma 3",
+            "url": "https://raw.githubusercontent.com/Alphabeta-Math/foulkes-parabolic-lean/a8819d7d484444e4914a0736dc3ba8b952523fb8/english/three-row-two.pdf"
+          },
+          "portal": null,
+          "deps": [
+            "StableSchurBialternant"
+          ],
+          "external": [
+            "TauSchurPolynomial",
+            "TauSchurBialternant",
+            "TauAlternantCoefficients",
+            "TauBetaNumbers"
+          ]
+        },
+        {
+          "id": "GaussianSimplification",
+          "title": "Gaussian simplification",
+          "kind": "theorem",
+          "main": true,
+          "article": {
+            "statement": "For $a,b\\ge4$,\n\\[\n M_2-(1+q^{-1})M_1+q^{-1}M_0\n   =q^2\\begin{bmatrix}b-1\\\\2\\end{bmatrix}_q\\begin{bmatrix}a+b-2\\\\b\\end{bmatrix}_q.\n\\]",
+            "locator": "p. 2, §2, Lemma 4 (lem:factor); polynomial and rational-function conventions in its proof on p. 3",
+            "url": "https://raw.githubusercontent.com/Alphabeta-Math/foulkes-parabolic-lean/a8819d7d484444e4914a0736dc3ba8b952523fb8/english/three-row-two.pdf"
+          },
+          "portal": null,
+          "deps": [
+            "GaussianRationalIdentities",
+            "LowThirdWeightFormulas"
+          ],
+          "external": [
+            "MathlibFractionField"
+          ]
+        },
+        {
+          "id": "GaussianRationalIdentities",
+          "title": "Rational identities in the Gaussian simplification",
+          "kind": "theorem",
+          "main": true,
+          "article": {
+            "statement": "The identity $[a-1]_q-(1+q^{-1})[a]_q=-q^{-1}[a+1]_q$ reduces the left side to\n\\[\n q^{-1}(P_{b,a}-[a+1]_qP_{b-1,a})\n       +\\begin{bmatrix}a+1\\\\2\\end{bmatrix}_qP_{b-2,a}.\n\\]\nHere is an explicit rational calculation verifying the simplification. Put $x=q^a$, $y=q^b$, $B=P_{b-2,a}$. Then\n\\[\n \\frac{P_{b,a}}B=\\frac{(q-xy)(1-xy)}{(q-y)(1-y)},\n \\qquad \\frac{P_{b-1,a}}B=\\frac{q-xy}{q-y}.\n\\]\nThe bracket\n$(1-xy)/(1-y)-(1-qx)/(1-q)$ equals\n$-(1-x)(q-y)/((1-y)(1-q))$. After collecting terms, the reduced left side divided by $B$ is\n\\[\n \\frac{1-x}{(1-q)(1-q^2)(1-y)}\n \\left(-(1-xy/q)(1-q^2)+(1-qx)(1-y)\\right).\n\\]\nThe parenthesis is $q^2(1-x/q)(1-y/q^2)$. Substituting $x=q^a,y=q^b$ and the Gaussian products gives the claimed right side. This calculation takes place in $\\mathbb Q(q)$; both resulting expressions are the displayed polynomials.",
+            "locator": "p. 3, §2, proof of Lemma 4, for the hypotheses and notation of Lemma 4",
+            "url": "https://raw.githubusercontent.com/Alphabeta-Math/foulkes-parabolic-lean/a8819d7d484444e4914a0736dc3ba8b952523fb8/english/three-row-two.pdf"
+          },
+          "portal": null,
+          "deps": [
+            "LowThirdWeightFormulas",
+            "GaussianRectangleEnumeration"
+          ],
+          "external": [
+            "AxiomMathGaussianPolynomial",
+            "MathlibFractionField"
+          ]
+        },
+        {
+          "id": "KohTreeType",
+          "title": "KOH-tree labels and child parameters",
+          "kind": "theorem",
+          "main": true,
+          "article": {
+            "statement": "A tree of type $(n,k)$ is a finite rooted tree with ordered children and vertex labels $(\\mu,c,d)$, where $c\\ge0$, $d\\ge1$, $\\mu\\vdash d$, and the root has $c=n,d=k$. A leaf has $d=1,\\mu=(1)$ and leaf label $c$. At a nonleaf, require $d\\ge2$ and let $j_1<\\cdots<j_t$ be the distinct part sizes in $\\mu$. Its ordered children have parameters\n\\[\n c_i=(c+2)j_i-2\\sum_{h=1}^{j_i}\\mu'_h,\n \\qquad d_i=\\#\\{\\text{parts of }\\mu\\text{ equal to }j_i\\}.\n\\]\nEach child chooses its partition of $d_i$ and follows the same rule; negative $c_i$ is disallowed.",
+            "locator": "p. 3, §3, KOH-tree definition, citing Pak–Panova–Swanson [4, Definition 3.2]",
+            "url": "https://raw.githubusercontent.com/Alphabeta-Math/foulkes-parabolic-lean/a8819d7d484444e4914a0736dc3ba8b952523fb8/english/three-row-two.pdf"
+          },
+          "portal": null,
+          "deps": [],
+          "external": []
+        },
+        {
+          "id": "KohTreeExpansion",
+          "title": "KOH-tree expansion with finite sums and integral nonnegative shifts",
+          "kind": "theorem",
+          "main": true,
+          "article": {
+            "statement": "For the multiset of leaf labels $L(T)$ one has\n\\[\n \\begin{bmatrix}n+k\\\\k\\end{bmatrix}_q\n =\\sum_T q^{(nk-\\sum_{d\\in L(T)}d)/2}\n                \\prod_{d\\in L(T)}[d+1]_q.\n\\]\nThe cited expansion includes finiteness, integrality and nonnegativity of these shifts.",
+            "locator": "p. 3, §3, following the KOH-tree definition, citing Pak–Panova–Swanson [4, Proposition 3.4]",
+            "url": "https://raw.githubusercontent.com/Alphabeta-Math/foulkes-parabolic-lean/a8819d7d484444e4914a0736dc3ba8b952523fb8/english/three-row-two.pdf"
+          },
+          "portal": null,
+          "deps": [
+            "KohTreeType",
+            "GaussianRectangleEnumeration"
+          ],
+          "external": []
+        },
+        {
+          "id": "MarkedKohTreePairs",
+          "title": "Definition of the marked KOH-tree pairs",
+          "kind": "theorem",
+          "main": true,
+          "article": {
+            "statement": "For $a,b,r$ as in Theorem 1, define $\\mathcal C(a,b,r)$ as follows. Choose two KOH trees of types $(b-3,2)$ and $(a-2,b)$. List all their leaves in depth-first order, taking the first tree first, with labels $d_1,\\ldots,d_\\ell$. Set\n\\[\n D=ab-6,\\qquad \\delta=\\frac{D-\\sum_i d_i}{2},\\qquad t=r-2.\n\\]\nAttach integer marks satisfying\n\\[\n 0=k_1\\le k_2\\le\\cdots\\le k_\\ell=t-\\delta,\n \\qquad\n k_{i+1}-k_i\\le\n \\min\\left(\\sum_{j\\le i}d_j-2k_i,d_{i+1}\\right)\n \\quad(i<\\ell).\n\\]\nThere are no admissible marks if the conditions cannot hold. This defines the objects using finite trees and explicit integer inequalities, without a rank or coefficient test.",
+            "locator": "p. 3, §3, definition of the counted objects immediately before Theorem 5",
+            "url": "https://raw.githubusercontent.com/Alphabeta-Math/foulkes-parabolic-lean/a8819d7d484444e4914a0736dc3ba8b952523fb8/english/three-row-two.pdf"
+          },
+          "portal": null,
+          "deps": [
+            "KohTreeType",
+            "KohTreeExpansion"
+          ],
+          "external": []
+        },
+        {
+          "id": "PositiveCountingRule",
+          "title": "Positive counting rule",
+          "kind": "theorem",
+          "main": true,
+          "article": {
+            "statement": "For $a,b\\ge4$ and $2\\le r\\le\\lfloor(ab-2)/2\\rfloor$,\n\\[\n m_{(ab-r-2,r,2)}(a,b)=|\\mathcal C(a,b,r)|.\n\\]",
+            "locator": "p. 4, §3, Theorem 5 (thm:positive); counted objects defined on p. 3",
+            "url": "https://raw.githubusercontent.com/Alphabeta-Math/foulkes-parabolic-lean/a8819d7d484444e4914a0736dc3ba8b952523fb8/english/three-row-two.pdf"
+          },
+          "portal": null,
+          "deps": [
+            "GaussianProductMultiplicity",
+            "KohTreeExpansion",
+            "MarkedKohTreePairs",
+            "QIntegerProductMarkingIdentity"
+          ],
+          "external": [
+            "MathlibPolyCoeffShift"
+          ]
+        },
+        {
+          "id": "QIntegerProductMarkingIdentity",
+          "title": "First-difference coefficients count the admissible markings",
+          "kind": "theorem",
+          "main": true,
+          "article": {
+            "statement": "A pair of trees contributes $q^\\delta\\prod_i[d_i+1]_q$. Its center is $D/2$, since $2\\delta+\\sum_i d_i=D$. If $t-\\delta<0$ it contributes zero. Otherwise $t\\le D/2$ gives $t-\\delta\\le(\\sum_i d_i)/2$. The product-of-$q$-integers difference identity [4, Lemma 4.2] says that the coefficient of $q^{t-\\delta}$ in $(1-q)\\prod_i[d_i+1]_q$ is exactly the number of the displayed markings.",
+            "locator": "p. 4, §3, proof of Theorem 5, using the marks on p. 3 and Pak–Panova–Swanson [4, Lemma 4.2]",
+            "url": "https://raw.githubusercontent.com/Alphabeta-Math/foulkes-parabolic-lean/a8819d7d484444e4914a0736dc3ba8b952523fb8/english/three-row-two.pdf"
+          },
+          "portal": null,
+          "deps": [
+            "MarkedKohTreePairs",
+            "QIntegerProductDecomposition"
+          ],
+          "external": [
+            "MathlibPolyCoeffSub",
+            "MathlibPolyCoeffShift"
+          ]
+        },
+        {
+          "id": "BlockSizeFourPairCount",
+          "title": "Elementary two-integer rule for blocks of size four",
+          "kind": "theorem",
+          "main": true,
+          "article": {
+            "statement": "Let $b\\ge4$ and $2\\le r\\le2b-1$. Then $m_{(4b-r-2,r,2)}(4,b)$ is the number of pairs $(j,k)\\in\\mathbb Z_{\\ge0}^2$ satisfying\n\\[\n 2j\\le b-3,\\qquad 2k\\le b,\\qquad\n 0\\le r-2-2j-2k\\le\\min(2b-6-4j,2b-4k).\n\\]",
+            "locator": "p. 4, §4, Corollary 6 (cor:four)",
+            "url": "https://raw.githubusercontent.com/Alphabeta-Math/foulkes-parabolic-lean/a8819d7d484444e4914a0736dc3ba8b952523fb8/english/three-row-two.pdf"
+          },
+          "portal": null,
+          "deps": [
+            "GaussianProductMultiplicity",
+            "TwoRowRectangleChainDecomposition",
+            "QIntegerProductDecomposition"
+          ],
+          "external": [
+            "MathlibPolyCoeffSub",
+            "MathlibPolyCoeffShift"
+          ]
+        },
+        {
+          "id": "TwoRowRectangleChainDecomposition",
+          "title": "Chain decomposition and Gaussian enumeration of a two-row rectangle",
+          "kind": "theorem",
+          "main": true,
+          "article": {
+            "statement": "For $c\\ge0$, partitions $(x,y)$ with $0\\le y\\le x\\le c$ split into chains indexed by $0\\le j\\le\\lfloor c/2\\rfloor$. The chain starts at $(j,j)$, follows $(x,j)$ to $(c-j,j)$ and then follows $(c-j,y)$ to $(c-j,c-j)$. A pair belongs to chain $j=\\min(y,c-x)$, proving disjointness and coverage. Its rank generating function is $q^{2j}[2c-4j+1]_q$. Thus\n\\[\n \\begin{bmatrix}c+2\\\\2\\end{bmatrix}_q=\\sum_{j=0}^{\\lfloor c/2\\rfloor}q^{2j}[2c-4j+1]_q.\n\\]",
+            "locator": "p. 4, §4, proof of Corollary 6",
+            "url": "https://raw.githubusercontent.com/Alphabeta-Math/foulkes-parabolic-lean/a8819d7d484444e4914a0736dc3ba8b952523fb8/english/three-row-two.pdf"
+          },
+          "portal": null,
+          "deps": [
+            "GaussianRectangleEnumeration"
+          ],
+          "external": []
+        },
+        {
+          "id": "QIntegerProductDecomposition",
+          "title": "Product of two q-integers",
+          "kind": "theorem",
+          "main": true,
+          "article": {
+            "statement": "The elementary identity\n\\[\n [L+1]_q[M+1]_q\n =\\sum_{i=0}^{\\min(L,M)}q^i[L+M-2i+1]_q\n\\]\nfollows by counting each coefficient on both sides.",
+            "locator": "p. 4, §4, elementary identity in the proof of Corollary 6",
+            "url": "https://raw.githubusercontent.com/Alphabeta-Math/foulkes-parabolic-lean/a8819d7d484444e4914a0736dc3ba8b952523fb8/english/three-row-two.pdf"
+          },
+          "portal": null,
+          "deps": [
+            "GaussianRectangleEnumeration"
+          ],
+          "external": []
+        },
+        {
+          "id": "RepeatedThirdWeightCorrection",
+          "title": "Correction for a repeated third-weight-one monomial",
+          "kind": "theorem",
+          "main": true,
+          "article": {
+            "statement": "The inspected 2020 NSF copy of [3], Proposition 4.5 on PDF p. 10, counts a repeated third-weight-one monomial using $[a]_q$; its second-coordinate contribution is $\\sum_{j=0}^{a-1}q^{2j}=[a]_{q^2}$. The propagated individual formula in Proposition 4.8, PDF p. 12, differs accordingly.",
+            "locator": "p. 4, §5, source correction to the inspected NSF preprint [3], Propositions 4.5 and 4.8 on that PDF's pp. 10 and 12",
+            "url": "https://raw.githubusercontent.com/Alphabeta-Math/foulkes-parabolic-lean/a8819d7d484444e4914a0736dc3ba8b952523fb8/english/three-row-two.pdf"
+          },
+          "portal": null,
+          "deps": [
+            "UnorderedCoordinatePairGeneratingFunction",
+            "LowThirdWeightFormulas",
+            "SixTermWeylExpansion"
+          ],
+          "external": []
+        },
+        {
+          "id": "RepeatedWeightCounterexample",
+          "title": "Multiplicity at a = b = 4 and shape (11,3,2)",
+          "kind": "theorem",
+          "main": true,
+          "article": {
+            "statement": "At $a=b=4$, $\\lambda=(11,3,2)$, direct multiset enumeration gives the six Weyl terms $14,10,9,5,4,3$ and hence\n\\[\n m_{(11,3,2)}(4,4)=14-10-9+5+4-3=1,\n\\]\nwhereas that printed formula gives $3$. The correction in Lemma 2 gives $1$.",
+            "locator": "p. 4, §5, numerical discrepancy with the inspected NSF preprint [3]",
+            "url": "https://raw.githubusercontent.com/Alphabeta-Math/foulkes-parabolic-lean/a8819d7d484444e4914a0736dc3ba8b952523fb8/english/three-row-two.pdf"
+          },
+          "portal": null,
+          "deps": [
+            "RepeatedThirdWeightCorrection",
+            "LowThirdWeightFormulas",
+            "SixTermWeylExpansion"
+          ],
+          "external": []
+        },
+        {
+          "id": "SwapDifferenceCancellation",
+          "title": "Cancellation of the repeated-weight error in the swap difference",
+          "kind": "theorem",
+          "main": true,
+          "article": {
+            "statement": "Attribution is to the inspected preprint version; the publisher PDF was inaccessible. The error is symmetric in $a,b$ and cancels in their swap difference, so this computation does not refute their comparison proposition or its corollary.",
+            "locator": "p. 4, §5, limits of the correction to the inspected preprint",
+            "url": "https://raw.githubusercontent.com/Alphabeta-Math/foulkes-parabolic-lean/a8819d7d484444e4914a0736dc3ba8b952523fb8/english/three-row-two.pdf"
+          },
+          "portal": null,
+          "deps": [
+            "RepeatedThirdWeightCorrection",
+            "GaussianRectangleEnumeration",
+            "SixTermWeylExpansion"
+          ],
+          "external": [
+            "AxiomMathGaussianPolynomial",
+            "MathlibFractionField"
+          ]
+        },
+        {
+          "id": "ComplexSpechtModule",
+          "title": "Complex polytabloid Specht module",
+          "kind": "definition",
+          "main": false,
+          "article": null,
+          "portal": {
+            "statement": "Let $n\\ge 0$, let $\\lambda\\vdash n$, and let $t$ be a $\\lambda$-tableau\n([[def-partition-young-diagram-and-conjugate-partition]],\n[[def-young-tableau-standard-tableau-and-shape]]). Use the left action of\n$S_n$ on tableaux, tabloids, and $M^\\lambda$\n([[def-young-subgroup-tabloid-and-permutation-module]]). For each\n$\\gamma\\in C_t$, let $\\operatorname{sgn}(\\gamma)$ be its inversion sign in\n$S_n$. The order-preserving relabelling\n$\\iota_n:\\{1,\\ldots,n\\}\\to\\{0,\\ldots,n-1\\}$, $i\\mapsto i-1$, carries each\ninversion pair $(i,j)$ bijectively to $(i-1,j-1)$; thus this sign is exactly\nthe published inversion sign on the finite ordinal\n([[def-inversions-inversion-number-and-sign]]). For $n=0$, both groups are\ntrivial and the sign is $1$.\n\nThe **column antisymmetrizer**, **polytabloid**, and **Specht space** are\n$$\\kappa_t:=\\sum_{\\gamma\\in C_t}\\operatorname{sgn}(\\gamma)\\gamma\\quad\\in\\mathbb C[S_n],\\qquad e_t:=\\kappa_t\\cdot\\{t\\}\\quad\\in M^\\lambda,\\qquad S^\\lambda:=\\operatorname{span}_{\\mathbb C}\\{e_s:s\\text{ is a }\\lambda\\text{-tableau}\\}.$$\nThe elements of the sum are in the finite subgroup $C_t$, and each acts by the\ndeclared left action on the tabloid basis, so these are well-defined finite\nexpressions.\n\nFor every tableau, $C_t\\cap R_t=\\{1\\}$: a permutation in both stabilizers\npreserves the row and column of each entry, and each row-column intersection\ncontains at most one node. Thus $\\gamma\\{t\\}$ are distinct as $\\gamma$ ranges\nover $C_t$, and the coefficient of $\\{t\\}$ in $e_t$ is $1$. In particular,\n$e_t\\ne0$. When $n=0$, the empty tableau has $C_t=\\{1\\}$, so\n$\\kappa_t=1$, $e_t=\\{\\varnothing\\}$, and $S^\\varnothing=\\mathbb C$.",
+            "locator": "Alphabeta Math Library, Definition",
+            "url": "https://github.com/Alphabeta-Math/alphabetamath/blob/4790dfb4c8e98c6f0239da1ed091f7530d32d465/items/def-column-antisymmetrizer-polytabloid-and-specht-module.md#L33-L57"
+          },
+          "deps": [],
+          "external": [
+            "TauComplexSpecht"
+          ]
+        },
+        {
+          "id": "TrivialInductionCosetPermutation",
+          "title": "Induction of the trivial module on left cosets",
+          "kind": "theorem",
+          "main": false,
+          "article": null,
+          "portal": {
+            "statement": "Let $G$ be a finite group and let $H\\le G$. Inducing the trivial complex\nrepresentation of $H$ to $G$ gives the permutation representation of $G$ on the\nleft coset set $G/H$.",
+            "locator": "Alphabeta Math Library, Statement",
+            "url": "https://github.com/Alphabeta-Math/alphabetamath/blob/4790dfb4c8e98c6f0239da1ed091f7530d32d465/items/thm-induction-of-the-trivial-representation-is-the-permutation-representation-on-left-cosets.md#L29-L31"
+          },
+          "deps": [],
+          "external": [
+            "TauTrivialInduction",
+            "TauFiniteInduction"
+          ]
+        },
+        {
+          "id": "FrobeniusCharacteristicMap",
+          "title": "Frobenius characteristic of a complex class function",
+          "kind": "definition",
+          "main": false,
+          "article": null,
+          "portal": {
+            "statement": "Fix $n\\ge0$ and let $\\mathrm{cf}(S_n)$ be the complex vector space of class\nfunctions on $S_n$\n([[def-class-function-and-the-space-of-complex-class-functions]]). For\n$f\\in\\mathrm{cf}(S_n)$ and a partition $\\rho\\vdash n$ let $f(\\rho)$ denote the\ncommon value of $f$ on permutations of cycle type $\\rho$, which is well defined\nbecause cycle type determines the conjugacy class\n([[cor-symmetric-conjugacy-classes-are-indexed-by-cycle-types]]). Let\n\n$$z_\\rho:=\\prod_{i\\ge1}i^{m_i(\\rho)}m_i(\\rho)!,$$\n\nwhere $m_i(\\rho)$ is the number of parts of $\\rho$ equal to $i$; this is the\norder of the centralizer of an element of cycle type $\\rho$\n([[thm-centralizer-cardinality-from-cycle-type]]), so $z_\\rho$ is a positive\ninteger. The **Frobenius characteristic** of $f$ is\n\n$$\\operatorname{ch}(f):=\\sum_{\\rho\\vdash n}f(\\rho)\\,\\frac{p_\\rho}{z_\\rho}\\in\\Lambda_{\\mathbb C}^n,\\qquad \\Lambda_{\\mathbb C}:=\\mathbb C\\otimes_{\\mathbb Z}\\Lambda .$$\n\nThe sum is finite and well defined because $\\{p_\\rho:\\rho\\vdash n\\}$ is a\n$\\mathbb Q$-basis of $\\Lambda_{\\mathbb Q}^n$\n([[prop-power-sums-form-a-rational-not-integral-stable-basis]]); equivalently\nthe family $\\{p_\\rho/z_\\rho:\\rho\\vdash n\\}$ is a $\\mathbb Q$-basis of\n$\\Lambda_{\\mathbb Q}^n$ and is orthogonal for the Hall form, with\n$\\langle p_\\rho/z_\\rho,p_\\sigma/z_\\sigma\\rangle_H=\\delta_{\\rho\\sigma}/z_\\rho$\n([[cor-power-sums-are-orthogonal-for-the-hall-inner-product]]). The codomain is\n$\\Lambda_{\\mathbb C}$, not $\\Lambda_{\\mathbb Q}$: for an arbitrary complex class\nfunction the coefficients $f(\\rho)/z_\\rho$ are complex. If all values of $f$\nlie in $\\mathbb Q$, then $\\operatorname{ch}(f)\\in\\Lambda_{\\mathbb Q}^n$; the\ndictionary theorems proved later on this page show that every virtual character\nof $S_n$ is rational-valued, and in fact integral-valued, so that its\ncharacteristic lies in the integral lattice $\\Lambda^n$.\n\nWriting $\\mathrm{cf}_S:=\\bigoplus_{n\\ge0}\\mathrm{cf}(S_n)$, the map\n$\\operatorname{ch}:\\mathrm{cf}_S\\to\\Lambda_{\\mathbb C}$ is defined degreewise by\nthe displayed formula on each $\\mathrm{cf}(S_n)$. It is $\\mathbb C$-linear on\neach summand, because evaluation $f\\mapsto f(\\rho)$ and scalar multiplication\nare linear. Its restriction to the character ring\n$R_S=\\bigoplus_{n\\ge0}R(S_n)$ is the Frobenius characteristic dictionary\nstudied in the remaining items of this page. No choice principle is used.",
+            "locator": "Alphabeta Math Library, Definition",
+            "url": "https://github.com/Alphabeta-Math/alphabetamath/blob/4790dfb4c8e98c6f0239da1ed091f7530d32d465/items/def-frobenius-characteristic-map.md#L49-L86"
+          },
+          "deps": [],
+          "external": [
+            "TauFrobeniusSchur",
+            "TauFrobeniusCycleAverage",
+            "TauCyclePartitionComparison",
+            "MathlibSymmetricPolynomials"
+          ]
+        },
+        {
+          "id": "CompleteHomogeneousPowerSumExpansion",
+          "title": "Power-sum expansion of complete homogeneous functions",
+          "kind": "theorem",
+          "main": false,
+          "article": null,
+          "portal": {
+            "statement": "Work in $\\Lambda_{\\mathbb Q}=\\mathbb Q\\otimes_{\\mathbb Z}\\Lambda$. For a\npartition $\\rho$ write\n$m_i(\\rho):=\\#\\{j:\\rho_j=i\\}$ and\n$z_\\rho:=\\prod_{i\\ge1}i^{m_i(\\rho)}m_i(\\rho)!$\n([[def-partition-young-diagram-and-conjugate-partition]],\n[[def-power-sum-and-complete-homogeneous-symmetric-polynomials]]).\n\nFor partitions $\\lambda$ and $\\rho$ of the same integer, let $N(\\lambda,\\rho)$\nbe the number of ways to distribute the cycles of a permutation $w$ of cycle\ntype $\\rho$ among the $\\ell(\\lambda)$ rows, labelled $1,\\dots,\\ell(\\lambda)$,\nso that row $j$ receives cycles whose lengths sum to $\\lambda_j$. Cycles of\nequal length count as **distinct** here, because they are distinct cycles of\n$w$; equivalently,\n\n$$N(\\lambda,\\rho)=\\sum_{(m_i^{(j)})}\\ \\prod_{i\\ge1}\\frac{m_i(\\rho)!}{\\prod_j m_i^{(j)}!},$$\n\nthe sum over all matrices $(m_i^{(j)})$ of nonnegative integers with\n$\\sum_j m_i^{(j)}=m_i(\\rho)$ for every $i$ and\n$\\sum_i i\\,m_i^{(j)}=\\lambda_j$ for every $j$; each summand is the product\nover $i$ of the number of ways to assign the $m_i(\\rho)$ labelled cycles of\nlength $i$ to rows with the prescribed multiplicities $m_i^{(j)}$, so\n$N(\\lambda,\\rho)$ is a nonnegative integer. Then\n\n$$h_\\lambda=\\sum_{\\rho\\vdash|\\lambda|}N(\\lambda,\\rho)\\,\\frac{p_\\rho}{z_\\rho}\\qquad\\text{in }\\Lambda_{\\mathbb Q}.$$\n\nIn particular $h_d=\\sum_{\\rho\\vdash d}p_\\rho/z_\\rho$ for every $d\\ge0$.",
+            "locator": "Alphabeta Math Library, Statement",
+            "url": "https://github.com/Alphabeta-Math/alphabetamath/blob/4790dfb4c8e98c6f0239da1ed091f7530d32d465/items/lem-complete-homogeneous-expansion-in-power-sums.md#L37-L62"
+          },
+          "deps": [],
+          "external": [
+            "TauCompleteHomogeneousCycleAverage",
+            "MathlibSymmetricPolynomials"
+          ]
+        },
+        {
+          "id": "ComplexCharacterFrobeniusReciprocity",
+          "title": "Frobenius reciprocity for complex characters",
+          "kind": "theorem",
+          "main": false,
+          "article": null,
+          "portal": {
+            "statement": "Let $G$ be a finite group, let $H\\le G$, let $\\chi$ be a complex character of\n$H$, and let $\\psi$ be a complex character of $G$. Then\n\n$$\\langle \\operatorname{Ind}_H^G\\chi,\\psi\\rangle_G = \\langle \\chi,\\operatorname{Res}_H^G\\psi\\rangle_H.$$",
+            "locator": "Alphabeta Math Library, Statement",
+            "url": "https://github.com/Alphabeta-Math/alphabetamath/blob/4790dfb4c8e98c6f0239da1ed091f7530d32d465/items/cor-frobenius-reciprocity-for-complex-characters.md#L28-L31"
+          },
+          "deps": [],
+          "external": [
+            "TauFrobeniusReciprocity",
+            "TauCharacterHomPairing",
+            "TauCharacterPairingSymmetry"
+          ]
+        },
+        {
+          "id": "MackeyRestrictionFormula",
+          "title": "Mackey’s double-coset formula for restricting an induced character",
+          "kind": "theorem",
+          "main": false,
+          "article": null,
+          "portal": {
+            "statement": "Let $G$ be a finite group, let $H,K\\le G$, let $\\chi$ be the character of a\nfinite-dimensional complex representation $W$ of $H$, and let $S\\subseteq G$ be\na set of representatives for $K\\backslash G/H$. Then\n\n$$ \\operatorname{Res}_K^G\\operatorname{Ind}_H^G\\chi = \\sum_{s\\in S} \\operatorname{Ind}_{K\\cap sHs^{-1}}^K \\Bigl(\\operatorname{Res}_{K\\cap sHs^{-1}}^{sHs^{-1}}\\,{}^s\\chi\\Bigr). $$",
+            "locator": "Alphabeta Math Library, Statement",
+            "url": "https://github.com/Alphabeta-Math/alphabetamath/blob/4790dfb4c8e98c6f0239da1ed091f7530d32d465/items/thm-mackey-double-coset-formula-for-restricting-an-induced-character.md#L29-L33"
+          },
+          "deps": [],
+          "external": [
+            "OwnerOrdinaryMackey"
+          ]
+        },
+        {
+          "id": "StableSchurBialternant",
+          "title": "Stable Schur function by bialternants",
+          "kind": "definition",
+          "main": false,
+          "article": null,
+          "portal": {
+            "statement": "For a partition $\\lambda$ and an integer $N\\ge\\ell(\\lambda)$, pad $\\lambda$\nwith zero parts to length $N$ and set\n$\\delta_N=(N-1,N-2,\\ldots,0)$. Define the alternating polynomial\n$$a_{\\lambda+\\delta_N}(x_1,\\ldots,x_N):=\\det\\bigl(x_i^{\\lambda_j+N-j}\\bigr)_{1\\le i,j\\le N},$$\nand define $a_{\\delta_N}$ by the same formula with $\\lambda=\\varnothing$.\nThe finite-rank Schur polynomial is\n$$s_\\lambda(x_1,\\ldots,x_N):=\\frac{a_{\\lambda+\\delta_N}(x_1,\\ldots,x_N)}{a_{\\delta_N}(x_1,\\ldots,x_N)}.$$\nFor $0\\le N<\\ell(\\lambda)$, define $s_\\lambda(x_1,\\ldots,x_N):=0$.\nThus a component is specified at every rank, including rank zero; empty\ndeterminants have value $1$.\n\n**Well-definedness and stability.** The exponents $\\lambda_j+N-j$ are\nstrictly decreasing, so the numerator is alternating. Setting $x_i=x_j$\nmakes it zero; the factor theorem therefore gives divisibility by each\n$x_i-x_j$ in $\\mathbb Z[x_1,\\ldots,x_N]$. These pairwise nonassociate prime\nfactors therefore have product $a_{\\delta_N}$ dividing the numerator, so the quotient is an\nintegral polynomial. Since numerator and denominator both change by the sign\nof a variable permutation, their quotient is symmetric. Its degree is\n$|\\lambda|$.\n\nIf $N+1>\\ell(\\lambda)$, setting $x_{N+1}=0$ in the rank-$(N+1)$ numerator\nand denominator expands each determinant along its last row; both resulting\nminors have the common factor $x_1\\cdots x_N$, and after cancelling it the\nquotient is exactly the rank-$N$ quotient. At the remaining boundary\n$N+1=\\ell(\\lambda)>0$, every exponent in the rank-$(N+1)$ numerator\nis positive, so its last row becomes zero when $x_{N+1}=0$.\nThe denominator specializes to\n$(x_1\\cdots x_N)a_{\\delta_N}$, a nonzero polynomial (equal to $1$ when\n$N=0$). Specializing the polynomial identity\n$a_{\\lambda+\\delta_{N+1}}=a_{\\delta_{N+1}}s_\\lambda$\nand cancelling this nonzero polynomial shows that the specialized Schur\npolynomial is zero, as required by the rank-$N$ definition. Below this\nboundary both components are zero. Hence these polynomials form a\ncompatible sequence in the inverse limit\n[[def-stable-graded-ring-of-symmetric-functions]], defining\n$s_\\lambda\\in\\Lambda^{|\\lambda|}$. With the empty determinant equal to $1$,\n$s_{\\varnothing}=1$. The partition length and padding convention is that of\n[[def-partition-young-diagram-and-conjugate-partition]].\n\nAt the minimal rank $N=1$, the one-box partition gives\n$s_{(1)}(x_1)=x_1$ directly from the quotient; its stable sequence is\nnonzero.",
+            "locator": "Alphabeta Math Library, Definition",
+            "url": "https://github.com/Alphabeta-Math/alphabetamath/blob/4790dfb4c8e98c6f0239da1ed091f7530d32d465/items/def-stable-schur-function-by-bialternants.md#L29-L70"
+          },
+          "deps": [],
+          "external": [
+            "TauSchurPolynomial",
+            "TauSchurBialternant"
+          ]
+        }
+      ],
+      "external": [
+        {
+          "id": "TauComplexSpecht",
+          "repository": "https://github.com/TauCetiProject/TauCeti",
+          "revision": "b2350004c40546f72a9ed4f47921b94b9517174e",
+          "license": "Apache-2.0",
+          "declaration": "TauCeti.spechtModuleℂ; TauCeti.instSimpleSpechtModuleℂ",
+          "url": "https://github.com/TauCetiProject/TauCeti/blob/b2350004c40546f72a9ed4f47921b94b9517174e/TauCeti/RepresentationTheory/Symmetric/Specht/Complex.lean#L92-L185",
+          "usage": "Import TauCeti.RepresentationTheory.Symmetric.Specht.Complex. For n : ℕ and μ : n.Partition, this is the actual complex FDRep of Perm (Fin n), obtained by extension of scalars of the rational polytabloid module. The simplicity instance takes the same μ. Use the representation itself for the source of the Hom defining multiplicity."
+        },
+        {
+          "id": "TauImprimitiveWreath",
+          "repository": "https://github.com/TauCetiProject/TauCeti",
+          "revision": "b2350004c40546f72a9ed4f47921b94b9517174e",
+          "license": "Apache-2.0",
+          "declaration": "TauCeti.WreathProduct.imprimitiveToPerm; TauCeti.WreathProduct.imprimitiveToPerm_injective; TauCeti.WreathProduct.mem_range_imprimitiveToPerm_iff",
+          "url": "https://github.com/TauCetiProject/TauCeti/blob/b2350004c40546f72a9ed4f47921b94b9517174e/TauCeti/GroupTheory/Perm/WreathProduct/Basic.lean#L383-L445",
+          "usage": "Import TauCeti.GroupTheory.Perm.WreathProduct.Basic. For D a group acting on Λ and any position type ι, this maps the permutation wreath product to Perm (ι × Λ). Injectivity requires Nonempty Λ and FaithfulSMul D Λ. The range criterion specializes D to Perm Λ and says that the first-coordinate map of a permutation is an actual τ : Perm ι acting independently of the second coordinate. Use ι = Fin b and Λ = Fin a, then transport to Fin (a*b), identify the standard block stabilizer, and use its kernel and block permutations for the ordered-to-unordered descent."
+        },
+        {
+          "id": "TauFiniteInduction",
+          "repository": "https://github.com/TauCetiProject/TauCeti",
+          "revision": "b2350004c40546f72a9ed4f47921b94b9517174e",
+          "license": "Apache-2.0",
+          "declaration": "TauCeti.indFDRep; TauCeti.indFDRepForgetEquiv",
+          "url": "https://github.com/TauCetiProject/TauCeti/blob/b2350004c40546f72a9ed4f47921b94b9517174e/TauCeti/RepresentationTheory/Induction/FiniteDimensional/Basic.lean#L360-L372",
+          "usage": "Import TauCeti.RepresentationTheory.Induction.FiniteDimensional.Basic. For a field k, group G, subgroup S with FiniteIndex, and A : FDRep k S, the first declaration gives induction as an FDRep. The second identifies its underlying representation with ordinary Rep.ind. Finite index follows here from finite G. Use the comparison to transfer the coset permutation equivalence."
+        },
+        {
+          "id": "TauTrivialInduction",
+          "repository": "https://github.com/TauCetiProject/TauCeti",
+          "revision": "b2350004c40546f72a9ed4f47921b94b9517174e",
+          "license": "Apache-2.0",
+          "declaration": "TauCeti.indTrivialEquiv",
+          "url": "https://github.com/TauCetiProject/TauCeti/blob/b2350004c40546f72a9ed4f47921b94b9517174e/TauCeti/RepresentationTheory/Induction/Permutation.lean#L142-L149",
+          "usage": "Import TauCeti.RepresentationTheory.Induction.Permutation. For a commutative ring k, group G and subgroup H, ordinary induction of the trivial rank-one representation is equivariantly isomorphic to the free permutation representation on left cosets G ⧸ H. Instantiate over ℂ and transport through TauCeti.indFDRepForgetEquiv."
+        },
+        {
+          "id": "TauPermCharacter",
+          "repository": "https://github.com/TauCetiProject/TauCeti",
+          "revision": "b2350004c40546f72a9ed4f47921b94b9517174e",
+          "license": "Apache-2.0",
+          "declaration": "TauCeti.char_ofMulAction",
+          "url": "https://github.com/TauCetiProject/TauCeti/blob/b2350004c40546f72a9ed4f47921b94b9517174e/TauCeti/RepresentationTheory/Induction/Permutation.lean#L422-L434",
+          "usage": "Import TauCeti.RepresentationTheory.Induction.Permutation. For a field k, monoid G, G-set X with Finite X and g : G, its free permutation character at g equals the cast of the number of fixed points of g on X. Use X = G ⧸ H for the actual Foulkes cycle average and X = G ⧸ K for the colour weight pairing."
+        },
+        {
+          "id": "TauFrobeniusReciprocity",
+          "repository": "https://github.com/TauCetiProject/TauCeti",
+          "revision": "b2350004c40546f72a9ed4f47921b94b9517174e",
+          "license": "Apache-2.0",
+          "declaration": "FDRep.indResFDRepHomEquiv",
+          "url": "https://github.com/TauCetiProject/TauCeti/blob/b2350004c40546f72a9ed4f47921b94b9517174e/TauCeti/RepresentationTheory/Induction/FiniteDimensional/Adjunction.lean#L173-L179",
+          "usage": "Import TauCeti.RepresentationTheory.Induction.FiniteDimensional.Adjunction. For a field k, group G, subgroup S of finite index, A : FDRep k S and B : FDRep k G, gives the k-linear equivalence Hom(Ind A,B) ≃ Hom(A,Res B). Use its actual orientation for Frobenius reciprocity and take trivial A to count one invariant line in each Mackey summand."
+        },
+        {
+          "id": "TauFrobeniusSchur",
+          "repository": "https://github.com/TauCetiProject/TauCeti",
+          "revision": "b2350004c40546f72a9ed4f47921b94b9517174e",
+          "license": "Apache-2.0",
+          "declaration": "TauCeti.frobeniusCharacteristic; TauCeti.frobeniusCharacteristic_spechtCharacter",
+          "url": "https://github.com/TauCetiProject/TauCeti/blob/b2350004c40546f72a9ed4f47921b94b9517174e/TauCeti/RepresentationTheory/Symmetric/FrobeniusCharacteristic.lean#L90-L102",
+          "usage": "Import TauCeti.RepresentationTheory.Symmetric.FrobeniusCharacteristic. The complex class-function equivalence and its Specht evaluation require a finite alphabet σ and n ≤ Fintype.card σ. Use at alphabet sizes at least n to identify the degree-n stable characteristic with the Schur model."
+        },
+        {
+          "id": "TauFrobeniusCycleAverage",
+          "repository": "https://github.com/TauCetiProject/TauCeti",
+          "revision": "b2350004c40546f72a9ed4f47921b94b9517174e",
+          "license": "Apache-2.0",
+          "declaration": "TauCeti.sum_characterPairing_smul_schurPoly; TauCeti.frobeniusCharacteristic_eq_sum_psumPart",
+          "url": "https://github.com/TauCetiProject/TauCeti/blob/b2350004c40546f72a9ed4f47921b94b9517174e/TauCeti/RepresentationTheory/Symmetric/FrobeniusCharacteristic.lean#L227-L258",
+          "usage": "Import TauCeti.RepresentationTheory.Symmetric.FrobeniusCharacteristic. For any finite alphabet σ and arbitrary complex class function f on Perm (Fin n), the first theorem gives the Schur sum with coefficients pairing(χ_Specht,f) as (n!)⁻¹ times the sum of f(π) p_{cycle(π)}. The second identifies this average with the characteristic equivalence when n ≤ card σ. Use the first at Fin 3, including n > 3."
+        },
+        {
+          "id": "TauCharacterHomPairing",
+          "repository": "https://github.com/TauCetiProject/TauCeti",
+          "revision": "b2350004c40546f72a9ed4f47921b94b9517174e",
+          "license": "Apache-2.0",
+          "declaration": "TauCeti.ClassFunction.characterPairing_ofFDRep_eq_finrank",
+          "url": "https://github.com/TauCetiProject/TauCeti/blob/b2350004c40546f72a9ed4f47921b94b9517174e/TauCeti/RepresentationTheory/CharacterTable/Pairing.lean#L234-L242",
+          "usage": "Import TauCeti.RepresentationTheory.CharacterTable.Pairing. With G a group with Fintype, field k, and Invertible (Nat.card G : k), the pairing of the characters of V,W : FDRep k G is the cast of finrank k (W ⟶ V). Apply to ℂ and use pairing symmetry when the intended Hom is Hom(V,W)."
+        },
+        {
+          "id": "TauCharacterPairingSymmetry",
+          "repository": "https://github.com/TauCetiProject/TauCeti",
+          "revision": "b2350004c40546f72a9ed4f47921b94b9517174e",
+          "license": "Apache-2.0",
+          "declaration": "TauCeti.ClassFunction.characterPairing_symm",
+          "url": "https://github.com/TauCetiProject/TauCeti/blob/b2350004c40546f72a9ed4f47921b94b9517174e/TauCeti/RepresentationTheory/CharacterTable/Pairing.lean#L74-L80",
+          "usage": "Import TauCeti.RepresentationTheory.CharacterTable.Pairing. For G a group with Fintype and k a semifield, the inversion-based class-function pairing is symmetric. Use with the Hom dimension theorem to obtain Hom(Specht,Foulkes) and the Young-to-Foulkes Hom in their stated orientations. For ordinary complex characters the inverse in the pairing matches complex conjugation, as follows from their finite-order eigenvalues."
+        },
+        {
+          "id": "TauOrderedColourPowerSum",
+          "repository": "https://github.com/TauCetiProject/TauCeti",
+          "revision": "b2350004c40546f72a9ed4f47921b94b9517174e",
+          "license": "Apache-2.0",
+          "declaration": "TauCeti.coeff_psumPart_partition",
+          "url": "https://github.com/TauCetiProject/TauCeti/blob/b2350004c40546f72a9ed4f47921b94b9517174e/TauCeti/RingTheory/MvPolynomial/Symmetric/PowerSum/Basic.lean#L173-L191",
+          "usage": "Import TauCeti.RingTheory.MvPolynomial.Symmetric.PowerSum.Basic. For a finite alphabet σ, finite carrier α with DecidableEq, commutative semiring R, π : Perm α and d : σ →₀ ℕ, the coefficient of its full-cycle power-sum product is the cast of the number of invariant colourings of exact ordered content d. Apply to Fin 3 and keep colours with zero fibre size."
+        },
+        {
+          "id": "TauCyclePartitionComparison",
+          "repository": "https://github.com/TauCetiProject/TauCeti",
+          "revision": "b2350004c40546f72a9ed4f47921b94b9517174e",
+          "license": "Apache-2.0",
+          "declaration": "TauCeti.psumPart_eq_psumPart_partition",
+          "url": "https://github.com/TauCetiProject/TauCeti/blob/b2350004c40546f72a9ed4f47921b94b9517174e/TauCeti/RepresentationTheory/Symmetric/PermutationModule/PowerSum.lean#L84-L89",
+          "usage": "Import TauCeti.RepresentationTheory.Symmetric.PermutationModule.PowerSum. For finite σ, CommSemiring R, ρ : n.Partition and π : Perm (Fin n) with ConjClasses.mk π = partitionEquivConjClasses n ρ, identifies the two power-sum products. Use it when translating the published cycle-type convention to the per-permutation average."
+        },
+        {
+          "id": "TauColourFibreGroup",
+          "repository": "https://github.com/TauCetiProject/TauCeti",
+          "revision": "b2350004c40546f72a9ed4f47921b94b9517174e",
+          "license": "Apache-2.0",
+          "declaration": "TauCeti.fiberSubgroup",
+          "url": "https://github.com/TauCetiProject/TauCeti/blob/b2350004c40546f72a9ed4f47921b94b9517174e/TauCeti/GroupTheory/Perm/FiberSubgroup.lean#L64-L73",
+          "usage": "Import TauCeti.GroupTheory.Perm.FiberSubgroup. For f : α → ι on arbitrary types, gives the subgroup of Perm α preserving f. For a finite ordered colouring it is the specified Young subgroup. Omit empty rows only when applying the earlier parabolic classifier, and prove that the subgroup and matrix after zero rows are reinserted give the same counts."
+        },
+        {
+          "id": "TauColourCosetCharacter",
+          "repository": "https://github.com/TauCetiProject/TauCeti",
+          "revision": "b2350004c40546f72a9ed4f47921b94b9517174e",
+          "license": "Apache-2.0",
+          "declaration": "TauCeti.card_fixedPoints_quotient_fiberSubgroup",
+          "url": "https://github.com/TauCetiProject/TauCeti/blob/b2350004c40546f72a9ed4f47921b94b9517174e/TauCeti/GroupTheory/Perm/FiberSubgroup.lean#L364-L375",
+          "usage": "Import TauCeti.GroupTheory.Perm.FiberSubgroup. For Fintype α and ι, f : α → ι and π : Perm α, the number of π-fixed points on Perm α ⧸ fiberSubgroup f equals the number of π-invariant ordered colourings with the same sizes as f. Together with the power-sum coefficient theorem this identifies the ordered Young permutation character without sorting the content."
+        },
+        {
+          "id": "TauCompleteHomogeneousCycleAverage",
+          "repository": "https://github.com/TauCetiProject/TauCeti",
+          "revision": "b2350004c40546f72a9ed4f47921b94b9517174e",
+          "license": "Apache-2.0",
+          "declaration": "TauCeti.sum_card_smul_psumPart_partition",
+          "url": "https://github.com/TauCetiProject/TauCeti/blob/b2350004c40546f72a9ed4f47921b94b9517174e/TauCeti/RingTheory/MvPolynomial/Symmetric/PowerSum/Basic.lean#L256-L266",
+          "usage": "Import TauCeti.RingTheory.MvPolynomial.Symmetric.PowerSum.Basic. For a commutative semiring R and finite carrier α, finite alphabet σ and finite set ι of colours with decidable equalities, assumes r : ι → ℕ with ∑ r = card α. The sum of full-cycle power sums weighted by the count of invariant colourings of content r is (card α)! • ∏ i, hsymm σ R (r i). Over ℚ this gives the selected library identity by grouping into cycle types. The one-colour case gives the symmetric-group cycle index for each h_d used in the Foulkes plethysm."
+        },
+        {
+          "id": "TauSchurPolynomial",
+          "repository": "https://github.com/TauCetiProject/TauCeti",
+          "revision": "b2350004c40546f72a9ed4f47921b94b9517174e",
+          "license": "Apache-2.0",
+          "declaration": "TauCeti.schurPoly; TauCeti.schurPoly_eq_zero_of_card_lt",
+          "url": "https://github.com/TauCetiProject/TauCeti/blob/b2350004c40546f72a9ed4f47921b94b9517174e/TauCeti/RingTheory/MvPolynomial/Symmetric/Schur/Basic.lean#L380-L483",
+          "usage": "Import TauCeti.RingTheory.MvPolynomial.Symmetric.Schur.Basic. Defines the Schur polynomial for a finite alphabet σ, CommSemiring R and μ : n.Partition. The vanishing theorem requires card σ < μ.parts.card. Use this to remove longer shapes at rank three and to match the low-rank zero component of the stable bialternant definition."
+        },
+        {
+          "id": "TauSchurBialternant",
+          "repository": "https://github.com/TauCetiProject/TauCeti",
+          "revision": "b2350004c40546f72a9ed4f47921b94b9517174e",
+          "license": "Apache-2.0",
+          "declaration": "TauCeti.schurPoly_mul_alternant",
+          "url": "https://github.com/TauCetiProject/TauCeti/blob/b2350004c40546f72a9ed4f47921b94b9517174e/TauCeti/RingTheory/MvPolynomial/Symmetric/Schur/Bialternant.lean#L311-L322",
+          "usage": "Import TauCeti.RingTheory.MvPolynomial.Symmetric.Schur.Bialternant. For a commutative ring R, finite alphabet σ and μ : n.Partition with (YoungDiagram.ofPartition μ).colLen 0 ≤ card σ, multiplying s_μ by the staircase alternant gives the β-number alternant, both renamed along the chosen alphabet equivalence. Over ℂ this gives the finite bialternant formula and isolates coefficients at rank three."
+        },
+        {
+          "id": "TauAlternantCoefficients",
+          "repository": "https://github.com/TauCetiProject/TauCeti",
+          "revision": "b2350004c40546f72a9ed4f47921b94b9517174e",
+          "license": "Apache-2.0",
+          "declaration": "TauCeti.coeff_alternant; TauCeti.coeff_alternant_of_injective",
+          "url": "https://github.com/TauCetiProject/TauCeti/blob/b2350004c40546f72a9ed4f47921b94b9517174e/TauCeti/RingTheory/MvPolynomial/Symmetric/Alternant.lean#L114-L145",
+          "usage": "Import TauCeti.RingTheory.MvPolynomial.Symmetric.Alternant. For a finite index with DecidableEq, a commutative ring R, and exponent function α, coefficients are the sum of signs of permutations τ with d ∘ τ = α. If α is injective, the coefficient at α ∘ τ is sign τ. Use for the β-number comparison and the six signed permutations of Fin 3."
+        },
+        {
+          "id": "TauBetaNumbers",
+          "repository": "https://github.com/TauCetiProject/TauCeti",
+          "revision": "b2350004c40546f72a9ed4f47921b94b9517174e",
+          "license": "Apache-2.0",
+          "declaration": "YoungDiagram.eq_of_betaNumber_eq; YoungDiagram.strictAnti_betaNumber",
+          "url": "https://github.com/TauCetiProject/TauCeti/blob/b2350004c40546f72a9ed4f47921b94b9517174e/TauCeti/Combinatorics/Young/BetaNumbers.lean#L99-L116",
+          "usage": "Import TauCeti.Combinatorics.Young.BetaNumbers. The β-numbers are strictly decreasing on Fin r for any diagram and r. Equality of β-numbers at every i < r determines two diagrams when both first-column lengths are at most r. Use r = 3 to identify the unique dominant exponent and isolate the coefficient."
+        },
+        {
+          "id": "OwnerOrdinaryMackey",
+          "repository": "https://github.com/Alphabeta-Math/mackey-bimodule-diagrams-lean",
+          "revision": "e365e037251b6961dd46aad7dd37066d28745dcf",
+          "license": "No repository-wide license declared at this revision. Owner-authorized pinned dependency for this project.",
+          "declaration": "OrdinaryMackeyDecomposition",
+          "url": "https://github.com/Alphabeta-Math/mackey-bimodule-diagrams-lean/blob/e365e037251b6961dd46aad7dd37066d28745dcf/Proofs/OrdinaryMackeyDecomposition.lean#L372-L433",
+          "usage": "Import Proofs.OrdinaryMackeyDecomposition at the earlier compatible environment for this declaration (Lean v4.36.0-rc2 and Mathlib 65d730f7150f21fdfa32f3e73a3f549c1f96a0e9). For arbitrary Group G and subgroups K,H, supply one representative σ(i) per element i of DoubleCoset.Quotient ↑K ↑H with DoubleCoset.mk K H (σ i) = i. Over ℂ it returns the natural induction–restriction coproduct isomorphism for L_i = K ∩ σ(i)Hσ(i)⁻¹, with conjugation to H and inclusion into K. It also returns the regular-module comparison and prescribed element formulas. Use the natural isomorphism at the finite H-input and take characters for the Alphabeta Mackey formula. This is the ordinary specialization of the owner’s generalized construction. Source has been checked at its own pin, so the current pin requires compatible artifacts or a focused port of the relevant connection."
+        },
+        {
+          "id": "OwnerOrderedParabolicMatrices",
+          "repository": "https://github.com/Alphabeta-Math/mackey-bimodule-diagrams-lean",
+          "revision": "e365e037251b6961dd46aad7dd37066d28745dcf",
+          "license": "No repository-wide license declared at this revision. Owner-authorized pinned dependency for this project.",
+          "declaration": "ParabolicDoubleCosetRepresentatives",
+          "url": "https://github.com/Alphabeta-Math/mackey-bimodule-diagrams-lean/blob/e365e037251b6961dd46aad7dd37066d28745dcf/Proofs/ParabolicDoubleCosetRepresentatives.lean#L349-L377",
+          "usage": "Import Proofs.ParabolicDoubleCosetRepresentatives at the earlier checked Mathlib 65d730f7150f21fdfa32f3e73a3f549c1f96a0e9 pin (same Lean). Requires X : Finset ℕ and two families A : Fin r → Finset ↥X and B : Fin c → Finset ↥X. Both must be nonempty blockwise, pairwise disjoint and cover ↥X. This produces an equivalence between double cosets of the two suprema of block subgroups and Nat matrices with specified margins. It gives the intersection-cardinality formula at each σ and a representative with the prescribed within-block rank offsets. Apply at (K,P), transport to the finite letter carrier and restore any zero rows. The quotient by column permutations for H is a local proof. Use the earlier verified theorem and restore compatible artifacts or port the narrow import connection before any direct native import."
+        },
+        {
+          "id": "MathlibOrbitStabilizer",
+          "repository": "https://github.com/leanprover-community/mathlib4",
+          "revision": "048fffa1dbcd080d3058fab41d8c188168595c22",
+          "license": "Apache-2.0",
+          "declaration": "MulAction.orbitEquivQuotientStabilizer",
+          "url": "https://github.com/leanprover-community/mathlib4/blob/048fffa1dbcd080d3058fab41d8c188168595c22/Mathlib/GroupTheory/GroupAction/Quotient.lean#L169-L176",
+          "usage": "Import Mathlib.GroupTheory.GroupAction.Quotient. For Group G acting on X and b : X, the orbit of b is equivalent to G ⧸ stabilizer G b. Prove transitivity on equal-block partitions and identify the standard stabilizer with the imprimitive wreath range, then transfer the coset representation along the orbit map."
+        },
+        {
+          "id": "MathlibPartitionFromParts",
+          "repository": "https://github.com/leanprover-community/mathlib4",
+          "revision": "048fffa1dbcd080d3058fab41d8c188168595c22",
+          "license": "Apache-2.0",
+          "declaration": "Nat.Partition.ofSums",
+          "url": "https://github.com/leanprover-community/mathlib4/blob/048fffa1dbcd080d3058fab41d8c188168595c22/Mathlib/Combinatorics/Enumerative/Partition/Basic.lean#L87-L95",
+          "usage": "Import Mathlib.Combinatorics.Enumerative.Partition.Basic. For n : ℕ, l : Multiset ℕ and a proof l.sum = n constructs n.Partition using its nonzero parts. For the endpoint use l = {a*b-r-2,r,2} and prove positivity, sum and order under 4 ≤ a, 4 ≤ b, 2 ≤ r and 2*r+2 ≤ a*b, so no intended part is filtered out."
+        },
+        {
+          "id": "MathlibSymmetricPolynomials",
+          "repository": "https://github.com/leanprover-community/mathlib4",
+          "revision": "048fffa1dbcd080d3058fab41d8c188168595c22",
+          "license": "Apache-2.0",
+          "declaration": "MvPolynomial.hsymm; MvPolynomial.psumPart",
+          "url": "https://github.com/leanprover-community/mathlib4/blob/048fffa1dbcd080d3058fab41d8c188168595c22/Mathlib/RingTheory/MvPolynomial/Symmetric/Defs.lean#L311-L356",
+          "usage": "Import Mathlib.RingTheory.MvPolynomial.Symmetric.Defs. For finite σ and CommSemiring R, hsymm additionally uses DecidableEq σ and is the sum over Sym σ n of the monomial of each multiset. psumPart multiplies power sums over the parts of a partition. These are the actual finite-alphabet complete homogeneous and power-sum polynomials in the characteristic and plethysm statements."
+        },
+        {
+          "id": "MathlibFractionField",
+          "repository": "https://github.com/leanprover-community/mathlib4",
+          "revision": "048fffa1dbcd080d3058fab41d8c188168595c22",
+          "license": "Apache-2.0",
+          "declaration": "IsFractionRing.injective",
+          "url": "https://github.com/leanprover-community/mathlib4/blob/048fffa1dbcd080d3058fab41d8c188168595c22/Mathlib/RingTheory/Localization/FractionRing.lean#L144-L147",
+          "usage": "Import Mathlib.RingTheory.Localization.FractionRing. For commutative rings R,K with Algebra R K and IsFractionRing R K, algebraMap R K is injective. Use R = ℚ[X], K = FractionRing (Polynomial ℚ) for the rational intermediate identities and descend the resulting equality to ℚ[X] after proving its denominators nonzero."
+        },
+        {
+          "id": "MathlibPolyCoeffSub",
+          "repository": "https://github.com/leanprover-community/mathlib4",
+          "revision": "048fffa1dbcd080d3058fab41d8c188168595c22",
+          "license": "Apache-2.0",
+          "declaration": "Polynomial.coeff_sub",
+          "url": "https://github.com/leanprover-community/mathlib4/blob/048fffa1dbcd080d3058fab41d8c188168595c22/Mathlib/Algebra/Polynomial/Basic.lean#L984-L984",
+          "usage": "Import Mathlib.Algebra.Polynomial.Basic. For a ring R, p,q : R[X] and n : ℕ, the nth coefficient of p - q is coeff p n - coeff q n. Apply over ℤ for first differences and over ℚ for the polynomial coefficient formula."
+        },
+        {
+          "id": "MathlibPolyCoeffShift",
+          "repository": "https://github.com/leanprover-community/mathlib4",
+          "revision": "048fffa1dbcd080d3058fab41d8c188168595c22",
+          "license": "Apache-2.0",
+          "declaration": "Polynomial.coeff_X_mul_zero; Polynomial.coeff_X_mul",
+          "url": "https://github.com/leanprover-community/mathlib4/blob/048fffa1dbcd080d3058fab41d8c188168595c22/Mathlib/Algebra/Polynomial/Coeff.lean#L130-L242",
+          "usage": "Import Mathlib.Algebra.Polynomial.Coeff. For a semiring R and p : R[X], the constant coefficient of X*p is 0 and the coefficient at n+1 equals coeff p n. Apply at degree zero and successors to get the first-difference coefficient and shift it back to the article’s r-2."
+        },
+        {
+          "id": "AxiomMathGaussianPolynomial",
+          "repository": "https://github.com/AxiomMath/QBinomialTrace",
+          "revision": "78101ae7e977d8c415c05bf7c3aafd548120ca8f",
+          "license": "MIT",
+          "declaration": "qbinom; qqPochhammer; qbinom_eq_zero_of_lt; qbinom_mul_qqPochhammer",
+          "url": "https://github.com/AxiomMath/QBinomialTrace/blob/78101ae7e977d8c415c05bf7c3aafd548120ca8f/QBinomialTrace/solution.lean#L53-L249",
+          "usage": "Source module QBinomialTrace.solution at its native Lean v4.36.0 and Mathlib fc4f59e577feb1a4956671bc04ac18aaaf8cd842. The selected definition is an actual ℤ[X] q-Pascal polynomial qbinom k s, zero when k < s. qqPochhammer n is the range product of 1-X^(i+1). For s ≤ k, the product theorem gives qbinom k s * (qqPochhammer s * qqPochhammer (k-s)) = qqPochhammer k. A minimal MIT source adaptation with targeted Mathlib imports and namespace only was compiled and axiom-checked under the exact child pins. Reuse that slice with its attribution and MIT notice. Rectangle enumeration and KOH are separate local proofs."
+        }
+      ],
+      "investigation": "## Source and scope\n\nI read the complete five-page Ian Xiao article at the supplied pinned PDF URL and its exact TeX companion. The downloaded PDF matched the checked-in bytes (SHA-256 7b38f2efab0161382f8aced994dd0a639fb5a567d15a95bd2bdae48a2d212b58). The downloaded TeX matched the checked-in file and the requested SHA-256 437502b83ab0999c7b9ac80d5ffcf628af3a7f32c52c09136b92ce41ede1669a. Section 1 defines the actual complex module, multiplicity and rectangle polynomials. Sections 2–5 develop the orbit and Weyl bridges, the Gaussian factorization, the marked KOH rule, the block-size-four specialization and the version-specific source correction. Preserve the author’s attribution to his generalized Mackey and parabolic constructions and his AI disclosure and responsibility statement. https://raw.githubusercontent.com/Alphabeta-Math/foulkes-parabolic-lean/a8819d7d484444e4914a0736dc3ba8b952523fb8/english/three-row-two.pdf https://github.com/Alphabeta-Math/foulkes-parabolic-lean/blob/a8819d7d484444e4914a0736dc3ba8b952523fb8/english/three-row-two.tex\n\nThe original target in Hegedüs–Madireddi arXiv:2110.01055v2 is the open uniform Specht decomposition. The proposal covers the specified intermediate family (ab−r−2,r,2) and the inventoried statements supporting it. The worldwide novelty of the family formula and count remains uncertain. I inspected the project’s supplier inventory, prior-art report, pinned literature-error ledger, environment receipt and resume route. The child package’s aggregate FoulkesThreeRow.lean is a placeholder at this checkpoint. The parent project’s earlier intake belongs to a different proof plan, with Mathlib 65d730f7150f21fdfa32f3e73a3f549c1f96a0e9. https://arxiv.org/abs/2110.01055v2 https://github.com/Alphabeta-Math/foulkes-parabolic-lean/blob/a8819d7d484444e4914a0736dc3ba8b952523fb8/docs/research/lean-supplier-inventory.json https://github.com/Alphabeta-Math/foulkes-parabolic-lean/blob/a8819d7d484444e4914a0736dc3ba8b952523fb8/docs/research/three-row-two-prior-art.json https://github.com/Alphabeta-Math/foulkes-parabolic-lean/blob/a8819d7d484444e4914a0736dc3ba8b952523fb8/docs/research/literature-error-ledger.json\n\nThe supplied portal field points to the TeX companion. I inspected the independently versioned Alphabeta Math and Physics libraries and Research Portal for matching statements. The pinned library GitHub source was available, including for items whose public-site route returned HTTP 403. The library has the classical foundations used below. I found no exact independent Alphabeta counterpart to an inventoried endpoint and no additional explicitly requested portal-only main theorem. General Mackey and ordered parabolic results support the article specializations. The source field for every article item is carried through verbatim. Each of the seven intermediate items quotes its exact library section at the published revision. https://github.com/Alphabeta-Math/alphabetamath/tree/4790dfb4c8e98c6f0239da1ed091f7530d32d465/items https://github.com/Alphabeta-Math/alphabetamath/tree/4790dfb4c8e98c6f0239da1ed091f7530d32d465/research-portal\n\n## Lean supplier investigation\n\n- **Mathlib** is the Lean community’s main library. I inspected the pinned Apache-2.0 sources for partitions, symmetric polynomials, representations, group actions, polynomial coefficients and fraction fields. The selected declarations are directly usable at Lean v4.36.0-rc2 and Mathlib 048fffa1dbcd080d3058fab41d8c188168595c22. The search found Young diagrams, partitions and symmetric-polynomial infrastructure. It found no actual Specht module, Gaussian rectangle theorem, Foulkes plethysm or KOH/marking theorem at this pin. Mathlib’s regular wreath product uses outer-group coordinates. The Foulkes subgroup requires the imprimitive position action. https://github.com/leanprover-community/mathlib4/tree/048fffa1dbcd080d3058fab41d8c188168595c22\n- **Physlib**, the Lean community’s physics-formalization library formerly hosted as HEPLean/PhysLean, was checked at ef0190f1b59a6504b8e4f7815a24fecbcce7f90c. Its GitHub tree and manifest showed no applicable declarations for this package. It is Apache-2.0 and targets Lean v4.36.0 with Mathlib fc4f59e577feb1a4956671bc04ac18aaaf8cd842. https://github.com/leanprover-community/physlib/tree/ef0190f1b59a6504b8e4f7815a24fecbcce7f90c\n- **TauCeti** is an established downstream Mathlib library with a documented public contributor and review workflow and published build artifacts. The Apache-2.0 b2350004c40546f72a9ed4f47921b94b9517174e source and cache match the exact child toolchain and Mathlib pin. The owner’s receipt binds 213 source/olean pairs and records the 15-declaration audit. I reran the selected representation, group, Schur, alternant, beta-number and characteristic checks through the shared compilation slot. I also checked the ordered-colouring coefficient and coset-fixed-point interface, the complete-homogeneous cycle average, and the fraction-field and polynomial tools. The selected compiled declarations used only standard axioms. The source includes a direct coset-character pairing theorem in TauCeti.RepresentationTheory.Induction.DoubleCosetPairing and further Mackey modules. The supplied child cache lacks their needed DoubleCoset artifacts, so they are excluded from the selected ledger. The direct compatible TauCeti characteristic and ordered-fibre declarations in the ledger are already checked. TauCeti’s source also has normalized Laurent quantum binomials. The matching cache lacks that import and the Laurent normalization would require a change of variable and shift. https://github.com/TauCetiProject/TauCeti/tree/b2350004c40546f72a9ed4f47921b94b9517174e\n- **AxiomMath/QBinomialTrace** is Axiom Math’s formalization repository accompanying its paper on fractional Gaussian binomial coefficients. The pinned MIT source defines an actual Gaussian polynomial over ℤ and proves its cleared product formula. Its native manifest is Lean v4.36.0 with Mathlib fc4f59e577feb1a4956671bc04ac18aaaf8cd842. I checked a small source adaptation consisting of the original Gaussian and Pochhammer definitions and their supporting lemmas, with a local namespace and targeted imports, at the child’s exact pins. It passed with standard axioms. The rectangle enumeration, KOH recursion and markings must be proved separately. Reusing the selected polynomial slice preserves its MIT copyright and permission notice. https://github.com/AxiomMath/QBinomialTrace/blob/78101ae7e977d8c415c05bf7c3aafd548120ca8f/LICENSE https://github.com/AxiomMath/QBinomialTrace/blob/78101ae7e977d8c415c05bf7c3aafd548120ca8f/QBinomialTrace/solution.lean#L47-L249\n- **Alphabeta’s Mackey repository** is the article author’s cited, owner-authorized proof dependency. I inspected the exact source and reran the import/axiom check at e365e037251b6961dd46aad7dd37066d28745dcf with its cached Mathlib 65d730 pin. OrdinaryMackeyDecomposition, GeneralizedMackeyDecomposition, ParabolicDoubleCosetRepresentatives and FiniteParabolicIntersectionBlocks all passed with only propext, Classical.choice and Quot.sound. Ordinary Mackey already specializes the generalized construction and supplies the exact categorical statement for the selected finite-group Mackey formula. The parabolic classifier supplies the ordered equivalence and its entries. The finite intersection theorem concerns two finite nonempty, disjoint families of Finset ℕ covering the same X and the meet of their block subgroups in Perm ℕ. It can describe the ordered intersection after transport, while the trivial-input argument uses only the existence of each full-wreath intersection. The selected owner modules are verified earlier-version evidence. Current-pin imports require compatible artifacts or the minimal source connection, with 65d730 oleans kept out of the Mathlib 048fffa environment. The parabolic classifier uses its finite block/matrix hypotheses as written. Its source and the intersection module have broad aggregate imports that should be reduced to their actual needs when porting. The repository has no declared repository-wide license at this revision. The owner supplies it as an authorized pinned dependency. https://github.com/Alphabeta-Math/mackey-bimodule-diagrams-lean/tree/e365e037251b6961dd46aad7dd37066d28745dcf\n- The searches were limited to pinned source trees and reputable GitHub repositories, using terms for Specht, Schur, Frobenius, imprimitive wreath, plethysm, Gaussian/q-binomial, O’Hara, KOH, and marking. Searches for Gaussian binomial, KOH and plethysm located no additional verified Lean KOH provider. The prior report and resume route describe independent SymmetricGroupRep sources with mismatched pins and no license in the inspected tree. The prior axiom summaries for that candidate do not establish current-pinned compatibility. The candidate is excluded. https://github.com/blake-holman/SymmetricGroupRep/tree/741182c40fc3a561ef44da4a7994dd49c665e5f0\n\nAll Lean probes went through the requested shared slot and used existing compiled dependencies. No upstream rebuild was run. Log SHA-256 values by scratch check are as follows.\n\n- Pinned supplier probes 5a9fb429cd234f3849a13ec2cb6812679e944c1501278516a63c4e8725e4d117 and b4eeb59e224ff1de4a5c8594fa967d327227164d69015ffb92209dec52a5f327.\n- Pinned polynomial and fraction-field probe dbac90319bd3e65fe0b52b7fd49496ea054fcd619aeca1a6a7bed884fad6d408.\n- Pinned Gaussian source-slice probe b80ed3216ee247e7b9962c3f5793bf5fd7d158f4a817aa36bc9dfbe95baae0f7.\n- Earlier owner-module probe 0748631f4a5454741d1e3d0c0d9f31f85ea174bd79aba8f6a37166fa3cdb4879.\n\n## Mathematical and formalization route\n\n- Define the actual Foulkes FDRep by induction of the trivial rank-one complex representation from the range of the imprimitive action of TauCeti.WreathProduct (Equiv.Perm (Fin a)) (Fin b). Transport the product letter carrier to Fin (a*b) and identify the range with the stabilizer of the standard equal-block partition. Transitivity follows by pairing the blocks, choosing letter bijections within corresponding blocks and assembling one permutation. Orbit-stabilizer and the checked induction comparison identify the actual unordered-block permutation representation. Define multiplicity as Module.finrank ℂ (TauCeti.spechtModuleℂ λ ⟶ F). Keep the Nat guards 4 ≤ a, 4 ≤ b, 2 ≤ r, and 2*r+2 ≤ a*b. Prove that the three supplied parts are positive, decreasing and sum to a*b.\n- For the Foulkes characteristic, use the coset fixed-point character and regroup the normalized average as the average of the power-sum cycle products over the actual wreath subgroup by summing over representatives and conjugates. On each outer ℓ-cycle the product of the inner permutations is a permutation of Fin a. Its m-cycles give ℓm-cycles on letters. Each prescribed inner cycle product has the same number of inner assignments, since the remaining factor is uniquely determined by its product and the other factors. Apply the symmetric group cycle-average theorem on each inner group and once on the outer group. This proves the full h_b[h_a] identity via power-sum substitution on every finite alphabet. Use the stable homogeneous degree-ab description or its compatible finite-alphabet realizations. The Frobenius linear equivalence itself requires alphabet size at least ab.\n- For the orbit bridge, take an ordered colouring with content (N−s−c,s,c) when the exponents are nonnegative. The exact power-sum coefficient and fixed-coset declarations identify that coefficient with the Young permutation character, including zero colour fibres. Use finite character pairing and Mackey/Frobenius for the actual Foulkes module. Restrict the induced trivial representation along K and evaluate the ordinary Mackey sum. For each L_i = K ∩ σ(i)Hσ(i)⁻¹, Frobenius reciprocity gives a one-dimensional invariant contribution in Ind_{L_i}^K 1. For matrices apply the owner classification to (K,P), where P is the ordered base (S_a)^b. Restrict the row index to nonempty colour fibres before applying the classifier and reinsert zero rows afterwards. For H = P ⋊ S_b, right multiplication permutes ordered columns through the top component. The kernel P preserves the columns and every column permutation lifts. Descend the ordered equivalence and identify column orbits with finite multisets of b triples of total a. For negative exponents use a signed guard giving zero.\n- For Weyl, use the all-alphabet TauCeti Schur-sum theorem on Fin 3. Its summand involves pairing(χ_Specht,χ_F), and its Hom theorem gives Hom(F,Specht) in that order. Apply the checked pairing symmetry before identifying Hom(Specht,F). Multiply by the staircase alternant, eliminate the longer shapes, and apply strict beta-number order and uniqueness. This both proves linear independence of the surviving shapes and isolates the actual Specht coefficient. Expand the six signs with finite-position index arithmetic and use signed coefficient arithmetic. The two transposed pairs of terms in the article’s numerical list are simply ordered as in NSF Proposition 4.8. The six-term identity stays equivalent to the symbolic formula in §2.\n- Use the exact ℤ-polynomial Gaussian source slice. Prove the counting normalization by padding partitions with zeros and splitting on a zero smallest part versus all parts positive. For width u−v and length v this gives G(u−1,v−1) plus q^v G(u−1,v), with empty length and zero-width bases and G(u,v)=0 for v>u. Prove the product in the fraction field by mapping the checked cleared identity and separating nonzero factors. In the weight formulas split by third-coordinate partitions of 0, 1 and 2. For the two ones use a weakly ordered pair with repetitions and check each pair contributes q^(j₁+j₂). Use ℚ(q) only for the displayed ratios and show the numerator of the q⁻¹ term has constant coefficient zero. Descend to explicit polynomial equalities and polynomial coefficient statements. The block-size-four endpoint follows directly from the two chain decompositions and the two-factor q-integer identity, with the exact integer lower and upper bounds on the pair count.\n- The KOH sources are Pak–Panova–Swanson v3, pp. 5–6, Theorem 3.1, Definition 3.2, Remark 3.3 and Proposition 3.4, and p. 9, Lemma 4.2. I read those passages in the exact version. Prove the one-step KOH polynomial identity from Theorem 3.1 as a substantive local part of KohTreeExpansion using the established Zeilberger identity proof route. Then iterate with finite dependent children and ordered labels. For a root (c,d), every child has 1 ≤ d_i ≤ d. Equality d_i=d at a nonleaf forces μ=(1^d), in which case c_i=c−2(d−1) whenever the child is allowed. Thus lexicographic (d,c) decreases, and finite choices of μ and products of finite child types prove finiteness. Require d≥2 at every internal node and d=1 exactly at leaves. Compute children’s c_i in signed arithmetic until nonnegativity is known. With b(μ)=∑_h binom(μ′_h,2), the local identity cd−∑_i c_i d_i = 4 b(μ) follows by substituting the labels and using ∑_i d_i∑_{h≤j_i} μ′_h = ∑_h (μ′_h)^2. It telescopes down the tree and proves nonnegativity, evenness and the exact exponent. The cited Proposition 3.4 is for n,k≥1. If the English endpoint is translated to include n=0, the local deficit formula forces the sole one-part root choice when d>1 and the single child has c_i=0,d_i=1. That yields the zero-width case directly. https://arxiv.org/pdf/2511.02312v3#page=5 https://arxiv.org/pdf/2511.02312v3#page=6 https://arxiv.org/pdf/2511.02312v3#page=9\n- Prove the marking identity by induction on a nonempty ordered leaf-label list using the centered product decomposition of two q-integers. At each step the previous mark gives the chain start and the next mark adds i in the required integer interval. For the two trees use the depth-first leaf order from the source, D=ab−6, t=r−2 and the proven shifts. If t−δ is negative both the contribution and mark type are empty. Otherwise 2*(t−δ)≤∑ d_i, so taking first differences counts starts and the finite marked object count is the actual multiplicity. Build a finite type of marks using the bounds from monotonicity and the terminal mark. Do not use Nat subtraction to implement signed upper bounds.\n- I inspected the exact 18 March 2020 NSF PDF, Propositions 4.5, 4.8 and 4.9, and the pinned defect ledger. The calculation is scoped to the consulted preprint. With a=b=4 and r=3, enumerating unordered quadruples of triples gives the counts (14,10,9,5,4,3) in the order M₂(3), M₁(4), M₂(2), M₀(4), M₁(2), M₀(3). This gives 1, and substitution of the printed repeated term gives 3. For the cancellation endpoint, the printed-minus-correct generating error is E(a,b)=(1−q)([a]_q−[a]_(q²)) Gaussian(a+b−2,a). The Pochhammer form is q(1−q)(q;q)_(a+b−2)/((1−q²)(q;q)_(a−2)(q;q)_(b−2)), which is symmetric. The factor (1−q) is required in the factored form, where the project’s secondary prior-art report dropped it. Prove the cancellation with this factor and retain the article’s exact attribution and comparison scope. https://par.nsf.gov/servlets/purl/10173796#page=10 https://par.nsf.gov/servlets/purl/10173796#page=12\n\nThe graph retains even the inventoried definition passages as main theorem entries, using characterization theorems and actual shared definitions. Native Step3 should review those definitions and the full English/Lean correspondence with one translator and two fresh independent GPT6.1 Sol/high reviewers per main statement and important definition. The engine owns dispatch and the continuing coordinator and Step4. English-only article acceptance and the supplier probes are separate evidence. Keep Ian Xiao’s authored input, defer Step5, and use named symbolic helper lemmas and symbolic finite intervals/filters when proving the endpoints.\n\n## Graph coverage\n\nThere are 26 original main items and seven shared library intermediates. Counts below follow prerequisite chains and stop at the next main theorem. A main result with zero new intermediates uses inventoried main results, direct Lean declarations, or local proofs as specified above.\n\n- FoulkesPermutationModule (2) — ComplexSpechtModule, TrivialInductionCosetPermutation.\n- GaussianRectangleEnumeration (0).\n- GaussianProductMultiplicity (0).\n- FoulkesFrobeniusCharacteristic (2) — CompleteHomogeneousPowerSumExpansion, FrobeniusCharacteristicMap.\n- ThirdWeightPolynomials (1) — FrobeniusCharacteristicMap.\n- MackeyDoubleCosetMultiplicity (2) — ComplexCharacterFrobeniusReciprocity, MackeyRestrictionFormula.\n- ParabolicIntersectionMatrices (0).\n- UnorderedIntersectionTripleWeights (0).\n- LowThirdWeightFormulas (0).\n- UnorderedCoordinatePairGeneratingFunction (0).\n- WeylAlternation (0).\n- SixTermWeylExpansion (0).\n- ThreeVariableSchurSpecialization (1) — StableSchurBialternant.\n- GaussianSimplification (0).\n- GaussianRationalIdentities (0).\n- KohTreeType (0).\n- KohTreeExpansion (0).\n- MarkedKohTreePairs (0).\n- PositiveCountingRule (0).\n- QIntegerProductMarkingIdentity (0).\n- BlockSizeFourPairCount (0).\n- TwoRowRectangleChainDecomposition (0).\n- QIntegerProductDecomposition (0).\n- RepeatedThirdWeightCorrection (0).\n- RepeatedWeightCounterexample (0).\n- SwapDifferenceCancellation (0)."
+    },
+    "translations": {},
+    "feedback": []
+  },
+  "answer": {
+    "type": "(n : Nat) → (shape : Nat.Partition n) →\n  let D := YoungDiagram.ofPartition shape\n  let G := Equiv.Perm (Fin D.card)\n  let T := TauCeti.YoungTableau D\n  let L := Set.Icc (1 : Nat) n\n  let inversions {A : Type} [Fintype A] [LinearOrder A] (σ : Equiv.Perm A) :=\n    Finset.univ.filter (fun p : A × A => p.1 < p.2 ∧ σ p.2 < σ p.1)\n  let M := TauCeti.permutationModule (R := Complex) (TauCeti.shapePartition D)\n  let B := G ⧸ TauCeti.youngSubgroup (TauCeti.shapePartition D)\n  letI _decCol (t : T) : DecidablePred (fun g : G => g ∈ TauCeti.YoungTableau.colSubgroup t) :=\n    Classical.decPred _\n  Σ V : FDRep Complex (Equiv.Perm (Fin n)),\n  Σ S : Subrepresentation M.ρ,\n  Σ κ : T → MonoidAlgebra Complex G,\n  Σ e : T → M.V,\n  { ι : L ≃o Fin n //\n    (∀ i : L, (ι i).val = i.val - 1) ∧\n    (∀ σ : Equiv.Perm L,\n      (inversions σ).map (ι.toEquiv.prodCongr ι.toEquiv).toEmbedding =\n        inversions (ι.toEquiv.permCongr σ)) ∧\n    (∀ σ : Equiv.Perm L,\n      Equiv.Perm.sign (ι.toEquiv.permCongr σ) =\n        (-1 : Intˣ) ^ (inversions σ).card) ∧\n    (∀ σ : G, Equiv.Perm.sign σ = (-1 : Intˣ) ^ (inversions σ).card) ∧\n    (∀ (σ : G) (t : T),\n      TauCeti.YoungTableau.tabloid (TauCeti.YoungTableau.relabel σ t) =\n        σ • TauCeti.YoungTableau.tabloid t) ∧\n    (∀ (σ : G) (b : B),\n      M.ρ σ (MonoidAlgebra.single b (1 : Complex)) =\n        MonoidAlgebra.single (σ • b) (1 : Complex)) ∧\n    (∀ t : T, κ t =\n      Finset.sum Finset.univ (fun γ : TauCeti.YoungTableau.colSubgroup t =>\n        ((Equiv.Perm.sign (γ : G) : Int) : Complex) • MonoidAlgebra.of Complex G (γ : G))) ∧\n    (∀ t : T, e t =\n      M.ρ.asAlgebraHom (κ t) (MonoidAlgebra.single (TauCeti.YoungTableau.tabloid t) 1)) ∧\n    S.toSubmodule = Submodule.span Complex (Set.range e) ∧\n    V = FDRep.of (S.toRepresentation.comp\n      (finCongr (YoungDiagram.card_ofPartition shape).symm).permCongrHom.toMonoidHom) ∧\n    (∀ t : T, TauCeti.YoungTableau.colSubgroup t ⊓ TauCeti.YoungTableau.rowSubgroup t = ⊥) ∧\n    (∀ t : T, Function.Injective (fun γ : TauCeti.YoungTableau.colSubgroup t =>\n      (γ : G) • TauCeti.YoungTableau.tabloid t)) ∧\n    (∀ t : T, (MonoidAlgebra.coeff (e t) (TauCeti.YoungTableau.tabloid t) : Complex) = 1) ∧\n    (∀ t : T, e t ≠ 0) ∧\n    (n = 0 →\n      (∀ σ : Equiv.Perm L, σ = 1) ∧\n      (∀ σ : Equiv.Perm (Fin n), σ = 1 ∧ Equiv.Perm.sign σ = 1) ∧\n      (∀ t u : T, t = u) ∧\n      (∀ t : T, TauCeti.YoungTableau.colSubgroup t = ⊥ ∧ κ t = 1 ∧\n        e t = MonoidAlgebra.single (TauCeti.YoungTableau.tabloid t) (1 : Complex)) ∧\n      Nonempty (S.toSubmodule ≃ₗ[Complex] Complex)) }",
+    "value": "fun n shape => by\n  classical\n  let D := YoungDiagram.ofPartition shape\n  let G := Equiv.Perm (Fin D.card)\n  let T := TauCeti.YoungTableau D\n  let L := Set.Icc (1 : Nat) n\n  let inversions {A : Type} [Fintype A] [LinearOrder A] (σ : Equiv.Perm A) :=\n    Finset.univ.filter (fun p : A × A => p.1 < p.2 ∧ σ p.2 < σ p.1)\n  let ι : L ≃o Fin n := {\n    toEquiv := {\n      toFun := fun i => ⟨i.val - 1, by\n        have hi : 1 ≤ i.val ∧ i.val ≤ n := i.property\n        omega⟩\n      invFun := fun j => ⟨j.val + 1, by\n        change 1 ≤ j.val + 1 ∧ j.val + 1 ≤ n\n        have hj := j.isLt\n        omega⟩\n      left_inv := fun i => Subtype.ext (by\n        change i.val - 1 + 1 = i.val\n        have hi : 1 ≤ i.val ∧ i.val ≤ n := i.property\n        omega)\n      right_inv := fun j => Fin.ext (by simp) }\n    map_rel_iff' := by\n      intro i j\n      change i.val - 1 ≤ j.val - 1 ↔ i.val ≤ j.val\n      have hi : 1 ≤ i.val ∧ i.val ≤ n := i.property\n      have hj : 1 ≤ j.val ∧ j.val ≤ n := j.property\n      omega }\n  have inversionMap (σ : Equiv.Perm L) :\n      (inversions σ).map (ι.toEquiv.prodCongr ι.toEquiv).toEmbedding =\n        inversions (ι.toEquiv.permCongr σ) := by\n    apply Finset.ext\n    intro p\n    obtain ⟨⟨i, j⟩, rfl⟩ := (ι.toEquiv.prodCongr ι.toEquiv).surjective p\n    simp [inversions, Finset.mem_map_equiv, Equiv.permCongr_apply, ι.lt_iff_lt]\n  have signInversions (m : Nat) (σ : Equiv.Perm (Fin m)) :\n      Equiv.Perm.sign σ = (-1 : Intˣ) ^ (inversions σ).card := by\n    have upperSet (i : Fin m) :\n        Finset.Ioi i = Finset.univ.filter (fun j => i < j) := by\n      ext j\n      simp\n    have signProduct :\n        Finset.prod Finset.univ (fun i : Fin m =>\n          Finset.prod (Finset.Ioi i) (fun j => if σ i < σ j then (1 : Intˣ) else -1)) =\n        Finset.prod (Finset.univ.filter (fun p : Fin m × Fin m => p.1 < p.2))\n          (fun p => if σ p.1 < σ p.2 then (1 : Intˣ) else -1) := by\n      rw [Finset.prod_filter, Fintype.prod_prod_type]\n      exact Finset.prod_congr rfl (fun i _ => by rw [upperSet i, Finset.prod_filter])\n    have signFilter :\n        (Finset.univ.filter (fun p : Fin m × Fin m => p.1 < p.2)).filter\n          (fun p => ¬ σ p.1 < σ p.2) = inversions σ := by\n      rw [Finset.filter_filter]\n      refine Finset.filter_congr (fun p _ => ?_)\n      constructor\n      · rintro ⟨hlt, hnot⟩\n        have hne : σ p.1 ≠ σ p.2 := fun h => (ne_of_lt hlt) (σ.injective h)\n        exact ⟨hlt, lt_of_le_of_ne (not_lt.mp hnot) (Ne.symm hne)⟩\n      · rintro ⟨hlt, hgt⟩\n        exact ⟨hlt, not_lt.mpr (le_of_lt hgt)⟩\n    rw [Equiv.Perm.sign_eq_prod_prod_Ioi, signProduct, Finset.prod_ite]\n    simp only [Finset.prod_const_one, Finset.prod_const, one_mul]\n    rw [signFilter]\n  let κ : T → MonoidAlgebra Complex G :=\n    TauCeti.YoungTableau.columnAntisymmetrizer (R := Complex)\n  let e := TauCeti.YoungTableau.polytabloid (R := Complex) (μ := D)\n  let S := TauCeti.spechtSubrepresentation (R := Complex) D\n  let V := TauCeti.spechtModule (R := Complex) shape\n  have eCoeff (t : T) : MonoidAlgebra.coeff (e t) (TauCeti.YoungTableau.tabloid t) = 1 :=\n    TauCeti.YoungTableau.polytabloid_coeff_tabloid (R := Complex) t\n  have eNonzero (t : T) : e t ≠ 0 :=\n    TauCeti.YoungTableau.polytabloid_ne_zero (R := Complex) t\n  refine ⟨V, S, κ, e, ι, fun _ => rfl, inversionMap, ?_,\n    signInversions D.card, TauCeti.YoungTableau.tabloid_relabel,\n    ?_, ?_, TauCeti.YoungTableau.polytabloid_def, TauCeti.spechtSubrepresentation_toSubmodule D,\n    rfl, ?_, TauCeti.YoungTableau.smul_tabloid_injective, eCoeff, eNonzero, ?_⟩\n  · intro σ\n    rw [signInversions n, ← inversionMap σ, Finset.card_map]\n  · intro σ b\n    exact Representation.ofMulAction_single σ b (1 : Complex)\n  · intro t\n    exact TauCeti.YoungTableau.columnAntisymmetrizer_def (R := Complex) t\n  · intro t\n    rw [inf_comm]\n    exact TauCeti.YoungTableau.rowSubgroup_inf_colSubgroup_eq_bot t\n  · intro hn\n    have allPerm (σ : G) : σ = 1 := by\n      apply Equiv.ext\n      intro i\n      have hc : D.card = n := YoungDiagram.card_ofPartition shape\n      have hi := i.isLt\n      omega\n    have sameTableau (t u : T) : t = u := by\n      obtain ⟨σ, hσ⟩ := TauCeti.YoungTableau.exists_relabel_eq t u\n      simpa only [allPerm σ, TauCeti.YoungTableau.relabel_one] using hσ\n    refine ⟨?_, ?_, sameTableau, ?_, ?_⟩\n    · intro σ\n      apply Equiv.ext\n      intro i\n      have hi : 1 ≤ i.val ∧ i.val ≤ n := i.property\n      omega\n    · intro σ\n      have hs : σ = 1 := by\n        apply Equiv.ext\n        intro i\n        have hi := i.isLt\n        omega\n      exact ⟨hs, by rw [hs, map_one]⟩\n    · intro t\n      have hcol : TauCeti.YoungTableau.colSubgroup t = ⊥ := by\n        apply le_antisymm _ bot_le\n        intro σ _\n        exact Subgroup.mem_bot.mpr (allPerm σ)\n      exact ⟨hcol, TauCeti.YoungTableau.columnAntisymmetrizer_eq_one (R := Complex) t hcol,\n        TauCeti.YoungTableau.polytabloid_eq_single_of_colSubgroup_eq_bot (R := Complex) t hcol⟩\n    · obtain ⟨t⟩ := TauCeti.YoungTableau.nonempty D\n      let _ : Nonempty T := ⟨t⟩\n      have hrange : Set.range e = {e t} :=\n        Set.range_eq_singleton (fun u => congrArg e (sameTableau u t))\n      apply FiniteDimensional.nonempty_linearEquiv_of_finrank_eq\n      rw [Module.finrank_self]\n      change Module.finrank Complex (Submodule.span Complex (Set.range e)) = 1\n      rw [hrange]\n      exact _root_.finrank_span_singleton (eNonzero t)",
+    "source": "portal",
+    "sourceReason": "The plan assigns the definition of the column antisymmetrizer, polytabloid and Specht module to the Alphabeta Math Library portal. The pinned English article’s Section 1 supplies the Foulkes context. The owner clarified that the multiplicity uses Hom from the actual complex Specht representation to the Foulkes module. The first component therefore uses Tau Ceti’s concrete polytabloid representation with coefficients in Complex. The pinned defect ledger concerns other statements, including the repeated-weight error in the inspected preprints. Section 5 records that the publisher PDF was inaccessible. Lean checked the definition with axioms propext, Classical.choice and Quot.sound. https://github.com/Alphabeta-Math/alphabetamath/blob/4790dfb4c8e98c6f0239da1ed091f7530d32d465/items/def-column-antisymmetrizer-polytabloid-and-specht-module.md#L33-L57 https://raw.githubusercontent.com/Alphabeta-Math/foulkes-parabolic-lean/a8819d7d484444e4914a0736dc3ba8b952523fb8/docs/research/literature-error-ledger.json https://github.com/TauCetiProject/TauCeti/blob/b2350004c40546f72a9ed4f47921b94b9517174e/TauCeti/RepresentationTheory/Symmetric/Specht/Module.lean#L300-L403 https://github.com/TauCetiProject/TauCeti/blob/b2350004c40546f72a9ed4f47921b94b9517174e/TauCeti/GroupTheory/Perm/Inversion.lean#L92-L125",
+    "artifacts": [
+      "/home/lazyinspirit/Projects/foulkes-parabolic-lean/formalization/evidence/agent-work/translator-c21697fc-6850-4c7c-94d5-8643e218a732/Check.lean",
+      "/home/lazyinspirit/Projects/foulkes-parabolic-lean/formalization/evidence/agent-work/translator-c21697fc-6850-4c7c-94d5-8643e218a732/Probe.lean",
+      "/home/lazyinspirit/Projects/foulkes-parabolic-lean/formalization/evidence/agent-work/translator-c21697fc-6850-4c7c-94d5-8643e218a732/defect-report.json",
+      "/home/lazyinspirit/Projects/foulkes-parabolic-lean/formalization/evidence/agent-work/translator-c21697fc-6850-4c7c-94d5-8643e218a732/proposal.json"
+    ]
+  }
+}

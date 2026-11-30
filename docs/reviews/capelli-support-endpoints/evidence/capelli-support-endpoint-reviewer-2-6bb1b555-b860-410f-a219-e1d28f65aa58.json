@@ -1,0 +1,89 @@
+{
+  "role": "capelli-support-endpoint-reviewer-2",
+  "context": {
+    "input": {
+      "title": "Root-string moments and all-rank branching nonvanishing",
+      "request": "Formalize ALL main and important intermediate results of Ian Xiao's four-page reviewed English note A root-string moment proof of branching nonvanishing; local TeX ../english/general-branching-overlap.tex, exact reviewed original and two independent English acceptances ../docs/reviews/general-overlap-english. This is an established PARTIAL result; the full Foulkes positive decomposition remains unresolved. At the owner's explicit ten-minute research cutoff, stop searching for a full solution and formalize strongest proved partials. Preserve actual irreducible polynomial GL_m module, positive U(m)-invariant Hermitian form, adjoint matrix units, first TWO omitted axes only, W actual Weyl operator, normalized unit highest vector, precise interlacing, signs and nonzero factorial overlap. Do not replace the endpoint by a numerical identity assuming the branching norm formula, SL2 decomposition, or unknown representation bridge. Inventory exact norm input, SU2 moment identity, finite-difference evaluation, actual Levi-highest lines and main theorem. Use existing Mathlib and TauCeti proofs faithfully, checking exact types, hypotheses and axioms. TauCeti b2350004c40546f72a9ed4f47921b94b9517174e with Mathlib048fffa1dbcd080d3058fab41d8c188168595c22 is already installed via compatible source/artifact cache; do not mix parent65d artifacts. Promising exact source modules: TauCeti.RepresentationTheory.ClassicalGroups.Branching.Canonical (actual rationalWeylRep branching, finrank_intertwiningMap_rationalWeylRep_comp_glBlockSucc, existsUnique_subrepresentation_rationalWeylRep_comp_glBlockSucc), WeylModule.ContravariantForm (positive Hermitian weylForm and star action), GelfandTsetlin, Algebra.Lie.Sl2. Source existence alone is not verified proof coverage. Inspect /home/lazyinspirit/Projects/.foulkes-cache/tauceti-b235-cache-map.jsonl for exact cached artifacts and fetch minimal matching closure instead of broad upstream rebuilds. No established explicit Mickelsson norm Lean supplier yet located; prove the actual norm bridge if needed, no axioms or conditional endpoint weakening. Existing English proof cites exact Molev math/0211289v2 factors. Own Mackey/string diagram paper explains application only; do not pretend it proves the local GT norm. Use native Steps1-4, one translator plus TWO independent fresh GPT6.1 Sol/high endpoint reviewers, other roles GPT6.2 Sol/high. Model router globally caps native workers at5 across both child packages, one compilation, two proof teams for this package. Shared helpers reused, at most5 intermediate results per main chain; ordinary proof decomposition local. Preserve strongest faithful English/Lean endpoints and readable proof. No sorry, no unproved axioms, no Foulkes solution or worldwide novelty claim. No publication/push/PR by workers; defer Step5 closeout; keep Ian Xiao authorship and actual AI disclosure. The sibling three-row-family native workflow is independent; do not alter its state or parent state. Import configuration repair: all reviewed TauCeti statement modules and checked proof supplier modules are now configured and cache-preflighted. Reuse the exact retained complete proof/support for WeylRootPowerOverlapTransfer and FiniteDimensionalSlTwoRepresentations; their old blocked reports concerned imports and must not cause re-proving. Re-submit those same candidates with normal external provenance and no obsolete configuration blocker. For the established all-rank raising theorem, missing Mickelsson/Capelli Lean infrastructure is a local formalization obligation, not an article counterexample or an assumed external axiom. Preserve the checked rank-two case, tail positivity, Levi commutator and first-lowering recurrence. Use all four native helper roles for its substantial prerequisite chain, with precise published Molev source statements and local proof structure; independent endpoints continue. The Euler fixed-plan approval rule does not apply to this project. All important new standalone helper endpoints require English–Lean fidelity reviews before final closeout.",
+      "article": "https://raw.githubusercontent.com/Alphabeta-Math/foulkes-parabolic-lean/28c7b0d0a89b0d789460d0dcf6c90b8c47be669d/english/general-branching-overlap.pdf",
+      "portal": "https://github.com/Alphabeta-Math/foulkes-parabolic-lean/blob/28c7b0d0a89b0d789460d0dcf6c90b8c47be669d/english/general-branching-overlap.tex",
+      "defectReport": "https://raw.githubusercontent.com/Alphabeta-Math/foulkes-parabolic-lean/a8819d7d484444e4914a0736dc3ba8b952523fb8/docs/research/literature-error-ledger.json",
+      "directory": "/home/lazyinspirit/Projects/foulkes-parabolic-lean/formalization-branching",
+      "github": "Alphabeta-Math/foulkes-parabolic-lean",
+      "visibility": "public",
+      "lean": "leanprover/lean4:v4.36.0-rc2",
+      "mathlib": "048fffa1dbcd080d3058fab41d8c188168595c22",
+      "moduleRoot": "FoulkesBranching",
+      "existing": true,
+      "deferCloseout": true,
+      "imports": [
+        "TauCeti.RepresentationTheory.ClassicalGroups.Differential.Basic",
+        "TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Transvection",
+        "TauCeti.RepresentationTheory.ClassicalGroups.Weight.Differential",
+        "TauCeti.RepresentationTheory.ClassicalGroups.Branching.Canonical",
+        "TauCeti.RepresentationTheory.ClassicalGroups.Branching.ContravariantForm",
+        "TauCeti.RepresentationTheory.ClassicalGroups.WeylModule.ContravariantForm",
+        "TauCeti.RepresentationTheory.ClassicalGroups.GelfandTsetlin.Basis",
+        "TauCeti.Algebra.Lie.Sl2.Classification",
+        "TauCeti.Algebra.Lie.Sl2.CompleteReducibility"
+      ]
+    },
+    "reviewScope": "Five substantial compiled support interfaces and their English statements, beyond the original article endpoint reviews. No proof-step review or native state mutation.",
+    "endpoints": [
+      "columnMinor_eq_rowMinor",
+      "move_capelli_column",
+      "cut_capelli_at_weight",
+      "capelliRight",
+      "left_capelli_normalization"
+    ],
+    "files": [
+      {
+        "file": "/home/lazyinspirit/Projects/foulkes-parabolic-lean/docs/research/branching-support/CAPELLI_SUPPORT_ENGLISH.md",
+        "sha256": "d3e3f86dee4dbec35fe2cc813b18a6e13d5c4ecccb7d7760851233b1490f21f5"
+      },
+      {
+        "file": "/home/lazyinspirit/Projects/foulkes-parabolic-lean/formalization-branching/FoulkesBranching/MolevCapelliRaiseLowerEvaluation.lean",
+        "sha256": "952804808dcee37d974d8581d24d80bbd50a8e57949a2bcd19fb05ed0b08388b"
+      }
+    ]
+  },
+  "answer": {
+    "reviews": [
+      {
+        "id": "columnMinor_eq_rowMinor",
+        "accept": true,
+        "reasons": "The compiled theorem quantifies over every natural k, arbitrary axes R,C : Fin k -> Fin (n+2), and complex u. There is no injectivity, distinctness, or k<=m requirement, so repeated entries and k=0 are included. MatrixAction is precisely a complex-linear Lie homomorphism from the full matrix Lie algebra to Module.End Complex V; the only vector-space instances are AddCommGroup V and Module Complex V, with no finite-dimensionality or nonzero-space assumption. entry is T_ab plus the diagonal scalar t Id. columnMinor alternates R(sigma(j)), fixes C(j), and multiplies the increasing List.ofFn with parameter u-j. rowMinor fixes R(j), alternates C(sigma(j)), and reverses that entire list before multiplying: the shift remains attached to its original j. These are exactly Q and Qrev. The sign is the permutation sign cast to Complex; empty list products are 1=Id. No endpoint or domain mismatch."
+      },
+      {
+        "id": "move_capelli_column",
+        "accept": true,
+        "reasons": "The compiled declaration has exactly CapelliMovedType. Expanding that definition gives every MatrixAction D, i : Fin (n+1), and complex u, with no weight or highestness hypotheses. capelli is Q on the two identity axes. movedColumn maps j<i to j, j=i to m-1, and j>i to j-1, giving exactly C^i. Its exponent n+1-i.val is m-1-i; the bounds on i prevent a natural-subtraction discrepancy. The columnMinor definition keeps u-j on the ordered slot j. The equality is an endomorphism equality with scalar sign (-1)^(m-1-i), exactly as stated. The common matrix-action and vector-space domains match, including the zero space."
+      },
+      {
+        "id": "cut_capelli_at_weight",
+        "accept": true,
+        "reasons": "The compiled declaration has exactly CapelliCutType. Its row mu : Fin (n+1) -> Int is arbitrary. LeviHighest imposes precisely T_jj v = mu_j v and T_ab v=0 for a<b<m-1, with no dominance, nonzero-vector, irreducibility, or dimension condition. atWeight is 1-(mu_i-i)=U_i. leftRow lists 0 through i, leftColumn lists 0 through i-1 followed by m-1; rightRow lists i+1 through m-1 and Fin.castSucc composed with rightLeviColumn lists i through m-2. The right length is n+1-i=m-1-i. The conclusion is the moved Q at U_i applied to v, equal to leftMinor at U_i applied to rightMinor at -mu_i applied to v. Thus the right block acts first, its slot-dependent shifts restart at -mu_i, and there is no extra cut sign. All assumptions, axes, parameters, and conclusion match, including v=0."
+      },
+      {
+        "id": "capelliRight",
+        "accept": true,
+        "reasons": "The compiled declaration has exactly CapelliRightType: arbitrary integral mu and v satisfying only LeviHighest, and every admissible i, with rightMinor at -mu_i applied to v equal to lowerer applied to v. No dominance or nonzero condition is hidden. lowerer sums over all subsets of the Levi indices strictly above i, sorts each subset increasingly, and zips rows (s_1,...,s_a,m-1) with columns (i,s_1,...,s_a). This is the literal increasing-chain root word in the English definition, in the same algebra order. It multiplies on the right by the increasing sorted complement product of shift_i-shift_j, where shift_j=T_jj-j Id. The empty subset gives T_(m-1,i), and empty complements give Id. There is no additional sign, scalar normalization, or denominator. The stated endpoint and its full domain match."
+      },
+      {
+        "id": "left_capelli_normalization",
+        "accept": false,
+        "reasons": "The conclusion CapelliLeftType matches exactly: for arbitrary integral mu and LeviHighest v, including v=0 and with no dominance assumption, leftMinor at U_i acts on lowerer v and equals (-1)^i times raiser acting on that same vector. raiser uses each subset below i in decreasing chain order, with the displayed root word and the increasing complement product of shift_i-shift_j on its RIGHT; empty chains and complements also match. There is, however, an explicit premise-scope mismatch in the English description of the named theorem. English fixes D and describes supplying (1) at the axes and parameter of L_i; the compiled hconvert requires, for the fixed n and V, a UNIFORM family for every MatrixAction Dprime, every j : Fin (n+1), and every complex u: columnMinor Dprime (leftRow j) (leftColumn j) u = rowMinor Dprime (leftRow j) (leftColumn j) u. A conversion only for the chosen D,i,U_i is not this premise. Faithful English repair: replace the conditional sentence with: Assume uniformly, for every complex-linear matrix Lie action Dprime on this V, every j in {0,...,m-2}, and every u in Complex, that Q_Dprime((0,...,j),(0,...,j-1,m-1);u)=Qrev_Dprime((0,...,j),(0,...,j-1,m-1);u). Then for every D, integral mu, Levi-highest v, and i, L_i(U_i)(Z_i v)=(-1)^i Y_i(Z_i v). Alternatively, register a pointwise corollary with the English premise, using columnMinor_eq_rowMinor to supply the existing theorem's uniform hconvert. Statement (1) already supplies the uniform premise, so this is an exact-signature mismatch, not evidence that the English normalization conclusion is false."
+      }
+    ],
+    "readingLimits": "Independent endpoint review of the five numbered English statements against the named compiled declarations and their defining dependencies only. Read MatrixAction, root, shift, entry, signC, columnMinor, rowMinor, capelli, all moved/left/right axis definitions, atWeight, leftMinor, rightMinor, lowerer, raiser, LeviHighest, and all four Capelli interface types. Imported the existing compiled FoulkesBranching.MolevCapelliRaiseLowerEvaluation artifact and successfully ran #check on the five declarations and #print on these definitions through the prescribed shared compilation-slot wrapper with Lean v4.36.0-rc2 -j1. Checked the standard multiplication/application and empty-list-product interfaces. No proof-step correctness, source authority, article endpoint, or other reviewer was consulted or assessed; no upstream rebuild was performed. Supplied sources and native state were not modified. Reuse is limited to unchanged bound English and unchanged compiled statement/definition interfaces corresponding to the source hashes below.",
+    "files": [
+      {
+        "file": "/home/lazyinspirit/Projects/foulkes-parabolic-lean/docs/research/branching-support/CAPELLI_SUPPORT_ENGLISH.md",
+        "sha256": "d3e3f86dee4dbec35fe2cc813b18a6e13d5c4ecccb7d7760851233b1490f21f5"
+      },
+      {
+        "file": "/home/lazyinspirit/Projects/foulkes-parabolic-lean/formalization-branching/FoulkesBranching/MolevCapelliRaiseLowerEvaluation.lean",
+        "sha256": "952804808dcee37d974d8581d24d80bbd50a8e57949a2bcd19fb05ed0b08388b"
+      }
+    ]
+  }
+}

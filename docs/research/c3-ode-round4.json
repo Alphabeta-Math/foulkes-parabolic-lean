@@ -1,0 +1,2461 @@
+{
+  "objective": "Complete English research toward the full uniform Foulkes multiplicity target, focusing on a general proof/counterexample for the odd-gap map L or a constructive individual parabolic coinvariant basis. No formalization or frozen project edits.",
+  "status": {
+    "full_target": "Not solved. No positive global basis for all shapes is claimed.",
+    "general_L": "Not proved or falsified. Exact highest-vector reduction, a necessary deepest-channel condition, and the full exterior-degree-one infinite family are proved below. A known extra syzygy is explicitly eliminated by the full ODE, but that does not settle all syzygies.",
+    "individual_multiplicity_route": "An explicit polynomial normal form is proved on every full-gradient-rank parabolic chart, uniformly in third weight c and in the number of colors. Global invariants are the intersection of the chart rings. A concrete pole-cancellation example shows why individually regular chart monomials do not form a global basis.",
+    "comparison_route": "A rigorous reduction of odd-gap residual positivity to generalized rational q-Catalan parity-unimodality is given. The inspected Xin-Zhong result proves its small-parameter instances, yielding all third-row-three comparison cases with smaller Foulkes parameter at most6. No full comparison conjecture or full multiplicity solution is inferred."
+  },
+  "odd_map_setup": "M=2n+1 odd, V=Sym^(M-1) C^2, r=k-2 with0<=r<=n-2, s=M-2k=2n-2r-3 odd positive, U_s=Sym^s C^2. Let omega_E,omega_F,omega_H be the adjoint copy inwedge^2V from the invariant symmetric metric, with[E,omega_F]=omega_H,[E,omega_H]=-2omega_E. Define L=omega_H wedge tensor H+2omega_E wedge tensor F+2omega_F wedge tensor E fromwedge^rV tensor U_s towedge^(r+2)V tensor U_s.",
+  "proved_highest_vector_reduction": {
+    "statement": "L has nonzero kernel iff there exists nonzero v inwedge^rV, a torus weight vector, with E^(s+1)v=0 and A_s v=0, where A_s=s omega_H wedge-2 omega_F wedge E. Such v gives a highest kernel vector f(x,y)=x^s exp(-(y/x)E)v.",
+    "proof": [
+      "The map L is SL2-equivariant. Any nonzero finite-dimensional complex SL2 kernel contains a highest-weight vector. Write it asx^s f(t), t=y/x. The total raising operator isE_V+d/dt, hence f(t)=exp(-tE_V)v. The result is a polynomial of degree at mosts exactly whenE^(s+1)v=0.",
+      "The adjoint-valued2-form isOmega(t)=omega_F-t omega_H-t^2 omega_E=exp(-tE)omega_F. Direct substitution gives Lf=2Omega wedge f_prime-s Omega_prime wedge f=exp(-tE)(s omega_H wedge v-2 omega_F wedge Ev). Thus the stated algebraic conditions are necessary and sufficient."
+    ],
+    "all_derivative_constraints": "For every j>=0, E^j A_s v=(s-2j)omega_H wedge E^jv-2omega_F wedge E^(j+1)v-2j(s-j+1)omega_E wedge E^(j-1)v, where the final term is omitted forj=0.",
+    "deepest_channel_lemma": "Any nonzero candidate necessarily hasE^s v nonzero. Indeed letj be maximal withE^jv nonzero. Ifj<s, the displayed identity atj+1 reduces to-2(j+1)(s-j)omega_E wedge E^jv=0. The2-formomega_E has rank2n onV of dimension2n+1; its wedge map is injective in degrees below n, by splitting off its radical and applying ordinary symplectic Lefschetz. This contradictsr<=n-2. Thereforej=s.",
+    "importance": "The full derivative condition is stronger than a two-form syzygy. Only the deepest Clebsch-Gordan channels can contribute a kernel. This is a structural restriction, not a rank algorithm or a complete injectivity proof."
+  },
+  "proved_degree_one_source_family": {
+    "parameters": "r=1, M odd>=7, s=M-6; in Foulkes parameters this is a=4 and oddb>=7.",
+    "statement": "The proposed mapL is injective for all these parameters.",
+    "proof": [
+      "Putl=M-1 and usev_i=x^(l-i)y^i. SinceV_l is irreducible, a highest tensor vector has initial value proportional tov_j. The deepest-channel lemma forcesj=s.",
+      "For s>=3, the coefficient ofv_0 wedge v_s wedge v_l inA_s v_s is-s*l, nonzero. It comes fromomega_H, whose(0,l) coefficient isl. Theomega_F term cannot produce this monomial: omega_F has no index0 andEv_s=s v_(s-1) has no index0.",
+      "The remaining cases=1 hasM=7,l=6. The coefficient ofv_1 wedge v_2 wedge v_4 inA_1v_1 is30, from the(2,4)omega_H term. Everyomega_F wedge Ev_1 term contains index0, so it cannot cancel it. ThereforeA_s v_s is always nonzero, ruling out all possible kernel highest vectors."
+    ],
+    "limit": "This proves an infinite family of the map itself, but its associated a=4 Foulkes comparisons are already within known full-Foulkes scope. No priority claim."
+  },
+  "extra_syzygy_eliminated_by_ODE": {
+    "description": "Starting from the exactM=11,r=3 two-form syzygy in round3, adjust itsf,g byf1=5f-omega_F wedge v8, g1=5g+omega_H wedge v8. ThenF f1=0 andomega_F g1+omega_H f1=0. Reflectv_i->v_(10-i), putw=reflection(f1),u=reflection(g1),v=-u/2. Exact identities giveEw=0,Ev=w,E^2v=0 andomega_H w+2omega_E v=0. Thus it satisfies the highest and final ODE coefficient, butA_1v=omega_H v-2omega_F w is nonzero. The full ODE eliminates this extra primitive syzygy.",
+    "exact_data": {
+      "extra_syzygy_highest_vector": [
+        {
+          "indices": [
+            0,
+            1,
+            10
+          ],
+          "numerator": -10,
+          "denominator": 1
+        },
+        {
+          "indices": [
+            0,
+            2,
+            9
+          ],
+          "numerator": 50,
+          "denominator": 1
+        },
+        {
+          "indices": [
+            0,
+            3,
+            8
+          ],
+          "numerator": -90,
+          "denominator": 1
+        },
+        {
+          "indices": [
+            0,
+            4,
+            7
+          ],
+          "numerator": 60,
+          "denominator": 1
+        },
+        {
+          "indices": [
+            1,
+            2,
+            8
+          ],
+          "numerator": -180,
+          "denominator": 1
+        },
+        {
+          "indices": [
+            1,
+            3,
+            7
+          ],
+          "numerator": 480,
+          "denominator": 1
+        },
+        {
+          "indices": [
+            1,
+            4,
+            6
+          ],
+          "numerator": -420,
+          "denominator": 1
+        },
+        {
+          "indices": [
+            2,
+            3,
+            6
+          ],
+          "numerator": -840,
+          "denominator": 1
+        },
+        {
+          "indices": [
+            2,
+            4,
+            5
+          ],
+          "numerator": 1260,
+          "denominator": 1
+        }
+      ],
+      "candidate_initial_vector": [
+        {
+          "indices": [
+            0,
+            2,
+            10
+          ],
+          "numerator": -5,
+          "denominator": 1
+        },
+        {
+          "indices": [
+            0,
+            3,
+            9
+          ],
+          "numerator": 20,
+          "denominator": 1
+        },
+        {
+          "indices": [
+            0,
+            4,
+            8
+          ],
+          "numerator": -45,
+          "denominator": 2
+        },
+        {
+          "indices": [
+            1,
+            2,
+            9
+          ],
+          "numerator": 40,
+          "denominator": 1
+        },
+        {
+          "indices": [
+            1,
+            3,
+            8
+          ],
+          "numerator": -180,
+          "denominator": 1
+        },
+        {
+          "indices": [
+            1,
+            4,
+            7
+          ],
+          "numerator": 240,
+          "denominator": 1
+        },
+        {
+          "indices": [
+            2,
+            3,
+            7
+          ],
+          "numerator": 480,
+          "denominator": 1
+        },
+        {
+          "indices": [
+            2,
+            4,
+            6
+          ],
+          "numerator": -1050,
+          "denominator": 1
+        },
+        {
+          "indices": [
+            3,
+            4,
+            5
+          ],
+          "numerator": 2520,
+          "denominator": 1
+        }
+      ],
+      "last_ODE_coefficient_zero": true,
+      "initial_ODE_obstruction": [
+        {
+          "indices": [
+            0,
+            1,
+            2,
+            9,
+            10
+          ],
+          "numerator": -3600,
+          "denominator": 1
+        },
+        {
+          "indices": [
+            0,
+            1,
+            3,
+            8,
+            10
+          ],
+          "numerator": 10800,
+          "denominator": 1
+        },
+        {
+          "indices": [
+            0,
+            1,
+            4,
+            7,
+            10
+          ],
+          "numerator": -20400,
+          "denominator": 1
+        },
+        {
+          "indices": [
+            0,
+            1,
+            4,
+            8,
+            9
+          ],
+          "numerator": 1800,
+          "denominator": 1
+        },
+        {
+          "indices": [
+            0,
+            1,
+            5,
+            6,
+            10
+          ],
+          "numerator": 25200,
+          "denominator": 1
+        },
+        {
+          "indices": [
+            0,
+            2,
+            3,
+            7,
+            10
+          ],
+          "numerator": -2400,
+          "denominator": 1
+        },
+        {
+          "indices": [
+            0,
+            2,
+            3,
+            8,
+            9
+          ],
+          "numerator": -57600,
+          "denominator": 1
+        },
+        {
+          "indices": [
+            0,
+            2,
+            4,
+            6,
+            10
+          ],
+          "numerator": 8400,
+          "denominator": 1
+        },
+        {
+          "indices": [
+            0,
+            2,
+            4,
+            7,
+            9
+          ],
+          "numerator": 94800,
+          "denominator": 1
+        },
+        {
+          "indices": [
+            0,
+            2,
+            5,
+            6,
+            9
+          ],
+          "numerator": -126000,
+          "denominator": 1
+        },
+        {
+          "indices": [
+            0,
+            3,
+            4,
+            5,
+            10
+          ],
+          "numerator": -25200,
+          "denominator": 1
+        },
+        {
+          "indices": [
+            0,
+            3,
+            4,
+            6,
+            9
+          ],
+          "numerator": 8400,
+          "denominator": 1
+        },
+        {
+          "indices": [
+            0,
+            3,
+            4,
+            7,
+            8
+          ],
+          "numerator": -205200,
+          "denominator": 1
+        },
+        {
+          "indices": [
+            0,
+            3,
+            5,
+            6,
+            8
+          ],
+          "numerator": 226800,
+          "denominator": 1
+        },
+        {
+          "indices": [
+            0,
+            4,
+            5,
+            6,
+            7
+          ],
+          "numerator": -151200,
+          "denominator": 1
+        },
+        {
+          "indices": [
+            1,
+            2,
+            3,
+            6,
+            10
+          ],
+          "numerator": -16800,
+          "denominator": 1
+        },
+        {
+          "indices": [
+            1,
+            2,
+            3,
+            7,
+            9
+          ],
+          "numerator": 105600,
+          "denominator": 1
+        },
+        {
+          "indices": [
+            1,
+            2,
+            4,
+            5,
+            10
+          ],
+          "numerator": 25200,
+          "denominator": 1
+        },
+        {
+          "indices": [
+            1,
+            2,
+            4,
+            6,
+            9
+          ],
+          "numerator": -142800,
+          "denominator": 1
+        },
+        {
+          "indices": [
+            1,
+            2,
+            4,
+            7,
+            8
+          ],
+          "numerator": -237600,
+          "denominator": 1
+        },
+        {
+          "indices": [
+            1,
+            2,
+            5,
+            6,
+            8
+          ],
+          "numerator": 453600,
+          "denominator": 1
+        },
+        {
+          "indices": [
+            1,
+            3,
+            4,
+            5,
+            9
+          ],
+          "numerator": 201600,
+          "denominator": 1
+        },
+        {
+          "indices": [
+            1,
+            3,
+            4,
+            6,
+            8
+          ],
+          "numerator": 226800,
+          "denominator": 1
+        },
+        {
+          "indices": [
+            1,
+            3,
+            5,
+            6,
+            7
+          ],
+          "numerator": -1209600,
+          "denominator": 1
+        },
+        {
+          "indices": [
+            2,
+            3,
+            4,
+            5,
+            8
+          ],
+          "numerator": -1587600,
+          "denominator": 1
+        },
+        {
+          "indices": [
+            2,
+            3,
+            4,
+            6,
+            7
+          ],
+          "numerator": 2116800,
+          "denominator": 1
+        }
+      ],
+      "conclusion": "The extra highest primitive syzygy is eliminated by the remaining full ODE coefficient; it is not a kernel vector of L.",
+      "degree_one_source_family_checks": [
+        {
+          "M": 7,
+          "s": 1,
+          "witness": [
+            1,
+            2,
+            4
+          ],
+          "coefficient": 30
+        },
+        {
+          "M": 9,
+          "s": 3,
+          "witness": [
+            0,
+            3,
+            8
+          ],
+          "coefficient": -24
+        },
+        {
+          "M": 11,
+          "s": 5,
+          "witness": [
+            0,
+            5,
+            10
+          ],
+          "coefficient": -50
+        },
+        {
+          "M": 13,
+          "s": 7,
+          "witness": [
+            0,
+            7,
+            12
+          ],
+          "coefficient": -84
+        },
+        {
+          "M": 15,
+          "s": 9,
+          "witness": [
+            0,
+            9,
+            14
+          ],
+          "coefficient": -126
+        },
+        {
+          "M": 17,
+          "s": 11,
+          "witness": [
+            0,
+            11,
+            16
+          ],
+          "coefficient": -176
+        },
+        {
+          "M": 19,
+          "s": 13,
+          "witness": [
+            0,
+            13,
+            18
+          ],
+          "coefficient": -234
+        },
+        {
+          "M": 21,
+          "s": 15,
+          "witness": [
+            0,
+            15,
+            20
+          ],
+          "coefficient": -300
+        },
+        {
+          "M": 23,
+          "s": 17,
+          "witness": [
+            0,
+            17,
+            22
+          ],
+          "coefficient": -374
+        },
+        {
+          "M": 25,
+          "s": 19,
+          "witness": [
+            0,
+            19,
+            24
+          ],
+          "coefficient": -456
+        },
+        {
+          "M": 27,
+          "s": 21,
+          "witness": [
+            0,
+            21,
+            26
+          ],
+          "coefficient": -546
+        },
+        {
+          "M": 29,
+          "s": 23,
+          "witness": [
+            0,
+            23,
+            28
+          ],
+          "coefficient": -644
+        },
+        {
+          "M": 31,
+          "s": 25,
+          "witness": [
+            0,
+            25,
+            30
+          ],
+          "coefficient": -750
+        },
+        {
+          "M": 33,
+          "s": 27,
+          "witness": [
+            0,
+            27,
+            32
+          ],
+          "coefficient": -864
+        },
+        {
+          "M": 35,
+          "s": 29,
+          "witness": [
+            0,
+            29,
+            34
+          ],
+          "coefficient": -986
+        },
+        {
+          "M": 37,
+          "s": 31,
+          "witness": [
+            0,
+            31,
+            36
+          ],
+          "coefficient": -1116
+        },
+        {
+          "M": 39,
+          "s": 33,
+          "witness": [
+            0,
+            33,
+            38
+          ],
+          "coefficient": -1254
+        },
+        {
+          "M": 41,
+          "s": 35,
+          "witness": [
+            0,
+            35,
+            40
+          ],
+          "coefficient": -1400
+        },
+        {
+          "M": 43,
+          "s": 37,
+          "witness": [
+            0,
+            37,
+            42
+          ],
+          "coefficient": -1554
+        },
+        {
+          "M": 45,
+          "s": 39,
+          "witness": [
+            0,
+            39,
+            44
+          ],
+          "coefficient": -1716
+        },
+        {
+          "M": 47,
+          "s": 41,
+          "witness": [
+            0,
+            41,
+            46
+          ],
+          "coefficient": -1886
+        },
+        {
+          "M": 49,
+          "s": 43,
+          "witness": [
+            0,
+            43,
+            48
+          ],
+          "coefficient": -2064
+        },
+        {
+          "M": 51,
+          "s": 45,
+          "witness": [
+            0,
+            45,
+            50
+          ],
+          "coefficient": -2250
+        },
+        {
+          "M": 53,
+          "s": 47,
+          "witness": [
+            0,
+            47,
+            52
+          ],
+          "coefficient": -2444
+        },
+        {
+          "M": 55,
+          "s": 49,
+          "witness": [
+            0,
+            49,
+            54
+          ],
+          "coefficient": -2646
+        },
+        {
+          "M": 57,
+          "s": 51,
+          "witness": [
+            0,
+            51,
+            56
+          ],
+          "coefficient": -2856
+        }
+      ]
+    },
+    "limit": "Only the displayed extra syzygy is resolved by this calculation. It is not a proof that every extra syzygy in all degrees is eliminated."
+  },
+  "rational_qCatalan_reduction": {
+    "definitions": "For oddd=b-a>=3 setu=a-1,v=b-1,g=gcd(u,v)=gcd(u,d), so g is odd. LetCbar_(u,v)=[g]/[u+v]*Gaussian(u+v,u). The round3 residualR satisfiesR=[d-1]*([d]/[g])*Cbar_(u,v).",
+    "prefactor_lemma": "P=[d-1]*([d]/[g]) is symmetric-unimodal of odd degree. For g=1 this is a product of ordinaryq-integers. For g>=3, write[d]/[g]=1+q^g+...+q^(d-g). Its full span d-g is at most the degree d-2 of[d-1]. On the first half of their product the moving window has not yet discarded any of these points, so its coefficients are nondecreasing; symmetry gives unimodality. Its degree2d-g-2 is odd.",
+    "product_lemma": "IfC is symmetric of even degree and parity-unimodal, andP is symmetric-unimodal of odd degree, thenPC is unimodal. ExpandP into nonnegative centeredq-strings; every string has even lengthh. For such a string,(1-q)[h]C=(1-q^h)C. On the first half, compare two same-parityC coefficients; if the higher index exceeds the center, reflect it using symmetry. The reflected index is at least2 larger than the lower index, so parity-unimodality gives nonnegativity. All shifted strings have the same center.",
+    "consequence": "Xin-Zhong Conjecture4 forCbar_(u,v) would imply every remaining odd-gap residualR is symmetric-unimodal, hence all c3 Foulkes comparisons by the round3 exact swap identity. This conjecture is NOT used as an established supplier.",
+    "proved_small_parameter_consequence": "Xin-Zhong prove Conjecture4 whenmin(u,v)<=5 (theirPropositions8/9 and preceding smaller cases). Therefore the argument proves residual positivity, and hence every third-row-three Foulkes comparison, for a<=6 and arbitraryb>=a. The a<=5 full-Foulkes comparison is already known; no priority claim is made for the a=6 c3 consequence.",
+    "source": "Xin-Zhong, On Parity Unimodality ofq-Catalan Polynomials, arXiv1912.01829v1, IntroductionConjecture4 andSection4, Propositions8/9; localq-catalan-parity.pdf.",
+    "reading_limit": "Read the exact definitions, conjectures, elementary reductions, and Section4 result/proof scopes. The long64-term numerator in one source computation was not independently recomputed. Literature agent did not locate a later general gcd-normalized proof in its bounded queries; this is not a worldwide open-status certificate."
+  },
+  "uniform_parabolic_local_normal_form": {
+    "duality": "ForE=Sym^a C^3, the dual ofV_c/(D31 V_(c-1)+D32 V_(c-1)) is the common kernel of transpose raising operators on(Sym^b E)^*. Identify this with coefficient-degreeb,depthc polynomials inR=C[z_(i,j):i,j>=0,i+j<=a], where depth(z_(i,j))=a-i-j, and D_X z_(i,j)=(i+1)z_(i+1,j), D_Y z_(i,j)=(j+1)z_(i,j+1). The contragredient sign is immaterial for common kernels.",
+    "translation_model": "LetF(X,Y)=sum z_(i,j)X^iY^j. The additivegroupC^2 acts byF(X,Y)->F(X+t,Y+s); its infinitesimal derivations areD_X,D_Y. Top-degreea coefficients are fixed.",
+    "one_chart": "SetA=z_(a,0),B=z_(a-1,1),C=z_(a-2,2),u=z_(a-1,0),v=z_(a-2,1),Delta=2aAC-(a-1)B^2. OnDelta nonzero set t=(Bv-2Cu)/Delta,s=((a-1)Bu-aAv)/Delta and normalizeW(X,Y)=F(X+t,Y+s). The normalizedu,v coefficients vanish.",
+    "normal_form_theorem": "R[Delta^-1]^(C^2) is a polynomial ring over the top-coefficient ring withDelta inverted, with generators all normalized coefficientsw_(i,j) except the top coefficients and the twou,v coordinates. The full localizedring is that invariant ring[t,s].",
+    "complete_proof": [
+      "Under an original translation(xi,eta), the top matrix stays fixed and(u,v) changes by[[aA,B],[(a-1)B,2C]]*(xi,eta). Thus the normalizing parameters change by(t,s)->(t-xi,s-eta), andW stays fixed.",
+      "Conversely, start with arbitrary top coefficients, arbitrary remaining normalized coefficientsw, set normalizedu=v=0, and arbitraryt,s. TranslateW back by(-t,-s) to reconstructF. SinceDelta is invertible, these two procedures are inverse polynomial transformations over the localizedtop ring. Hence the claimed generators are algebraically independent and the group acts only by translations on the freet,s variables. In characteristic0 its invariants are exactly thepolynomials independent oft,s."
+    ],
+    "depth_bound": "A normalizedcoefficient atdepthk has denominator atmostDelta^k, because translating it uses atmostk powers oft,s. It has coefficientdegree1 anddepthk. Hence a homogeneous polynomialP(top,w) ofdepthc has denominator atmostDelta^c.",
+    "global_restriction_statement": "Every global invariant restricts onthe linear sliceu=v=0 to an ordinary polynomialP(top,w), with noDelta^-1 coefficients, and equalsP(top,w(F)) onthe dense chart. Conversely suchP gives a global invariant exactly when its denominator cancels. Thus the chart theorem is not by itself a positive global basis.",
+    "all_binary_charts": "Write topF_a=sum_(p=0..a) A_p X^(a-p)Y^p. Thedepth-one rowp transforms by((a-p)A_p,(p+1)A_(p+1))*(t,s). Each nonzero2x2minor gives an analogous chart by killing its selectedtwo coefficients. The common rank-drop locus is precisely purea-th powers oflinear forms (includingzero), because linear dependence ofthe two partial derivatives saysF_a is independent ofone linear direction. Its cone dimension2 in thetop space ofdimensiona+1 gives codimensiona-1>=3 for a>=4.",
+    "intersection_theorem": "The global invariant ring is the intersection, insideFrac(R), ofthe explicit invariantpolynomial chart rings. Proof: a rationalfunction belonging to everychart ring belongs to eachR[minor^-1]. In theUFD R, any irreducible denominatorfactor would divide everyminor, contradicting the codimensionatleast2 commonzero locus. Therefore the functionis polynomial. Its derivations vanish onthe dense charts and hence everywhere. The reverse inclusion is immediate.",
+    "higher_colors": "For d variables and translationsC^d, the same theorem holds on any full-gradient-rank chart: choose adxdminor ofthe coefficientmatrix ofthegradient ofthe top homogeneousdegreea part, translate to kill those selecteddepth-one coefficients, and use all remaining normalizedcoefficients as polynomial invariant coordinates. The failure locus consists oftop forms depending onatmostd-1 variables. Its codimensionis at leastbinomial(a+d-2,d-1)-d+1, which isatleast2 for a>=4,d>=2. Thus the same ambient-UFD intersection argument applies. This gives uniform chart descriptions for the standardGL_(d+1) parabolic nilradical.",
+    "missing_global_straightening": "An explicit standard-monomialbasis ofthe intersection, compatible with theLevi group, is still needed. Checking polynomial denominator cancellation is not being offered as the requested positive multiplicity rule. Chart transition functionsare explicit translations but contain nonlinear lower-depth terms; no acyclicity or global splitting is assumed.",
+    "pole_cancellation_counterexample": {
+      "a": 4,
+      "Delta": "8AC-3B^2",
+      "I2": "Delta*u2+(-4C^2+9BD)*u+(2BC-12AD)*v",
+      "normalized_w2": "I2/Delta",
+      "regular_combination": "8AC*w2-3B^2*w2=I2",
+      "pole_witness": {
+        "A": 3,
+        "B": 4,
+        "C": 2,
+        "D": 0,
+        "u": 1,
+        "v": 0,
+        "u2": 0,
+        "Delta": 0,
+        "I2": -16
+      },
+      "conclusion": "Each monomial AC*w2 and B^2*w2 has a pole onDelta=0, but their displayed linear combination is a global polynomial invariant. Selecting individually pole-free local monomials is not a global basis construction."
+    },
+    "novelty_limit": "This is an explicit moving-frame/locally-nilpotent-derivation construction. It is not claimed globally new; no prior-art certificate for the packaged chart theorem was attempted."
+  },
+  "derived_Hermite_source_connection": {
+    "source": "Raicu-Sam-Weyman-Yang, Powers of binary forms and derived Hermite reciprocity, arXiv2602.15175v2, Section1 equations1.2/1.6 andSection3.2 equation3.4; supplieddownloaddatedSeptember1,2026.",
+    "exact_connection": "For theirb=2,d=2n, theirskew sheafmapSym^(2n)U O_P2(-1)->Sym^(2n)U is the first transvectant with a varyingbinaryquadratic. After using the invariantmetric it is exactly theadjoint-valued2-form triple above. Its kernelO(-n-1) andcokernelO(n) express theconstant-corank geometry. This can also bechecked directly: a nonzeroquadratic is eitherSL2-equivalent toxy (semisimpleoperator, one-dimensionalzero-weight kernel) ortox^2 (regularnilpotentoperator, one-dimensionalkernel); thekernelvector is itsnth power.",
+    "reading": "Read introduction andSections3.1-3.2 throughTheorem3.5 andthe associated symmetric/exterior-power complex formulas, PDFpp1-10. No complete audit ofthepaper.",
+    "limit": "Theirb=2 derivedself-duality reduces to theoriginalskewmap. No exact theorem connecting thosehighercomplexes to oursame-auxiliary-degree first-transvectantL was established. Constantcorank orfibrewisewedge injectiondoes not imply thedesiredL injection."
+  },
+  "computations": {
+    "ODE_obstruction": {
+      "extra_syzygy_highest_vector": [
+        {
+          "indices": [
+            0,
+            1,
+            10
+          ],
+          "numerator": -10,
+          "denominator": 1
+        },
+        {
+          "indices": [
+            0,
+            2,
+            9
+          ],
+          "numerator": 50,
+          "denominator": 1
+        },
+        {
+          "indices": [
+            0,
+            3,
+            8
+          ],
+          "numerator": -90,
+          "denominator": 1
+        },
+        {
+          "indices": [
+            0,
+            4,
+            7
+          ],
+          "numerator": 60,
+          "denominator": 1
+        },
+        {
+          "indices": [
+            1,
+            2,
+            8
+          ],
+          "numerator": -180,
+          "denominator": 1
+        },
+        {
+          "indices": [
+            1,
+            3,
+            7
+          ],
+          "numerator": 480,
+          "denominator": 1
+        },
+        {
+          "indices": [
+            1,
+            4,
+            6
+          ],
+          "numerator": -420,
+          "denominator": 1
+        },
+        {
+          "indices": [
+            2,
+            3,
+            6
+          ],
+          "numerator": -840,
+          "denominator": 1
+        },
+        {
+          "indices": [
+            2,
+            4,
+            5
+          ],
+          "numerator": 1260,
+          "denominator": 1
+        }
+      ],
+      "candidate_initial_vector": [
+        {
+          "indices": [
+            0,
+            2,
+            10
+          ],
+          "numerator": -5,
+          "denominator": 1
+        },
+        {
+          "indices": [
+            0,
+            3,
+            9
+          ],
+          "numerator": 20,
+          "denominator": 1
+        },
+        {
+          "indices": [
+            0,
+            4,
+            8
+          ],
+          "numerator": -45,
+          "denominator": 2
+        },
+        {
+          "indices": [
+            1,
+            2,
+            9
+          ],
+          "numerator": 40,
+          "denominator": 1
+        },
+        {
+          "indices": [
+            1,
+            3,
+            8
+          ],
+          "numerator": -180,
+          "denominator": 1
+        },
+        {
+          "indices": [
+            1,
+            4,
+            7
+          ],
+          "numerator": 240,
+          "denominator": 1
+        },
+        {
+          "indices": [
+            2,
+            3,
+            7
+          ],
+          "numerator": 480,
+          "denominator": 1
+        },
+        {
+          "indices": [
+            2,
+            4,
+            6
+          ],
+          "numerator": -1050,
+          "denominator": 1
+        },
+        {
+          "indices": [
+            3,
+            4,
+            5
+          ],
+          "numerator": 2520,
+          "denominator": 1
+        }
+      ],
+      "last_ODE_coefficient_zero": true,
+      "initial_ODE_obstruction": [
+        {
+          "indices": [
+            0,
+            1,
+            2,
+            9,
+            10
+          ],
+          "numerator": -3600,
+          "denominator": 1
+        },
+        {
+          "indices": [
+            0,
+            1,
+            3,
+            8,
+            10
+          ],
+          "numerator": 10800,
+          "denominator": 1
+        },
+        {
+          "indices": [
+            0,
+            1,
+            4,
+            7,
+            10
+          ],
+          "numerator": -20400,
+          "denominator": 1
+        },
+        {
+          "indices": [
+            0,
+            1,
+            4,
+            8,
+            9
+          ],
+          "numerator": 1800,
+          "denominator": 1
+        },
+        {
+          "indices": [
+            0,
+            1,
+            5,
+            6,
+            10
+          ],
+          "numerator": 25200,
+          "denominator": 1
+        },
+        {
+          "indices": [
+            0,
+            2,
+            3,
+            7,
+            10
+          ],
+          "numerator": -2400,
+          "denominator": 1
+        },
+        {
+          "indices": [
+            0,
+            2,
+            3,
+            8,
+            9
+          ],
+          "numerator": -57600,
+          "denominator": 1
+        },
+        {
+          "indices": [
+            0,
+            2,
+            4,
+            6,
+            10
+          ],
+          "numerator": 8400,
+          "denominator": 1
+        },
+        {
+          "indices": [
+            0,
+            2,
+            4,
+            7,
+            9
+          ],
+          "numerator": 94800,
+          "denominator": 1
+        },
+        {
+          "indices": [
+            0,
+            2,
+            5,
+            6,
+            9
+          ],
+          "numerator": -126000,
+          "denominator": 1
+        },
+        {
+          "indices": [
+            0,
+            3,
+            4,
+            5,
+            10
+          ],
+          "numerator": -25200,
+          "denominator": 1
+        },
+        {
+          "indices": [
+            0,
+            3,
+            4,
+            6,
+            9
+          ],
+          "numerator": 8400,
+          "denominator": 1
+        },
+        {
+          "indices": [
+            0,
+            3,
+            4,
+            7,
+            8
+          ],
+          "numerator": -205200,
+          "denominator": 1
+        },
+        {
+          "indices": [
+            0,
+            3,
+            5,
+            6,
+            8
+          ],
+          "numerator": 226800,
+          "denominator": 1
+        },
+        {
+          "indices": [
+            0,
+            4,
+            5,
+            6,
+            7
+          ],
+          "numerator": -151200,
+          "denominator": 1
+        },
+        {
+          "indices": [
+            1,
+            2,
+            3,
+            6,
+            10
+          ],
+          "numerator": -16800,
+          "denominator": 1
+        },
+        {
+          "indices": [
+            1,
+            2,
+            3,
+            7,
+            9
+          ],
+          "numerator": 105600,
+          "denominator": 1
+        },
+        {
+          "indices": [
+            1,
+            2,
+            4,
+            5,
+            10
+          ],
+          "numerator": 25200,
+          "denominator": 1
+        },
+        {
+          "indices": [
+            1,
+            2,
+            4,
+            6,
+            9
+          ],
+          "numerator": -142800,
+          "denominator": 1
+        },
+        {
+          "indices": [
+            1,
+            2,
+            4,
+            7,
+            8
+          ],
+          "numerator": -237600,
+          "denominator": 1
+        },
+        {
+          "indices": [
+            1,
+            2,
+            5,
+            6,
+            8
+          ],
+          "numerator": 453600,
+          "denominator": 1
+        },
+        {
+          "indices": [
+            1,
+            3,
+            4,
+            5,
+            9
+          ],
+          "numerator": 201600,
+          "denominator": 1
+        },
+        {
+          "indices": [
+            1,
+            3,
+            4,
+            6,
+            8
+          ],
+          "numerator": 226800,
+          "denominator": 1
+        },
+        {
+          "indices": [
+            1,
+            3,
+            5,
+            6,
+            7
+          ],
+          "numerator": -1209600,
+          "denominator": 1
+        },
+        {
+          "indices": [
+            2,
+            3,
+            4,
+            5,
+            8
+          ],
+          "numerator": -1587600,
+          "denominator": 1
+        },
+        {
+          "indices": [
+            2,
+            3,
+            4,
+            6,
+            7
+          ],
+          "numerator": 2116800,
+          "denominator": 1
+        }
+      ],
+      "conclusion": "The extra highest primitive syzygy is eliminated by the remaining full ODE coefficient; it is not a kernel vector of L.",
+      "degree_one_source_family_checks": [
+        {
+          "M": 7,
+          "s": 1,
+          "witness": [
+            1,
+            2,
+            4
+          ],
+          "coefficient": 30
+        },
+        {
+          "M": 9,
+          "s": 3,
+          "witness": [
+            0,
+            3,
+            8
+          ],
+          "coefficient": -24
+        },
+        {
+          "M": 11,
+          "s": 5,
+          "witness": [
+            0,
+            5,
+            10
+          ],
+          "coefficient": -50
+        },
+        {
+          "M": 13,
+          "s": 7,
+          "witness": [
+            0,
+            7,
+            12
+          ],
+          "coefficient": -84
+        },
+        {
+          "M": 15,
+          "s": 9,
+          "witness": [
+            0,
+            9,
+            14
+          ],
+          "coefficient": -126
+        },
+        {
+          "M": 17,
+          "s": 11,
+          "witness": [
+            0,
+            11,
+            16
+          ],
+          "coefficient": -176
+        },
+        {
+          "M": 19,
+          "s": 13,
+          "witness": [
+            0,
+            13,
+            18
+          ],
+          "coefficient": -234
+        },
+        {
+          "M": 21,
+          "s": 15,
+          "witness": [
+            0,
+            15,
+            20
+          ],
+          "coefficient": -300
+        },
+        {
+          "M": 23,
+          "s": 17,
+          "witness": [
+            0,
+            17,
+            22
+          ],
+          "coefficient": -374
+        },
+        {
+          "M": 25,
+          "s": 19,
+          "witness": [
+            0,
+            19,
+            24
+          ],
+          "coefficient": -456
+        },
+        {
+          "M": 27,
+          "s": 21,
+          "witness": [
+            0,
+            21,
+            26
+          ],
+          "coefficient": -546
+        },
+        {
+          "M": 29,
+          "s": 23,
+          "witness": [
+            0,
+            23,
+            28
+          ],
+          "coefficient": -644
+        },
+        {
+          "M": 31,
+          "s": 25,
+          "witness": [
+            0,
+            25,
+            30
+          ],
+          "coefficient": -750
+        },
+        {
+          "M": 33,
+          "s": 27,
+          "witness": [
+            0,
+            27,
+            32
+          ],
+          "coefficient": -864
+        },
+        {
+          "M": 35,
+          "s": 29,
+          "witness": [
+            0,
+            29,
+            34
+          ],
+          "coefficient": -986
+        },
+        {
+          "M": 37,
+          "s": 31,
+          "witness": [
+            0,
+            31,
+            36
+          ],
+          "coefficient": -1116
+        },
+        {
+          "M": 39,
+          "s": 33,
+          "witness": [
+            0,
+            33,
+            38
+          ],
+          "coefficient": -1254
+        },
+        {
+          "M": 41,
+          "s": 35,
+          "witness": [
+            0,
+            35,
+            40
+          ],
+          "coefficient": -1400
+        },
+        {
+          "M": 43,
+          "s": 37,
+          "witness": [
+            0,
+            37,
+            42
+          ],
+          "coefficient": -1554
+        },
+        {
+          "M": 45,
+          "s": 39,
+          "witness": [
+            0,
+            39,
+            44
+          ],
+          "coefficient": -1716
+        },
+        {
+          "M": 47,
+          "s": 41,
+          "witness": [
+            0,
+            41,
+            46
+          ],
+          "coefficient": -1886
+        },
+        {
+          "M": 49,
+          "s": 43,
+          "witness": [
+            0,
+            43,
+            48
+          ],
+          "coefficient": -2064
+        },
+        {
+          "M": 51,
+          "s": 45,
+          "witness": [
+            0,
+            45,
+            50
+          ],
+          "coefficient": -2250
+        },
+        {
+          "M": 53,
+          "s": 47,
+          "witness": [
+            0,
+            47,
+            52
+          ],
+          "coefficient": -2444
+        },
+        {
+          "M": 55,
+          "s": 49,
+          "witness": [
+            0,
+            49,
+            54
+          ],
+          "coefficient": -2646
+        },
+        {
+          "M": 57,
+          "s": 51,
+          "witness": [
+            0,
+            51,
+            56
+          ],
+          "coefficient": -2856
+        }
+      ]
+    },
+    "local_normal_forms": {
+      "cases": [
+        {
+          "a": 4,
+          "sample": 0,
+          "translation_invariance": true,
+          "inverse_reconstruction": true,
+          "coefficient_degree_scaling": true,
+          "depth_scaling": true
+        },
+        {
+          "a": 4,
+          "sample": 1,
+          "translation_invariance": true,
+          "inverse_reconstruction": true,
+          "coefficient_degree_scaling": true,
+          "depth_scaling": true
+        },
+        {
+          "a": 4,
+          "sample": 2,
+          "translation_invariance": true,
+          "inverse_reconstruction": true,
+          "coefficient_degree_scaling": true,
+          "depth_scaling": true
+        },
+        {
+          "a": 4,
+          "sample": 3,
+          "translation_invariance": true,
+          "inverse_reconstruction": true,
+          "coefficient_degree_scaling": true,
+          "depth_scaling": true
+        },
+        {
+          "a": 4,
+          "sample": 4,
+          "translation_invariance": true,
+          "inverse_reconstruction": true,
+          "coefficient_degree_scaling": true,
+          "depth_scaling": true
+        },
+        {
+          "a": 4,
+          "sample": 5,
+          "translation_invariance": true,
+          "inverse_reconstruction": true,
+          "coefficient_degree_scaling": true,
+          "depth_scaling": true
+        },
+        {
+          "a": 4,
+          "sample": 6,
+          "translation_invariance": true,
+          "inverse_reconstruction": true,
+          "coefficient_degree_scaling": true,
+          "depth_scaling": true
+        },
+        {
+          "a": 4,
+          "sample": 7,
+          "translation_invariance": true,
+          "inverse_reconstruction": true,
+          "coefficient_degree_scaling": true,
+          "depth_scaling": true
+        },
+        {
+          "a": 4,
+          "sample": 8,
+          "translation_invariance": true,
+          "inverse_reconstruction": true,
+          "coefficient_degree_scaling": true,
+          "depth_scaling": true
+        },
+        {
+          "a": 4,
+          "sample": 9,
+          "translation_invariance": true,
+          "inverse_reconstruction": true,
+          "coefficient_degree_scaling": true,
+          "depth_scaling": true
+        },
+        {
+          "a": 5,
+          "sample": 0,
+          "translation_invariance": true,
+          "inverse_reconstruction": true,
+          "coefficient_degree_scaling": true,
+          "depth_scaling": true
+        },
+        {
+          "a": 5,
+          "sample": 1,
+          "translation_invariance": true,
+          "inverse_reconstruction": true,
+          "coefficient_degree_scaling": true,
+          "depth_scaling": true
+        },
+        {
+          "a": 5,
+          "sample": 2,
+          "translation_invariance": true,
+          "inverse_reconstruction": true,
+          "coefficient_degree_scaling": true,
+          "depth_scaling": true
+        },
+        {
+          "a": 5,
+          "sample": 3,
+          "translation_invariance": true,
+          "inverse_reconstruction": true,
+          "coefficient_degree_scaling": true,
+          "depth_scaling": true
+        },
+        {
+          "a": 5,
+          "sample": 4,
+          "translation_invariance": true,
+          "inverse_reconstruction": true,
+          "coefficient_degree_scaling": true,
+          "depth_scaling": true
+        },
+        {
+          "a": 5,
+          "sample": 5,
+          "translation_invariance": true,
+          "inverse_reconstruction": true,
+          "coefficient_degree_scaling": true,
+          "depth_scaling": true
+        },
+        {
+          "a": 5,
+          "sample": 6,
+          "translation_invariance": true,
+          "inverse_reconstruction": true,
+          "coefficient_degree_scaling": true,
+          "depth_scaling": true
+        },
+        {
+          "a": 5,
+          "sample": 7,
+          "translation_invariance": true,
+          "inverse_reconstruction": true,
+          "coefficient_degree_scaling": true,
+          "depth_scaling": true
+        },
+        {
+          "a": 5,
+          "sample": 8,
+          "translation_invariance": true,
+          "inverse_reconstruction": true,
+          "coefficient_degree_scaling": true,
+          "depth_scaling": true
+        },
+        {
+          "a": 5,
+          "sample": 9,
+          "translation_invariance": true,
+          "inverse_reconstruction": true,
+          "coefficient_degree_scaling": true,
+          "depth_scaling": true
+        },
+        {
+          "a": 6,
+          "sample": 0,
+          "translation_invariance": true,
+          "inverse_reconstruction": true,
+          "coefficient_degree_scaling": true,
+          "depth_scaling": true
+        },
+        {
+          "a": 6,
+          "sample": 1,
+          "translation_invariance": true,
+          "inverse_reconstruction": true,
+          "coefficient_degree_scaling": true,
+          "depth_scaling": true
+        },
+        {
+          "a": 6,
+          "sample": 2,
+          "translation_invariance": true,
+          "inverse_reconstruction": true,
+          "coefficient_degree_scaling": true,
+          "depth_scaling": true
+        },
+        {
+          "a": 6,
+          "sample": 3,
+          "translation_invariance": true,
+          "inverse_reconstruction": true,
+          "coefficient_degree_scaling": true,
+          "depth_scaling": true
+        },
+        {
+          "a": 6,
+          "sample": 4,
+          "translation_invariance": true,
+          "inverse_reconstruction": true,
+          "coefficient_degree_scaling": true,
+          "depth_scaling": true
+        },
+        {
+          "a": 6,
+          "sample": 5,
+          "translation_invariance": true,
+          "inverse_reconstruction": true,
+          "coefficient_degree_scaling": true,
+          "depth_scaling": true
+        },
+        {
+          "a": 6,
+          "sample": 6,
+          "translation_invariance": true,
+          "inverse_reconstruction": true,
+          "coefficient_degree_scaling": true,
+          "depth_scaling": true
+        },
+        {
+          "a": 6,
+          "sample": 7,
+          "translation_invariance": true,
+          "inverse_reconstruction": true,
+          "coefficient_degree_scaling": true,
+          "depth_scaling": true
+        },
+        {
+          "a": 6,
+          "sample": 8,
+          "translation_invariance": true,
+          "inverse_reconstruction": true,
+          "coefficient_degree_scaling": true,
+          "depth_scaling": true
+        },
+        {
+          "a": 6,
+          "sample": 9,
+          "translation_invariance": true,
+          "inverse_reconstruction": true,
+          "coefficient_degree_scaling": true,
+          "depth_scaling": true
+        },
+        {
+          "a": 7,
+          "sample": 0,
+          "translation_invariance": true,
+          "inverse_reconstruction": true,
+          "coefficient_degree_scaling": true,
+          "depth_scaling": true
+        },
+        {
+          "a": 7,
+          "sample": 1,
+          "translation_invariance": true,
+          "inverse_reconstruction": true,
+          "coefficient_degree_scaling": true,
+          "depth_scaling": true
+        },
+        {
+          "a": 7,
+          "sample": 2,
+          "translation_invariance": true,
+          "inverse_reconstruction": true,
+          "coefficient_degree_scaling": true,
+          "depth_scaling": true
+        },
+        {
+          "a": 7,
+          "sample": 3,
+          "translation_invariance": true,
+          "inverse_reconstruction": true,
+          "coefficient_degree_scaling": true,
+          "depth_scaling": true
+        },
+        {
+          "a": 7,
+          "sample": 4,
+          "translation_invariance": true,
+          "inverse_reconstruction": true,
+          "coefficient_degree_scaling": true,
+          "depth_scaling": true
+        },
+        {
+          "a": 7,
+          "sample": 5,
+          "translation_invariance": true,
+          "inverse_reconstruction": true,
+          "coefficient_degree_scaling": true,
+          "depth_scaling": true
+        },
+        {
+          "a": 7,
+          "sample": 6,
+          "translation_invariance": true,
+          "inverse_reconstruction": true,
+          "coefficient_degree_scaling": true,
+          "depth_scaling": true
+        },
+        {
+          "a": 7,
+          "sample": 7,
+          "translation_invariance": true,
+          "inverse_reconstruction": true,
+          "coefficient_degree_scaling": true,
+          "depth_scaling": true
+        },
+        {
+          "a": 7,
+          "sample": 8,
+          "translation_invariance": true,
+          "inverse_reconstruction": true,
+          "coefficient_degree_scaling": true,
+          "depth_scaling": true
+        },
+        {
+          "a": 7,
+          "sample": 9,
+          "translation_invariance": true,
+          "inverse_reconstruction": true,
+          "coefficient_degree_scaling": true,
+          "depth_scaling": true
+        },
+        {
+          "a": 8,
+          "sample": 0,
+          "translation_invariance": true,
+          "inverse_reconstruction": true,
+          "coefficient_degree_scaling": true,
+          "depth_scaling": true
+        },
+        {
+          "a": 8,
+          "sample": 1,
+          "translation_invariance": true,
+          "inverse_reconstruction": true,
+          "coefficient_degree_scaling": true,
+          "depth_scaling": true
+        },
+        {
+          "a": 8,
+          "sample": 2,
+          "translation_invariance": true,
+          "inverse_reconstruction": true,
+          "coefficient_degree_scaling": true,
+          "depth_scaling": true
+        },
+        {
+          "a": 8,
+          "sample": 3,
+          "translation_invariance": true,
+          "inverse_reconstruction": true,
+          "coefficient_degree_scaling": true,
+          "depth_scaling": true
+        },
+        {
+          "a": 8,
+          "sample": 4,
+          "translation_invariance": true,
+          "inverse_reconstruction": true,
+          "coefficient_degree_scaling": true,
+          "depth_scaling": true
+        },
+        {
+          "a": 8,
+          "sample": 5,
+          "translation_invariance": true,
+          "inverse_reconstruction": true,
+          "coefficient_degree_scaling": true,
+          "depth_scaling": true
+        },
+        {
+          "a": 8,
+          "sample": 6,
+          "translation_invariance": true,
+          "inverse_reconstruction": true,
+          "coefficient_degree_scaling": true,
+          "depth_scaling": true
+        },
+        {
+          "a": 8,
+          "sample": 7,
+          "translation_invariance": true,
+          "inverse_reconstruction": true,
+          "coefficient_degree_scaling": true,
+          "depth_scaling": true
+        },
+        {
+          "a": 8,
+          "sample": 8,
+          "translation_invariance": true,
+          "inverse_reconstruction": true,
+          "coefficient_degree_scaling": true,
+          "depth_scaling": true
+        },
+        {
+          "a": 8,
+          "sample": 9,
+          "translation_invariance": true,
+          "inverse_reconstruction": true,
+          "coefficient_degree_scaling": true,
+          "depth_scaling": true
+        }
+      ],
+      "total_cases": 50,
+      "all_passed": true,
+      "pole_cancellation_counterexample": {
+        "a": 4,
+        "Delta": "8AC-3B^2",
+        "I2": "Delta*u2+(-4C^2+9BD)*u+(2BC-12AD)*v",
+        "normalized_w2": "I2/Delta",
+        "regular_combination": "8AC*w2-3B^2*w2=I2",
+        "pole_witness": {
+          "A": 3,
+          "B": 4,
+          "C": 2,
+          "D": 0,
+          "u": 1,
+          "v": 0,
+          "u2": 0,
+          "Delta": 0,
+          "I2": -16
+        },
+        "conclusion": "Each monomial AC*w2 and B^2*w2 has a pole onDelta=0, but their displayed linear combination is a global polynomial invariant. Selecting individually pole-free local monomials is not a global basis construction."
+      }
+    },
+    "one_larger_targeted_rank_case": {
+      "a": 9,
+      "b": 12,
+      "V_dimension": 17,
+      "exterior_target_degree": 8,
+      "U_highest_weight": 1,
+      "prime": 1000003,
+      "domain_dimension": 24752,
+      "total_rank": 24752,
+      "weight_blocks": [
+        {
+          "weight": -67,
+          "domain_dimension": 1,
+          "rank_mod_prime": 1,
+          "nullity": 0
+        },
+        {
+          "weight": -65,
+          "domain_dimension": 2,
+          "rank_mod_prime": 2,
+          "nullity": 0
+        },
+        {
+          "weight": -63,
+          "domain_dimension": 3,
+          "rank_mod_prime": 3,
+          "nullity": 0
+        },
+        {
+          "weight": -61,
+          "domain_dimension": 5,
+          "rank_mod_prime": 5,
+          "nullity": 0
+        },
+        {
+          "weight": -59,
+          "domain_dimension": 8,
+          "rank_mod_prime": 8,
+          "nullity": 0
+        },
+        {
+          "weight": -57,
+          "domain_dimension": 12,
+          "rank_mod_prime": 12,
+          "nullity": 0
+        },
+        {
+          "weight": -55,
+          "domain_dimension": 18,
+          "rank_mod_prime": 18,
+          "nullity": 0
+        },
+        {
+          "weight": -53,
+          "domain_dimension": 25,
+          "rank_mod_prime": 25,
+          "nullity": 0
+        },
+        {
+          "weight": -51,
+          "domain_dimension": 34,
+          "rank_mod_prime": 34,
+          "nullity": 0
+        },
+        {
+          "weight": -49,
+          "domain_dimension": 46,
+          "rank_mod_prime": 46,
+          "nullity": 0
+        },
+        {
+          "weight": -47,
+          "domain_dimension": 61,
+          "rank_mod_prime": 61,
+          "nullity": 0
+        },
+        {
+          "weight": -45,
+          "domain_dimension": 79,
+          "rank_mod_prime": 79,
+          "nullity": 0
+        },
+        {
+          "weight": -43,
+          "domain_dimension": 101,
+          "rank_mod_prime": 101,
+          "nullity": 0
+        },
+        {
+          "weight": -41,
+          "domain_dimension": 126,
+          "rank_mod_prime": 126,
+          "nullity": 0
+        },
+        {
+          "weight": -39,
+          "domain_dimension": 155,
+          "rank_mod_prime": 155,
+          "nullity": 0
+        },
+        {
+          "weight": -37,
+          "domain_dimension": 189,
+          "rank_mod_prime": 189,
+          "nullity": 0
+        },
+        {
+          "weight": -35,
+          "domain_dimension": 227,
+          "rank_mod_prime": 227,
+          "nullity": 0
+        },
+        {
+          "weight": -33,
+          "domain_dimension": 268,
+          "rank_mod_prime": 268,
+          "nullity": 0
+        },
+        {
+          "weight": -31,
+          "domain_dimension": 314,
+          "rank_mod_prime": 314,
+          "nullity": 0
+        },
+        {
+          "weight": -29,
+          "domain_dimension": 363,
+          "rank_mod_prime": 363,
+          "nullity": 0
+        },
+        {
+          "weight": -27,
+          "domain_dimension": 415,
+          "rank_mod_prime": 415,
+          "nullity": 0
+        },
+        {
+          "weight": -25,
+          "domain_dimension": 470,
+          "rank_mod_prime": 470,
+          "nullity": 0
+        },
+        {
+          "weight": -23,
+          "domain_dimension": 526,
+          "rank_mod_prime": 526,
+          "nullity": 0
+        },
+        {
+          "weight": -21,
+          "domain_dimension": 582,
+          "rank_mod_prime": 582,
+          "nullity": 0
+        },
+        {
+          "weight": -19,
+          "domain_dimension": 639,
+          "rank_mod_prime": 639,
+          "nullity": 0
+        },
+        {
+          "weight": -17,
+          "domain_dimension": 694,
+          "rank_mod_prime": 694,
+          "nullity": 0
+        },
+        {
+          "weight": -15,
+          "domain_dimension": 746,
+          "rank_mod_prime": 746,
+          "nullity": 0
+        },
+        {
+          "weight": -13,
+          "domain_dimension": 795,
+          "rank_mod_prime": 795,
+          "nullity": 0
+        },
+        {
+          "weight": -11,
+          "domain_dimension": 839,
+          "rank_mod_prime": 839,
+          "nullity": 0
+        },
+        {
+          "weight": -9,
+          "domain_dimension": 877,
+          "rank_mod_prime": 877,
+          "nullity": 0
+        },
+        {
+          "weight": -7,
+          "domain_dimension": 910,
+          "rank_mod_prime": 910,
+          "nullity": 0
+        },
+        {
+          "weight": -5,
+          "domain_dimension": 935,
+          "rank_mod_prime": 935,
+          "nullity": 0
+        },
+        {
+          "weight": -3,
+          "domain_dimension": 951,
+          "rank_mod_prime": 951,
+          "nullity": 0
+        },
+        {
+          "weight": -1,
+          "domain_dimension": 960,
+          "rank_mod_prime": 960,
+          "nullity": 0
+        },
+        {
+          "weight": 1,
+          "domain_dimension": 960,
+          "rank_mod_prime": 960,
+          "nullity": 0
+        },
+        {
+          "weight": 3,
+          "domain_dimension": 951,
+          "rank_mod_prime": 951,
+          "nullity": 0
+        },
+        {
+          "weight": 5,
+          "domain_dimension": 935,
+          "rank_mod_prime": 935,
+          "nullity": 0
+        },
+        {
+          "weight": 7,
+          "domain_dimension": 910,
+          "rank_mod_prime": 910,
+          "nullity": 0
+        },
+        {
+          "weight": 9,
+          "domain_dimension": 877,
+          "rank_mod_prime": 877,
+          "nullity": 0
+        },
+        {
+          "weight": 11,
+          "domain_dimension": 839,
+          "rank_mod_prime": 839,
+          "nullity": 0
+        },
+        {
+          "weight": 13,
+          "domain_dimension": 795,
+          "rank_mod_prime": 795,
+          "nullity": 0
+        },
+        {
+          "weight": 15,
+          "domain_dimension": 746,
+          "rank_mod_prime": 746,
+          "nullity": 0
+        },
+        {
+          "weight": 17,
+          "domain_dimension": 694,
+          "rank_mod_prime": 694,
+          "nullity": 0
+        },
+        {
+          "weight": 19,
+          "domain_dimension": 639,
+          "rank_mod_prime": 639,
+          "nullity": 0
+        },
+        {
+          "weight": 21,
+          "domain_dimension": 582,
+          "rank_mod_prime": 582,
+          "nullity": 0
+        },
+        {
+          "weight": 23,
+          "domain_dimension": 526,
+          "rank_mod_prime": 526,
+          "nullity": 0
+        },
+        {
+          "weight": 25,
+          "domain_dimension": 470,
+          "rank_mod_prime": 470,
+          "nullity": 0
+        },
+        {
+          "weight": 27,
+          "domain_dimension": 415,
+          "rank_mod_prime": 415,
+          "nullity": 0
+        },
+        {
+          "weight": 29,
+          "domain_dimension": 363,
+          "rank_mod_prime": 363,
+          "nullity": 0
+        },
+        {
+          "weight": 31,
+          "domain_dimension": 314,
+          "rank_mod_prime": 314,
+          "nullity": 0
+        },
+        {
+          "weight": 33,
+          "domain_dimension": 268,
+          "rank_mod_prime": 268,
+          "nullity": 0
+        },
+        {
+          "weight": 35,
+          "domain_dimension": 227,
+          "rank_mod_prime": 227,
+          "nullity": 0
+        },
+        {
+          "weight": 37,
+          "domain_dimension": 189,
+          "rank_mod_prime": 189,
+          "nullity": 0
+        },
+        {
+          "weight": 39,
+          "domain_dimension": 155,
+          "rank_mod_prime": 155,
+          "nullity": 0
+        },
+        {
+          "weight": 41,
+          "domain_dimension": 126,
+          "rank_mod_prime": 126,
+          "nullity": 0
+        },
+        {
+          "weight": 43,
+          "domain_dimension": 101,
+          "rank_mod_prime": 101,
+          "nullity": 0
+        },
+        {
+          "weight": 45,
+          "domain_dimension": 79,
+          "rank_mod_prime": 79,
+          "nullity": 0
+        },
+        {
+          "weight": 47,
+          "domain_dimension": 61,
+          "rank_mod_prime": 61,
+          "nullity": 0
+        },
+        {
+          "weight": 49,
+          "domain_dimension": 46,
+          "rank_mod_prime": 46,
+          "nullity": 0
+        },
+        {
+          "weight": 51,
+          "domain_dimension": 34,
+          "rank_mod_prime": 34,
+          "nullity": 0
+        },
+        {
+          "weight": 53,
+          "domain_dimension": 25,
+          "rank_mod_prime": 25,
+          "nullity": 0
+        },
+        {
+          "weight": 55,
+          "domain_dimension": 18,
+          "rank_mod_prime": 18,
+          "nullity": 0
+        },
+        {
+          "weight": 57,
+          "domain_dimension": 12,
+          "rank_mod_prime": 12,
+          "nullity": 0
+        },
+        {
+          "weight": 59,
+          "domain_dimension": 8,
+          "rank_mod_prime": 8,
+          "nullity": 0
+        },
+        {
+          "weight": 61,
+          "domain_dimension": 5,
+          "rank_mod_prime": 5,
+          "nullity": 0
+        },
+        {
+          "weight": 63,
+          "domain_dimension": 3,
+          "rank_mod_prime": 3,
+          "nullity": 0
+        },
+        {
+          "weight": 65,
+          "domain_dimension": 2,
+          "rank_mod_prime": 2,
+          "nullity": 0
+        },
+        {
+          "weight": 67,
+          "domain_dimension": 1,
+          "rank_mod_prime": 1,
+          "nullity": 0
+        }
+      ]
+    },
+    "rank_limit": "TheM17,k8,U1 case hasfullcolumnrank24752 modulo1000003. This certifies onlythatcase, not thegeneralmap. It was a targeted counterexample search rather than a proof substitute."
+  },
+  "source_findings": [
+    {
+      "status": "confirmed minor index typo, not a false theorem finding",
+      "source": "Xin-Zhong arXiv1912.01829v1, PDFp9 Section4.4 proof ofProposition9.",
+      "passage": "By applyingX_(4,r) forr=1,2,3,4, followed by displayedX_(5,r)G5 formulas.",
+      "evidence": "TheSection2 definition requires0<=r<m, soX_(4,4) is outside its stateddomain. Theproof is the m=5 case andthe formulas immediatelydisplayX_(5,r).",
+      "correction": "ReplaceX_(4,r) byX_(5,r) in that sentence.",
+      "affected_scope": "Localproof prose only; no challenge toProposition9 or its formulas."
+    }
+  ],
+  "remaining_gaps": [
+    "Prove or falsifyL for generalr>=2 at thecriticaloddauxiliaryweights.",
+    "Turn the explicit global intersection ofparabolic chart algebras into a positive straighteningbasis, includingoverlap andrank-drop compatibility.",
+    "Extract Levi/Specht highestweights uniformly without reverting to rank tests or signed inversion.",
+    "No worldwide novelty/status claim for new intermediate formulations is made."
+  ],
+  "reproducibility": {
+    "python": "3.14.4",
+    "commands": [
+      "python3 /tmp/foulkes-c3-round4/verify_ode_obstruction.py > /tmp/foulkes-c3-round4/ode-obstruction-results.json",
+      "python3 /tmp/foulkes-c3-round4/check_local_normal_form.py > /tmp/foulkes-c3-round4/local-normal-form-results.json",
+      "python3 /tmp/foulkes-c3-round4/check_critical_case.py"
+    ],
+    "artifacts": [
+      {
+        "path": "/tmp/foulkes-c3-round4/verify_ode_obstruction.py",
+        "sha256": "2efe8b5cbabe0acfb7b7f2bff0d323badda566b395271cf16d8abb97016b14be"
+      },
+      {
+        "path": "/tmp/foulkes-c3-round4/ode-obstruction-results.json",
+        "sha256": "f443a48a018985ea4f755a40145c09c336ecafc6f0abd1768d06c8e85cd59aa8"
+      },
+      {
+        "path": "/tmp/foulkes-c3-round4/check_local_normal_form.py",
+        "sha256": "4dd9f2432d9b13627e6d20a4ce5af418ed150b409a5df5eeb5c7c4b6d151cc1f"
+      },
+      {
+        "path": "/tmp/foulkes-c3-round4/local-normal-form-results.json",
+        "sha256": "b48fcef58b32a73d8d3fe7c0000951b033403fb626299069a1ccad0fc62408af"
+      },
+      {
+        "path": "/tmp/foulkes-c3-round4/highest_primitive_test.py",
+        "sha256": "3ac29fb7ec51242745e1c5af52d6529faee6a94711877863b9f30359f9a750c5"
+      },
+      {
+        "path": "/tmp/foulkes-c3-round4/highest-primitive-results.json",
+        "sha256": "508eb2db81e6486afabda2d0f6f96ac0b2f944c49f71b57e97baf2f5143007da"
+      },
+      {
+        "path": "/tmp/foulkes-c3-round4/critical-map-9-12.json",
+        "sha256": "34b2e46d319e693a3639b3e32a5816dfcec9a22afa36f041283fdf81a003c1c9"
+      },
+      {
+        "path": "/tmp/foulkes-c3-round4/derived-hermite.pdf",
+        "sha256": "ac2d5801d23490572bb3e516b48cb1e58ad7f8ba909ac2c56184ba45e3e7df75"
+      },
+      {
+        "path": "/tmp/foulkes-c3-round4/derived-hermite.txt",
+        "sha256": "2c127d0c4d3a661f0e7d3ed09976d44bf5e7904f6da93fc075fe4d6f0d36683b"
+      },
+      {
+        "path": "/tmp/foulkes-c3-round4/q-catalan-parity.pdf",
+        "sha256": "1369167f6a29ffc73bd1388a61cdc3db65359150760a4350a61f06e65502f35d"
+      },
+      {
+        "path": "/tmp/foulkes-c3-round4/q-catalan-parity.txt",
+        "sha256": "138b8e390ba41afcce6239d84c227081f2383f8503676335f064e3d4cd68f91e"
+      },
+      {
+        "path": "/tmp/foulkes-c3-round4/check_critical_case.py",
+        "sha256": "421c67d0208a86d683a80c86f0b31a006ab8cbec92807b3ba64ff4a15d1abfa9"
+      },
+      {
+        "path": "/tmp/foulkes-c3-round4/REPRODUCE.txt",
+        "sha256": "b3992a6d682613ccb8747e513833626e35e5b594dd23089a8b96100729664267"
+      }
+    ],
+    "input_artifacts": [
+      {
+        "path": "/tmp/foulkes-c3-round3/test_orthogonal_map.py",
+        "sha256": "a59ca481f6925240e2372791b00b2ea23f0499a711e7b62b7c6d3c3e112af563"
+      },
+      {
+        "path": "/tmp/foulkes-c3-round3/failed-regular-sequence-results.json",
+        "sha256": "dea023b334de036b4c3f47d109470190b5b32d53144ecf04c8d895a22286565c"
+      }
+    ]
+  }
+}

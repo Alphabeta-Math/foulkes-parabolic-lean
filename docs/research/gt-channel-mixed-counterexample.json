@@ -1,0 +1,518 @@
+{
+  "status": "exact counterexample to all channel amplitudes having one sign; NOT counterexample to weighted residual nonvanishing",
+  "nu": [
+    10,
+    4,
+    2,
+    0
+  ],
+  "lambda": [
+    6,
+    5,
+    4,
+    1
+  ],
+  "row_indices": "zero-based",
+  "source_weight": [
+    9,
+    4,
+    3,
+    0
+  ],
+  "target_weight": [
+    6,
+    7,
+    3,
+    0
+  ],
+  "intermediate_prefix_weight": [
+    6,
+    6,
+    3
+  ],
+  "source_vector": [
+    {
+      "pattern": [
+        [
+          9
+        ],
+        [
+          9,
+          4
+        ],
+        [
+          10,
+          4,
+          2
+        ],
+        [
+          10,
+          4,
+          2,
+          0
+        ]
+      ],
+      "coefficient": "-2/9",
+      "norm": "378"
+    },
+    {
+      "pattern": [
+        [
+          9
+        ],
+        [
+          10,
+          3
+        ],
+        [
+          10,
+          4,
+          2
+        ],
+        [
+          10,
+          4,
+          2,
+          0
+        ]
+      ],
+      "coefficient": "1",
+      "norm": "14"
+    }
+  ],
+  "target_vector": [
+    {
+      "pattern": [
+        [
+          6
+        ],
+        [
+          9,
+          4
+        ],
+        [
+          10,
+          4,
+          2
+        ],
+        [
+          10,
+          4,
+          2,
+          0
+        ]
+      ],
+      "coefficient": "8/27",
+      "norm": "136080"
+    },
+    {
+      "pattern": [
+        [
+          6
+        ],
+        [
+          10,
+          3
+        ],
+        [
+          10,
+          4,
+          2
+        ],
+        [
+          10,
+          4,
+          2,
+          0
+        ]
+      ],
+      "coefficient": "1",
+      "norm": "40320"
+    }
+  ],
+  "GT_source": "Molev, Gelfand\u2013Tsetlin bases for classical Lie algebras, Theorem2.3 action and Proposition2.4 norm, as encoded in /tmp/foulkes-gt-coupling.py; all simple Eij adjoints checked on this full4095-dimensional module",
+  "adjoints_verified": true,
+  "channels": [
+    {
+      "mu": [
+        9,
+        4,
+        2
+      ],
+      "amplitude": "43008",
+      "cL": "17",
+      "input_channel": [
+        {
+          "pattern": [
+            [
+              6
+            ],
+            [
+              8,
+              4
+            ],
+            [
+              9,
+              4,
+              2
+            ],
+            [
+              10,
+              4,
+              2,
+              0
+            ]
+          ],
+          "coefficient": "-1/270",
+          "norm": "261273600"
+        },
+        {
+          "pattern": [
+            [
+              6
+            ],
+            [
+              9,
+              3
+            ],
+            [
+              9,
+              4,
+              2
+            ],
+            [
+              10,
+              4,
+              2,
+              0
+            ]
+          ],
+          "coefficient": "2/135",
+          "norm": "65318400"
+        }
+      ],
+      "output_channel": [
+        {
+          "pattern": [
+            [
+              6
+            ],
+            [
+              9,
+              4
+            ],
+            [
+              10,
+              4,
+              2
+            ],
+            [
+              10,
+              4,
+              2,
+              0
+            ]
+          ],
+          "coefficient": "-32/105",
+          "norm": "136080"
+        },
+        {
+          "pattern": [
+            [
+              6
+            ],
+            [
+              10,
+              3
+            ],
+            [
+              10,
+              4,
+              2
+            ],
+            [
+              10,
+              4,
+              2,
+              0
+            ]
+          ],
+          "coefficient": "48/35",
+          "norm": "40320"
+        }
+      ]
+    },
+    {
+      "mu": [
+        10,
+        3,
+        2
+      ],
+      "amplitude": "-22400/3",
+      "cL": "24",
+      "input_channel": [
+        {
+          "pattern": [
+            [
+              6
+            ],
+            [
+              9,
+              3
+            ],
+            [
+              10,
+              3,
+              2
+            ],
+            [
+              10,
+              4,
+              2,
+              0
+            ]
+          ],
+          "coefficient": "1/216",
+          "norm": "10886400"
+        },
+        {
+          "pattern": [
+            [
+              6
+            ],
+            [
+              10,
+              2
+            ],
+            [
+              10,
+              3,
+              2
+            ],
+            [
+              10,
+              4,
+              2,
+              0
+            ]
+          ],
+          "coefficient": "-1/24",
+          "norm": "1209600"
+        }
+      ],
+      "output_channel": [
+        {
+          "pattern": [
+            [
+              6
+            ],
+            [
+              9,
+              4
+            ],
+            [
+              10,
+              4,
+              2
+            ],
+            [
+              10,
+              4,
+              2,
+              0
+            ]
+          ],
+          "coefficient": "10/189",
+          "norm": "136080"
+        },
+        {
+          "pattern": [
+            [
+              6
+            ],
+            [
+              10,
+              3
+            ],
+            [
+              10,
+              4,
+              2
+            ],
+            [
+              10,
+              4,
+              2,
+              0
+            ]
+          ],
+          "coefficient": "-5/21",
+          "norm": "40320"
+        }
+      ]
+    },
+    {
+      "mu": [
+        10,
+        4,
+        1
+      ],
+      "amplitude": "-12544/3",
+      "cL": "27",
+      "input_channel": [
+        {
+          "pattern": [
+            [
+              6
+            ],
+            [
+              8,
+              4
+            ],
+            [
+              10,
+              4,
+              1
+            ],
+            [
+              10,
+              4,
+              2,
+              0
+            ]
+          ],
+          "coefficient": "1/270",
+          "norm": "10886400"
+        },
+        {
+          "pattern": [
+            [
+              6
+            ],
+            [
+              9,
+              3
+            ],
+            [
+              10,
+              4,
+              1
+            ],
+            [
+              10,
+              4,
+              2,
+              0
+            ]
+          ],
+          "coefficient": "-7/360",
+          "norm": "2073600"
+        },
+        {
+          "pattern": [
+            [
+              6
+            ],
+            [
+              10,
+              2
+            ],
+            [
+              10,
+              4,
+              1
+            ],
+            [
+              10,
+              4,
+              2,
+              0
+            ]
+          ],
+          "coefficient": "1/24",
+          "norm": "967680"
+        }
+      ],
+      "output_channel": [
+        {
+          "pattern": [
+            [
+              6
+            ],
+            [
+              9,
+              4
+            ],
+            [
+              10,
+              4,
+              2
+            ],
+            [
+              10,
+              4,
+              2,
+              0
+            ]
+          ],
+          "coefficient": "4/135",
+          "norm": "136080"
+        },
+        {
+          "pattern": [
+            [
+              6
+            ],
+            [
+              10,
+              3
+            ],
+            [
+              10,
+              4,
+              2
+            ],
+            [
+              10,
+              4,
+              2,
+              0
+            ]
+          ],
+          "coefficient": "-2/15",
+          "norm": "40320"
+        }
+      ]
+    }
+  ],
+  "unweighted_sum": "31360",
+  "weighted_sum": "2842000/1377",
+  "operator_identity": "E13 F01^2 E30 v0=F01^3 v0 because E13 v0=0 and [E13,E30]=F01, [E13,F01]=0",
+  "casimir_formula": "For prefix highest-output target \u03b7=(6,5,4), scalar c_mu=(||mu+rho3||\u00b2\u2212||eta+rho3||\u00b2)/2 with rho3=(1,0,\u22121); on output odd-beta weight663 the equivalent operator is \u03a9_gl3/2\u2212(H0\u00b2+H1\u00b2+H2\u00b2)/2\u2212(H0\u2212H1).",
+  "warning": "Channel sign ratios are invariant under simultaneous phase rescaling of v0/v1, so mixed signs are not repaired by a global vector phase.",
+  "orthogonal_endpoint_obstruction": {
+    "u": "F01\u00b2 E30 v0",
+    "z": "E31 v1",
+    "norm_u_squared": "68600/3",
+    "norm_z_squared": "1097600/3",
+    "inner_product": "31360",
+    "Gram_determinant": "66444313600/9",
+    "conclusion": "u and z are neither orthogonal nor proportional; hence they cannot both be coordinate vectors in ANY orthogonal basis (in particular not distinct endpoint vectors in an orthogonal Jacobi basis). A nonorthogonal realization or linear combination/Green sum is still possible."
+  },
+  "normalization_correction": {
+    "earlier_erroneous_denominators": [
+      "14",
+      "21",
+      "24"
+    ],
+    "earlier_erroneous_weighted_sum": "22880/9",
+    "cause": "Applied the odd-alpha formula \u03a9/2\u2212H\u00b2/2\u2212Hbeta at the odd-beta output row; the correct output correction is \u2212Halpha. The direct L eigenvalue check tested the wrong-row operator. This is a generated calculation error, not a source defect.",
+    "corrected_denominators": [
+      "17",
+      "24",
+      "27"
+    ],
+    "corrected_weighted_sum": "2842000/1377",
+    "verification": "Full20-by20 actual Q3 inversion on prefix weight fibers in the4095-dimensional GL4 module agrees entrywise with the corrected channel formula; /tmp/foulkes-q3-channel-direct-check.py. Independent global agent checked \u03ba9426-by6 block."
+  }
+}

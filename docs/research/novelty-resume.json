@@ -1,0 +1,233 @@
+{
+  "date": "2026-11-30",
+  "request": "Resume exact-product prior-art assessment and investigate routes to general three-row positive rules.",
+  "authorization_limits": "Read-only exploration; local /tmp artifacts only. No remote mutation, no additional agents, no new Lean proof or review of the already reviewed draft.",
+  "accepted_context": {
+    "draft": "/home/lazyinspirit/Projects/foulkes-parabolic-lean/english/three-row-two.tex",
+    "owner_supplied_commit": "a8819d7d484444e4914a0736dc3ba8b952523fb8",
+    "draft_sha256": "437502b83ab0999c7b9ac80d5ffcf628af3a7f32c52c09136b92ce41ede1669a",
+    "reading": "Read complete supplied English TeX to bind current theorem and positive objects. Did not re-audit its accepted review."
+  },
+  "main_conclusion": {
+    "exact_last_part_two_rule": "No matching exact Gaussian product, KOH fusion application, or full a4 integer-pair count located in this bounded followup. Existing sources already supply Gaussian positivity, KOH trees, and product fusion; those ingredients are not new. The draft’s combined reduction/application remains a candidate contribution with unconfirmed global novelty.",
+    "erratum": "No correction relation in Crossref metadata for10.1137/19M1287638; no matching correction/erratum in focused title/DOI/author searches or author bibliography checks. This is bounded absence evidence, not proof that no correction exists.",
+    "journal_access": "Publisher PDF/full endpoints remain inaccessible (403 or tool fetch failure; epdf redirects to abstract). No final published copy found in inspected OpenAlex locations. Keep source-error attribution to actually inspected2019 and2020 preprints.",
+    "general_three_rows": "No full uniform positive rule found. Explicit weight enumerators and an actual GL2 quotient are available for every third part c, but the quotient still needs a uniform combinatorial basis. No claim of closing original uniform Foulkes decomposition."
+  },
+  "prior_art_review": {
+    "crossref": {
+      "doi": "10.1137/19M1287638",
+      "relation": {},
+      "update-to": null,
+      "vor_link": "https://epubs.siam.org/doi/pdf/10.1137/19M1287638",
+      "title_search_inventory": "/tmp/foulkes-dip-crossref-title-search.json"
+    },
+    "openalex": {
+      "id": "W2910869157",
+      "citation_count_returned": 14,
+      "inventory": "/tmp/foulkes-dip-citations.json",
+      "limit": "Index coverage is incomplete and may lag;14 is the returned count, not a claim of all worldwide citations.",
+      "citing_titles": [
+        "The Computational Complexity of Plethysm Coefficients",
+        "Positivity of the Symmetric Group Characters Is as Hard as the Polynomial Time Hierarchy",
+        "Complexity and asymptotics of structure constants",
+        "Kronecker Coefficients in #BQP",
+        "Positivity of the symmetric group characters is as hard as the polynomial time hierarchy",
+        "Plethysm is in #BQP",
+        "Geometric complexity theory for product-plus-power",
+        "Completeness Classes in Algebraic Complexity Theory",
+        "Polynomial time classical versus quantum algorithms for representation theoretic multiplicities",
+        "Equations for GL Invariant Families of Polynomials",
+        "Orbit closures, stabilizer limits and intermediate $G$-varieties",
+        "Classical and quantum algorithms for scaling problems",
+        "The number of irreducibles in the plethysm $s_λ[s_m]$",
+        "Geometric Complexity Theory and Graph Isomorphism"
+      ]
+    },
+    "focused_later_primary_reading": [
+      {
+        "source": "Greta Panova, Complexity and asymptotics of structure constants,2024",
+        "url": "https://arxiv.org/abs/2305.02553",
+        "local": "/tmp/lts-next-problem-20261130/survey.pdf",
+        "read": "§4.2–4.3 positivity/complexity scopes; §5.4 Foulkes paragraph; final methods discussion mentioning DIP.",
+        "locators": "OpenProblem4.9; Conjecture5.11; discussion p17.",
+        "finding": "Describes DIP three-row results as special signed-formula/comparison results. No exact corrected product or positive third-row-two rule found in these passages."
+      },
+      {
+        "source": "Greta Panova, Polynomial time classical versus quantum algorithms for representation theoretic multiplicities,2025",
+        "url": "https://arxiv.org/abs/2502.20253v2",
+        "journal_copy": "https://d-nb.info/1391110315/34",
+        "local": "/tmp/lts-next-problem-20261130/poly-time-correct.pdf",
+        "published_local": "/tmp/lts-next-problem-20261130/poly-time-journal.pdf",
+        "read": "Introduction and Theorems1.1–1.2 in arXivv2; §7.3 remarks in both arXiv and journal copy.",
+        "locators": "arXivpp1–3,18 §7.3.",
+        "finding": "Again identifies DIP special three-row formulas with alternating vector-partition methods. FP algorithms and ensuing trivial counting encodings do not supply the desired explicit nice positive rule. No correction/product formula found in read passages."
+      },
+      {
+        "source": "Ming Yean Lim, The number of irreducibles in the plethysm s_lambda[s_m],2025",
+        "url": "https://arxiv.org/abs/2503.21108",
+        "local": "/tmp/lts-next-problem-20261130/number-irreducibles.pdf",
+        "read": "Introduction and main-results scope, pp1–4; target-object definitions.",
+        "finding": "Counts the sum of all output multiplicities, not each individual multiplicity. Its matrix-orbit interpretation does not supersede the draft’s individual constituent count."
+      },
+      {
+        "source": "Nick Fischer and Christian Ikenmeyer, The computational complexity of plethysm coefficients,2020",
+        "url": "https://doi.org/10.1007/s00037-020-00198-4",
+        "local": "/tmp/lts-next-problem-20261130/complexity-plethysm.pdf",
+        "read": "Introduction, Theorems3.5–3.8, Theorem5.3 and initial construction, §9 scope.",
+        "locators": "pp1–4,9–10,12–13,34 onwards.",
+        "finding": "Fixed inner m≥3 positivity/counting are NP/#P-hard with output length unrestricted; pyramid/point-set constructions give bounds and equality in special shapes, not a general three-row positive rule. This does not rule out nice counting for a bounded output family."
+      }
+    ],
+    "searched_exact_forms": [
+      "plethysm Gaussian-product",
+      "plethysm b−1 r−2 2",
+      "plethysm n+d−2 n−1 correction",
+      "Foulkes KOH three",
+      "third-row-two plethysm positive formula",
+      "DOI/title/author erratum and correction"
+    ],
+    "search_limit": "Exact TeX formulas are poorly indexed; absence of hits is particularly weak evidence. No inaccessible source was represented as read."
+  },
+  "already_solved_boundaries": [
+    {
+      "boundary": "All two-row output shapes",
+      "source": "Pak–Panova–Swanson arXiv2511.02312v3 Thm1.2",
+      "status": "Positive marked-tree rule established; product fusion/KOH machinery used in draft is theirs."
+    },
+    {
+      "boundary": "Three-row last part1",
+      "source": "DIP2020 Prop4.6 and Cor4.7, NSFcopypp11–12",
+      "status": "Signed Gaussian formulas and Hermite-type swap equality known. These alone are not a new positive rule."
+    },
+    {
+      "boundary": "Three-row last part2",
+      "source": "Reviewed local draft linked above; DIP individual formula needs correction as previous report records",
+      "status": "Complete English product/positive-family result now supplied locally; novelty not certified."
+    },
+    {
+      "boundary": "Stable tail(r,c)",
+      "source": "Sarkar arXiv2610.07929v2 ThmD/E and BPW arXiv2311.02721v2 ThmA",
+      "status": "For r≥c, stable when a≥r and b≥floor((2r+c)/2); stable positive formulas general from earlier partition-algebra work and explicit width≤4 formulas from Sarkar. Do not call a stable tail family open merely because local proof absent."
+    },
+    {
+      "boundary": "Outer degree3",
+      "source": "Dent–Siemons2000 Thm4.1 pp241–243; localPDFpage6 starts theorem",
+      "url": "https://ueaeprints.uea.ac.uk/id/eprint/20872/1/On_a_conjecture_of_Foulkes-2000.pdf",
+      "status": "Full decomposition of CP(3,k)=h3[h_k] is established; §5 only constructs lower bounds in CP(k,3)=h_k[h3] to prove comparison. The two orientations must not be conflated."
+    },
+    {
+      "boundary": "Extremal outputs for arbitrary inner/outer partitions",
+      "source": "deBoeck–Paget–Wildon2021 Thm1.5; Paget–Wildon2019",
+      "status": "Maximal/minimal constituents and multiplicities known, not all three-row constituents."
+    },
+    {
+      "boundary": "Orbit harmonic graded models2026",
+      "source": "HaiZhu arXiv2602.12623v1 intropp1–3; Thms3.3,3.5,3.14,3.15 scopes",
+      "url": "https://arxiv.org/abs/2602.12623",
+      "local": "/tmp/lts-next-problem-20261130/orbit-harmonics.pdf",
+      "status": "Main fixed-uniform-block explicit characters refine h_a[h2] andh2[h_a]; general fixed-block extension is conjectural. The bounded-block-size module sums over many block types and is not a full fixed-(a,b) decomposition."
+    }
+  ],
+  "general_third_part_route": {
+    "status": "Local structural derivation for exploration; not asserted new, independently reviewed, formalized, or a positive-rule solution.",
+    "notation": "N=ab,V=Sym^b(Sym^a(C^3));V_c is the z-degree c summand, naturally a GL2-module on x,y, with character M_c(x,y). Normalize x=1,y=q for M_c(q). Let E=C².",
+    "all_weight_enumerators": "For c≥0, M_c(q)=Σ_{m_1,...,m_min(a,c)≥0;Σ j m_j=c; m=Σm_j≤b} P_(b−m,a)(q) ∏_{j=1}^{min(a,c)} Gaussian(a−j+m_j,m_j)_q. Proof: split the multiset of b block monomials by third exponent j; each j-class is an independent multiset of m_j middle exponents in[0,a−j].",
+    "c3_weight": "M_3=[a−2]P_(b−1,a)+[a][a−1]P_(b−2,a)+Gaussian(a+2,3)P_(b−3,a), valid a,b≥3.",
+    "weyl_core": "Put T_c=M_c−(1+q^(−1))M_(c−1)+q^(−1)M_(c−2), with negative-index M=0. Then for λ=(N−r−c,r,c), c≤r≤floor((N−c)/2), its multiplicity is[q^r](1−q)T_c.",
+    "actual_module": "Let D31,D32 be the commuting gl3 lowering operators. On degree-a monomial generators u_(i,j,k), D31u=i u_(i−1,j,k+1) and D32u=j u_(i,j−1,k+1), extended by Leibniz on Sym^b. Define Q_c=V_c/(D31V_(c−1)+D32V_(c−1)). This is GL2-equivariant, and Q_c ≅ ⊕_{λ⊢N,λ3=c} (S_(λ1,λ2)E)^{⊕m_λ(a,b)}.",
+    "actual_module_proof": "On each irreducible GL3S_λ, its highest vector has z-degreeλ3. PBW with the opposite parabolic nilradical ordered before gl2 lowering operators shows every higher-z-degree vector lies in D31V+D32V, while the degreeλ3 slice is exactly the irreducible Levi module S_(λ1,λ2)E and cannot be hit from lower z-degree. Semisimple decomposition proves the quotient formula.",
+    "koszul_maps": [
+      "d1:E*⊗V_(c−1)→V_c, f1⊗v↦D31v,f2⊗v↦D32v.",
+      "d2:Λ²E*⊗V_(c−2)→E*⊗V_(c−1), f1∧f2⊗v↦f2⊗D31v−f1⊗D32v.",
+      "D31D32=D32D31, so d1d2=0. The terminal sequence E*⊗V_(c−1)→V_c→Q_c→0 is right exact; claiming the whole Koszul complex exact would require controlling its other homology."
+    ],
+    "elementary_homology_correction": [
+      "For any λ, multiply s_λ(x,y,z) by(1−z/x)(1−z/y) and expand the z-row of its determinant. Result: z^λ3 s_(λ1,λ2)(x,y)−z^(λ2+1)s_(λ1,λ3−1)(x,y)+z^(λ1+2)s_(λ2−1,λ3−1)(x,y). Rational GL2Schur characters with a negative second part are allowed here.",
+      "If c≤N/3, no partition ofN hasλ1=c−2. Therefore T_c=chQ_c−Σ_{t=0}^{c−1}m_(N−c+1−t,c−1,t) q^(t−1)[N−c+3−2t]_q. This is a direct determinant identity, with no unread Kostant theorem needed as a supplier."
+    ],
+    "c3_correction": "For a,b≥4, known m_(N−2,2)=1,m_(N−3,2,1)=0,m_(N−4,2,2)=1 give chQ3=T3+q^(−1)[N]_q+q[N−4]_q. The three known values follow respectively from the two-row Gaussian formula and stable tails(2,1),(2,2) within the verified stability bounds.",
+    "concrete_obstacle": "For a=b=4, [q^0]T3=M3(0)−M2(0)−M2(1)+M1(1)=3−2−4+2=−1. Thus the raw c3 Euler core is not a positive Gaussian product as in c2. The actual quotient becomes positive after the low-starting correction chains, but its character is not yet an explicit normal-form basis.",
+    "precise_missing_new_theorem": "Find uniform combinatorial standard monomials and an explicit triangular/confluent straightening system for Q3 (or Q_c) compatible with the residual sl2 action, then count its sl2 highest chains. A mere RREF/rank computation of d1 or a definition as the joint kernel is not the requested positive rule.",
+    "owner_machinery_fit": "Mackey/parabolic intersection matrices give the monomial orbit bases for V_c and explicit source/target labels. The genuinely additional work is controlling the two commuting lowering-map relations; diagrammatic induction identities alone do not supply this normal-form theorem."
+  },
+  "representation_sources": [
+    {
+      "source": "deBoeck–Paget–Wildon, Plethysms of symmetric functions and highest weight representations,2021",
+      "url": "https://www.ma.rhul.ac.uk/~uvah099/Maths/PlethysmByWeightsArxiv2.pdf",
+      "local": "/tmp/lts-next-problem-20261130/highest-weights.pdf",
+      "read": "Introduction and Thm1.5; §2.5 Lemma2.13,Prop2.15; §3 Props3.2–3.3.",
+      "locators": "PDFpp1–3,17–19,21",
+      "use": "Verifies polynomial plethysm models, explicit raising-operator action, weight tableaux basis, semisimple multiplicity interpretation. Does not claim a universal combinatorial basis of highest-weight kernels."
+    },
+    {
+      "source": "Raicu–Sam–Weyman, On some modules supported in the Chow variety",
+      "url": "https://par.nsf.gov/servlets/purl/10334188",
+      "local": "/tmp/lts-next-problem-20261130/chow-modules.pdf",
+      "read": "Introduction scope; §2 exact sequence p6 and Foulkes–Howe limitation p7; selected §4cubic example scope pp14–15.",
+      "use": "Has actual ideal/kernel/cokernel sequence0→J→R→B→C→0 with graded map Sym^m(D^dU)→D^d(Sym^mU). Kernels/cokernels themselves remain difficult; classical maximal-rank-map route fails at parameters5,5,5 as source records. It does not give a new general three-row positive formula."
+    },
+    {
+      "source": "Steven Sivek, Some plethysm results related to Foulkes conjecture,2006",
+      "url": "https://www.combinatorics.org/ojs/index.php/eljc/article/download/v13i1r24/pdf/",
+      "local": "/tmp/lts-next-problem-20261130/sivek.pdf",
+      "read": "Abstract/main-scope and original visual p5 matrix-rank examples.",
+      "use": "Confirms naive maximal-rank conjectures for tableau matrices fail; p5 lists(4,3,3)among non-maximal examples. No new counterexample computation independently replayed; do not import an unchecked blanket maximal-rank claim."
+    }
+  ],
+  "new_source_findings": [
+    {
+      "status": "confirmed",
+      "source": "HaiZhu, Plethysm and orbit harmonics,arXiv2602.12623v1,p3Remark2.1",
+      "exact_passage": "the equality holds if g_1,...,g_m form a Gröbner basis of I",
+      "local_pdf": "/tmp/lts-next-problem-20261130/orbit-harmonics.pdf",
+      "visual_evidence": "/tmp/lts-next-problem-20261130/orbit-harmonics-remark21.png",
+      "claim": "States grI=<τ(g_i)> for a Gröbner basis without restricting the monomial order to be degree-compatible; §2.1 defines arbitrary monomial orders.",
+      "counterexample": "C[x,y],lex x>y. g1=x−y²,g2=y⁴−y is a Gröbner basis because its leading monomialsx,y⁴ are coprime. Top-degree parts generate(y²). But h=x²−y=(x+y²)g1+g2∈I,so τ(h)=x²∈grI and x²∉(y²).",
+      "correction": "Require a degree-compatible Gröbner basis/order (or a suitable standard basis for the degree filtration).",
+      "scope": "Local background remark. No claim that the inspected main orbit-harmonic character theorems are invalid."
+    },
+    {
+      "status": "confirmed_attribution_scope_overstatement",
+      "source": "Hegedus–Madireddi arXiv2110.01055v2,p1Dent attribution sentence; compare Dent–Siemons2000p236,§4Thm4.1 and§5Thms5.2–5.3",
+      "claim": "HM attributes full Specht decompositions for both orientations with parameter3 to Dent.",
+      "evidence": "Dent introduction explicitly identifies CP(3,k)decomposition as Thrall and gives its newproof in§4. The target CP(k,3)has lower bounds in§5 used for embedding, not a full-decomposition theorem.",
+      "disposition": "Use exact primary Dent scope; do not treat arbitrary-outer inner3 decomposition as solved on this citation. This is a bibliographic scope finding, not a counterexample to a coefficient identity."
+    },
+    {
+      "status": "confirmed_minor_explanatory_bound_typo",
+      "source": "deBoeck–Paget–Wildon inspected34pagepreprint,§2.5p17paragraph beforeLemma2.13",
+      "claim": "After defining X(c)for c∈{2,...,d}, says the strictly upper-triangular Lie algebra is generated by X(2),...,X(c),where d is required for full algebra.",
+      "counterexample": "d=3,c=2: X(2)=E12 alone cannot generate E23.",
+      "correction": "Replace final boundc by d.",
+      "scope": "AdjacentLemma2.13 correctly quantifies everyc∈{2,...,d}; no impact on using that lemma."
+    }
+  ],
+  "previous_defect_evidence": "All earlier exact defects/counterexamples and source-version limits retained in /tmp/foulkes-literature-route.json and /tmp/foulkes-thirdrow-two-prior-art.json. No defect was silently dismissed or widened to an unread journal version.",
+  "reading_and_novelty_limits": "Focused passages above, not a complete audit of every cited paper or every indexed citing work. No worldwide-priority assertion. General quotient derivation is supplied locally rather than falsely attributed to a specific unread source theorem.",
+  "hashes": {
+    "poly-time-journal.pdf": "a4bec7abc03632bd752be58b67e956f008d752f06f1b84d1b4c9d65afbfd9ee3",
+    "orbit-harmonics.pdf": "3746df8e4baa2183af233c7eddbe1f20c38b9de723ee436b81cdbdb30b2c201b",
+    "dent.pdf": "022213e92bf90270e213345996637b5d96544d169621e89c91d386e2d74512a6",
+    "poly-time-correct.pdf": "e515fcdfb893225efe512397ae5b5f0eadee6b107135b89c792372dba922fe61",
+    "highest-weights.pdf": "58ce37ab324a293a7ba767c656fe3cb1b7c5a69d4e64fcf04e5e4efed24b6435",
+    "complexity-plethysm.pdf": "53d13d04414a52a0f34d32c6a46f05436a2ca0433b99abdd0a402d94c67e682c",
+    "poly-time-arxiv.pdf": "932bf8ffcd74bbf66c0e3285b5ac676b0ebb13c95fa90f0798a68cab41786a36",
+    "sivek.pdf": "b30b147990ebb2d9b009bb2c323d0413973280eefa2c8ff72b35ae40334ef944",
+    "dip-proceedings.pdf": "e845204d86d4ccd13ca364b1e366d4aef617cb8a1088ee105561afc950c3ffd7",
+    "chow-modules.pdf": "fac21be38e9992f25c0d07a5e914b1818e1745a90485399b7283ff8d92eba6d8",
+    "survey.pdf": "45ad412952376a0ca21f45f9dd00be9c9cf3cca27629a6ceb6364aecb6171d72",
+    "number-irreducibles.pdf": "d6c952c86901032c7ee6b88d7ef2660ee29ad48426b00caa31d1e7efa7411d0b",
+    "gct-mpg.pdf": "2493d6a41fdcd0ff33d57b4130e288255d3fd6b8a604ce828a2a0a380424e9b3",
+    "gct-arxiv.pdf": "62264c1877edad85ec74f20dc0cbdc462beae930b719ff00759526d1696e2910",
+    "thesis.pdf": "7fe575f79244dad63386af5c71a65c852f7fe69a1b68ab76cba68a5e78d4f5fd",
+    "generalized.pdf": "4ebf64acc87aa08c449cd4d07d46aa80b99d55e06b6c6ee4bed8ed170288da6a",
+    "gct.pdf": "e627bb6564c3ebc1571304a5485e50fac96ddfc1a9863609ec18440dbe826e00",
+    "minimal.pdf": "2661a8fbe8a419fdd9ff9ab30a99ed0708635cb5bc1adf186f4173a1aca94977",
+    "langley.pdf": "6c22d1796e739d3de1372cea91d4b0f45cd8512af47c755e4c500cea4b328abf",
+    "stability.pdf": "7b4412b26926365f0240330ee3172fb44f8f9bb28f7ab3976058249af1ea5409",
+    "two-row.pdf": "613040c2ec259527bfe4b45e5b8f67fbd4a12b468fefc1428b38ebafa0a3f360",
+    "ramified.pdf": "26edf81134b987e609d6ccfa72e10f07d59655985432e06fc03856974c130ca9",
+    "foulkes.pdf": "b5eb9526178c5dbd1e6009f47068ad4e4ea7e9342a97aaa0b73f6ea98be8dcd8"
+  }
+}

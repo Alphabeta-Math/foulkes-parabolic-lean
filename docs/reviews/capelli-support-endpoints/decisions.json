@@ -1,0 +1,82 @@
+[
+  {
+    "reviews": [
+      {
+        "id": "columnMinor_eq_rowMinor",
+        "accept": true,
+        "reasons": "The compiled endpoint quantifies over every natural n and k, arbitrary complex vector spaces V, every complex-linear Lie homomorphism D, arbitrary axes R,C : Fin k -> Fin (n+2), and every complex u. There are no injectivity, distinctness, nonzero-space, or finite-dimensionality assumptions. Thus repeated entries and k=0 are included. columnMinor permutes R and multiplies entries in increasing slot order; rowMinor permutes C and reverses that ordered list. In both definitions the shift is u-j at the original slot j, including after reversal. signC is the permutation sign cast to Complex. These are exactly Q and Qrev. Empty list products are the identity endomorphism. No endpoint repair is needed."
+      },
+      {
+        "id": "move_capelli_column",
+        "accept": true,
+        "reasons": "The compiled declaration has precisely CapelliMovedType, universally in D, i : Fin (n+1), and complex u. With m=n+2, movedColumn lists 0,...,i-1,m-1,i,...,m-2. capelli is Q on the full increasing axes, and the right-hand minor has row axis id. The scalar sign exponent n+1-i.val equals m-1-i; natural subtraction does not truncate incorrectly because i<=n. No vector, weight, or dominance assumption is introduced. The shifts remain attached to product slots, rather than to column labels. No endpoint repair is needed."
+      },
+      {
+        "id": "cut_capelli_at_weight",
+        "accept": true,
+        "reasons": "The compiled declaration has precisely CapelliCutType. Its only additional hypothesis is LeviHighest D mu v: integral mu : Fin (n+1) -> Int, the stated diagonal eigenvalue equations, and annihilation by every strictly upper-triangular root within the first m-1 axes. There is no Antitone/dominance hypothesis and no nonzero-vector hypothesis. atWeight is 1-(mu_i-i)=U_i. leftRow/leftColumn give exactly the length i+1 axes of L_i; rightRow/rightLeviColumn give rows i+1,...,m-1 and columns i,...,m-2, of length m-1-i. The right parameter is the complex scalar -mu_i. The conclusion applies the right minor to v first and the left minor second, with no extra sign. This matches the English cut. No endpoint repair is needed."
+      },
+      {
+        "id": "capelliRight",
+        "accept": true,
+        "reasons": "The compiled declaration has precisely CapelliRightType, with arbitrary integral mu and v satisfying only LeviHighest; zero vectors are included and dominance is absent. Its equality is rightMinor D i (-mu_i) v = lowerer D i v, with neither sign nor rescaling. lowerer sums over all subsets of Finset.Ioi i in Fin (n+1), whose increasing sorts are exactly the increasing chains between i and m-1. Its zipped root factors are T_(s1,i), T_(s2,s1), ..., T_(m-1,sa), in that literal algebra order. The empty subset gives T_(m-1,i). The complementary factors h_i-h_j are multiplied on the right in increasing j order; an empty complement contributes Id. Thus the operator is exactly Z_i as defined in English. No endpoint repair is needed."
+      },
+      {
+        "id": "left_capelli_normalization",
+        "accept": true,
+        "reasons": "The compiled conclusion is precisely CapelliLeftType: for arbitrary integral mu and any LeviHighest vector v, leftMinor D i U_i (lowerer D i v) = (-1)^i.val times raiser D i (lowerer D i v). No dominance or nonzero hypothesis is present. raiser uses all subsets below i, sorted decreasingly for its root word T_(i,s1) T_(s1,s2) ... T_(sa,m-1), and increasing complement indices for the right-hand product of h_i-h_j. Empty chains and complements match the English conventions. The explicit auxiliary premise must be read as the supplied identity (1) restricted uniformly to the left axes: for fixed n,V, hconvert is forall D i u, columnMinor D (leftRow i) (leftColumn i) u = rowMinor D (leftRow i) (leftColumn i) u. Its domain includes every complex u and every D, rather than just the current weight parameter U_i and current D. English (5) expressly supplies identity (1), whose universal scope covers this entire premise, so the English conclusion is supported. For a fully literal rendering of the premise, write: Assume, uniformly for every matrix action D on V, every i, and every complex u, Q((0,...,i),(0,...,i-1,m-1);u)=Qrev((0,...,i),(0,...,i-1,m-1);u). A lone equality at the current U_i is not the literal premise of the named compiled declaration. No change to the stated conclusion is needed."
+      }
+    ],
+    "readingLimits": "Independent endpoint review only. Read all five numbered English statements and the shared operator definitions; inspected the named Lean signatures, CapelliMovedType, CapelliCutType, CapelliRightType, CapelliLeftType, MatrixAction, root, shift, entry, signC, both minors, all defining axes, atWeight, capelli, lowerer, raiser, and LeviHighest. Imported the existing compiled project module and inspected its declarations with #print/#check, including LieHom and the endomorphism multiplication/identity and empty-list conventions. The final inspection check completed successfully through the required shared compilation slot, without rebuilding dependencies. Proof steps, source authority, the separately mentioned evaluation endpoint, and other reviewer reports were not reviewed. No project sources or native state were changed. Reuse is limited to unchanged bound English and compiled source statements/definitions; the explicit uniform-premise domain clarification for item 5 is part of this review.",
+    "files": [
+      {
+        "file": "/home/lazyinspirit/Projects/foulkes-parabolic-lean/docs/research/branching-support/CAPELLI_SUPPORT_ENGLISH.md",
+        "sha256": "d3e3f86dee4dbec35fe2cc813b18a6e13d5c4ecccb7d7760851233b1490f21f5"
+      },
+      {
+        "file": "/home/lazyinspirit/Projects/foulkes-parabolic-lean/formalization-branching/FoulkesBranching/MolevCapelliRaiseLowerEvaluation.lean",
+        "sha256": "952804808dcee37d974d8581d24d80bbd50a8e57949a2bcd19fb05ed0b08388b"
+      }
+    ]
+  },
+  {
+    "reviews": [
+      {
+        "id": "columnMinor_eq_rowMinor",
+        "accept": true,
+        "reasons": "The compiled theorem quantifies over every natural k, arbitrary axes R,C : Fin k -> Fin (n+2), and complex u. There is no injectivity, distinctness, or k<=m requirement, so repeated entries and k=0 are included. MatrixAction is precisely a complex-linear Lie homomorphism from the full matrix Lie algebra to Module.End Complex V; the only vector-space instances are AddCommGroup V and Module Complex V, with no finite-dimensionality or nonzero-space assumption. entry is T_ab plus the diagonal scalar t Id. columnMinor alternates R(sigma(j)), fixes C(j), and multiplies the increasing List.ofFn with parameter u-j. rowMinor fixes R(j), alternates C(sigma(j)), and reverses that entire list before multiplying: the shift remains attached to its original j. These are exactly Q and Qrev. The sign is the permutation sign cast to Complex; empty list products are 1=Id. No endpoint or domain mismatch."
+      },
+      {
+        "id": "move_capelli_column",
+        "accept": true,
+        "reasons": "The compiled declaration has exactly CapelliMovedType. Expanding that definition gives every MatrixAction D, i : Fin (n+1), and complex u, with no weight or highestness hypotheses. capelli is Q on the two identity axes. movedColumn maps j<i to j, j=i to m-1, and j>i to j-1, giving exactly C^i. Its exponent n+1-i.val is m-1-i; the bounds on i prevent a natural-subtraction discrepancy. The columnMinor definition keeps u-j on the ordered slot j. The equality is an endomorphism equality with scalar sign (-1)^(m-1-i), exactly as stated. The common matrix-action and vector-space domains match, including the zero space."
+      },
+      {
+        "id": "cut_capelli_at_weight",
+        "accept": true,
+        "reasons": "The compiled declaration has exactly CapelliCutType. Its row mu : Fin (n+1) -> Int is arbitrary. LeviHighest imposes precisely T_jj v = mu_j v and T_ab v=0 for a<b<m-1, with no dominance, nonzero-vector, irreducibility, or dimension condition. atWeight is 1-(mu_i-i)=U_i. leftRow lists 0 through i, leftColumn lists 0 through i-1 followed by m-1; rightRow lists i+1 through m-1 and Fin.castSucc composed with rightLeviColumn lists i through m-2. The right length is n+1-i=m-1-i. The conclusion is the moved Q at U_i applied to v, equal to leftMinor at U_i applied to rightMinor at -mu_i applied to v. Thus the right block acts first, its slot-dependent shifts restart at -mu_i, and there is no extra cut sign. All assumptions, axes, parameters, and conclusion match, including v=0."
+      },
+      {
+        "id": "capelliRight",
+        "accept": true,
+        "reasons": "The compiled declaration has exactly CapelliRightType: arbitrary integral mu and v satisfying only LeviHighest, and every admissible i, with rightMinor at -mu_i applied to v equal to lowerer applied to v. No dominance or nonzero condition is hidden. lowerer sums over all subsets of the Levi indices strictly above i, sorts each subset increasingly, and zips rows (s_1,...,s_a,m-1) with columns (i,s_1,...,s_a). This is the literal increasing-chain root word in the English definition, in the same algebra order. It multiplies on the right by the increasing sorted complement product of shift_i-shift_j, where shift_j=T_jj-j Id. The empty subset gives T_(m-1,i), and empty complements give Id. There is no additional sign, scalar normalization, or denominator. The stated endpoint and its full domain match."
+      },
+      {
+        "id": "left_capelli_normalization",
+        "accept": false,
+        "reasons": "The conclusion CapelliLeftType matches exactly: for arbitrary integral mu and LeviHighest v, including v=0 and with no dominance assumption, leftMinor at U_i acts on lowerer v and equals (-1)^i times raiser acting on that same vector. raiser uses each subset below i in decreasing chain order, with the displayed root word and the increasing complement product of shift_i-shift_j on its RIGHT; empty chains and complements also match. There is, however, an explicit premise-scope mismatch in the English description of the named theorem. English fixes D and describes supplying (1) at the axes and parameter of L_i; the compiled hconvert requires, for the fixed n and V, a UNIFORM family for every MatrixAction Dprime, every j : Fin (n+1), and every complex u: columnMinor Dprime (leftRow j) (leftColumn j) u = rowMinor Dprime (leftRow j) (leftColumn j) u. A conversion only for the chosen D,i,U_i is not this premise. Faithful English repair: replace the conditional sentence with: Assume uniformly, for every complex-linear matrix Lie action Dprime on this V, every j in {0,...,m-2}, and every u in Complex, that Q_Dprime((0,...,j),(0,...,j-1,m-1);u)=Qrev_Dprime((0,...,j),(0,...,j-1,m-1);u). Then for every D, integral mu, Levi-highest v, and i, L_i(U_i)(Z_i v)=(-1)^i Y_i(Z_i v). Alternatively, register a pointwise corollary with the English premise, using columnMinor_eq_rowMinor to supply the existing theorem's uniform hconvert. Statement (1) already supplies the uniform premise, so this is an exact-signature mismatch, not evidence that the English normalization conclusion is false."
+      }
+    ],
+    "readingLimits": "Independent endpoint review of the five numbered English statements against the named compiled declarations and their defining dependencies only. Read MatrixAction, root, shift, entry, signC, columnMinor, rowMinor, capelli, all moved/left/right axis definitions, atWeight, leftMinor, rightMinor, lowerer, raiser, LeviHighest, and all four Capelli interface types. Imported the existing compiled FoulkesBranching.MolevCapelliRaiseLowerEvaluation artifact and successfully ran #check on the five declarations and #print on these definitions through the prescribed shared compilation-slot wrapper with Lean v4.36.0-rc2 -j1. Checked the standard multiplication/application and empty-list-product interfaces. No proof-step correctness, source authority, article endpoint, or other reviewer was consulted or assessed; no upstream rebuild was performed. Supplied sources and native state were not modified. Reuse is limited to unchanged bound English and unchanged compiled statement/definition interfaces corresponding to the source hashes below.",
+    "files": [
+      {
+        "file": "/home/lazyinspirit/Projects/foulkes-parabolic-lean/docs/research/branching-support/CAPELLI_SUPPORT_ENGLISH.md",
+        "sha256": "d3e3f86dee4dbec35fe2cc813b18a6e13d5c4ecccb7d7760851233b1490f21f5"
+      },
+      {
+        "file": "/home/lazyinspirit/Projects/foulkes-parabolic-lean/formalization-branching/FoulkesBranching/MolevCapelliRaiseLowerEvaluation.lean",
+        "sha256": "952804808dcee37d974d8581d24d80bbd50a8e57949a2bcd19fb05ed0b08388b"
+      }
+    ]
+  }
+]

@@ -1,0 +1,10 @@
+{
+  "status": "The actual registered theorem supplies the exact original native-reviewed KOH-tree endpoint through a closed import. Compilation passed with standard axioms. This is an endpoint connection, not additional proof credit.",
+  "registeredModule": "formalization-three-row/FoulkesThreeRow/KohTreeExpansion.lean",
+  "registeredSourceSha256": "501cb34df23f96c3cc90a661a0f647e7591e1103275ca1f4bb007dc1ba52de41",
+  "files": {
+    "KohReviewedConnection.log": "5f11029afa1515624eb160443af0608f028300a6b1e65f4d04cd56dd3632dbab",
+    "KohReviewedConnection.lean": "60676f602609f0e5342f02254b1b8d4115fd534a0d6a433750ac220228aa93f6"
+  },
+  "originalEndpoint": "formalization-three-row/translations/KohTreeExpansion.json"
+}

@@ -1,0 +1,251 @@
+{
+  "date": "2026-11-30",
+  "task": "Assess orbit-harmonic/straightening route toward uniform positive Foulkes decomposition",
+  "status": "Explicit structural bridge and precise obstructions proved; no complete positive filtration supplied",
+  "primary_article": {
+    "author": "Hai Zhu (single author)",
+    "title": "Plethysm and orbit harmonics",
+    "version": "arXiv2602.12623v1,submitted13Feb2026; arXivhistory checked30Nov2026 shows onlyv1",
+    "url": "https://arxiv.org/abs/2602.12623v1",
+    "local_pdf": "/tmp/lts-next-problem-20261130/orbit-harmonics.pdf",
+    "reading": "Readintropp1\u20133,orbit-harmonicdefinitions\u00a72.2p3, embedding/conjecturep7,Theorems3.3\u20133.5andproofspp8\u201310,Definition3.19p16and\u00a73.3pp17\u201320 throughProblem4.5; reviewedstatements3.14/3.15andproofp16. Didnotre-auditallodd-nlemmas3.7\u20133.13 orProposition3.6proofinfull."
+  },
+  "exact_source_scope": [
+    {
+      "locator": "\u00a72.2p3 Eq2.2;\u00a73p7",
+      "result": "R(\u03a0_(a^b)) is an actual gradedSn module ungraded-isomorphic to C[\u03a0_(a^b)], withFrobenh_b[h_a]. Thisisageneralorbit-harmonic regrading, notexplicitSchurmultiplicities."
+    },
+    {
+      "locator": "Theorem3.3pp8\u20139",
+      "result": "Allpositiveb, innerblocksize2: explicitideal andgrFrob \u03a3_even\u03bb q^((2b\u2212\u03bb1)/2)s\u03bb. UsesLiuet al2025Theorem4.4."
+    },
+    {
+      "locator": "Theorems3.4\u20133.5pp9\u201310",
+      "result": "Allpositivea, outerblockcount2: idealinclusion forFoulkescomparison andgrFrob \u03a3_(d=0)^floor(a/2) q^d s_(2a\u22122d,2d). Proofusesknownh2[h_a]decomposition."
+    },
+    {
+      "locator": "Corollary3.26p18,Theorem3.27pp18\u201319",
+      "result": "All0\u2264m\u2264n: boundedblocklocus quotienthasexplicitforestbasis, treeexchange/square/capacityrelations andstandardmonomialbasis foranymonomialorder."
+    },
+    {
+      "locator": "Proposition3.29pp19\u201320",
+      "result": "Degree d permutationmodule isdirectsum C[\u03a0_\u03bb] over\u03bb\u22a2n,\u03bb1\u2264m,\u2113\u03bb=n\u2212d. Frobeniusis\u03a3\u03bb \u03a0_i h_(m_i\u03bb)[h_i], stillcontainingunknownplethysms."
+    },
+    {
+      "locator": "Conjecture3.2p7",
+      "result": "Idealcontainmentforrectanglesa\u2265b isconjectured; provedonlyb2 (plustrivialcases), notuniforma,b>3."
+    },
+    {
+      "locator": "Problem4.1p20",
+      "result": "Fora,b\u22653 explicitrectangularideal,gradedcharacter andstrategicstandardbasisremainposedasproblem."
+    },
+    {
+      "locator": "Conjectures4.2\u20134.3p20",
+      "result": "Logconcavityclaims areconjectures; reportedfinitechecks n\u226420 forI(n),J(n), and9\u2264n\u226416 forboundedblocklocus, withfailures n7,8 and4\u2264m\u2264n. Thesefinitebounds arenotall-parameter theorems."
+    }
+  ],
+  "proved_top_piece_bridge": {
+    "statement": "ForN=ab andm=a, maxdegreeD=N\u2212b=b(a\u22121) ofR(\u03a0_(N,a)) isexactlyF_b^a asSn module.",
+    "proof": "AforestpartitionhasdegreeN\u2212#blocks andeveryblock\u2264a, hence#blocks\u2265ceil(N/a)=b. Atmaxdegree#blocks=b, totalab forcesallblocks=a. Proposition3.29permutationbasis isthereforeexactlyuniformsetpartitions; mapclassm(F\u03c0)\u21a6\u03c0 isexplicitSn-equivariantbijection.",
+    "limit": "Thisisapermutationbasisrealizationoftheoriginalmodule. ItdoesnotgiveexplicitSpechtfactorsorcountmultiplicityobjects; itsFrobeniusisstillh_b[h_a].",
+    "novelty": "DirectcorollaryofZhu; noindependentnoveltyclaim."
+  },
+  "comparison_with_truncated_tensor_quotient": {
+    "definition": "T_a(V)=Sym(V)/(allhomogeneousdegrees>a), B=(T_a(V)^\u2297b)^Sb, A=B/(diagonalV).",
+    "before_quotient": "MultilinearlabeldegreeNofB hasbasisunorderedpartitions[N] intot\u2264b nonemptyblocks,eachsize\u2264a (emptytensorboxesallowed). ForN=ab thisisF_b^a.",
+    "after_quotient_top_zero_proof": "Fixlabeli anduniformpartition\u03c0of[ab]. Deletei fromitsblock, obtainingbboxes withoneofsizea\u22121 andallotherssizea. Multiplyitsorbitmonomialbytheinvariantdiagonal\u03a3_s x_(i,s). Allinsertiontermsintofullboxesvanishbycapacity; theonlyremainingtermisnonzero scalar times\u03c0. Thereforeeverytopuniformbasisclassliesinthediagonalideal, soA_multilinear_ab=0.",
+    "grading_distinction": "ZhuforestdegreecountsN\u2212#blocks atfixedlabelset[N]; B/Adegreecountslabels. Noinferredgradedringisomorphismbetweenthemisvalid.",
+    "missing_bridge": "AnexplicitSn/GL(V)-equivariantfiltrationofthediagonal-insertionquotientwithknownSchurfactorswouldbeadditionalwork; theforeststandardbasisdoesnotsupplyit."
+  },
+  "ordered_coinvariant_route": {
+    "primary": "Haglund\u2013Rhoades\u2013Shimozono, arXiv1609.07575v4",
+    "url": "https://arxiv.org/pdf/1609.07575v4",
+    "local_pdf": "/tmp/lts-next-problem-20261130/hrs-generalized-coinvariant.pdf",
+    "read_extent": "IntrotheoremstatementsPDFpp2\u20133;Theorems4.10\u20134.11andproofspp28\u201329;Theorem6.14p42;conclusionp43. Didnotreadfull47-pageproof.",
+    "actual_result": "R_(n,k) isgradedSn realizationofALLorderedk-blocksetpartitions, withSYT/qbinomialSchurformulaCor6.13. Noequal-sizecaporgradedblock-Sk-invariants theoremwasfoundinreadpassages.",
+    "proved_bridge_obstruction": "Takefixed-contentwordorbitX witha copieseachof0,1,...,b\u22121, b\u22653, andnaturalcolortransposition0\u21941. It sendsdegree1functionx1 tofunctionf(x1) withf0=1,f1=0,f2=2. If thisweredegree\u22641onX, averageitsaffinelinearexpressionoverS_(N\u22121)fixinglabel1. Because\u03a3x_i isconstant, theaverageisaffineinx1, impossibleat0,1,2. Thusnaturalblock-colorSbactionisNOTfilteredfortheusualpolynomialdegree, includinga,b>3. Cannotnaivelytakeblockinvariants oftheGP/orderedorbitassociatedgraded.",
+    "scope": "Thisrefutesonlythatnaturalfiltered-actionbridge; otherfiltrationsormodulesarepossible."
+  },
+  "mobius_algebra_bridge": {
+    "statement": "R(\u03a0_(N,a)) \u2245 B(M(K_N))/J_a, whereB isgradedM\u00f6biusalgebraofgraphicmatroidK_N andJ_a isspanofflatpartitionshavingablock>a.",
+    "proof": "Mapy_\u03c0 toforestclassm(F\u03c0). Bothbasesindexedpartitionflats. Unionofforestrepresentativeshasrankadditiveiffacyclic; thenproductisjoinclassifalljoinblocks\u2264a, otherwisezero. Ifnotrankadditiveacycle/repeatededgekillsproduct. Forbiddenflatspanisanidealbecausejoinscoarsenpartitions.",
+    "primary": "Huh\u2013Wang, Enumerationofpoints,lines,planes,etc.,ActaMath218(2017)297\u2013317,Definition5andTheorem6printedp301/PDF5;followingdiscussionp302/PDF6",
+    "url": "https://web.math.princeton.edu/~huh/PointsLinesPlanes.pdf",
+    "local_pdf": "/tmp/lts-next-problem-20261130/huh-wang-points-lines-planes.pdf",
+    "read_extent": "Definition5,Theorem6andfollowingdeductionPDFpp5\u20136;introtitle. Notfull21-pageproof.",
+    "actual_theorem": "ForrealizablematroidM ofrankr and0\u2264p<r/2,multiplicationbyL^(r\u22122p):B^p(M)\u2192B^(r\u2212p)(M)isinjective.",
+    "not_applicable_directly": "ThetheoremisforB(M), notthequotientbyarbitraryupperflatideal. Evenitsconclusionisrankinjection,notexplicitSpechtdecomposition.",
+    "natural_capacity_system_not_matroid_certificate": {
+      "parameters": "a=b=4,N16",
+      "I_edges": [
+        "12",
+        "23",
+        "34",
+        "56",
+        "67",
+        "9-10",
+        "10-11",
+        "11-12",
+        "13-14",
+        "14-15",
+        "15-16"
+      ],
+      "J_edges": [
+        "15",
+        "18",
+        "25",
+        "36",
+        "37",
+        "46",
+        "9-10",
+        "10-11",
+        "11-12",
+        "13-14",
+        "14-15",
+        "15-16"
+      ],
+      "I_components": [
+        "1234",
+        "567",
+        "8",
+        "9,10,11,12",
+        "13,14,15,16"
+      ],
+      "J_components": [
+        "1258",
+        "3467",
+        "9,10,11,12",
+        "13,14,15,16"
+      ],
+      "proof": "Bothareforestswithcomponentsize\u22644; |I|11<|J|12. EveryedgeinJminusIjoinsalreadyfullIcomponent1234tosomeoutsidevertex, producingcomponent\u22655, soIcannotbeaugmented. Thisviolatesmatroidaugmentation.",
+      "limit": "NoassertionthatotherabstractmatroidpresentationsornewquotientHodgetheoremsareimpossible; theobviousedge-systemimportisfalse.",
+      "I_edge_pairs": [
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          5,
+          6
+        ],
+        [
+          6,
+          7
+        ],
+        [
+          9,
+          10
+        ],
+        [
+          10,
+          11
+        ],
+        [
+          11,
+          12
+        ],
+        [
+          13,
+          14
+        ],
+        [
+          14,
+          15
+        ],
+        [
+          15,
+          16
+        ]
+      ],
+      "J_edge_pairs": [
+        [
+          1,
+          5
+        ],
+        [
+          1,
+          8
+        ],
+        [
+          2,
+          5
+        ],
+        [
+          3,
+          6
+        ],
+        [
+          3,
+          7
+        ],
+        [
+          4,
+          6
+        ],
+        [
+          9,
+          10
+        ],
+        [
+          10,
+          11
+        ],
+        [
+          11,
+          12
+        ],
+        [
+          13,
+          14
+        ],
+        [
+          14,
+          15
+        ],
+        [
+          15,
+          16
+        ]
+      ]
+    },
+    "direct_Lefschetz_failure_after_quotient": "M(K_N) hasrankr=N\u22121. Huh\u2013Wangp0injection isL^(N\u22121):B0\u2192B^(N\u22121). In thecapacityquotientwithN=ab,b>1, highestdegreeisN\u2212b<N\u22121; thereforetheinducedmapfromnonzeroA0toA^(N\u22121)=0iszero. Thusfullmatroid-rankLefschetz statementdoesnotdescendtothisquotient. A different effective-rankorintersection-cohomology statementwouldbeadditionalwork."
+  },
+  "source_defects": [
+    {
+      "status": "confirmed",
+      "source": "HaiZhu, Plethysm and orbit harmonics,arXiv2602.12623v1,p3Remark2.1",
+      "exact_passage": "the equality holds if g_1,...,g_m form a Gr\u00f6bner basis of I",
+      "local_pdf": "/tmp/lts-next-problem-20261130/orbit-harmonics.pdf",
+      "visual_evidence": "/tmp/lts-next-problem-20261130/orbit-harmonics-remark21.png",
+      "claim": "States grI=<\u03c4(g_i)> for a Gr\u00f6bner basis without restricting the monomial order to be degree-compatible; \u00a72.1 defines arbitrary monomial orders.",
+      "counterexample": "C[x,y],lex x>y. g1=x\u2212y\u00b2,g2=y\u2074\u2212y is a Gr\u00f6bner basis because its leading monomialsx,y\u2074 are coprime. Top-degree parts generate(y\u00b2). But h=x\u00b2\u2212y=(x+y\u00b2)g1+g2\u2208I,so \u03c4(h)=x\u00b2\u2208grI and x\u00b2\u2209(y\u00b2).",
+      "correction": "Require a degree-compatible Gr\u00f6bner basis/order (or a suitable standard basis for the degree filtration).",
+      "scope": "Local background remark. No claim that the inspected main orbit-harmonic character theorems are invalid."
+    },
+    {
+      "source": "HaiZhu2602.12623v1",
+      "locator": "PDFp16proofTheorem3.15,firstFrobeniusdisplayandEq3.14",
+      "claim": "Writes h_d h_(n\u22122d) forFrob(1_(S2d)\u22181_(S(n\u22122d))) andusesitinthePieriargument.",
+      "status": "confirmedtypo,visuallychecked /tmp/zhu-p16.png",
+      "counterexample": "n5,d1:printedproducth1h3hasdegree4whiletheinducedS5modulehasFrobeniusdegree5; Eq3.14assertednonzero s_(3,2)degree5cannotcomefromthatproduct.",
+      "correction": "Replacebothh_dbyh_(2d). ThePieriandbranchingproofthenhascorrectdegrees; mainTheorem3.15notdisproved."
+    },
+    {
+      "source": "HaiZhu2602.12623v1",
+      "locator": "PDFp20lastdisplayProposition3.29proof",
+      "claim": "Productindexiswritten\u03a0_(i=1)^r h_(a_r)[h_(b_r)], whiledefinedSF\u03bbusesi.",
+      "status": "confirmedtypo,visuallychecked /tmp/zhu-p20.png",
+      "counterexample": "\u03bb=(3,1,1), r2,a1=1,b1=3,a2=2,b2=1:printedproduct(h2[h1])\u00b2degree4, whereasC[\u03a0\u03bb]isanS5modulewithcorrectFrobenh1[h3]h2[h1]degree5.",
+      "correction": "Useh_(a_i)[h_(b_i)]ineachfactor. Mainstatementalreadycorrect;forestmoduleargumentunchanged."
+    }
+  ],
+  "conclusion": "Noapplicableuniformstraightening/polarization/coinvariant theoremwasverifiedthatproducesexplicitknownSpechtfactorsforF_b^a. Zhu suppliesausefulforest/M\u00f6biusquotientrealization andtop-pieceidentity, buttheunknownplethysmremainsinthatpiece. Acompleteuniformpositivefiltrationwouldrequireanewbridgebeyondtheconsultedtheorems. Fulluniformdecompositionremainsunresolved."
+}

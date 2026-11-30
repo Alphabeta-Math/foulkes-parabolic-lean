@@ -1,0 +1,103 @@
+{
+  "reason": "Normal native queue replay of unchanged checked consumers; original external proof provenance remains in state.plan. Root repair itself is left to the continuing native author.",
+  "results": [
+    {
+      "id": "GaussianProductMultiplicity",
+      "retainedReport": "proof-main-960c220e-e58f-41de-9dec-3cdffb907cc8.json",
+      "sourceSha256": "de5e8c32a2f637ae290cd4f161f96d864e08241cba464d9a339fe731e04bd674",
+      "priorCompileReceipt": "GaussianProductMultiplicity-compile.json",
+      "queued": "/home/lazyinspirit/Projects/foulkes-parabolic-lean/formalization-three-row/.lake/lean-workflow-connection-queue/32a3400cb3ee8c7dacd93131500503e8afab615a69022f631f711a80bb128a27.json"
+    },
+    {
+      "id": "ThirdWeightPolynomials",
+      "retainedReport": "proof-main-9e3a15a5-1df1-42e6-b361-52377960a44c.json",
+      "sourceSha256": "9b652af9649d157423b98d27385062517f5e1b125dfe50d1380a90e3d270f3a0",
+      "priorCompileReceipt": "ThirdWeightPolynomials-compile.json",
+      "queued": "/home/lazyinspirit/Projects/foulkes-parabolic-lean/formalization-three-row/.lake/lean-workflow-connection-queue/51ad9a51aaf8f1258c8567a7c18b6b3031642e11ef62b980c4e9653a204ca4cc.json"
+    },
+    {
+      "id": "UnorderedIntersectionTripleWeights",
+      "retainedReport": "proof-main-11f7c8e8-48c2-4b9e-a717-ac68d452ea61.json",
+      "sourceSha256": "1530ee3860a7aeba099e6e0b5632bdec776310c6fdb79b8b8529a68adc91f6d1",
+      "priorCompileReceipt": "UnorderedIntersectionTripleWeights-compile.json",
+      "queued": "/home/lazyinspirit/Projects/foulkes-parabolic-lean/formalization-three-row/.lake/lean-workflow-connection-queue/86cc952ba84e25d27fdd5fb95aed9cd298084e4674a334d4d3446654e2815a8a.json"
+    },
+    {
+      "id": "LowThirdWeightFormulas",
+      "retainedReport": "proof-main-4fc79eb4-9364-4a7e-b37b-75d5b4eb442e.json",
+      "sourceSha256": "6fd21f6d16445ea77b28be0ce025d39f760add67be42c679a30f12595a25c4aa",
+      "priorCompileReceipt": "LowThirdWeightFormulas-compile.json",
+      "queued": "/home/lazyinspirit/Projects/foulkes-parabolic-lean/formalization-three-row/.lake/lean-workflow-connection-queue/f5f804ba7be8038875f4d5649dc5150bc138c67c0895972ae141d93cc97f3816.json"
+    },
+    {
+      "id": "UnorderedCoordinatePairGeneratingFunction",
+      "retainedReport": "proof-main-9186d8a1-e201-49ae-be86-fec61a7b2f3d.json",
+      "sourceSha256": "6e04fccfc86daaf042e912964cfedb74e3476f81da5fadbdbfa4f6ece10c66ad",
+      "priorCompileReceipt": "UnorderedCoordinatePairGeneratingFunction-compile.json",
+      "queued": "/home/lazyinspirit/Projects/foulkes-parabolic-lean/formalization-three-row/.lake/lean-workflow-connection-queue/24af98b2f76475a8a9644dcdc2ea87cc4943804b138d0036c311dabcf4998626.json"
+    },
+    {
+      "id": "WeylAlternation",
+      "retainedReport": "proof-main-c2d44f59-193d-4ad9-88aa-ce8e28440ccf.json",
+      "sourceSha256": "13dfe10429d2d12a5eaebd986f7ad7d4116b90dfb9fcb0e781972057959ff4bd",
+      "priorCompileReceipt": "WeylAlternation-compile.json",
+      "queued": "/home/lazyinspirit/Projects/foulkes-parabolic-lean/formalization-three-row/.lake/lean-workflow-connection-queue/612fcc7b2396ad4dcd29bcf5f6ef0b75a7ba472370976e2e0fe4f8f7a4941f45.json"
+    },
+    {
+      "id": "SixTermWeylExpansion",
+      "retainedReport": "proof-main-0735f786-3eb6-4a79-b406-ece61d0dbd8a.json",
+      "sourceSha256": "43bbc240da7d143890e7067ec4bb0311f229fe641023509fdeaea9202678f102",
+      "priorCompileReceipt": "SixTermWeylExpansion-compile.json",
+      "queued": "/home/lazyinspirit/Projects/foulkes-parabolic-lean/formalization-three-row/.lake/lean-workflow-connection-queue/99649e11c8ad0a165314055174acfd753aa1d2b84679a5c1a99375fc439de56b.json"
+    },
+    {
+      "id": "GaussianSimplification",
+      "retainedReport": "proof-main-8c8d2e1b-eb25-4dea-8f4f-ea3dd7390ea6.json",
+      "sourceSha256": "967c9744399cc8a8f64d179567f4c628b98c1eb898df88472acd2b39579fa4ff",
+      "priorCompileReceipt": "GaussianSimplification-compile.json",
+      "queued": "/home/lazyinspirit/Projects/foulkes-parabolic-lean/formalization-three-row/.lake/lean-workflow-connection-queue/a3c8b99d8e19c1e13881451c2273908b78ec55df235165bf1c33b916b627c262.json"
+    },
+    {
+      "id": "GaussianRationalIdentities",
+      "retainedReport": "proof-main-27a4cdca-84b9-46cb-99a4-07e8feb1e02b.json",
+      "sourceSha256": "3bb5c848e1d1342c7712946fe9092fc55c15528c9f8574254a9d17cebcf69f60",
+      "priorCompileReceipt": "GaussianRationalIdentities-compile.json",
+      "queued": "/home/lazyinspirit/Projects/foulkes-parabolic-lean/formalization-three-row/.lake/lean-workflow-connection-queue/7903cd0e1f08bbf5f1f5c8df17052b15cf3cad2fcec84f5be35f34eb0d4d5ef9.json"
+    },
+    {
+      "id": "PositiveCountingRule",
+      "retainedReport": "proof-main-22891dc4-4ee6-4a73-b007-7b4e3e45970a.json",
+      "sourceSha256": "0c9c9d01163c295adc02d758976507fd76dbf098fcb5689cfb400f3a5c872229",
+      "priorCompileReceipt": "PositiveCountingRule-compile.json",
+      "queued": "/home/lazyinspirit/Projects/foulkes-parabolic-lean/formalization-three-row/.lake/lean-workflow-connection-queue/d9dbc54b9fdfe679be4697a35f7adebc7bd6be754120f2266894e038e4619ac8.json"
+    },
+    {
+      "id": "BlockSizeFourPairCount",
+      "retainedReport": "proof-main-ce514807-3bb3-4987-8406-b327a993adb3.json",
+      "sourceSha256": "cadd5a4a806e8c4425ddcafa8fcb64e6f8c8a0479abb61ba46674be99a639e92",
+      "priorCompileReceipt": "BlockSizeFourPairCount-compile.json",
+      "queued": "/home/lazyinspirit/Projects/foulkes-parabolic-lean/formalization-three-row/.lake/lean-workflow-connection-queue/ff5ffebc0b8f9a8d5aaac48e42b469002f4d84cd62c57db001e1043935ceca4f.json"
+    },
+    {
+      "id": "RepeatedThirdWeightCorrection",
+      "retainedReport": "proof-main-84533b85-8b97-4508-a975-609d3fdf50be.json",
+      "sourceSha256": "a255f42a78d38eaf7633fa611cc04dbd9bf92f718ec381acceb0973437319870",
+      "priorCompileReceipt": "RepeatedThirdWeightCorrection-compile.json",
+      "queued": "/home/lazyinspirit/Projects/foulkes-parabolic-lean/formalization-three-row/.lake/lean-workflow-connection-queue/16e65bdb40f645398e59a55c8603fe3cb7c6646c7eb324d797ff2abb16faf296.json"
+    },
+    {
+      "id": "RepeatedWeightCounterexample",
+      "retainedReport": "proof-main-621a71ba-ed89-4072-bdca-551c1880247f.json",
+      "sourceSha256": "790e285ba10cde6dd03b5cbaefb23d4bd48120be4a2aafba2ce21bdf7231f4db",
+      "priorCompileReceipt": "RepeatedWeightCounterexample-compile.json",
+      "queued": "/home/lazyinspirit/Projects/foulkes-parabolic-lean/formalization-three-row/.lake/lean-workflow-connection-queue/9718cefcc18edb768c5e69fae5ee6f0f9a6c6b3df8c53e03607d3a041a70abbb.json"
+    },
+    {
+      "id": "SwapDifferenceCancellation",
+      "retainedReport": "proof-main-9d712bd1-39db-4f31-a592-9cafc5db0a4a.json",
+      "sourceSha256": "f396855353a625ce40b8caf62b0e68055be2b287d9c96d5585913967e6812d56",
+      "priorCompileReceipt": "SwapDifferenceCancellation-compile.json",
+      "queued": "/home/lazyinspirit/Projects/foulkes-parabolic-lean/formalization-three-row/.lake/lean-workflow-connection-queue/547e85d612662650245224d804d7d63eed3501d736e176ca8b879fd426809d98.json"
+    }
+  ]
+}

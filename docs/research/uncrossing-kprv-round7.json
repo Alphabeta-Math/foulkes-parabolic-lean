@@ -1,0 +1,253 @@
+{
+  "date": "2026-11-30",
+  "scope": "Read-only English research; no native workflow state changes",
+  "claim": "Abstract positive-max-deficiency uncrossing hypotheses do not imply Hall",
+  "status": "proved counterexample; not an actual GL/root-operator counterexample",
+  "left": [
+    "s",
+    "a",
+    "c"
+  ],
+  "right": [
+    "t",
+    "b",
+    "d"
+  ],
+  "edges": [
+    [
+      "a",
+      "b"
+    ],
+    [
+      "c",
+      "d"
+    ],
+    [
+      "s",
+      "d"
+    ],
+    [
+      "a",
+      "t"
+    ]
+  ],
+  "largest_position_blocks": [
+    {
+      "left": [
+        "s",
+        "a"
+      ],
+      "right": [
+        "b"
+      ],
+      "edges": [
+        [
+          "a",
+          "b"
+        ]
+      ],
+      "unmatched_odd_line": "s"
+    },
+    {
+      "left": [
+        "c"
+      ],
+      "right": [
+        "t",
+        "d"
+      ],
+      "edges": [
+        [
+          "c",
+          "d"
+        ]
+      ],
+      "unmatched_even_line": "t"
+    }
+  ],
+  "prefix_induced_subgraph": {
+    "left": [
+      "s",
+      "a"
+    ],
+    "right": [
+      "t",
+      "d"
+    ],
+    "perfect_matching": [
+      [
+        "s",
+        "d"
+      ],
+      [
+        "a",
+        "t"
+      ]
+    ]
+  },
+  "all_left_subsets": [
+    {
+      "S": [],
+      "N": [],
+      "deficiency": 0
+    },
+    {
+      "S": [
+        "s"
+      ],
+      "N": [
+        "d"
+      ],
+      "deficiency": 0
+    },
+    {
+      "S": [
+        "a"
+      ],
+      "N": [
+        "b",
+        "t"
+      ],
+      "deficiency": -1
+    },
+    {
+      "S": [
+        "c"
+      ],
+      "N": [
+        "d"
+      ],
+      "deficiency": 0
+    },
+    {
+      "S": [
+        "s",
+        "a"
+      ],
+      "N": [
+        "b",
+        "d",
+        "t"
+      ],
+      "deficiency": -1
+    },
+    {
+      "S": [
+        "s",
+        "c"
+      ],
+      "N": [
+        "d"
+      ],
+      "deficiency": 1
+    },
+    {
+      "S": [
+        "a",
+        "c"
+      ],
+      "N": [
+        "b",
+        "d",
+        "t"
+      ],
+      "deficiency": -1
+    },
+    {
+      "S": [
+        "s",
+        "a",
+        "c"
+      ],
+      "N": [
+        "b",
+        "d",
+        "t"
+      ],
+      "deficiency": 0
+    }
+  ],
+  "unique_maximum_deficiency_set": [
+    "s",
+    "c"
+  ],
+  "maximum_deficiency": 1,
+  "internal_tightness": {
+    "first_block": "S\u2229L_A={s}; internal neighborhood empty; deficiency1 equals the full block maximum1",
+    "second_block": "S\u2229L_B={c}; internal neighborhood{d}; deficiency0 equals the full block maximum0",
+    "prefix": "S\u2229L_P={s}; prefix neighborhood{d}; deficiency0 equals prefix maximum0"
+  },
+  "generic_supported_matrix": {
+    "row_order": [
+      "t",
+      "b",
+      "d"
+    ],
+    "column_order": [
+      "s",
+      "a",
+      "c"
+    ],
+    "entries": [
+      [
+        "0",
+        "x_at",
+        "0"
+      ],
+      [
+        "0",
+        "x_ab",
+        "0"
+      ],
+      [
+        "x_sd",
+        "0",
+        "x_cd"
+      ]
+    ],
+    "rank_and_ncrank": 2,
+    "reason": "columns s and c have common one-dimensional image span(d), whereas a contributes an independent image; rank2 attained at nonzero edge parameters"
+  },
+  "logical_consequence": "A proof for actual GLk modules must use more than maximum-deficiency submodularity, lower-rank internal injections, prefix injections and tightness. Root-integrability/commutator structure may still enforce additional closure unavailable here.",
+  "source_defects": [],
+  "primary_source_limit": {
+    "citation": "Joseph\u2013Todori\u0107, On the Quantum KPRV Determinants for Semisimple and Affine Lie Algebras, Algebras and Representation Theory5(2002),57\u201399",
+    "doi": "https://doi.org/10.1023/A:1014410819083",
+    "read_extent": "metadata and public abstract only; full theorem and proof not read",
+    "access_check": "OpenAlex reports closed with no repository fulltext; Springer PDF and article endpoints returned HTML access page, not PDF",
+    "non_inference": "Abstract nonvanishing is not an established supplier for our integer-weight projected residual coefficient or generic supported matrix"
+  },
+  "additional_progress": {
+    "channel_sign_counterexample": "/tmp/foulkes-gt-channel-mixed-counterexample.json",
+    "direct_Q3_inverse_check": "/tmp/foulkes-q3-channel-direct-check.py",
+    "minimal_row_tests": "/tmp/foulkes-k4-boundary-formula-independent-checks.json",
+    "minimal_row_formula": {
+      "statement": "For GL4 highest\u03bd, dominant\u03bb ofsame degree with admitted largest-value residual positions0,1 and\u03bb3=\u03bd3+1, put\u03b3=\u03bd[:3],\u03b7=\u03bb[:3],C(\u03c3)=\u03a3\u03c3_i(\u03c3_i+2\u22122i),\u03b2_i=\u03b3_i+2\u2212i,T=(C\u03b3\u2212C\u03b7+3)/2,d=\u03bd3. Then S=<v1,E13 D^-1 F01\u00b2 E30v0>=[(T\u2212d)(T\u2212\u03bb2)/\u03a0_i(T\u2212\u03b2_i)]<v1,F01\u00b3v0>. Here D acts by(C\u03ba\u2212C\u03b7)/2 on each GL3 channel\u03ba, and allindices arezero-based.",
+      "status": "independently reconstructed proof of scalar ratio; six targeted exactGT checks; no assertion that the remaining unweighted overlap is already proved nonzero in allcases",
+      "proof": [
+        "The minimum H3=d layer W\u03b3 is a GL3 irrep. DefineR:W\u03b3\u2297(C3)*\u2192V_(H3=d+1), R(v\u2297e_j*)=E3jv. SinceEi3W\u03b3=0, R*R=\u2130\u2212dI, \u2130_ij=Eij.",
+        "The tensor Casimir is \u03a9_(W\u03b3\u2297dual)=C\u03b3+3\u22122\u2130, so \u2130 has eigen\u03b2_i on Pieri summands\u03ba=\u03b3\u2212e_i; absent summands may be retained in its annihilating polynomial. D R=R(T\u2212\u2130).",
+        "F01 kills the dualvector e0*, so the relevant source isR(F01\u00b2v0\u2297e0*); targetR(v1\u2297e1*). ThusS=(T\u2212d)<v1,[(T\u2212\u2130)^\u22121]_10 F01\u00b2v0>, since the offdiagonal identity matrix entry vanishes.",
+        "The cubic annihilating polynomial gives offdiagonal resolvent [\u2130\u00b2+(T\u2212\u03a3\u03b2)\u2130]_10/\u03a0(T\u2212\u03b2). AsE12v0=0 and[E12,F01]=0, (\u2130\u00b2)_10F01\u00b2v0=(\u03b10+\u03b11+2)F01\u00b3v0, \u03b1=(\u03bb0+3,\u03bb1\u22121,\u03bb2\u22121).",
+        "Minimalrow implies\u03a3\u03b2=\u03bb0+\u03bb1+\u03bb2+4; \u03b10+\u03b11+2=\u03bb0+\u03bb1+4. Their difference yieldsT\u2212\u03bb2."
+      ],
+      "strict_positive_factor_proof": [
+        "Admission gives\u03b71\u2265\u03b31+1 and\u03b72\u2265\u03b32+1. Since|\u03b7|=|\u03b3|\u22121,\u03b70\u2264\u03b30\u22123. \u03b7dominant implies\u03b30\u2212\u03b31\u22654.",
+        "Thus\u03ba0=\u03b3\u2212e0 is a partition strictlydominating\u03b7 in bothproperprefixsums. Casimirstrictdominance givesC\u03ba0>C\u03b7 andT\u2212\u03b20>0.",
+        "\u03b20>\u03b21>\u03b22, so every formaldenominatorT\u2212\u03b2i isstrictlypositive, including absentchannels. T>\u03b20=\u03b30+2>\u03bb2 andT>d gives bothnumeratorfactorspositive."
+      ],
+      "remaining_gap": "Prove <v1,F01\u00b3v0> nonzero for all such admitted irreducibles, or supply an alternative residual injection. Positive scalar ratio controls weighted cancellation conditional on this overlap."
+    },
+    "racah_primary": {
+      "citation": "Cramp\u00e9,Gaboriaud,Poulain d\u2019Andecy,Vinet, Matrix elements of SO(3) in sl3 representations as bispectral multivariate functions, arXiv2308.12809v2",
+      "url": "https://arxiv.org/pdf/2308.12809v2",
+      "local_pdf": "/tmp/lts-next-problem-20261130/crampe-racah-sl3.pdf",
+      "read_extent": "intro,\u00a75 PDFpages8\u201310, targeted\u00a78andreferences",
+      "exact_locator": "\u00a75 Eq37\u201341,PDFp8",
+      "actual_result": "Two embedded sl2 Casimirs inside sl3 give a tridiagonal Racah recurrence on fixedCartanweightspaces; interioroffdiagonalcoefficients factor positively underGTinterlacing.",
+      "bridge_limit": "This is not yet an identification of intermediateGL3Casimir insideGL4 nor of our actual u,z withJacobiendpointvectors. The latterdirectorthogonalbasisidentification is disproved by their nonzeroinnerproduct andpositiveGramdet."
+    },
+    "new_source_errors": [],
+    "generated_calculation_correction": "Earlier c\u03ba14,21,24 andSchursum22880/9 werewrong-row Casimirshifts. Correctc\u03ba17,24,27 andsum2842000/1377 verified by actual20-by20 Q3 inversion; correction retained in channelcertificate. This is not attributed to literature."
+  }
+}

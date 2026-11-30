@@ -1,0 +1,87 @@
+{
+  "MolevNormalizedLowererHighestness": {
+    "reviews": [
+      {
+        "file": "docs/reviews/supplemental-endpoints/evidence/supplemental-endpoint-reviewer-1-7d5e50e0-6eff-42d5-a870-4dc0e9638a28.json",
+        "sha256": "3fd11cd66e8df74b7ff3413114685524cad4e2023468c87267fa0ebf66671049"
+      },
+      {
+        "file": "docs/reviews/supplemental-endpoints/evidence/supplemental-endpoint-reviewer-2-dbc8d57c-3542-4e5d-8905-4d7a9322beb2.json",
+        "sha256": "8cf5b0c974dd574f686f6e21fa59ca56a33fb8758c1d9c330334ce83144ed25b"
+      }
+    ],
+    "registeredModule": "formalization-branching/FoulkesBranching/MolevNormalizedLowererHighestness.lean",
+    "registeredSourceSha256": "577650b12f26e3ccd9939db9041ab1941c7d174190564e41d96ac578ea3441d6",
+    "connection": "docs/reviews/supplemental-endpoints/connections/LowererReviewedConnection.lean",
+    "connectionSha256": "d89d714fc29b64c2a786c3f3cada81291c0fb41110abd4c60b26a03defdffac5",
+    "status": "Both independent endpoint reviews accepted; exact reviewed type supplied by registered Lean declarations through the compiled standard-axiom connection."
+  },
+  "signed_binomial_eval": {
+    "reviews": [
+      {
+        "file": "docs/reviews/supplemental-endpoints/evidence/supplemental-endpoint-reviewer-1-7d5e50e0-6eff-42d5-a870-4dc0e9638a28.json",
+        "sha256": "3fd11cd66e8df74b7ff3413114685524cad4e2023468c87267fa0ebf66671049"
+      },
+      {
+        "file": "docs/reviews/supplemental-endpoints/evidence/supplemental-endpoint-reviewer-2-dbc8d57c-3542-4e5d-8905-4d7a9322beb2.json",
+        "sha256": "8cf5b0c974dd574f686f6e21fa59ca56a33fb8758c1d9c330334ce83144ed25b"
+      }
+    ],
+    "registeredModule": "formalization-branching/FoulkesBranching/PolynomialFiniteDifferenceIdentity.lean",
+    "registeredSourceSha256": "9302c9cc7412bc724e6af2c77f7f86affd8241d00e5ec6dc2a189db7fc48e3ab",
+    "connection": "docs/reviews/supplemental-endpoints/connections/FiniteDifferenceReviewedConnections.lean",
+    "connectionSha256": "9c8503763d02ad1cc3d579e6647adcff7f22d497807a00432dd76619b8def34e",
+    "status": "Both independent endpoint reviews accepted; exact reviewed type supplied by registered Lean declarations through the compiled standard-axiom connection."
+  },
+  "alternating_binomial_eval": {
+    "reviews": [
+      {
+        "file": "docs/reviews/supplemental-endpoints/evidence/supplemental-endpoint-reviewer-1-7d5e50e0-6eff-42d5-a870-4dc0e9638a28.json",
+        "sha256": "3fd11cd66e8df74b7ff3413114685524cad4e2023468c87267fa0ebf66671049"
+      },
+      {
+        "file": "docs/reviews/supplemental-endpoints/evidence/supplemental-endpoint-reviewer-2-dbc8d57c-3542-4e5d-8905-4d7a9322beb2.json",
+        "sha256": "8cf5b0c974dd574f686f6e21fa59ca56a33fb8758c1d9c330334ce83144ed25b"
+      }
+    ],
+    "registeredModule": "formalization-branching/FoulkesBranching/PolynomialFiniteDifferenceIdentity.lean",
+    "registeredSourceSha256": "9302c9cc7412bc724e6af2c77f7f86affd8241d00e5ec6dc2a189db7fc48e3ab",
+    "connection": "docs/reviews/supplemental-endpoints/connections/FiniteDifferenceReviewedConnections.lean",
+    "connectionSha256": "9c8503763d02ad1cc3d579e6647adcff7f22d497807a00432dd76619b8def34e",
+    "status": "Both independent endpoint reviews accepted; exact reviewed type supplied by registered Lean declarations through the compiled standard-axiom connection."
+  },
+  "MolevCapelliRaiseLowerEvaluation": {
+    "reviews": [
+      {
+        "file": "docs/reviews/supplemental-endpoints/evidence/supplemental-endpoint-reviewer-1-7d5e50e0-6eff-42d5-a870-4dc0e9638a28.json",
+        "sha256": "3fd11cd66e8df74b7ff3413114685524cad4e2023468c87267fa0ebf66671049"
+      },
+      {
+        "file": "docs/reviews/supplemental-endpoints/evidence/supplemental-endpoint-reviewer-2-dbc8d57c-3542-4e5d-8905-4d7a9322beb2.json",
+        "sha256": "8cf5b0c974dd574f686f6e21fa59ca56a33fb8758c1d9c330334ce83144ed25b"
+      }
+    ],
+    "registeredModule": "formalization-branching/FoulkesBranching/MolevCapelliRaiseLowerEvaluation.lean",
+    "registeredSourceSha256": "952804808dcee37d974d8581d24d80bbd50a8e57949a2bcd19fb05ed0b08388b",
+    "connection": "docs/reviews/supplemental-endpoints/connections/EvaluationReviewedConnection.lean",
+    "connectionSha256": "633c723c8594fff068e3107f00678a6da94d5320a4c8536da82aa06333a18855",
+    "status": "Both independent endpoint reviews accepted; exact reviewed type supplied by registered Lean theorem through compiled standard-axiom connection."
+  },
+  "MolevCapelliScalarAction": {
+    "reviews": [
+      {
+        "file": "docs/reviews/capelli-scalar-nonzero/evidence/capelli-scalar-endpoint-reviewer-1-495cdfd5-60be-4fa8-8e3a-c3f10d7c419b.json",
+        "sha256": "e16c98b176b2c7cc2a35d752386761dadba836ffaf615199d9d0c2591c6f90d0"
+      },
+      {
+        "file": "docs/reviews/capelli-scalar-nonzero/evidence/capelli-scalar-endpoint-reviewer-2-de61da0c-a01c-4f5e-8f54-0b2ffce9f2bd.json",
+        "sha256": "404559029708a057c0beeae7014084b5cc39a4fd78b379150a4bd632ff5ab7f2"
+      }
+    ],
+    "registeredModule": "formalization-branching/FoulkesBranching/MolevCapelliScalarAction.lean",
+    "registeredSourceSha256": "0a64946b089a48bdf55a8c0ca6f3dafcfa2f6ac143278ab066154afa4fc76866",
+    "connection": "docs/reviews/supplemental-endpoints/connections/ScalarReviewedConnection.lean",
+    "connectionSha256": "b52a73c9fa3cc8fbab952e983ac118de8d4bac9cb8c014950f07cb524e9c0f38",
+    "status": "Exact reviewed type also equals state.proofStatements; compiled standard-axiom connection imports the actual registered theorem using its canonical commutator instances."
+  }
+}

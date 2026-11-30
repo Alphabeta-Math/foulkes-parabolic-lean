@@ -1,0 +1,78 @@
+/home/lazyinspirit/Projects/.foulkes-cache/FullTwoRowEndpoint.lean:68:40: warning: This simp argument is unused:
+  Prod.fst
+
+Hint: Omit it from the simp argument list.
+  [apply] simp_all only [Prod.snd]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/home/lazyinspirit/Projects/.foulkes-cache/FullTwoRowEndpoint.lean:68:49: warning: This simp argument is unused:
+  Prod.snd
+
+Hint: Omit it from the simp argument list.
+  [apply] simp_all only [Prod.fst]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/home/lazyinspirit/Projects/.foulkes-cache/FullTwoRowEndpoint.lean:75:19: warning: This simp argument is unused:
+  Prod.fst
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Prod.snd]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/home/lazyinspirit/Projects/.foulkes-cache/FullTwoRowEndpoint.lean:75:28: warning: This simp argument is unused:
+  Prod.snd
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Prod.fst]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/home/lazyinspirit/Projects/.foulkes-cache/FullTwoRowEndpoint.lean:79:19: warning: This simp argument is unused:
+  Prod.fst
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Prod.snd]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/home/lazyinspirit/Projects/.foulkes-cache/FullTwoRowEndpoint.lean:79:28: warning: This simp argument is unused:
+  Prod.snd
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Prod.fst]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/home/lazyinspirit/Projects/.foulkes-cache/FullTwoRowEndpoint.lean:99:45: warning: This simp argument is unused:
+  Prod.fst
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Prod.snd]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/home/lazyinspirit/Projects/.foulkes-cache/FullTwoRowEndpoint.lean:99:54: warning: This simp argument is unused:
+  Prod.snd
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Prod.fst]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/home/lazyinspirit/Projects/.foulkes-cache/FullTwoRowEndpoint.lean:103:17: warning: This simp argument is unused:
+  Prod.fst
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Prod.snd] at h he
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/home/lazyinspirit/Projects/.foulkes-cache/FullTwoRowEndpoint.lean:103:26: warning: This simp argument is unused:
+  Prod.snd
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Prod.fst] at h he
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/home/lazyinspirit/Projects/.foulkes-cache/FullTwoRowEndpoint.lean:117:15: warning: This simp argument is unused:
+  Prod.snd
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only at this
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'FullTwoRowEndpoint' depends on axioms: [propext, Classical.choice, Quot.sound]

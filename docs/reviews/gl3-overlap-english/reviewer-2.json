@@ -1,0 +1,21 @@
+{
+  "decision": "accept",
+  "scope": "Independent English mathematical review of the exact supplied file; no Lean acceptance or full Foulkes-solution claim.",
+  "file": "/home/lazyinspirit/Projects/foulkes-parabolic-lean/english/gl3-branching-overlap.tex",
+  "sha256": "7426a470fcee6e3c026fe5d7c449133aa552fa2b4132ea02edbaae11d3d28e3e",
+  "read_entire_file": true,
+  "mathematical_findings": [],
+  "verified_checks": [
+    "Fischer adjoint relation Delta=R^*, determinant semi-invariance and GL3 equivariance of R^j Delta^j.",
+    "Commutator[Delta,R]=Euler_x+Euler_y+3 and coefficient recurrence a_(j+1)=-a_j/[(j+1)(p+q+1-j)] prove DeltaP=0; identity on kernel and selfadjointness prove orthogonal projection.",
+    "Injectivity of R and finite-dimensional adjoint surjectivity give the stated harmonic dimension. The highest vector and Weyl dimension identify exactly S_(p+q,q,0), including p=0 or q=0.",
+    "All source/target weights and Levi-highest annihilations E12m0=E02m1=0 checked by direct derivations; determinant twist is treated correctly.",
+    "The hypotheses imply u-h-s=D-gamma1>=0, hence h<=u and s<=p; also s<=q. Thus the unique projector term j=s is present and its factorials have nonnegative arguments.",
+    "Repeated Delta can only remove x0*y12; j<s leaves y12 and j>s vanishes. In the sole surviving term R^s contributes(-x1*y02)^s, exactly cancelling the projector sign.",
+    "Independently simplified the coefficient and Fischer norm to the boxed positive factorial formula; positivity establishes both projected vectors are nonzero.",
+    "Read Molev arXiv:math/0211289v2 Theorem2.1 and its stated interlacing hypotheses. It applies to both conjugate GL2 Levis with their listed row order and gives one-dimensional highest lines.",
+    "The application paragraph preserves the unresolved general last-row, compatibility and positive-rule gaps."
+  ],
+  "supplementary_replay": "/tmp/foulkes-gl3-harmonic-coupling.py checked six exact polynomial cases spanning s=0,h=0,p=s and determinant-only boundaries. These checks supplement the symbolic proof; the acceptance does not infer the theorem from finite tests.",
+  "limits": "Did not newly audit the complete Hegedus-Madireddi paper or Xiao machinery; they supply attribution/context here, not an unverified mathematical step in this local proof. No new consulted-source defect was identified."
+}

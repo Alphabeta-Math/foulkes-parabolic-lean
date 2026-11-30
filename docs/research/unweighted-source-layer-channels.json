@@ -1,0 +1,71 @@
+{
+  "nu": [
+    12,
+    6,
+    4,
+    0
+  ],
+  "lambda": [
+    8,
+    7,
+    5,
+    2
+  ],
+  "coefficient_module_dimension": 10500,
+  "source_permutation": [
+    3,
+    0,
+    1,
+    2
+  ],
+  "target_permutation": [
+    0,
+    3,
+    1,
+    2
+  ],
+  "source_weight": [
+    11,
+    6,
+    4,
+    1
+  ],
+  "target_weight": [
+    8,
+    9,
+    4,
+    1
+  ],
+  "common_last_row_weight": 1,
+  "lowest_last_row_weight": 0,
+  "total_unweighted_overlap": "259200",
+  "current_prefix_GL3_channels": [
+    [
+      [
+        11,
+        6,
+        4
+      ],
+      "-186624"
+    ],
+    [
+      [
+        12,
+        5,
+        4
+      ],
+      "276480"
+    ],
+    [
+      [
+        12,
+        6,
+        3
+      ],
+      "169344"
+    ]
+  ],
+  "conclusion": "Termwise same-sign current-layer overlap decomposition is false, even though each nonzero channel is a GL3 changed-Levi overlap times its induced phases. Overall rescaling of source or target multiplies all channel signs together and cannot remove mixed signs.",
+  "source": "Molev arXiv:math/0211289v2 Theorem2.3 root actions and Proposition2.4 orthogonal norms, as implemented in the linked exact GT script.",
+  "reproduce": "python3 /tmp/foulkes-unweighted-source-layer-channels.py"
+}

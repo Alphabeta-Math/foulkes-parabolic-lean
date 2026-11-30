@@ -1,0 +1,10 @@
+{
+  "status": "Root fetched the exact GitHub source through the connected GitHub tool and read the centrality declaration/proof. Retained reference bytes match its GitHub blob SHA. This is provenance verification, not native proof credit.",
+  "revision": "4015761eda3b1a2376b3fc5193ff0e3f5e4c707f",
+  "url": "https://github.com/TauCetiProject/TauCeti/blob/4015761eda3b1a2376b3fc5193ff0e3f5e4c707f/TauCeti/Algebra/Lie/GeneralLinear/QuantumMinor/Centrality.lean",
+  "blobSha": "ff84c0c07faa5ac1a955126aee8ceb8d8b23dabb",
+  "localBlobSha": "ff84c0c07faa5ac1a955126aee8ceb8d8b23dabb",
+  "localFile": "/home/lazyinspirit/Projects/foulkes-parabolic-lean/formalization-branching/evidence/agent-work/proof-main-ecc7c5fd-026a-47ed-8d91-8aa6c42da70c/reference/Centrality.lean",
+  "sha256": "1a6716428bbca2056cdbe2cdb1e56a96053f5386648fc3ec8301951516722006",
+  "readingLimits": "Root read the centrality module and the separate comatrix module; other adapted sources remain attributed in the exact author report and require final provenance/compiler checks. No upstream rebuild or toolchain substitution."
+}

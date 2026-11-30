@@ -5,7 +5,8 @@
     "status": "unresolved",
     "completeEnglishProof": false,
     "completeLeanProof": false,
-    "completionDate": "No defensible estimate."
+    "completionDate": "No defensible estimate.",
+    "concreteCompleteProofPath": false
   },
   "partialFamily": {
     "shape": "(ab-r-2,r,2)",
@@ -14,11 +15,12 @@
     "positiveRule": "Pairs of KOH trees with explicit joint marks; a=4 admits an elementary two-integer count.",
     "englishDraft": "english/three-row-two.tex",
     "englishPdf": "english/three-row-two.pdf",
-    "englishSha256": "437502b83ab0999c7b9ac80d5ffcf628af3a7f32c52c09136b92ce41ede1669a",
+    "englishSha256": "7bccba330dce016337df26c97cdbc1554e4707c696d3f6d766e45f91fa0ea253",
     "englishReview": "Two independent GPT-6.1 Sol/high accept decisions on the repaired input; see docs/reviews/english-three-row-20261130.",
-    "leanTranslation": "not started",
-    "leanProof": "not established",
-    "novelty": "No matching positive rule located in bounded search; worldwide novelty unconfirmed."
+    "leanTranslation": "All29 planned endpoints accepted; original endpoints have two independent reviews; exact final closed-import checks passed.",
+    "leanProof": "Complete native29-item package; final dependency, library build and artifact axiom audits passed: formalization-three-row.",
+    "novelty": "No matching positive rule located in bounded search; worldwide novelty unconfirmed.",
+    "originalReviewedEnglishSha256": "437502b83ab0999c7b9ac80d5ffcf628af3a7f32c52c09136b92ce41ede1669a"
   },
   "nativeWorkflow": {
     "command": "plan",
@@ -32,12 +34,123 @@
   },
   "externalSuppliers": {
     "owner": "Cached four-import probe passed, standard axioms only; see docs/research/owner-import-axiom-receipt.json.",
-    "TauCeti": "Current external Specht/wreath theory candidate uses Lean4.37; not locally compiled/audited; current project pins Lean4.36."
+    "TauCeti": "Exact compatible b2350004c40546f72a9ed4f47921b94b9517174e/Mathlib048fffa stack restored by matching artifacts;15 critical declarations checked with standard axioms. Separate endpoint probe passed14 checks. No main-result proof credit."
   },
   "remainingMathematics": "The family proof handles third-row-two shapes. Other shapes, including a general positive cancellation rule, remain unresolved. The transversal formula retains smaller plethysms and Kronecker coefficients and does not close the gap.",
   "submission": {
     "newPR": false,
     "acceptedProofCreditClaimed": false
   },
-  "sources": "docs/research/literature-error-ledger.json"
+  "sources": "docs/research/literature-error-ledger.json",
+  "formalizationRun": {
+    "directory": "formalization-three-row",
+    "source": "English partial-family article at commit a8819d7d484444e4914a0736dc3ba8b952523fb8",
+    "modelPolicy": "GPT6.2 Sol/high native roles; two independent GPT6.1 Sol/high endpoint reviewers per item; global5worker cap; one proof team per package",
+    "lean": "4.36.0-rc2",
+    "mathlib": "048fffa1dbcd080d3058fab41d8c188168595c22",
+    "TauCeti": "b2350004c40546f72a9ed4f47921b94b9517174e",
+    "environmentReceipt": "docs/research/exact-environment/environment-receipt.json",
+    "scope": "Established intermediate family only; full target unresolved",
+    "command": "run",
+    "service": "lean-foulkes-replanned-three-row-20261130.service",
+    "stage": "Complete native formalization, final dependency verification, complete-library build and artifact axiom audit",
+    "articleResults": 26,
+    "plannedItems": 29,
+    "running": false,
+    "boundedResearchEvidence": "docs/research/ten-minute-literature-pass/manifest.json",
+    "branchingPackage": {
+      "directory": "formalization-branching",
+      "service": "lean-foulkes-branching-imports-20261130.service",
+      "stage": "Complete native formalization, final dependency verification, complete-library build and artifact axiom audit",
+      "scope": "Actual arbitrary-rank first-two-omission branching overlap; full Foulkes problem unresolved",
+      "sourceCommit": "28c7b0d0a89b0d789460d0dcf6c90b8c47be669d",
+      "articleResults": 18,
+      "plannedItems": 24,
+      "acceptedTranslations": 21,
+      "registeredProofs": 24,
+      "complete": true,
+      "independentlyReviewedProofStageEndpoints": 3
+    },
+    "archivedInitialPlan": {
+      "directory": "formalization",
+      "acceptedTranslations": 6,
+      "proofs": 0,
+      "reason": "Optional stronger choice-free Frobenius-characteristic helper cannot be implemented in pinned complex library. Original source promise, audit, plan and accepted endpoints retained; no proof credit."
+    },
+    "complete": true,
+    "registeredProofs": 29,
+    "acceptedTranslations": 29,
+    "closeoutEvidence": "docs/closeout-evidence.json"
+  },
+  "generalCancellation": {
+    "threeRows": "Complete English injectivity proof for compressed unit-root operator; independently checked, not Lean verified.",
+    "higherRows": "Unresolved. C\u00b2>=D0\u00b2 proposed bound falsified exactly for Sym^4(C4),lambda=(1,1,1,1).",
+    "positiveRule": "No intrinsic survivor rule for arbitrary shapes established."
+  },
+  "activeResearch": {
+    "stage": "Bounded full-target research ended; formalizing established partial results",
+    "researchAgents": 0,
+    "model": "GPT-6.1 Sol",
+    "reasoning": "high",
+    "routes": [
+      "General support/nc-rank and changed-Levi coupling",
+      "Parabolic nilradical quotient and global straightening",
+      "Zero-weight Weyl action and ramified partition algebra",
+      "Combinatorial cut inequalities and bounded insertion relations",
+      "Exact primary-source applicability and intertwining operators"
+    ],
+    "depthFiveBoundary": "For a=b4, actual depth5 quotient is C[2-subsets of5]/trivial \u2245Specht(4,1)\u2295Specht(3,2), dimension9; generic permutation-basis shortcut false.",
+    "fullProofEstablished": false,
+    "newEstablishedReduction": "Explicit insertion-relation presentation; inner-cap-only quotient has a permutation basis of bounded no-singleton set partitions. General finite outer overflow Specht straightening remains unproved.",
+    "newEnglishLemma": {
+      "source": "english/gl3-branching-overlap.tex",
+      "pdf": "english/gl3-branching-overlap.pdf",
+      "result": "Explicit nonzero GL3 changed-Levi root-power overlap, with a positive factorial formula in specified phases",
+      "review": "Two independent English acceptances; exact inputs and editorial-only AI disclosure change retained in docs/reviews/gl3-overlap-english",
+      "localConsequence": "Closes unweighted nonvanishing in the separately checked GL4 minimal-last-row weighted coupling calculation",
+      "limits": "No general higher-layer cancellation theorem, no uniform positive Specht rule, no Lean proof"
+    },
+    "localGapClosed": "The GL3 changed-Levi root-power overlap has an explicit positive factorial pairing. Combined with the independently checked characteristic-resolvent identity, this proves the GL4 minimal-last-row local weighted coupling is nonzero. This does not prove full four-row Q injectivity or the Foulkes decomposition.",
+    "remainingExactTargets": [
+      "Nonminimal-last-row coupled Gram resolvent; explicit reduced Wigner phases",
+      "Capacity-preserving all-rank cancellation and intrinsic surviving objects",
+      "Uniform Specht-valued straightening for finite outer overflow relations"
+    ],
+    "generalUnweightedLemma": {
+      "source": "english/general-branching-overlap.tex",
+      "pdf": "english/general-branching-overlap.pdf",
+      "statement": "Nonzero root-power pairing for the two Levis omitting the first and second axes, arbitrary polynomial GL_m highest weight, all admissible fixed-tail pairs",
+      "status": "English proof and native24-item Lean package complete; two-review endpoint coverage and final closed-import checks passed.",
+      "proofInputs": "Classical Molev branching norms, explicit SU2 moment identity and finite differences",
+      "limitations": "First two omitted axes only with the stated Borel/admissibility; does not establish weighted global cancellation or the full Foulkes rule."
+    },
+    "routeCounterexample": {
+      "coefficientHighestWeight": [
+        8,
+        3,
+        3,
+        0
+      ],
+      "targetWeight": [
+        4,
+        4,
+        4,
+        2
+      ],
+      "claimRefuted": "The proposed first-nonminimal weighted branching corner is always nonzero.",
+      "exactWeightedSum": "(-139968/7)/6 + 46656/12 + (-77760/7)/20 = 0",
+      "unweightedOverlap": 15552,
+      "scope": "Generated research conjecture refuted; the proved unweighted lemma and minimal-last-row formula remain valid. No conclusion about full compact Q or Hall follows from this single corner."
+    },
+    "currentAssessment": "Full-target research ended at the authorized cutoff. Strongest two selected partial results now have completed Lean packages, final audits and English/PDF/LaTeX artifacts. The uniform full problem remains unresolved."
+  },
+  "closeout": {
+    "date": "2026-11-30",
+    "complete": true,
+    "registeredItems": 53,
+    "report": "docs/FINAL_REPORT.md",
+    "evidence": "docs/closeout-evidence.json",
+    "publicRepository": "https://github.com/Alphabeta-Math/foulkes-parabolic-lean",
+    "fullTargetSolved": false
+  }
 }

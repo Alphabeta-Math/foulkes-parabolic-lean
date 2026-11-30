@@ -1,0 +1,170 @@
+{
+  "task": "Bounded ten-minute literature reverse engineering of fusion/characteristic/extremal-projector routes toward full uniform Foulkes multiplicities",
+  "author": "/root/foulkes_parabolic_route",
+  "written_UTC": "2026-11-29T22:54:27.385354+00:00",
+  "decision": "NO VERIFIED COMPLETE PATH. Standard exact proofs support local identities and branching bases but do not supply full compressed-operator capacity plus positive Foulkes multiplicity objects.",
+  "full_target_status": "Unsolved in this work. Generic rank algorithms, signed sums, and local nonvanishing are not being counted as the requested uniform positive rule.",
+  "bounded_literature_findings": [
+    {
+      "source": "Molev, A quantum Sylvester theorem and representations of Yangians, FPSAC1999, Theorem1.2 and Section2.1",
+      "URL": "https://fpsac-archive.github.io/FPSAC99/ARTICLES/39Molev.pdf",
+      "local_pdf": "/tmp/foulkes-fusion-literature/molev-quantum-sylvester.pdf",
+      "pdf_sha256": "8b1b0f3ade8c1bdaf3a7fa76471597ee14236f6a5f6df1761ccdd21ac89d734c",
+      "read": "Primary PDF pages2\u20135: RTT relation, quantum-minor definition, algebra homomorphism and shifted quantum determinant identity, evaluation map to U(gl), centralizer multiplicity spaces.",
+      "exact_hypotheses": "The generator matrix satisfies Yangian RTT; minors carry prescribed unit spectral shifts. Evaluation I+E/u satisfies RTT, so our single characteristic matrix and its ordinary fusion calculations fit.",
+      "missing_bridge": "The full compact Weyl-row cancellation Q has not been identified with a quantum minor, an invertible elementary Yangian generator, or a product whose invertibility the theorem proves. Quantum determinants are signed sums. The theorem does not assert every off-diagonal weighted recoupling is nonzero; our exact counterexample rules that out.",
+      "conclusion": "Useful classical algebra for fusion; no full positive multiplicity path found."
+    },
+    {
+      "source": "Molev\u2013Yakimova, Monomial bases and branching rules, arXiv1812.03698, Section1.2 and Proposition1.2; TheoremA",
+      "local_pdf": "/tmp/lts-next-problem-20261130/molev-yakimova.pdf",
+      "read": "Primary text Section1.1\u20131.2, full stated Proposition1.2 and its triangularity setup, TheoremA.",
+      "exact_hypotheses": "Reductive g0 is normalized by the full fixed Cartan h of ambient g; compatible root-space complement and monomial order are used. Starting module is a known irreducible V(lambda).",
+      "parameter_check": "Our ordinary block Levis satisfy these hypotheses. The actual plethysm embedding gl_k into gl_D via Sym^a does not satisfy full-ambient-Cartan normalization.",
+      "explicit_failure": "For a=4,k=2 on basis x0^(4-j)x1^j, E01 maps to E01+2E12+3E23+4E34 in gl5. Its commutator with ambient diagonal E00 is E01 alone, which is outside the embedded gl2. Thus the cited branching theorem cannot directly decompose Sym^b(C5) under this nonregular embedding.",
+      "missing_bridge": "A compatible positive monomial/straightening theory for the actual nonregular plethysm embedding would be a new substantive input; existing block-Levi triangularity does not prove it.",
+      "conclusion": "No automatic all-shape positive basis transfer.",
+      "pdf_sha256": "75c99ec5b4e19b8713be773a4e18eadced6e86d63b2cff54a5d5f19cbbe165a8"
+    },
+    {
+      "source": "Isaac\u2013Werry\u2013Gould, Characteristic identities for Lie (super)algebras, arXiv1412.6852, Sections2.7 and3.3",
+      "local_pdf": "/tmp/lts-next-problem-20261130/isaac-werry-gould-characteristic.pdf",
+      "read": "Primary text projection formulas and full diagonal characteristic-projector product in Section3.3; Section3 explicitly qualifies matrix-element recovery up to phase.",
+      "exact_hypotheses": "Finite-dimensional irreducible modules with interlacing branching. Distinct roots permit projector quotients; absent channels require algebraic cancellation.",
+      "parameter_check": "Applies to our auxiliary Pieri/reduced-Wigner computations; the coefficient product is classical.",
+      "missing_bridge": "Diagonal projection probabilities and absolute Wigner factors do not determine signs of changed-Levi channel sums. Exact weighted zero exists even with positive Casimir denominators.",
+      "conclusion": "Supports reviewed local formulas, not the failed universal leading-corner nonzero assertion.",
+      "pdf_sha256": "26fea610f844b3a1c83265e2f76a0934ff3177710bb51ed77096588d68c768b9"
+    },
+    {
+      "source": "Berenstein\u2013Zwicknagl, Braided Symmetric and Exterior Algebras, TransAMS360(2008), Theorem2.21, Theorem2.35, Corollary2.36",
+      "URL": "https://pages.uoregon.edu/arkadiy/braidedsymmextalg.pdf",
+      "local_pdf": "/tmp/foulkes-fusion-literature/berenstein-zwicknagl-braided.pdf",
+      "pdf_sha256": "5c3b478a4f6b77c80053be86dc9be1eea26ddf2270ea6b5548c4a0f4efb84c32",
+      "read": "Primary introduction and exact statements of Theorem2.21, Theorem2.35 and Corollary2.36 on printed3438 and3442\u20133443.",
+      "exact_hypotheses": "Natural braided symmetric algebra is a flat deformation of a Poisson quotient of the classical symmetric algebra; equality with the entire classical symmetric algebra requires flatness.",
+      "parameter_check": "For V_a=Sym^a(C2), Corollary2.36 says flat iff a=0,1,2. Our inner a>3 is outside that list. Example a4: natural braided symmetric cube has dimension28, classical dimension35.",
+      "missing_bridge": "A crystal/canonical basis for this smaller braided quotient cannot simply be used as a basis for the classical Foulkes module. This does not rule out other deformations or new constructions.",
+      "conclusion": "Blocks the naive all-a braided-crystal shortcut; no complete positive rule imported."
+    }
+  ],
+  "decisive_local_counterexample": {
+    "nu": [
+      8,
+      3,
+      3,
+      0
+    ],
+    "lambda": [
+      4,
+      4,
+      4,
+      2
+    ],
+    "coefficient": "<v1,E13 C_L^-1 F01^2 E30 v0>",
+    "source_weight": [
+      7,
+      3,
+      3,
+      1
+    ],
+    "target_weight": [
+      4,
+      6,
+      3,
+      1
+    ],
+    "channel_prefixes": [
+      [
+        6,
+        3,
+        3
+      ],
+      [
+        7,
+        3,
+        2
+      ],
+      [
+        8,
+        3,
+        1
+      ]
+    ],
+    "raw_amplitudes": [
+      "-139968/7",
+      "46656",
+      "-77760/7"
+    ],
+    "positive_C_L": [
+      "6",
+      "12",
+      "20"
+    ],
+    "weighted_terms": [
+      "-23328/7",
+      "3888",
+      "-3888/7"
+    ],
+    "weighted_sum": "0",
+    "unweighted": "15552",
+    "deeper_boundary": "-466560",
+    "actual_Q3_check": "Directly constructed and exactly inverted signed15x15compactQ3; its odd-beta inverse entry agrees coordinatewise with C_L^-1F01^2E30v0. Full vectors, norms, matrix/RHS/solution are in zero-certificate.json.",
+    "reproduce": "python3 /tmp/foulkes-fused-first-layer/verify_zero.py",
+    "scope": "Falsifies one proposed universal leading epsilon-squared Schur corner nonzero assertion. Does not falsify fullQ4 injectivity, generic capacity, Hall, or Foulkes positivity.",
+    "independent_full_Q4": "Global agent independently found full24x24Q4 determinant4152038400; its all-cross-largest epsilon deformation starts136857600*epsilon^4. See /tmp/foulkes-q4-weighted-zero-check-results.json and /tmp/foulkes-q4-weighted-zero-epsilon-results.json; names are those reported by global agent."
+  },
+  "infinite_zero_family": {
+    "English": "/tmp/foulkes-fused-first-layer/infinite-zero-family.tex",
+    "statement": "For integer h>=2, g=(h+2)(h+3)/2, nu=(g+2h+5,g+h,g,0), lambda=(g+h+1,g+h+1,g+h+1,2), the same leading weighted coupling is zero although unweighted rootpower3 is nonzero.",
+    "argument": "All6Pieri channels are present. A=beta1 kills three projector corners. For surviving00,02,22, T=2beta0+2beta2-1 makes effective spectral weights affine in their content sums; their second-divided-difference corner is exactly0. No absent-channel limit is used for h>=2.",
+    "review_status": "Complete English derivation written, independent audit requested. Individual h0 example is separately directly certified and independently reproduced."
+  },
+  "reviewed_partials_for_possible_later_formalization": [
+    {
+      "artifact": "/tmp/foulkes-general-changed-levi-overlap.tex",
+      "sha256": "d168d9003b78612de79829b75402a3b83ecbb39d4f3cac0c6b4935c8d9920b96",
+      "result": "All-rank polynomial first-two-omission unweighted highest-line overlap is nonzero, exact factorial formula via SU2 moments and finite differences.",
+      "review1": "/tmp/foulkes-general-overlap-english-review-1.json",
+      "review2": "/tmp/foulkes-general-overlap-english-review-2.json",
+      "limits": "Unweighted local theorem only."
+    },
+    {
+      "artifact": "/tmp/foulkes-k4-minimal-row-weighted-proof.tex",
+      "sha256": "04ddd98a785e0af4f116cdad1ea83b7e9d5b7266087a72bd85ddcead7f551e5b",
+      "result": "Exact minimal-row GL4 weighted vector identity, strictly positive rational factor times F01^3; nonzero follows from reviewed GL3 overlap.",
+      "review": "/tmp/foulkes-gl3-overlap-english-review-1.json separate_weighted_GL4_review; independently reconstructed by literature and global agents",
+      "limits": "Source row3 exactlynu3. Counterexample shows extension to the next row requires additional mechanisms."
+    },
+    {
+      "artifact": "/home/lazyinspirit/Projects/foulkes-parabolic-lean/english/three-row-two.tex",
+      "sha256": "437502b83ab0999c7b9ac80d5ffcf628af3a7f32c52c09136b92ce41ede1669a",
+      "result": "Reviewed marked-KOH positive count for individual third-row2 Foulkes family.",
+      "review1": "/tmp/foulkes-three-row-review-1.json",
+      "review2": "/tmp/foulkes-three-row-review-2.json",
+      "limits": "Special family only; frozen article not edited."
+    }
+  ],
+  "unreviewed_do_not_promote": [
+    "General-depth Gram/fusion induction draft /tmp/foulkes-fused-first-layer/general-depth-gram.tex; no all-depth weighted nonzero result",
+    "Numerator-zero search tuples are polynomial candidates, not independent fullQ computations",
+    "No new Lean work, no Step3, no publication or remote writes"
+  ],
+  "source_defects": "No new source defect established in this bounded check. The regularity and flatness limitations are hypotheses, not source errors.",
+  "manifest_sha256": {
+    "/tmp/foulkes-fused-first-layer/proof.tex": "f6b07ffece64ef63a429b8a5fe7c8ffc3d2f0d9a09d8f6c326850cdab57b31bc",
+    "/tmp/foulkes-fused-first-layer/infinite-zero-family.tex": "2b44af4bc34fa95a708599384f93d8e0eceee444fb5fb1a367037df591681bf6",
+    "/tmp/foulkes-fused-first-layer/verify_zero.py": "da1a0f79597fae0f44312ab8ad705b9e70c4517eadfb886ff272e209432fb583",
+    "/tmp/foulkes-fused-first-layer/gt_source.py": "cdd149539da454d35e83510eb2403f32a076e25278c3b2b1eb6326160a063e9e",
+    "/tmp/foulkes-fused-first-layer/zero-certificate.json": "a232bd3613738ce203e344657135ee81c0c7e26770fefe72b440c5e693918117",
+    "/tmp/foulkes-fused-first-layer/check_corner.py": "d0702b50ed41565d8906cb8c4f86a23a8292649fc61df636a1d8bd5344928aa5",
+    "/tmp/foulkes-fused-first-layer/results.json": "85f2d545ada18841cd79c8597060837e05b1de0f81b83a122e9abeeceb1f4fe0",
+    "/tmp/foulkes-fused-first-layer/coefficient_factor_shifted.py": "f6dab3d86ed09a4108fbeb92dbadf8c5a2ca7e0c6717de32ef87cac093a01850",
+    "/tmp/foulkes-fused-first-layer/coefficient-factor-results.json": "de051784ed6bf3ed59212dcb0aa0ead03be2da6fd5e3d5eae2c318a7816624a6",
+    "/tmp/foulkes-fused-first-layer/positive_numerator.py": "d7ca2ea9675eda63b24cf2fca27d39a52577d75cd22c85a2c7c789372a05d284",
+    "/tmp/foulkes-fused-first-layer/positive-numerator-results.json": "ef1181a7d8b2eeab73285f8c6fed3cbcda618d554a97c82479c04a3a40c53db3",
+    "/tmp/foulkes-fused-first-layer/general-depth-gram.tex": "a948ce12bebe6267f4a03c013ec84d99e383770f58e8a299e18fa509383ae9d0",
+    "/tmp/foulkes-general-changed-levi-overlap.tex": "d168d9003b78612de79829b75402a3b83ecbb39d4f3cac0c6b4935c8d9920b96",
+    "/tmp/foulkes-k4-minimal-row-weighted-proof.tex": "04ddd98a785e0af4f116cdad1ea83b7e9d5b7266087a72bd85ddcead7f551e5b"
+  }
+}

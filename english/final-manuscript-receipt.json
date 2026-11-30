@@ -1,0 +1,74 @@
+{
+  "codeRevision": "0b982c202da246140b59bfe8bd0a9ecc5f953724",
+  "changesAreEditorial": true,
+  "mathematicalBodiesUnchanged": true,
+  "articles": {
+    "three-row-two.tex": {
+      "originalSha256": "437502b83ab0999c7b9ac80d5ffcf628af3a7f32c52c09136b92ce41ede1669a",
+      "mathematicalProofBodySha256": "44ddb95da700aabb8b1f67523a9765a725d752b1a75085748261c7f77588084a",
+      "changes": [
+        "Updated research-note label and actual AI use.",
+        "Updated formalization status and code/provenance link.",
+        "Removed obsolete novelty/formalization-status caveat; full-problem scope is retained."
+      ],
+      "finalTexSha256": "7bccba330dce016337df26c97cdbc1554e4707c696d3f6d766e45f91fa0ea253"
+    },
+    "general-branching-overlap.tex": {
+      "originalSha256": "39bdb241d6eea9b5c68675666fddc950cc66f23d03cb45ff328758aad5a8fe22",
+      "mathematicalProofBodySha256": "10222b6adb1554895f556c5f92c0a925f758759f81881a65de33584a5e0b4a72",
+      "changes": [
+        "Updated actual AI use, PDF author metadata and code/provenance link.",
+        "Removed obsolete formalization-status caveat.",
+        "Removed a historical comparison with a differently normalized flag basis; the stated unit-vector example 90 is retained."
+      ],
+      "finalTexSha256": "ab21cf221f04c5152871c5af5d974d9edffb47c021b932e895bad19e7125614d"
+    }
+  },
+  "pdfBuilds": {
+    "three-row-two": {
+      "pdfSha256": "18e3e8a29610dea0912e8afbdccb0b50f8c87318e604d68d677f7164f6a15ed2",
+      "pages": 5,
+      "metadata": {
+        "format": "PDF 1.7",
+        "title": "Positive counts for three-row Foulkes constituents with last part two",
+        "author": "Ian Xiao",
+        "subject": "",
+        "keywords": "",
+        "creator": "LaTeX with hyperref",
+        "producer": "pdfTeX-1.40.28",
+        "creationDate": "D:20261130141417+11'00'",
+        "modDate": "D:20261130141417+11'00'",
+        "trapped": "",
+        "encryption": null
+      },
+      "undefinedReferences": false,
+      "overfull": false,
+      "buildLogSha256": "81648f0f13262e5d81d2d07a02f3ddf8e17f7f8553d13deda7f933d01ac07010"
+    },
+    "general-branching-overlap": {
+      "pdfSha256": "aa70cb59cdbc947198e0bbe359e228d430477ee4720fe1899d5c62b67c0f61ec",
+      "pages": 4,
+      "metadata": {
+        "format": "PDF 1.7",
+        "title": "A root-string moment proof of branching nonvanishing",
+        "author": "Ian Xiao",
+        "subject": "",
+        "keywords": "",
+        "creator": "LaTeX with hyperref",
+        "producer": "pdfTeX-1.40.28",
+        "creationDate": "D:20261130141422+11'00'",
+        "modDate": "D:20261130141422+11'00'",
+        "trapped": "",
+        "encryption": null
+      },
+      "undefinedReferences": false,
+      "overfull": false,
+      "buildLogSha256": "1c9b0d66dc74e960d6c29ec86681246e7d2772df352a02adfed0dd0795a7630b"
+    }
+  },
+  "supportAppendix": {
+    "buildReceipt": "english/formalization-support-build.json",
+    "sha256": "f59df19625c02bf12f6dd6fdf7927461846390e832ead936be6a52d27b30ce05"
+  },
+  "visualInspection": "Main first/last pages and sampled support pages inspected; author, abstract, disclosure and source links present; no overfull or undefined-reference diagnostics in final main builds."
+}

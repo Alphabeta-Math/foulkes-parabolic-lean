@@ -1,0 +1,59 @@
+{
+  "status": "13 actual declarations imported and axiom-audited successfully; not a proof of the main overlap theorem",
+  "lean": "leanprover/lean4:v4.36.0-rc2",
+  "mathlib": "048fffa1dbcd080d3058fab41d8c188168595c22",
+  "TauCeti": "b2350004c40546f72a9ed4f47921b94b9517174e",
+  "exitCode": 0,
+  "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "probeSha256": "bfda972603df97ec07d752850b9171dec6178c7cce8dfd96454885481eaa21aa",
+  "logSha256": "f7c2644e1bd46a9e9f96127bf40743ec4d953f2b1ca9fbd9a211aeba5c1cae8b",
+  "declarations": [
+    "TauCeti.rationalWeylRep",
+    "TauCeti.finrank_intertwiningMap_rationalWeylRep_comp_glBlockSucc",
+    "TauCeti.existsUnique_subrepresentation_rationalWeylRep_comp_glBlockSucc",
+    "TauCeti.weylForm",
+    "TauCeti.isSymm_weylForm",
+    "TauCeti.weylForm_apply_self_pos",
+    "TauCeti.weylForm_rationalWeylRep_apply",
+    "TauCeti.weylForm_intertwiningMap_apply_eq_zero",
+    "TauCeti.exists_forall_weylForm_intertwiningMap_apply_eq",
+    "TauCeti.gtBasis",
+    "TauCeti.weylForm_gtBasis_self",
+    "TauCeti.weylForm_gtBasis_of_ne",
+    "TauCeti.exists_isCompl_sl_fin_two"
+  ],
+  "modules": [
+    {
+      "module": "TauCeti.RepresentationTheory.ClassicalGroups.Branching.Canonical",
+      "sourceSha256": "f22fae346f6e459366906cbb8c1e81bbfc2a0a3b179225a6b732ad09de8c81d3",
+      "artifactSha256": "672eb24b66d7f2a6dce9a8f23c769e22cc35b85df820b412e800e55af19d5143"
+    },
+    {
+      "module": "TauCeti.RepresentationTheory.ClassicalGroups.Branching.ContravariantForm",
+      "sourceSha256": "67115d6169b7377b8a00ba989e1876851c6e2eca1fc0cde186b61d46d4afed7f",
+      "artifactSha256": "787e37afd3c488b1a18cb221836b817c3dd715e2966b7523359aedfc338b8863"
+    },
+    {
+      "module": "TauCeti.RepresentationTheory.ClassicalGroups.WeylModule.ContravariantForm",
+      "sourceSha256": "fc74b31de7896ea706692f49cc25d29971e4172ec9b4d1415c86a37799433306",
+      "artifactSha256": "a9374ef878b9bd14cad116e043ec772e50d0d23d9d72bdafc50b2b40d8a95709"
+    },
+    {
+      "module": "TauCeti.RepresentationTheory.ClassicalGroups.GelfandTsetlin.Basis",
+      "sourceSha256": "516e2ed6972efaf6dce5da77ac46182d64e5d124e8db444d075c50a42400bb33",
+      "artifactSha256": "1560cfd94273cbe79541f2b3ada6c4060e078b14ef27ac4f2df4041f25071712"
+    },
+    {
+      "module": "TauCeti.Algebra.Lie.Sl2.CompleteReducibility",
+      "sourceSha256": "2d3f1d7b2e71ab8ed2395d9f521879e1427009ae07940b0c3dd0f0ec205090da",
+      "artifactSha256": "db8284b5972b34ea44b00c792e2242972e45e2270487f5732b14f558e323d773"
+    }
+  ],
+  "cacheOnly": true,
+  "cacheLog": "/home/lazyinspirit/Projects/.foulkes-cache/branching-cache-only-resumed.log",
+  "readingLimits": "Actual module, branching multiplicity/unique-subrepresentation, positive Hermitian form, GT orthonormal basis and sl2 complete reducibility have checked suppliers. No exact explicit Molev raising/norm formula Lean supplier was located. Those remain genuine local proof obligations."
+}

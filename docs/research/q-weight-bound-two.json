@@ -1,0 +1,83 @@
+{
+  "status": "Complete English argument for a restricted all-rank compact-Q injectivity theorem. No Lean acceptance, worldwide novelty, or full Foulkes positive rule is claimed.",
+  "theorem": {
+    "hypotheses": [
+      "k>=1 and V is a finite-dimensional homogeneous polynomial GL_k(C) module of degree N, equipped with a positive U(k)-invariant Hermitian form.",
+      "Every torus weight alpha of V has 0<=alpha_i<=2 for every row i.",
+      "lambda is a partition of N with at most k rows, padded by zeros."
+    ],
+    "conclusion": "For the compact-metric compressed Chevalley-Eilenberg action operator Q=P(d_action+d_action^dagger)P on the transitive-tournament harmonic root wedges, its odd-to-even map at total weight lambda is injective."
+  },
+  "conventions": {
+    "rows": "0,...,k-1",
+    "positive_root": "alpha_ij=e_i-e_j, i<j; height ht(alpha_ij)=j-i",
+    "height_functional": "ht(alpha)=sum_i (k-1-i) alpha_i",
+    "root_order": "Lexicographic order of pairs(i,j).",
+    "signed_harmonic_state": "For p in S_k, S(p)={(i,j):i<j,p_i>p_j}, eta_p is the ordered wedge of the dual root forms in S(p), of cohomological degree inv(p). The coefficient space at total weight lambda is V_(lambda+p-id).",
+    "CE_split": "On V tensor Lambda(n_+^*), d=d0+D, where d0 is the trivial-coefficient root-bracket differential and D=d_action=sum_(i<j) theta_ij wedge E_ij. Each D raises coefficient weight by alpha_ij and cohomological degree by1. d0 acts trivially on the coefficient factor.",
+    "metric": "Root wedges are orthonormal and V has its U(k)-invariant metric, so E_ij^dagger=E_ji. P is the orthogonal projection onto trivial-coefficient harmonic root wedges.",
+    "compressed_operator": "Q=P(D+D^dagger)P. A one-root toggle stays transitive exactly when the two exchanged permutation values are consecutive; its coefficient action is the corresponding one-unit root move."
+  },
+  "finite_filtered_transfer_lemma": {
+    "statement": "Let(C,d0) be a finite cochain complex with an inner product and contraction onto H=ker(d0d0^dagger+d0^dagger d0): inclusion i, projection p, and h=d0^dagger L0^-1 on H-perp, zero on H. Thus d0h+hd0=I-ip, h^2=hi=ph=0. Let D have degree1, (d0+D)^2=0, and strictly increase a bounded integer filtration that h preserves. Then (C,d0+D) is homotopy equivalent to (H,d_H), with d_H=pD(I+hD)^-1i=sum_(r>=0)(-1)^r pD(hD)^r i; the series is finite.",
+    "explicit_maps": [
+      "i'=(I+hD)^-1 i",
+      "p'=p(I+Dh)^-1",
+      "h'=h(I+Dh)^-1=(I+hD)^-1h"
+    ],
+    "verification": [
+      "All inverses are finite geometric series because hD and Dh strictly raise the bounded filtration.",
+      "From i'=i-hDi', use d0h=I-ip-hd0 and d0D=-D(d0+D) to obtain (I+hD)(d0+D)i'=i d_H. Hence (d0+D)i'=i'd_H.",
+      "The dual computation gives p'(d0+D)=d_H p'. The side conditions h^2=hi=ph=0 give p'i'=I.",
+      "Substitution in d0h+hd0=I-ip gives (d0+D)h'+h'(d0+D)=I-i'p'. Consequently these are inverse cohomology maps and d_H^2=0."
+    ],
+    "scope": "This is an elementary finite homological-perturbation calculation, explicitly supplied here; no infinite convergence or unitary transferred metric is assumed."
+  },
+  "complete_argument": [
+    {
+      "step": 1,
+      "claim": "Classify all feasible harmonic permutations.",
+      "proof": "If lambda_0>2 then every coefficient weight lambda+p-id has first entry lambda_0+p_0>2, so H is zero and the conclusion is immediate. Otherwise write lambda=(2^u,1^v,0^w). On the 2-prefix, the upper bound alpha_i<=2 forces p_i<=i, and forward induction forces p_i=i. On the zero-tail, the lower bound alpha_i>=0 forces p_i>=i, and backward induction forces p_i=i. On the remaining 1-block, feasibility forces i-1<=p_i<=i+1. A permutation with this bandwidth is a product of disjoint adjacent transpositions: at the first nonfixed position i, necessarily p_i=i+1 and p_(i+1)=i; remove the pair and repeat. Some such coefficient spaces may still be zero; the argument needs only that every supported permutation has this form."
+    },
+    {
+      "step": 2,
+      "claim": "The harmonic states are pure in coefficient height.",
+      "proof": "For a supported p, let M(p) be the matching of adjacent transpositions. Its inversions are exactly these pairs, so inv(p)=|M(p)|, S(p) consists exactly of their simple roots, and p-id=sum_(i in M(p))(e_i-e_(i+1)). Hence ht(p-id)=inv(p). Therefore every harmonic state of cohomological degree q has coefficient height exactly ht(lambda)+q. This remains true when some matching states are absent."
+    },
+    {
+      "step": 3,
+      "claim": "Apply finite filtered transfer to the full coefficient complex.",
+      "proof": "The trivial-coefficient Hodge contraction d0,h,P acts only on root wedges and preserves coefficient weight and height. Each action term in D raises coefficient height by j-i>=1. The coefficient module has finitely many weights, so all series in the transfer lemma terminate. Kostant's trivial-coefficient harmonic description identifies the H space with the permutation root wedges eta_p used above, with degree inv(p) and coefficient weight lambda+p-id."
+    },
+    {
+      "step": 4,
+      "claim": "Every higher transferred term vanishes.",
+      "proof": "The term P D(hD)^r P has cohomological degree1 and contains r+1 positive-root actions on V. It therefore raises coefficient height by at least r+1. But between any supported harmonic degrees q and q+1, Step2 says the required coefficient-height increase is exactly1. Thus every r>=1 term is zero. The transferred differential is exactly d_H=PDP. In its r=0 term, only roots of height1 survive; these are simple roots, and they add one disjoint adjacent transposition to a matching. In particular d_H is precisely the weak unit-edge raising differential and d_H^2=0, the latter also following directly from transfer."
+    },
+    {
+      "step": 5,
+      "claim": "Dominance kills positive-degree transferred cohomology.",
+      "proof": "Decompose V into finite-dimensional irreducible GL_k modules L_mu. Kostant's theorem for the positive nilradical gives H^q(n_+,L_mu) with weights w(mu+rho)-rho, each in degree length(w). If this equals dominant lambda, then lambda+rho and mu+rho are both strictly dominant. A Weyl orbit meets the strict dominant chamber once, so w=id and mu=lambda. Thus all q>0 cohomology at dominant lambda vanishes. The center is harmless because total degree is fixed; k=1 is immediate separately. The filtered transfer identifies this with H^q(H,d_H)."
+    },
+    {
+      "step": 6,
+      "claim": "The compact compressed Q has no odd kernel.",
+      "proof": "Although the transfer equivalence need not be unitary, H retains its original positive Hermitian form and P is orthogonal. Therefore Q=P(D+D^dagger)P=d_H+d_H^dagger. Since d_H^2=0, finite-dimensional Hodge theory gives ker Q in odd parity equal to the odd cohomology of d_H. Step5 makes that zero. Equivalently ||Qz||^2=||d_Hz||^2+||d_H^dagger z||^2, and every odd harmonic class is zero. This proves injectivity."
+    }
+  ],
+  "corollaries": [
+    "The theorem applies to every Schur module whose Young diagram has at most two columns: in a semistandard tableau each symbol appears at most once in each column, so every weight coordinate is <=2.",
+    "It applies to the actual diagonal GL_k module Lambda^r(C^k) tensor Lambda^s(C^k), whose tensor-wedge basis weights are sums of two indicator vectors. This is an all-rank restricted tensor-product closure result using the genuine Leibniz action, not separately chosen position operators.",
+    "The unit-root block matrix space has full column noncommutative rank in this family, since the actual compact Q is already injective with amplification dimension1. Every coordinate-basis subset therefore obeys its root-support Hall inequality."
+  ],
+  "sources_and_reading": {
+    "Kostant": "Bertram Kostant, Lie Algebra Cohomology and the Generalized Borel-Weil Theorem, Annals74(1961), Theorem5.14, printed pp362-363. Those exact original scanned pages were read. They supply the harmonic Weyl-root-wedge representatives and the degree/weight formula; the paper was not fully audited.",
+    "local_parts": "The bounded-weight permutation classification, diagonal height-purity argument and finite transfer calculation are supplied locally above. No external source is asserted to contain this exact compact-Q theorem.",
+    "source_defects": "No defect in the consulted source is claimed."
+  },
+  "limits": [
+    "A general Foulkes coefficient module Sym^b(Sym^a C^k), a,b>3, does not satisfy the coordinate bound2. The result does not solve its full positive decomposition.",
+    "Coordinate bound3 gives bandwidth2 regions but allows arbitrarily long indecomposable permutation cycles. The higher transferred terms need not vanish; the rank3 local identity alone does not prove their coherent elimination or positivity.",
+    "No generic rank or maximum-matching algorithm is offered as intrinsic positive multiplicity objects. The full nice positive rule remains unresolved."
+  ]
+}

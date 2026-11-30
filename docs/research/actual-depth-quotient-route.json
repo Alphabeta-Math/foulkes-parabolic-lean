@@ -1,0 +1,102 @@
+{
+  "route": "Actual ramified simple module and its finite-parameter depth quotient",
+  "full_target": "Uniform useful positive combinatorial Specht multiplicities for F_b^a with all a,b>3 and all partition shapes.",
+  "verdict": "Exact all-parameter quotient presentation derived; no uniform Specht basis or full-target solution established. The proposed actual-depth permutation basis is refuted by an exact finite example.",
+  "complete_english_solution": false,
+  "formalization_performed": false,
+  "main_local_statement": {
+    "name": "Bounded set-partition presentation of the actual simple depth quotient",
+    "hypotheses": "Integers a,b>=1, N=ab, r>=1. H=S_a wr S_b acting on X=[b] times [a]. Let T_r=(C^X)^(tensor r), M_r=T_r^H, P=P_r(N), e=p_r/N, and Q_r=M_r/(M_r eP). All actions on the right commute with H.",
+    "presentation": "Q_r is the S_r-module with generators [pi] indexed by set-partitions pi of [r] having at most b blocks and every block of size at most a. For each distinguished i in [r] and each such bounded partition rho of [r] minus {i}, impose the relation: sum_(B in rho, |B|<a) [rho with i adjoined to B] + indicator_(number of blocks of rho<b) [rho union {{i}}] = 0. S_r acts by relabeling. Empty sums are zero. Coefficients are exactly one with the orbit-SUM normalization specified below.",
+    "scope": "This is a presentation by explicit linear relations, not a basis and not a positive rule for its Specht multiplicities.",
+    "numbered_proof": [
+      "1. Pure tensors are indexed by tuples f:[r]->X. Their H-orbits are classified by a nested pair (R,S): R records equality of actual letters in X; S records membership in the same a-letter H-block. Each S-block contains at most a R-blocks, and S has at most b blocks. Transitivity follows by matching outer blocks and then matching distinct letters inside each matched block. Thus orbit sums w_(R,S), each summing every pure tensor in the orbit with coefficient one, form a basis of M_r.",
+      "2. Let U_r be the span of these orbit sums having a non-singleton R-block (a repeated actual letter). Let I_r be the span of insertion images M_(r-1)->M_r that insert u=sum_(x in X)e_x in any distinguished tensor position. The image M_r e is exactly the insertion subspace in position r: e averages/replaces the r-th letter, and contraction followed by insertion gives every such vector because N is nonzero.",
+      "3. U_r is contained in M_r eP. If orbit (R,S) repeats positions i and j, remove position i to get a bounded orbit on r-1 positions, insert u at i, and apply p_(i,j), the partition-algebra equality projection. This keeps precisely the tuples in which the inserted letter equals position j. Their orbit sum is exactly w_(R,S), with coefficient one. Insertion images lie in M_r eP by step 2 and coordinate permutations.",
+      "4. U_r+I_r is stable under the partition-algebra generators. Relabelings preserve it. Each p_i maps all of M_r into an insertion subspace I_r. Each p_(i,j) projects onto tensors repeating the indicated actual letter, so maps all of M_r into U_r. Since U_r+I_r contains M_r e, it contains M_r eP. Together with step 3 this proves M_r eP=U_r+I_r.",
+      "5. Modulo U_r, only R equal to the discrete partition remains. The outer partition S is then a partition pi of [r] with each block size at most a and at most b blocks. These give exactly the displayed generators before imposing I_r.",
+      "6. For an orbit on r-1 positions with discrete R and outer partition rho, insertion adds i in all possible ways. Inserting an existing actual letter gives a repeated R-block and vanishes modulo U_r. A new actual letter can join an existing S-block B exactly when |B|<a; it can start a new outer block exactly when rho has fewer than b blocks. Each resulting full orbit sum occurs once: the old tuple and its inserted letter determine each full tuple uniquely. No factors a-|B| or a(b-number of blocks) occur because the basis uses whole ORBIT SUMS, not one representative per orbit. Thus I_r gives exactly the displayed relations. If the parent orbit already repeats an actual letter, all its extensions vanish modulo U_r. This proves both spanning and exactness of the presentation."
+    ],
+    "immediate_dependencies": [
+      "Ordinary finite-group orbit-sum basis of invariant tensors",
+      "Partition-algebra generators acting on tensors as coordinate permutations, averaging/replacement p_i, and equality projections p_(i,j)",
+      "N=ab nonzero over C"
+    ],
+    "verification_status": "Complete local English derivation recorded here. No compiled Lean theorem or full independent review of the entire derived presentation is claimed. A second agent independently checked the r=5 combinatorial quotient below."
+  },
+  "exact_actual_simple_and_depth_bridge": {
+    "statement": "As a ramified partition-algebra module, M_r is the actual simple L_r(empty,empty). As an S_r-module Q_r has Specht decomposition direct sum_(kappa partitioning r, kappa_1<=N-r) (S^kappa)^(multiplicity m_(N-r,kappa)(a,b)).",
+    "numbered_proof": [
+      "1. BPW II Proposition 6.1 with inner and outer trivial labels alpha=beta=empty identifies Hom_H(1,T_r)=M_r with L_r(empty,empty), for arbitrary positive a,b; there is no stable-range replacement of L by Delta in this step.",
+      "2. BPW II Theorem 5.1(i), or BPI Theorem 4.1 and Corollary 4.7, decomposes tensor space as a symmetric-group/partition-algebra bimodule. Taking H-invariants gives M_r = direct sum_(tau partitioning N, depth(tau)<=r) (L_r(tail(tau)))^(multiplicity m_tau(a,b)). This is semisimple as a module over the IMAGE of P_r(N), a centralizer of a semisimple symmetric-group action, even when the abstract partition algebra is not semisimple.",
+      "3. The image of e on T_r is the embedded tensor space T_(r-1). An S_N constituent tau occurs there precisely when depth(tau)<=r-1, as in Theorem 5.1(i). On each simple summand of M_r, the ideal PeP acts either by zero, if that constituent is absent from T_(r-1), or generates the entire summand. Consequently quotienting M_r by M_r eP retains precisely depth r.",
+      "4. The partition-algebra quotient P_r(N)/P_r(N)eP_r(N) is C[S_r]. A top-depth simple L_r(kappa), |kappa|=r, is the inflated ordinary Specht S^kappa; this is explicitly stated in BPI equation (7.1) and the preceding paragraph. No transpose or sign twist is introduced by this diagram-algebra convention.",
+      "5. Combining these observations proves the displayed decomposition for Q_r. Setting r=N-lambda_1 and kappa=(lambda_2,...) recovers every full-target shape. Cases r=0 are the top trivial constituent, separately equal to one. This exact bridge does not drop shapes or assume a,b>=r."
+    ],
+    "nonsemisimple_limit": "The argument uses the semisimplicity of the tensor-image algebra, which follows from the finite symmetric-group action over C, not a false claim that all P_r(N) or ramified partition algebras are semisimple at small parameters. For the concrete example N=16,r=5, P_5(16) is itself semisimple by the verified sufficient bound N>=2r."
+  },
+  "universal_quotient_and_finite_bounds": {
+    "statement": "Let Q_r^infinity be the same set-partition presentation with no a or b cap. Then Q_r(a,b) is its quotient by the classes of all partitions having a block larger than a or more than b blocks.",
+    "proof": "An unbounded parent relation with a forbidden parent partition has every child forbidden, because neither adding a vertex to a block nor adding a singleton can reduce an excessive block size or excessive block number. Other parent relations become exactly the bounded relations after setting forbidden child generators to zero. Thus the quotient presentation agrees term for term.",
+    "stable_basis": "The unbounded presentation has a basis indexed by partitions of [r] without singleton blocks. This follows from the stable depth quotient in BPI Definitions 7.5/7.8 and Proposition 7.9, with its explicit no-singleton basis. The change from its diagram basis to the orbit-SUM basis restricted to no-singleton partitions is triangular under coarsening, with diagonal coefficient one; coarsening preserves the no-singleton condition. Therefore no-singleton orbit-SUM classes also form a basis.",
+    "constructive_singleton_elimination": "If pi has a singleton {i}, remove it to rho and use the relation [pi]=-sum_(B in rho)[rho with i added to B]. Each summand has one fewer block, so this rewriting terminates in no-singleton partitions. Before finite overflow relations, the cited stable basis proves independence. After finite bounds, overflow classes produce genuine additional linear relations among these normal forms; choosing a deterministic singleton does not prove a basis for the bounded quotient."
+  },
+  "exact_counterexample_r5": {
+    "parameters": "a=b=4,N=16,r=5",
+    "statement": "Q_5(4,4) is the 9-dimensional module C[{set-partitions of [5] of type (3,2)}] / C*(sum of all ten basis elements), hence S^(4,1) direct sum S^(3,2). In particular it is nonzero with no trivial constituent and has no basis permuted by S_5.",
+    "numbered_proof": [
+      "1. The unbounded no-singleton partitions of [5] are the single block [5], with class t, and the ten partitions of type (3,2), with orbit-SUM classes u_pi. These eleven classes form a basis by the stable result and the triangular change of basis described above.",
+      "2. The only forbidden partitions at a=b=4 are the single block [5] (block-size cap) and the five-singleton partition (block-number cap). Hence Q_5(4,4) is the universal quotient by their two classes.",
+      "3. Repeated use of singleton insertion relations gives [1|2|3|4|5]=4t-2 sum_pi u_pi. One explicit derivation is: for a fixed two-element block A and remaining singletons x,y,z, [A|x|y|z]=-t+[A+z|xy]+[A+y|xz]+[A+x|yz]+2[A|xyz]. The all-singleton relation is the negative sum of these expressions for A={i,5}, i=1,...,4. Every (3,2) partition appears with total coefficient -2, while t appears with coefficient 4.",
+      "4. Thus t=0 and sum_pi u_pi=0 are exactly the two independent overflow relations. The ten u_pi therefore survive modulo exactly their invariant sum, giving dimension 9. In the BPW DIAGRAM no-singleton basis d_pi one has u_pi=d_pi-d_[5], so the same universal all-singleton identity is 24 d_[5]-2 sum d_pi. Distinguishing these normalizations prevents an erroneous coefficient comparison.",
+      "5. The ten (3,2)-partitions are naturally the ten two-subsets of [5]. Their permutation character is h_3 h_2 = s_5+s_(4,1)+s_(3,2), by the two-row Pieri/Littlewood–Richardson rule. Quotient by the invariant sum removes S^(5), leaving S^(4,1) of dimension 4 and S^(3,2) of dimension 5. The relevant Pieri instance is immediate by adding a horizontal strip of two boxes to (3), producing (5),(4,1),(3,2), each once.",
+      "6. The exact depth bridge therefore yields m_(11,5)=0, m_(11,4,1)=1 and m_(11,3,2)=1, with all other depth-5 multiplicities zero. This agrees with the independently checked last-part-two formula for (11,3,2).",
+      "7. Any nonempty permutation basis has a nonzero invariant sum. Since this nonzero quotient has no trivial S_5 constituent, no permutation basis exists. Thus finite bounded set-partitions cannot themselves form an S_5-permuted basis of the actual depth quotient. The published stable theorem is not contradicted: its a,b>=r hypotheses fail at 4,4,5."
+    ],
+    "independent_support": "Agent foulkes_english_review_2 independently reduced the bounded relations at these parameters to the same quotient by the sum of ten (3,2)-generators. This is a check of this example, not a full review of all-parameter presentation or a full-target solution.",
+    "exact_computation": "A terminating singleton-elimination script verifies every unbounded insertion relation for all distinguished vertices for 1<=r<=7, and gives the displayed r=5 identity exactly. No rank computations, giant matrices, maximum matching or character-alternation search were used."
+  },
+  "published_boundaries_checked": [
+    {
+      "source": "Bowman–Paget–Wildon, The partition algebra and the plethysm coefficients II: Ramified plethysm, Advances in Mathematics 462 (2025), 110090, published PDF",
+      "local_pdf": "/tmp/foulkes-ramified-published.pdf",
+      "sha256": "b394d7cb3a4e63811fedb6675c14c3f0e33546c136ed96e163d54b6c0d6029e4",
+      "exact_passages": "Introduction Theorems A–D and §1.7 roadmap; Theorem 5.1 and Corollary 5.2; Theorem 5.4, Definition 5.5; Proposition 6.1 including the trivial-label case; Definition 8.4, Proposition 8.6 and Corollaries 8.7/8.8; §9.3 Lemma 9.13, Theorem 9.16 application and §9.4 proofs.",
+      "all_parameter_result": "Theorem B identifies actual plethysm multiplicities with restricted ACTUAL SIMPLE ramified modules. This is a structural reformulation, not an explicit basis of those simples.",
+      "stable_result": "For inner trivial and outer first-row-trivial case beta=empty, Theorem C permits replacing the actual simple by the explicit standard module only when a>=r and b>=r. Theorem A then gives the stable formula. General standard ramified modules have explicit diagram bases and their depth quotients decompose as in §9; those are not arbitrary finite-parameter actual simple modules.",
+      "cellularity_limit": "An explicit standard/cell module basis determines the standard module's dimension. When a cell module has a nonzero radical, it does not give the simple-head dimension. Theorem C supplies an upper bound in general, not an equality. Taking a projected corner ePe likewise leaves dimensions of eDelta and its radical to be computed; the all-parameter missing invariant basis cannot be skipped.",
+      "reading_limits": "Read the listed source passages, not a full 76-page audit or all intermediate proofs of Theorem 9.16. No published mathematical error is alleged; source distinctions match the counterexample."
+    },
+    {
+      "source": "Bowman–Paget, The partition algebra and the plethysm coefficients I: Stability and Foulkes' conjecture, Journal of Algebra 655 (2024), 110–138, published PDF",
+      "url": "https://eprints.whiterose.ac.uk/id/eprint/202731/8/1-s2.0-S0021869323004738-main.pdf",
+      "local_pdf": "/tmp/foulkes-diagram-bpi.pdf",
+      "sha256": "c26ce52c02ce051e15296eeb24096ac15dcfd76e6db7a425fe52d6fd5805c3c5",
+      "exact_passages": "Definition 3.2 bounded Foulkes poset; Definition 4.2, Lemma 4.6, Corollary 4.7 and Definition 4.8 orbit-sum Hom-space model; Theorem 6.1 and Corollary 6.2; Definitions 7.5/7.8, Proposition 7.9, Corollary 7.10, equation (7.1), and Theorem 7.11.",
+      "crucial_scope": "Theorem 6.1 gives a surjection from the stable Foulkes module to the actual Hom-space for ALL positive a,b,r, and says it is injective iff a,b>=r. The actual invariant tensor space nevertheless always has the bounded orbit-SUM basis of Corollary 4.7. The stable depth quotient's permutation basis on no-singleton partitions is not automatically the finite actual quotient's basis.",
+      "reading_limits": "Read these exact primary passages and relevant proofs. Did not audit the entire article or claim novelty for the ordinary orbit construction."
+    },
+    {
+      "source": "Stembridge, A Concise Proof of the Littlewood–Richardson Rule, Electronic Journal of Combinatorics 9 (2002), N5",
+      "local_pdf": "/tmp/lts-next-problem-20261130/stembridge-lr.pdf",
+      "exact_passages": "Read the theorem and its product-of-Schur-functions corollary, PDF pp.2–3. Applied only the horizontal-two-strip case h_3 h_2=s_5+s_(4,1)+s_(3,2).",
+      "reading_limits": "No claim to reconstruct the general LR theorem; this exact elementary instance has its three tableaux enumerated in the proof above."
+    }
+  ],
+  "End_algebra_limit": {
+    "statement": "End_(S_N)(F_b^a) is a semisimple orbital algebra with simple factors Mat_(m_lambda). An explicit double-coset basis counts sum_lambda m_lambda^2, not the individual multiplicities.",
+    "proof": "Complete reducibility writes F=direct sum_lambda S^lambda tensor C^(m_lambda); its commutant is the direct sum of endomorphism algebras of the multiplicity spaces. Double-coset orbit operators give a basis of the commutant. Passing to a cellular presentation does not identify these multiplicity spaces unless the relevant cell/simple bases and labels are explicitly established at the actual parameters.",
+    "concrete_limit": "At a=b=4, the two explicit independent highest-weight vectors of weight (12,4) recorded in the prior invariant-route report show multiplicity at least two. Thus this orbital algebra is not even always commutative. Abstract matrix units or a cellular structure chosen after Wedderburn decomposition are not a constructive multiplicity rule."
+  },
+  "exact_unresolved_gap": "Construct an intrinsic S_r-Specht filtration or tableau basis of the bounded quotient presentation for every a,b,r, with explicit positive multiplicities and proved independence/confluence after all overflow relations. A permutation decomposition into bounded set-partition orbits is impossible by the r=5 example. A non-permutation filtration may still exist, but its submodule intersections and surviving Specht relations are not computed by the published stable theorem or by the presentation alone.",
+  "reproducibility": {
+    "code": "/tmp/foulkes-depth-presentation-check.py",
+    "code_sha256": "070fac94ed892f6652687a64ca18d64fdffdd858fac223a813a108c7d1a802a4",
+    "output": "/tmp/foulkes-depth-presentation-check.json",
+    "output_sha256": "14fda4bc4b0663a8a86e62f19128fb29d2367894cf024fc87c10f1b7aa2a97d0",
+    "scope": "Exact rewriting diagnostics and r=5 identity, not a proof for all parameters or a multiplicity-rank algorithm. General local proofs are given separately above."
+  },
+  "source_findings": [],
+  "source_findings_note": "No confirmed mathematical defect in the specific primary claims used here. One tensor-action formula in BPW II text extraction appears to have an index typo; not visually verified or used, so no published defect is asserted from that extraction.",
+  "operational_limits": "No extra subagents, formalization, publication, frozen input edits or native workflow operations. Only read-only primary-source retrieval and /tmp research artifacts. The full target remains active and unresolved."
+}

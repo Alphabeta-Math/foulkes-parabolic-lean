@@ -1,0 +1,37 @@
+[
+  {
+    "file": "docs/research/generic-supported-route-round5.json",
+    "sha256": "edefc42efef79c25f48494d0e21b3c11dcc8635ef4b4dc60377d90ee576f06da",
+    "source": "/tmp/foulkes-generic-supported-route-round5.json"
+  },
+  {
+    "file": "docs/research/constructive-invariant-route.json",
+    "sha256": "86fa6c23d56e08f0ba898876da7a29658ce7d2ff4a3768cc8cdf27b1ac5d6fc4",
+    "source": "/tmp/foulkes-constructive-invariant-route.json"
+  },
+  {
+    "file": "docs/research/zero-weight-weyl-route.json",
+    "sha256": "029911494ae482185669a5cc730a333a938266cbf6d9be88b09c4624ce7b9b7b",
+    "source": "/tmp/foulkes-zero-weight-weyl-route.json"
+  },
+  {
+    "file": "docs/research/invariant-obstructions.py",
+    "sha256": "d35a876d51127458354dcadbb737b4e8de127e2992ce97c9320d33a58aa43db2",
+    "source": "/tmp/foulkes-invariant-obstructions.py"
+  },
+  {
+    "file": "docs/research/invariant-obstructions-output.json",
+    "sha256": "536c0d709b243b620637d4c1f7207e7adf9e64693f75dec4b75ab749e684cadb",
+    "source": "/tmp/foulkes-invariant-obstructions-output.json"
+  },
+  {
+    "file": "docs/research/combinatorial-involution-checks.py",
+    "sha256": "8e7e44cdade688532e53e67379e30eef9b2fc53d40f06a14afabfaee52c49460",
+    "source": "/tmp/foulkes-combinatorial-involution-checks.py"
+  },
+  {
+    "file": "docs/research/combinatorial-involution-checks.out",
+    "sha256": "40f108e258b53b78e902870d822639785863d088bc002a64ad2343ec5ca1cabb",
+    "source": "/tmp/foulkes-combinatorial-involution-checks.out"
+  }
+]

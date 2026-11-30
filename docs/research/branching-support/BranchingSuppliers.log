@@ -1,0 +1,17 @@
+'TauCeti.rationalWeylRep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TauCeti.finrank_intertwiningMap_rationalWeylRep_comp_glBlockSucc' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TauCeti.existsUnique_subrepresentation_rationalWeylRep_comp_glBlockSucc' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TauCeti.weylForm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TauCeti.isSymm_weylForm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TauCeti.weylForm_apply_self_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TauCeti.weylForm_rationalWeylRep_apply' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TauCeti.weylForm_intertwiningMap_apply_eq_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TauCeti.exists_forall_weylForm_intertwiningMap_apply_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TauCeti.gtBasis' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TauCeti.weylForm_gtBasis_self' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TauCeti.weylForm_gtBasis_of_ne' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TauCeti.exists_isCompl_sl_fin_two' depends on axioms: [propext, Classical.choice, Quot.sound]

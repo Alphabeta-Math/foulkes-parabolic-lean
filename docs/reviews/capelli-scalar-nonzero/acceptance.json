@@ -1,0 +1,10 @@
+{
+  "status": "Two independent GPT-6.1 Sol/high endpoint reviews accepted the supplied exact statements; coverage is source-bound, not native proof credit.",
+  "input": "docs/reviews/capelli-scalar-nonzero/input.json",
+  "inputSha256": "f0df40baa597c2cfe1662bb7c38748201bee9817407196eb7cfca6ccd6207ac6",
+  "decisions": "docs/reviews/capelli-scalar-nonzero/decisions.json",
+  "decisionsSha256": "d5d6687e01ee9130e2410396309c2cca6871e703995c209f94f768c552a21329",
+  "ids": [
+    "MolevCapelliScalarAction"
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "module": "Sym^6(C3)",
+  "dominant_lambda": [
+    2,
+    2,
+    2
+  ],
+  "source_dot_weight_w0": [
+    0,
+    2,
+    4
+  ],
+  "source_monomial": "x2^2*x3^4",
+  "left_T1T2T1": [
+    [
+      2,
+      2,
+      2
+    ],
+    24
+  ],
+  "right_T2T1T2": [
+    [
+      2,
+      2,
+      2
+    ],
+    36
+  ],
+  "difference": [
+    [
+      2,
+      2,
+      2
+    ],
+    -12
+  ],
+  "operator_identity": "T1T2T1-T2T1T2=-S_w0 E13^2"
+}

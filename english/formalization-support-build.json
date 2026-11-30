@@ -1,0 +1,26 @@
+{
+  "status": "LuaLaTeX compilation passed; no missing glyphs or overflowing lines",
+  "engine": "LuaLaTeX",
+  "files": {
+    "english/formalization-support.md": "6fd305e900c71526f3f5caaa138589b9c62146d505ef79ad9b1f384cda21b500",
+    "english/formalization-support.tex": "d95cb7098fb59b5b7a7076df6f82cc02ac83d7976a5b8fba22a615b91445e2f5",
+    "english/formalization-support.pdf": "083bea7efea5842a16292559f0ec400cd9329e5e1f5d3f15e9f9932bd0e60809",
+    "english/formalization-support-inputs.json": "67de8d78a388f7d8e3a4a8cc6380414b3e6016ad3ddc2ecaa72f2d9df03cd3d0",
+    "english/support-layout.tex": "857f53e9aad9641e6a813728215e74cf3ae115402cdeeb07d33e8056f8069d26"
+  },
+  "pageCount": 6,
+  "metadata": {
+    "format": "PDF 1.7",
+    "title": "Supporting lemmas for the Foulkes partial results",
+    "author": "Ian Xiao",
+    "subject": "",
+    "keywords": "",
+    "creator": "LaTeX via pandoc",
+    "producer": "LuaTeX-1.22.0",
+    "creationDate": "D:20261130141610+11'00'",
+    "modDate": "D:20261130141610+11'00'",
+    "trapped": "",
+    "encryption": null
+  },
+  "editorialUpdate": "Updated review-status prose only; mathematical endpoint statements unchanged."
+}

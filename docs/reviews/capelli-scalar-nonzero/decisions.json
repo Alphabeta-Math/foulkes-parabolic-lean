@@ -1,0 +1,38 @@
+[
+  {
+    "reviews": [
+      {
+        "id": "MolevCapelliScalarAction",
+        "accept": true,
+        "reasons": "The supplied endpoint faithfully translates item.portal.statement. It quantifies over every natural rank m, complex vector space V, complex Lie algebra action D of gl_m, arbitrary complex weight gamma, and highest vector top. The nonzero hypothesis matches a highest-weight vector; diagonal eigenvector equations and annihilation by X i j for i < j give the usual highest-weight convention. The quantified complex submodule condition is exactly the stated cyclic generation condition, with stability under every matrix unit. No finite-dimensionality, irreducibility, integrality, dominance, or extra scalar-action assumption is imposed. The determinant is the literal signed permutation sum with entry X (sigma j) j. List.ofFn enumerates columns 0 through m-1 increasingly, and List.prod preserves that factor order; multiplication in Module.End is composition, so the rightmost factor acts first. The conditional shift is applied precisely on the diagonal. Under English index j = k+1, its u-j+1 becomes Lean u-k, and the concluding scalar u+gamma_j-j+1 becomes u+gamma k-k. The sign is correctly cast from integer units to complex scalars. The conclusion holds for every complex u and every vector v, including the consistent empty-product rank-zero case. Molev (2.21)-(2.22) agree with these order and shift conventions. translation.value is null, appropriate for this theorem endpoint rather than a separate definition. No concrete mismatch or repair is identified."
+      }
+    ],
+    "readingLimits": "Fresh independent endpoint review only. Compared context.json item.portal.statement and translation with the actual candidate statement and recomputed its digest; they agree exactly. Consulted the supplied Molev text around (2.21)-(2.22), Lean List.ofFn/List.prod definitions, and Mathlib Module.End composition conventions. Did not assess proof steps, external proof coverage, or another reviewer decision. No Lean compilation was run or used as fidelity evidence. Source and native state were not modified.",
+    "files": [
+      {
+        "file": "/home/lazyinspirit/Projects/foulkes-parabolic-lean/workflow/capelli-scalar-faithful-candidate.json",
+        "sha256": "edcc37a7974b2617f09432c8f5ee96a73ccc649a6785910c3c9d65f00650a8a3"
+      }
+    ]
+  },
+  {
+    "reviews": [
+      {
+        "id": "MolevCapelliScalarAction",
+        "accept": true,
+        "reasons": "The actual candidate statement.type exactly matches translation.type, and both values are null. The Lean endpoint faithfully expresses the English theorem: m is an arbitrary natural number; V is a complex vector space; D is a complex Lie algebra homomorphism encoding the gl_m action; and gamma has arbitrary complex entries. The nonzero top vector has the stated diagonal weights and is annihilated by X i j for i < j, matching the usual highest-weight order. The quantified Submodule condition exactly expresses generation by top under all matrix units. The determinant uses permutation signs and List.ofFn products in increasing column order, with row sigma(j) and column j. Endomorphism multiplication is composition, so the rightmost factor acts first. Zero-based j.val translates the English shift u-j+1 into u-j.val, and the conditional scalar identity term precisely implements the Kronecker delta. The conclusion quantifies every complex u and every v and gives exactly the stated product of shifted weights. Rank zero has consistent empty-product conventions. Molev (2.21)-(2.22) confirms the displayed ordering, shifts, and scalar factors. No concrete endpoint mismatch or repair is identified."
+      }
+    ],
+    "readingLimits": "Fresh endpoint-only comparison using context.json, the actual candidate's statement fields, relevant library conventions, and the supplied Molev text around (2.21)-(2.22). Proof steps, support proofs, provenance validity, and compiler success were not assessed. No other reviewer decision was consulted; no Lean compilation was run.",
+    "files": [
+      {
+        "file": "/home/lazyinspirit/Projects/foulkes-parabolic-lean/workflow/capelli-scalar-faithful-candidate.json",
+        "sha256": "edcc37a7974b2617f09432c8f5ee96a73ccc649a6785910c3c9d65f00650a8a3"
+      },
+      {
+        "file": "/tmp/lts-next-problem-20261130/molev-gt.txt",
+        "sha256": "3cde4a7539a2d73edfff8cef2368ec6d18c6e6dfc0671cb315e0925e3c1e3b83"
+      }
+    ]
+  }
+]

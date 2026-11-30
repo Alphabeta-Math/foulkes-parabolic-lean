@@ -1,0 +1,48 @@
+{
+  "bz": {
+    "url": "https://pages.uoregon.edu/arkadiy/braidedsymmextalg.pdf",
+    "pdf": "/tmp/foulkes-ten-minute-bz.pdf",
+    "sha256": "5c3b478a4f6b77c80053be86dc9be1eea26ddf2270ea6b5548c4a0f4efb84c32",
+    "pages": 44
+  },
+  "zwick": {
+    "url": "https://arxiv.org/pdf/1009.2931",
+    "pdf": "/tmp/foulkes-ten-minute-zwick.pdf",
+    "sha256": "29d80cdb08fb2f10ef9d95cf6bc7178fa0725500a441df181cfa4832439072a3",
+    "pages": 19
+  },
+  "crystals": {
+    "url": "https://arxiv.org/pdf/2412.15006",
+    "pdf": "/tmp/foulkes-ten-minute-crystals.pdf",
+    "sha256": "5e4f0f668df1d67eb79fdcb29437169fccd0cdad26c6847a8835af5becc4f2fb",
+    "pages": 30
+  },
+  "cluster": {
+    "url": "https://arxiv.org/pdf/2608.00963v2",
+    "pdf": "/tmp/foulkes-ten-minute-cluster.pdf",
+    "sha256": "9de5585e715548844071756c9716a5f8638d72e6f945b28c40a67c017da4967a",
+    "pages": 44
+  },
+  "bgg": {
+    "url": "https://pure.mpg.de/rest/items/item_3431846_3/component/file_3432700/content",
+    "pdf": "/tmp/foulkes-ten-minute-bgg.pdf",
+    "sha256": "fbc4677012fd6dc8ca6df0e3d7f43b533928f3c6efaacdf34c4d9fbd8236eeea",
+    "pages": 69
+  },
+  "iqs": {
+    "url": "https://www.cmi.ac.in/~kv/IQS.pdf",
+    "pdf": "/tmp/foulkes-ten-minute-iqs.pdf",
+    "sha256": "5ba18e2a25b434c4272026384b3aec641905843afca263f9b387111333c28e52",
+    "pages": 20
+  },
+  "exact_dimension_comparisons": {
+    "a4_b3": {
+      "braided": 28,
+      "classical": 35
+    },
+    "a4_b4": {
+      "braided": 45,
+      "classical": 70
+    }
+  }
+}

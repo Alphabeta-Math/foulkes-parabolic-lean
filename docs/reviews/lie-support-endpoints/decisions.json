@@ -1,0 +1,224 @@
+[
+  {
+    "reviews": [
+      {
+        "id": "branchingRootPolynomial",
+        "accept": true,
+        "reasons": "The compiled declaration uses precisely IsRationalRep over complex GL_r and distinct indices, and supplies a natural cutoff N > 1, complex-linear endomorphisms A, A_a = 0 for every a >= N, and the endomorphism equality for every complex t with range N = {0,...,N-1}. transvectionUnit is I+tE_ij. Rationality of the GL action is not replaced by polynomiality. Domain clarification: the pinned IsRationalRep definition already forces finite dimensionality through its finite basis; the English explicitly names that API and correctly says no additional finite-dimensionality hypothesis is added. It does not cover arbitrary infinite-dimensional locally rational representations. Zero modules are allowed, and ranks without distinct indices have no instances of the root-index assumptions. No repair is required."
+      },
+      {
+        "id": "branchingRootLinearCoefficient",
+        "accept": true,
+        "reasons": "The compiled conclusion is A 1 = hρ.differential (Matrix.single i j 1), for the same rational GL representation, distinct indices, cutoff N > 1, and a polynomial endomorphism identity holding at every complex t. The differential definition is the comodule differential composed with the inverse tangent-to-matrix Lie equivalence; the comodule is the one attached to the actual representation, with its compiled point-action identification. Thus the right side names the actual Lie differential. Lean does not require A_a = 0 beyond the cutoff, so it is slightly stronger than reading “such polynomial expression” as also requiring statement 1's zero extension. This strengthens coverage and loses no English conclusion. The pinned rationality domain is the same as in statement 1. No repair is required."
+      },
+      {
+        "id": "branchingTransvectionExp",
+        "accept": true,
+        "reasons": "For every complex t the compiled conjunction asserts nilpotence of t times the actual differential at E_ij and equality of the actual transvection action with IsNilpotent.exp of that same endomorphism. IsNilpotent.exp is the finite sum of powers weighted by inverse rational factorials, and the rational scalar structure on complex endomorphisms is obtained by restricting scalars along the rational-to-complex algebra map. The definition and action conventions therefore match the stated finite rational exponential, including t = 0 and the zero module. The representation remains rational in the pinned API sense; no polynomial GL-action assumption or unrelated derivative is substituted. No repair is required."
+      },
+      {
+        "id": "branchingLeviHighestLineOfInterlaces",
+        "accept": true,
+        "reasons": "The compiled assumptions are exactly m=n+2 with n natural, an irreducible rational complex GL_m action, an antitone integral γ, a nonzero vector of full torus weight γ fixed by every positive transvection for every complex parameter, and an integral μ satisfying γ_i >= μ_i >= γ_(i+1). The conclusion supplies a nonzero ambient w and a membership equivalence for every ambient x between its complex span and the simultaneous full-torus weight and differential-annihilation conditions. Fin.cons puts Σγ-Σμ at coordinate 0 and μ at coordinates 1,...,m-1. The root condition i != 0 and i < j is exactly 0 < i < j < m. weightSpace uses the character product of t_i raised to the integral weights, so neither omitted-coordinate information nor negative weights are lost. The universal membership equivalence includes zero. At n=0 the Levi positive-root conditions are empty, as required for GL_1. No repair is required."
+      },
+      {
+        "id": "irreducibleSuTwoMomentsAndOverlapLie",
+        "accept": true,
+        "reasons": "The compiled endpoint assumes a finite-dimensional complex inner-product space with an actual complex-linear sl₂ Lie-module structure and the adjoint identity <Ex,y>=<x,Fy>, then an irreducible Lie submodule, natural k, and a nonzero member v of H-weight k. The standard sl₂ basis is E_01, E_10, E_00-E_11. The supplied standard-module basis has E e_i=i e_(i-1), F e_i=(N-i)e_(i+1), H e_i=(N-2i)e_i, with the stated zero extension, so its normalization agrees with the English. The existential Lie equivalence has direction V(k+2r) to S and defines ambient u as the image of e_r; v=c u follows exactly. The first equality is real, with the falling factorial of k+r and the rising factorial starting at r+1; RisingFactorial is ascPochhammer. The second equality is complex, divides by the complex embedding of the ambient squared norm, and has exactly sign (-1)^r and factorial ratio (k+r)!/r!. W is exp(F)exp(-E)exp(F), with endomorphism multiplication as composition. No unit norm or isometric equivalence is assumed. The image u is nonzero, and all natural ℓ are covered, including ℓ=0 and vanishing above the string; k=0 is included. No group representation is required. No repair is required."
+      },
+      {
+        "id": "suTwoMomentIdentityLie",
+        "accept": true,
+        "reasons": "The compiled statement uses precisely the finite complex Lie-module and inner-product assumptions, the same standard E,F,H and W conventions, and the adjoint identity from statement 5. Module.Finite over the complex field is finite dimensionality. For every natural k and every v of H-weight k, with no nonzero assumption, it asserts the full complex inner-product equality to evaluation at -1 of the kth iterated polynomial derivative. The polynomial is explicitly over the complex numbers, with coefficients obtained by embedding the ambient squared norms and dividing by the square of the complex factorial. Its exact cutoff is range(finrank), hence degrees 0 through dim(V)-1, as in the English; no dimension-plus-one substitution, normalized norm, real-part projection, or squared-modulus replacement occurs. The real coefficients of the English polynomial are simply embedded in this complex polynomial. Zero v, k=0, the zero-dimensional space with its empty sum, and k beyond the polynomial degree are all within the stated domain. No additional SU(2) action or differentiation bridge is assumed. No repair is required."
+      }
+    ],
+    "readingLimits": "Independent endpoint-only review of the six numbered English statements against their exact named declarations imported from existing compiled outputs. Checked compiled types and selected definition dependencies with #check/#print; the final Lean inspection file completed successfully through the mandated shared compilation-slot wrapper using Lean v4.36.0-rc2, without rebuilding project prerequisites or Mathlib. Source reading was limited to the English statements, declaration signatures, and relevant definitions/convention statements; adjacent proof text was not assessed. No proof-step, axiom, source-authority, article-proof, other-reviewer, or unrelated-endpoint review was performed. All four supplied source hashes match context.json. The file list additionally binds the selected defining sources used for interpretation; it is not an inventory or audit of every transitive import. These decisions may be reused only while the bound English and corresponding compiled declaration statements and relevant definitions remain unchanged. No endpoint mismatch requiring repair was found. Sources and native state were not modified; only temporary inspection/report files were written in this workspace.",
+    "files": [
+      {
+        "file": "/home/lazyinspirit/Projects/foulkes-parabolic-lean/docs/research/branching-support/FORMALIZATION_SUPPORT_ENGLISH.md",
+        "sha256": "80e1a9f29d2c97ce8bc8e2fb3918c27183d5c1eb61a615818b1527d4a0c65dd8"
+      },
+      {
+        "file": "/home/lazyinspirit/Projects/foulkes-parabolic-lean/formalization-branching/FoulkesBranching/InitialLeviHighestLine.lean",
+        "sha256": "839277dc15638e9b23be31a65185acd8a4b33086c6da4ae6c363197c9930e54c"
+      },
+      {
+        "file": "/home/lazyinspirit/Projects/foulkes-parabolic-lean/formalization-branching/FoulkesBranching/IrreducibleSuTwoMomentsAndOverlap.lean",
+        "sha256": "d4b599a69e91072e4544f4f7b9e9ddad00909ce19e5f01d7eb2f2c2a118e237f"
+      },
+      {
+        "file": "/home/lazyinspirit/Projects/foulkes-parabolic-lean/formalization-branching/FoulkesBranching/SuTwoMomentIdentity.lean",
+        "sha256": "0bee01418137acfc37600143245dcf0e63b8811b64ce904fb7346838ec496b5a"
+      },
+      {
+        "file": "/home/lazyinspirit/Projects/foulkes-parabolic-lean/formalization-branching/FoulkesBranching/RisingFactorial.lean",
+        "sha256": "c85bcd666b6efcc25f0171aa4ca012a9f3a88aa77bf1c3a54689faf2ec53e29e"
+      },
+      {
+        "file": "/home/lazyinspirit/Projects/.foulkes-cache/package/TauCeti-b2350004c40546f72a9ed4f47921b94b9517174e/TauCeti/RepresentationTheory/ClassicalGroups/Rational.lean",
+        "sha256": "9576e2607667bf0fbdfeb8ec8d7864ed736c6fa585c8c6ed7d292facde964009"
+      },
+      {
+        "file": "/home/lazyinspirit/Projects/.foulkes-cache/package/TauCeti-b2350004c40546f72a9ed4f47921b94b9517174e/TauCeti/RepresentationTheory/ClassicalGroups/Differential/Basic.lean",
+        "sha256": "cdce38c09539a958c0e2fd608ab1602db152add235555a82a76cf2b793f13516"
+      },
+      {
+        "file": "/home/lazyinspirit/Projects/.foulkes-cache/package/TauCeti-b2350004c40546f72a9ed4f47921b94b9517174e/TauCeti/RepresentationTheory/ClassicalGroups/Weight/Basic.lean",
+        "sha256": "87a216b0ad98dc1a04a7dcc876ffb5879ac65af042a615cc9a3592c17d80e40a"
+      },
+      {
+        "file": "/home/lazyinspirit/Projects/.foulkes-cache/package/TauCeti-b2350004c40546f72a9ed4f47921b94b9517174e/TauCeti/RepresentationTheory/ClassicalGroups/GelfandTsetlin/Basic.lean",
+        "sha256": "5ace3fe2422ca128563d821e80be0e756803f8c2598fb03aed68b70d08a75a18"
+      },
+      {
+        "file": "/home/lazyinspirit/Projects/.foulkes-cache/package/TauCeti-b2350004c40546f72a9ed4f47921b94b9517174e/TauCeti/LinearAlgebra/Matrix/GeneralLinearGroup/Transvection.lean",
+        "sha256": "ec4b7c5da7471dc91b0540bf858a6004a3c81a8ca6e3919e0e2f1b454f060668"
+      },
+      {
+        "file": "/home/lazyinspirit/Projects/.foulkes-cache/package/TauCeti-b2350004c40546f72a9ed4f47921b94b9517174e/TauCeti/LinearAlgebra/Basis/DiagonalTorus/Basic.lean",
+        "sha256": "76195b8f8f5bbdb80bea6c454a77f710a0b9a156bce9d84416a452804175126d"
+      },
+      {
+        "file": "/home/lazyinspirit/Projects/.foulkes-cache/package/TauCeti-b2350004c40546f72a9ed4f47921b94b9517174e/TauCeti/Algebra/Lie/Sl2/Basic.lean",
+        "sha256": "5605ac58162089329857ae2bbf3a136d92656d17900bb680d685a69ab5e42457"
+      },
+      {
+        "file": "/home/lazyinspirit/Projects/.foulkes-cache/package/TauCeti-b2350004c40546f72a9ed4f47921b94b9517174e/TauCeti/Algebra/Lie/Sl2/Standard.lean",
+        "sha256": "b83d0dba15768785fb3782e5498a8f9934fde8fc61ee55bbf460af07d501453b"
+      },
+      {
+        "file": "/home/lazyinspirit/Projects/.foulkes-cache/package/TauCeti-b2350004c40546f72a9ed4f47921b94b9517174e/.lake/packages/mathlib/Mathlib/RingTheory/Nilpotent/Exp.lean",
+        "sha256": "7954611e6d83407fc0f7f67fc7bec68749d60629d674d5c1f46d5857b6d36a70"
+      },
+      {
+        "file": "/home/lazyinspirit/Projects/.foulkes-cache/package/TauCeti-b2350004c40546f72a9ed4f47921b94b9517174e/.lake/packages/mathlib/Mathlib/RingTheory/Polynomial/Pochhammer.lean",
+        "sha256": "fccba4b7c48fd0d3b3431c5b6e78340803227cb4635e5c6eff0ffabd08c2c502"
+      },
+      {
+        "file": "/home/lazyinspirit/Projects/.foulkes-cache/package/TauCeti-b2350004c40546f72a9ed4f47921b94b9517174e/.lake/packages/mathlib/Mathlib/RepresentationTheory/Irreducible.lean",
+        "sha256": "ef6a15619d7c74dfd66b18c6876348422bd4d09062d024c7749765bbfe8c7535"
+      },
+      {
+        "file": "/home/lazyinspirit/Projects/.foulkes-cache/package/TauCeti-b2350004c40546f72a9ed4f47921b94b9517174e/.lake/packages/mathlib/Mathlib/Algebra/Lie/Semisimple/Defs.lean",
+        "sha256": "ede46413b8e9c4c3f10b9fc020962280414f2d8fa9da0c2318d4fb4cf4d6e21a"
+      }
+    ]
+  },
+  {
+    "reviews": [
+      {
+        "id": "branchingRootPolynomial",
+        "accept": true,
+        "reasons": "English (1) matches the compiled declaration: a complex representation of GL(Fin r), the pinned IsRationalRep hypothesis, distinct root indices, and existence of a natural cutoff N > 1 with complex-linear endomorphism coefficients vanishing at every a >= N. The identity holds for every complex t and sums over range N, exactly degrees 0 through N-1. transvectionUnit has underlying matrix I + t E_ij. The hypothesis is rationality, not polynomiality of the whole GL action. Domain clarification: no separate finite-dimensionality hypothesis occurs, as the English says, but this particular IsRationalRep definition already implies Module.Finite via its finite basis; this endpoint does not assert a result for arbitrary infinite-dimensional locally rational modules. Zero carriers and ranks without distinct indices introduce no discrepancy. No repair required."
+      },
+      {
+        "id": "branchingRootLinearCoefficient",
+        "accept": true,
+        "reasons": "English (2) matches the compiled conclusion A 1 = hρ.differential (Matrix.single i j 1), under the same rationality and distinct-index assumptions and the polynomial identity for all complex t with N > 1. The differential definition uses the comodule of this actual representation and contraction against counit-valued tangent derivations, composed with the inverse matrix/tangent Lie equivalence; it is not an unrelated chosen operator or an assumed derivative bridge. Domain difference: Lean does not require A a = 0 beyond N. This makes the theorem stronger than applying it only to the zero-extended sequence of (1); those unused coefficients have no effect on either hypothesis or conclusion. The pinned rationality API still entails finite dimensionality. No repair required."
+      },
+      {
+        "id": "branchingTransvectionExp",
+        "accept": true,
+        "reasons": "English (3) matches the compiled conjunction for every complex t: t times the actual matrix-unit differential is nilpotent, and the action of transvectionUnit hij t equals IsNilpotent.exp of that same endomorphism. Its local rational scalar structure is obtained from the canonical algebraMap from Q to C, and IsNilpotent.exp is the finite sum of powers with inverse rational factorial coefficients. Thus the exponential is exactly the finite nilpotent exponential specified in English. There is no extra nilpotence assumption and no polynomial-representation restriction beyond IsRationalRep; that API itself already entails a finite-dimensional carrier. t = 0 and the zero carrier are included. No repair required."
+      },
+      {
+        "id": "branchingLeviHighestLineOfInterlaces",
+        "accept": true,
+        "reasons": "English (4) matches the compiled assumptions: n is natural, m = n+2, the actual GL_m representation is irreducible and rational, gamma is an antitone integral full weight, and a specified nonzero vector of that weight is fixed by all upper positive-root transvections for every complex parameter. Interlaces gamma mu means gamma_i >= mu_i >= gamma_(i+1), without strict inequalities. The conclusion gives a nonzero ambient w and an equivalence for every ambient x between membership in its complex span and full torus weight Fin.cons (sum gamma - sum mu) mu together with annihilation by the actual differential at E_ij for i != 0 and i < j. For Fin indices this is exactly 0 < i < j < m. weightSpace uses every invertible diagonal matrix and the integral character product of t_i raised to the given weight, so the omitted first coordinate and all signs are correct. x need not be nonzero; n = 0 and equal interlacing bounds are allowed. Both English and Lean range over rational, not just polynomial, representations. No repair required."
+      },
+      {
+        "id": "irreducibleSuTwoMomentsAndOverlapLie",
+        "accept": true,
+        "reasons": "English (5) matches the compiled finite-dimensional complex inner-product/Lie-module endpoint. Its Lie algebra is the actual traceless 2 by 2 matrix algebra; basis indices 0, 1, 2 are E_01, E_10, E_00-E_11. The adjoint hypothesis is <E x,y> = <x,F y>, with conjugate linearity in the first argument. W is exp(F) exp(-E) exp(F), with endomorphism multiplication acting by composition. An irreducible Lie submodule S, a natural k, and a nonzero v in S of ambient H-weight k yield r, a Lie-module equivalence from Sl2Std C (k+2r) to S, and a complex c with v = c u. The standard coordinate basis and its raising/lowering/diagonal actions are exactly the English normalization, including extension by zero outside the string. Both formulas concern u in the ambient space, divide by its squared ambient norm, and use respectively the real falling factorial times RisingFactorial evaluated at r+1 and the full complex signed overlap (-1)^r (k+r)!/r!. RisingFactorial is ascPochhammer. The norm identity quantifies over every natural ell, including ell = 0 and ell above the string; k = 0 and r = 0 are allowed. No unit-norm or isometry condition has been added. No repair required."
+      },
+      {
+        "id": "suTwoMomentIdentityLie",
+        "accept": true,
+        "reasons": "English (6) matches the compiled endpoint with Module.Finite C V, equivalently finite dimensionality here, and the same actual sl2 basis, adjoint relation, finite rational exponential, and ordered Weyl word as (5). There are no SU(2) group-action, unitarity, or group-differentiation assumptions in this named Lie-only theorem. k ranges over all naturals and v over all ambient vectors of H-weight k, with no nonzero requirement. Its complex polynomial has coefficients Complex.ofReal of the squared ambient norm of F^ell v divided by the square of the complex factorial, and sums over range (finrank C V), exactly the English cutoff 0 through dim(V)-1. The conclusion is equality in C of <W v,F^k v> and evaluation at -1 of the kth iterated polynomial derivative, not merely equality of real parts or an absolute-value identity. Neither side is divided by the norm of v. Zero vectors, the zero-dimensional space (empty sum), k = 0, and derivative orders beyond the polynomial degree are covered without extra hypotheses. No repair required."
+      }
+    ],
+    "readingLimits": "Independent endpoint-fidelity review of the six numbered statements in FORMALIZATION_SUPPORT_ENGLISH.md against the exact six named declarations loaded from existing compiled project modules. Read endpoint signatures and the necessary rationality, differential, transvection, torus-weight, interlacing, standard sl2 module/basis, rising-factorial and finite-exponential definitions/API types. Checked compiled types/definitions with a temporary import-only Lean file through the specified shared compilation-slot wrapper, Lean v4.36.0-rc2, -j1; the corrected check completed with exit code 0. No upstream rebuild, proof-step assessment, source-authority assessment, or consultation of another reviewer. Only temporary-workspace review artifacts were written; project sources and native state were not modified. All four supplied source hashes match context.json. The files array binds those sources, directly inspected definition sources, and the three loaded endpoint .olean files; it is not an inventory of every transitive import. These decisions may be reused only while the bound English and the compiled endpoint statements and relevant definitions remain unchanged.",
+    "files": [
+      {
+        "file": "/home/lazyinspirit/Projects/foulkes-parabolic-lean/docs/research/branching-support/FORMALIZATION_SUPPORT_ENGLISH.md",
+        "sha256": "80e1a9f29d2c97ce8bc8e2fb3918c27183d5c1eb61a615818b1527d4a0c65dd8"
+      },
+      {
+        "file": "/home/lazyinspirit/Projects/foulkes-parabolic-lean/formalization-branching/FoulkesBranching/InitialLeviHighestLine.lean",
+        "sha256": "839277dc15638e9b23be31a65185acd8a4b33086c6da4ae6c363197c9930e54c"
+      },
+      {
+        "file": "/home/lazyinspirit/Projects/foulkes-parabolic-lean/formalization-branching/FoulkesBranching/IrreducibleSuTwoMomentsAndOverlap.lean",
+        "sha256": "d4b599a69e91072e4544f4f7b9e9ddad00909ce19e5f01d7eb2f2c2a118e237f"
+      },
+      {
+        "file": "/home/lazyinspirit/Projects/foulkes-parabolic-lean/formalization-branching/FoulkesBranching/SuTwoMomentIdentity.lean",
+        "sha256": "0bee01418137acfc37600143245dcf0e63b8811b64ce904fb7346838ec496b5a"
+      },
+      {
+        "file": "/home/lazyinspirit/Projects/foulkes-parabolic-lean/formalization-branching/FoulkesBranching/RisingFactorial.lean",
+        "sha256": "c85bcd666b6efcc25f0171aa4ca012a9f3a88aa77bf1c3a54689faf2ec53e29e"
+      },
+      {
+        "file": "/home/lazyinspirit/Projects/.foulkes-cache/package/TauCeti-b2350004c40546f72a9ed4f47921b94b9517174e/TauCeti/RepresentationTheory/ClassicalGroups/Rational.lean",
+        "sha256": "9576e2607667bf0fbdfeb8ec8d7864ed736c6fa585c8c6ed7d292facde964009"
+      },
+      {
+        "file": "/home/lazyinspirit/Projects/.foulkes-cache/package/TauCeti-b2350004c40546f72a9ed4f47921b94b9517174e/TauCeti/RepresentationTheory/ClassicalGroups/Differential/Basic.lean",
+        "sha256": "cdce38c09539a958c0e2fd608ab1602db152add235555a82a76cf2b793f13516"
+      },
+      {
+        "file": "/home/lazyinspirit/Projects/.foulkes-cache/package/TauCeti-b2350004c40546f72a9ed4f47921b94b9517174e/TauCeti/RepresentationTheory/ClassicalGroups/Weight/Basic.lean",
+        "sha256": "87a216b0ad98dc1a04a7dcc876ffb5879ac65af042a615cc9a3592c17d80e40a"
+      },
+      {
+        "file": "/home/lazyinspirit/Projects/.foulkes-cache/package/TauCeti-b2350004c40546f72a9ed4f47921b94b9517174e/TauCeti/RepresentationTheory/ClassicalGroups/GelfandTsetlin/Basic.lean",
+        "sha256": "5ace3fe2422ca128563d821e80be0e756803f8c2598fb03aed68b70d08a75a18"
+      },
+      {
+        "file": "/home/lazyinspirit/Projects/.foulkes-cache/package/TauCeti-b2350004c40546f72a9ed4f47921b94b9517174e/TauCeti/LinearAlgebra/Matrix/GeneralLinearGroup/Transvection.lean",
+        "sha256": "ec4b7c5da7471dc91b0540bf858a6004a3c81a8ca6e3919e0e2f1b454f060668"
+      },
+      {
+        "file": "/home/lazyinspirit/Projects/.foulkes-cache/package/TauCeti-b2350004c40546f72a9ed4f47921b94b9517174e/TauCeti/LinearAlgebra/Basis/DiagonalTorus/Basic.lean",
+        "sha256": "76195b8f8f5bbdb80bea6c454a77f710a0b9a156bce9d84416a452804175126d"
+      },
+      {
+        "file": "/home/lazyinspirit/Projects/.foulkes-cache/package/TauCeti-b2350004c40546f72a9ed4f47921b94b9517174e/TauCeti/Algebra/Lie/Sl2/Basic.lean",
+        "sha256": "5605ac58162089329857ae2bbf3a136d92656d17900bb680d685a69ab5e42457"
+      },
+      {
+        "file": "/home/lazyinspirit/Projects/.foulkes-cache/package/TauCeti-b2350004c40546f72a9ed4f47921b94b9517174e/TauCeti/Algebra/Lie/Sl2/Standard.lean",
+        "sha256": "b83d0dba15768785fb3782e5498a8f9934fde8fc61ee55bbf460af07d501453b"
+      },
+      {
+        "file": "/home/lazyinspirit/Projects/.foulkes-cache/package/TauCeti-b2350004c40546f72a9ed4f47921b94b9517174e/TauCeti/Algebra/AlgebraicGroup/Representation/Differential.lean",
+        "sha256": "93c054f3dcf27db4f42bb86bebecf0d4a239e69675972e77898633e70dff6a94"
+      },
+      {
+        "file": "/home/lazyinspirit/Projects/.foulkes-cache/package/TauCeti-b2350004c40546f72a9ed4f47921b94b9517174e/TauCeti/Algebra/AlgebraicGroup/GeneralLinear/Tangent.lean",
+        "sha256": "70574c7ab267c2fd3ca3c784b1396ab9f62f7347333f5ddcfc7da4bab8394fe4"
+      },
+      {
+        "file": "/home/lazyinspirit/Projects/.foulkes-cache/package/TauCeti-b2350004c40546f72a9ed4f47921b94b9517174e/.lake/packages/mathlib/Mathlib/RingTheory/Nilpotent/Exp.lean",
+        "sha256": "7954611e6d83407fc0f7f67fc7bec68749d60629d674d5c1f46d5857b6d36a70"
+      },
+      {
+        "file": "/home/lazyinspirit/Projects/.foulkes-cache/package/TauCeti-b2350004c40546f72a9ed4f47921b94b9517174e/.lake/packages/mathlib/Mathlib/RingTheory/Polynomial/Pochhammer.lean",
+        "sha256": "fccba4b7c48fd0d3b3431c5b6e78340803227cb4635e5c6eff0ffabd08c2c502"
+      },
+      {
+        "file": "/home/lazyinspirit/Projects/foulkes-parabolic-lean/formalization-branching/.lake/build/lib/lean/FoulkesBranching/InitialLeviHighestLine.olean",
+        "sha256": "76d65f1ec36141ed478eee8ccde5808bd1a735f443b38689397011f88fd4be0f"
+      },
+      {
+        "file": "/home/lazyinspirit/Projects/foulkes-parabolic-lean/formalization-branching/.lake/build/lib/lean/FoulkesBranching/IrreducibleSuTwoMomentsAndOverlap.olean",
+        "sha256": "6374d0d3b145fc0ddff0b56b0e497e7553efb4ccbfd07c0eb3230275d8c26db8"
+      },
+      {
+        "file": "/home/lazyinspirit/Projects/foulkes-parabolic-lean/formalization-branching/.lake/build/lib/lean/FoulkesBranching/SuTwoMomentIdentity.olean",
+        "sha256": "ff67c566d8d6988143fd19f1e5cb2d522e7ed598bd68abeece8d5a1c552c6384"
+      }
+    ]
+  }
+]

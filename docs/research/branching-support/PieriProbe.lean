@@ -1,0 +1,11 @@
+import TauCeti.Algebra.Lie.GeneralLinear.Pieri
+import TauCeti.Algebra.Lie.GeneralLinear.Casimir
+#check TauCeti.gl_dual_standard_pieri
+#check TauCeti.exists_isGlHighestWeightVector_dual_tensorProduct
+#check TauCeti.exists_eq_sub_single_of_isGlHighestWeightVector_dual_tensorProduct
+#check TauCeti.glCasimir_smul_of_isGlHighestWeightVector
+#check TauCeti.glCasimir_smul_of_isGlHighestWeightVector_of_lieSpan_eq_top
+#check TauCeti.representation_glCasimir_apply
+#print axioms TauCeti.gl_dual_standard_pieri
+#print axioms TauCeti.glCasimir_smul_of_isGlHighestWeightVector
+#print axioms TauCeti.representation_glCasimir_apply

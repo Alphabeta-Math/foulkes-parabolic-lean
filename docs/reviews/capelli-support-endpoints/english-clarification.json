@@ -1,0 +1,16 @@
+{
+  "status": "English premise-scope clarification only; no Lean proof or conclusion change",
+  "oldSource": "docs/reviews/capelli-support-endpoints/english-reviewed-input.md",
+  "oldSha256": "d3e3f86dee4dbec35fe2cc813b18a6e13d5c4ecccb7d7760851233b1490f21f5",
+  "newSource": "docs/research/branching-support/CAPELLI_SUPPORT_ENGLISH.md",
+  "newSha256": "c5f8ee123c2b99c601240aaa30ec5bafbbb91fe881880d775629d4713e21b37e",
+  "unchangedDefinitionsAndFirstFourStatementsSha256": "a6c985a648f109dd995ecb4439d0dd5d9bf4f6eb3457e2467b84694e7d5bf7be",
+  "reason": "Both reviewers identify the uniform D,j,u conversion family in the Lean signature; one rejected the earlier pointwise reading. New English explicitly states that exact uniform family.",
+  "acceptedUnchangedIds": [
+    "columnMinor_eq_rowMinor",
+    "move_capelli_column",
+    "cut_capelli_at_weight",
+    "capelliRight"
+  ],
+  "pendingRecheckId": "left_capelli_normalization"
+}

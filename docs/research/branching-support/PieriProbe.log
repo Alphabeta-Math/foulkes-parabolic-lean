@@ -1,0 +1,35 @@
+TauCeti.gl_dual_standard_pieri.{u_1} {K : Type u_1} [Field K] {n : ℕ} [CharZero K] [IsAlgClosed K] (mu : Fin n → K)
+  (hmu : TauCeti.IsGlDominantIntegral mu) :
+  Nonempty
+    (TensorProduct K (Module.Dual K (Fin n → K)) (TauCeti.glIrreducible n mu) ≃ₗ⁅K,Matrix (Fin n) (Fin n) K⁆
+      DirectSum { t // TauCeti.IsGlDominantIntegral (mu - Pi.single t 1) } fun t =>
+        TauCeti.glIrreducible n (mu - Pi.single (↑t) 1))
+TauCeti.exists_isGlHighestWeightVector_dual_tensorProduct.{u_1, u_2} {K : Type u_1} [Field K] {n : ℕ} {M : Type u_2}
+  [AddCommGroup M] [Module K M] [LieRingModule (Matrix (Fin n) (Fin n) K) M] [LieModule K (Matrix (Fin n) (Fin n) K) M]
+  [CharZero K] {mu : Fin n → K} {v : M} (hv : TauCeti.IsGlHighestWeightVector mu v) {t : Fin n}
+  (hmut : TauCeti.IsGlDominantIntegral (mu - Pi.single t 1)) :
+  ∃ x, TauCeti.IsGlHighestWeightVector (mu - Pi.single t 1) x
+TauCeti.exists_eq_sub_single_of_isGlHighestWeightVector_dual_tensorProduct.{u_1, u_2} {K : Type u_1} [Field K] {n : ℕ}
+  {M : Type u_2} [AddCommGroup M] [Module K M] [LieRingModule (Matrix (Fin n) (Fin n) K) M]
+  [LieModule K (Matrix (Fin n) (Fin n) K) M] [CharZero K] [LieModule.IsIrreducible K (Matrix (Fin n) (Fin n) K) M]
+  {mu : Fin n → K} {v : M} (hv : TauCeti.IsGlHighestWeightVector mu v) {nu : Fin n → K}
+  {x : TensorProduct K (Module.Dual K (Fin n → K)) M} (hx : TauCeti.IsGlHighestWeightVector nu x) :
+  ∃ t, nu = mu - Pi.single t 1
+TauCeti.glCasimir_smul_of_isGlHighestWeightVector.{u, u_1} (K : Type u) [CommRing K] {N : ℕ} {M : Type u_1}
+  [AddCommGroup M] [Module K M] [LieRingModule (Matrix (Fin N) (Fin N) K) M] [LieModule K (Matrix (Fin N) (Fin N) K) M]
+  {mu : Fin N → K} {v : M} (hv : TauCeti.IsGlHighestWeightVector mu v) :
+  ((TauCeti.UniversalEnvelopingAlgebra.representation K (Matrix (Fin N) (Fin N) K) M) (TauCeti.glCasimir K (Fin N))) v =
+    (∑ i, mu i * (mu i + ↑N - 1 - 2 * ↑↑i)) • v
+TauCeti.glCasimir_smul_of_isGlHighestWeightVector_of_lieSpan_eq_top.{u, u_1} (K : Type u) [CommRing K] {N : ℕ}
+  {M : Type u_1} [AddCommGroup M] [Module K M] [LieRingModule (Matrix (Fin N) (Fin N) K) M]
+  [LieModule K (Matrix (Fin N) (Fin N) K) M] {mu : Fin N → K} {v : M} (hv : TauCeti.IsGlHighestWeightVector mu v)
+  (hgen : LieSubmodule.lieSpan K (Matrix (Fin N) (Fin N) K) {v} = ⊤) (m : M) :
+  ((TauCeti.UniversalEnvelopingAlgebra.representation K (Matrix (Fin N) (Fin N) K) M) (TauCeti.glCasimir K (Fin N))) m =
+    (∑ i, mu i * (mu i + ↑N - 1 - 2 * ↑↑i)) • m
+TauCeti.representation_glCasimir_apply.{u, v, u_1} (K : Type u) [CommRing K] (n : Type v) [Fintype n] [DecidableEq n]
+  {M : Type u_1} [AddCommGroup M] [Module K M] [LieRingModule (Matrix n n K) M] [LieModule K (Matrix n n K) M] (m : M) :
+  ((TauCeti.UniversalEnvelopingAlgebra.representation K (Matrix n n K) M) (TauCeti.glCasimir K n)) m =
+    ∑ i, ∑ j, ⁅Matrix.single i j 1, ⁅Matrix.single j i 1, m⁆⁆
+'TauCeti.gl_dual_standard_pieri' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TauCeti.glCasimir_smul_of_isGlHighestWeightVector' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TauCeti.representation_glCasimir_apply' depends on axioms: [propext, Classical.choice, Quot.sound]

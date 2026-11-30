@@ -1,0 +1,146 @@
+{
+  "task": "Ten-minute reverse-engineering of published Specht straightening proofs for the full Foulkes positive-rule objective",
+  "timing": {
+    "owner_start": "2026-11-29 22:48:54 UTC",
+    "owner_hard_stop": "2026-11-29 22:58:54 UTC",
+    "requested_return_before": "2026-11-29 22:57:45 UTC",
+    "report_written": "2026-11-29 22:55:13 UTC",
+    "clock_checks": [
+      "22:49:28 UTC",
+      "22:50:05 UTC",
+      "22:51:39 UTC",
+      "22:52:31 UTC",
+      "22:52:48 UTC",
+      "22:53:42 UTC"
+    ],
+    "final_validation": "2026-11-29 22:55:46 UTC"
+  },
+  "verdict": "No concrete complete literature-to-full-Foulkes bridge was established. The actual proof mechanisms checked require ideal-specific exact sequences, a justified almost-skew diagram realization, or a controlled apolar witness/independence theorem that is absent for the outer-overflow maps. This is not a claim that such an adaptation is impossible.",
+  "full_objective_preserved": "Explicit uniform positive Specht multiplicities for every a,b>3 and every partition lambda of ab. None of the partial endpoints below is presented as solving that objective.",
+  "primary_proofs_read": [
+    {
+      "title": "Higher Specht bases for generalizations of the coinvariant ring",
+      "authors": "Maria Gillespie and Brendon Rhoades",
+      "version": "arXiv:2005.02110v3",
+      "url": "https://arxiv.org/html/2005.02110v3",
+      "pdf": "/tmp/foulkes-tenminute-gr.pdf",
+      "pdf_sha256": "7c40d99fd6022c01d69a2820dd057a219f18dba569d46459a1070a285b362dc3",
+      "read": "Section2 proof of Theorem1.7, equations11-18; Section3 Garsia-Procesi slice Lemma3.20, two-row Lemma3.23 and Theorem1.9 proof mechanism.",
+      "mechanism": "The R_(n,k,s) proof uses the exact sequence induced by multiplication by the TOP elementary e_(n-s), with kernel a parameter-shifted smaller ring. Higher Specht polynomials times elementary monomials partition compatibly across this sequence; their base-case independence comes from the regular elementary sequence and the known coinvariant basis. The two-row GP proof instead uses x_n-slices and Garnir straightening to a triangular transition with nonzero diagonal.",
+      "limits": "The exact-sequence ideals are(x_i^k,e_n,...,e_(n-s+1)); the proved GP theorem here is two-row. No theorem about arbitrary invariant polynomial ideals is supplied."
+    },
+    {
+      "title": "Nonvanishing higher Specht polynomials and a construction for three row and hook shape Garsia-Procesi modules",
+      "authors": "Raymond Chou, Maria Gillespie, Mitsuki Hanada",
+      "version": "arXiv:2609.12255v1",
+      "url": "https://arxiv.org/html/2609.12255v1",
+      "pdf": "/tmp/foulkes-tenminute-cgh.pdf",
+      "pdf_sha256": "1b31edfd4a732052dd681240670180ac790f8b9e45ed0f3b84426220db01d47f",
+      "read": "Section2.5 counterexample; Proposition4.9 proof; Lemma2.6; Section5 inverse-system witness construction, Lemma5.8, Theorem5.11 and Proposition5.12 proof strategy. PDFp8 also visually inspected.",
+      "mechanism": "For three rows, catabolizability type is separated by shape and cocharge, enabling independence via dominance induction. Nonvanishing uses the Tanisaki inverse-system criterion: construct a filling U with F(derivatives)g_U nonzero, then prove all contributions to a distinguished output monomial have matching signs. The proof expressly uses three-row exponent constraints; its general-shape extension is conjectural.",
+      "limits": "No all-shape GP basis theorem or a polarized-simplex power-ideal identification is supplied."
+    },
+    {
+      "title": "An algorithmic Littlewood-Richardson rule",
+      "author": "Ricky Ini Liu",
+      "version": "arXiv:0812.0435v1",
+      "url": "https://arxiv.org/html/0812.0435v1",
+      "pdf": "/tmp/foulkes-tenminute-liu.pdf",
+      "pdf_sha256": "4a46ee1f990c17d03e2fc4f6ad776851b2d95a30a2f3f4844bcf649150e9cbf3",
+      "read": "Section4, Propositions4.3-4.4 and Corollary4.5 with proofs, PDFpp10-11. PDFp10 visually inspected.",
+      "mechanism": "A row move gives a group-algebra coset-sum map between diagram Specht modules; a compatible column move gives a submodule contained in its kernel by a transposition sign cancellation. Equality of that kernel is then forced for the almost-skew algorithm by the already established LR dimension/decomposition at the initial skew diagram.",
+      "limits": "For arbitrary diagrams the construction initially gives an inclusion, not a universal kernel equality or a filtration of arbitrary quotients."
+    }
+  ],
+  "concrete_hypothesis_tests": [
+    {
+      "test": "The GR multiplication exact sequence is not inherited by replacing the top elementary with our diagonal linear form.",
+      "argument": "In U=C[x1,x2,x3,x4]/(x_i^5), ell=x1+x2+x3+x4. Then x1^4*ell is nonzero, so(I:ell) is not the parameter-lowered pure-power ideal(x_i^4). A mixed annihilator is g=(x1^4-x1^3x2+x1^2x2^2-x1x2^3+x2^4)*x3^4*x4^4. Telescoping gives ell*g=0 modulo I, and g is nonzero. Its S4 average is also nonzero: terms of orbit type(4,4,4,0) have positive coefficients and cannot cancel with the other exponent types. Thus the direct colon-identity transplant needed for the published recursive proof fails.",
+      "scope": "This refutes that specific parameter-shift mechanism, not all possible higher-Specht approaches."
+    },
+    {
+      "test": "The desired group action is not the ordinary color-variable permutation group of the cited higher-Specht construction.",
+      "argument": "Our A_(a,b)(V) is the S_b-invariant part of a polarized simplex-direction power-ideal quotient. The desired Specht S_r acts on the r labeled directions in the multilinear V component. A higher-Specht decomposition merely for the color S_b leaves the GL(V) multiplicity spaces unresolved. A joint equivariant straightening theorem is required; none of the checked proofs provides it."
+    },
+    {
+      "test": "CGH shape/cocharge separation does not transfer to the actual overflow multiplicity spaces.",
+      "argument": "At a=b4,r7, the same trivial S7 type in the same multilinear degree receives independent relations R1=T_B-14T_A and R2=8T_B-42T_A. Their combination8R1-R2=-70T_A exposes a lower-block relation. Garnir straightening inside a fixed Specht module does not decide this two-dimensional multiplicity-space calculation. Thus shape and total degree cannot by themselves reproduce the separation used in the three-row GP proof."
+    },
+    {
+      "test": "A pre-existing diagram/cell action cannot simply be restricted after the inner cap.",
+      "argument": "At r5,a4,b>=5, the natural centered equality operator obeys C12(T_[5])=(1-2/b)T_[5]+b^(-2)T_(12|345). The killed inner-cap line is not invariant. Even the S5-commuting sum of these operators mixes the killed trivial copy with a retained one. Hence the required diagram-module or cell-filtration compatibility must be proved anew."
+    },
+    {
+      "test": "James-Peel kernel equality has no verified starting diagram/dimension bridge here.",
+      "argument": "No almost-skew diagram D, with its row/column stabilizers and permitted moves, was identified whose exact coset-sum map is our general outer-overflow relation map. Merely identifying an arbitrary generalized Specht module would still not import the special kernel-equality argument. Using the unknown total plethysm multiplicities to force equality would be circular."
+    }
+  ],
+  "precise_full_bridge_still_missing": {
+    "ideal": "J=ideal generated by Sym^(a+1)(w_c tensor V), for the b simplex directions w_c with sum w_c=0. The actual module is(Sym(W_b tensor V)/J)^(S_b), then its multilinear V component.",
+    "needed_for_apolar_route": "A jointly S_b/GL(V)-equivariant, explicitly indexed inverse-system family for J, together with a nonvanishing/sign-coherent witness and an independence/triangularity theorem that survives all outer-overflow syzygies. The Tanisaki Specht inverse system in the cited proof is not identified with this one.",
+    "needed_for_James_Peel_route": "An explicit almost-skew/general-diagram realization for each successive relation kernel, plus exactness-preserving moves whose endpoints give smaller-degree Specht factors. The r7 lower-leading cancellation must be accounted for, rather than discarded by a block-number order.",
+    "decision": "No such bridge was obtained in this bounded pass; the literature mechanisms examined do not close all depths as they stand."
+  },
+  "source_findings": [
+    {
+      "source": "Gillespie-Rhoades arXiv:2005.02110v3, all-shape semistandard higher-Specht basis conjecture; restated as Conjecture2.11 in CGH2609.12255v1",
+      "status": "confirmed counterexample to a conjecture, not a false proved theorem",
+      "locator": "CGH Section2.5, PDFp8, visually checked",
+      "counterexample": "mu=(2,2,2,2,2). In French rows from bottom to top, S has rows[1,1,2,4],[2,3,4,5],[3],[5]. Its cocharge rows are[0,0,0,2],[1,1,1,3],[2],[2]. This is a valid semistandard filling of the stated content. The top two singleton rows lie in the same first column and both carry exponent2. Their transposition fixes the monomial and commutes with row symmetrization, while column antisymmetrization changes sign. Thus every proposed F_T^S is zero.",
+      "disposition": "Do not import that conjecture as an all-shape basis supplier. The proved two-row and later three-row/hook theorems are unaffected."
+    },
+    {
+      "source": "Liu arXiv:0812.0435v1",
+      "status": "confirmed local index typo, not failure of the main result",
+      "locator": "Proposition4.3 proof, PDFp10, visually checked",
+      "claim": "The transposition tau is described as switching(i2,j1) and(i2,j2) in C_D, immediately after(i2,j1) was declared absent from D. These would also be in one row rather than a column.",
+      "correction": "The intended tau switches(i1,j2) and(i2,j2), the two present boxes in column j2. Conjugation by sigma then gives the two boxes that occupy row i2 after the row move. This repairs the displayed sign-cancellation argument.",
+      "disposition": "Retain the theorem with this local proof correction; no broader source defect is asserted."
+    }
+  ],
+  "strongest_partial_formalization_nominations": [
+    {
+      "priority": 1,
+      "endpoint": "Three-row last-part-two positive formula, KOH marked-tree count, and elementary a4 lattice count.",
+      "exact_statement": "For a,b>=4,N=ab,2<=r<=floor((N-2)/2), m_(N-r-2,r,2)=[q^(r-2)](1-q)Gaussian(b-1,2)Gaussian(a+b-2,b), equal to the precisely defined finite marked-tree count; for a4 equal to the displayed bounded integer-pair count.",
+      "English_input": "/home/lazyinspirit/Projects/foulkes-parabolic-lean/english/three-row-two.tex",
+      "sha256": "437502b83ab0999c7b9ac80d5ffcf628af3a7f32c52c09136b92ce41ede1669a",
+      "source_status": "Classical Frobenius/parabolic/Weyl inputs and locally derived Gaussian factorization; PPS Definition3.2, Proposition3.4, Lemma4.2 are exact imported positive-count machinery. DIK repeated-weight correction is version-qualified.",
+      "review_status": "Two independent English reviews accepted the repaired draft; reviewer2 report /tmp/foulkes-three-row-review-2.json preserves the original missing nonleaf d>=2 defect and its repair. No Lean statement/proof acceptance."
+    },
+    {
+      "priority": 2,
+      "endpoint": "All-rank unweighted changed-Levi root-power overlap for the first-two omitted rows.",
+      "exact_statement": "For polynomial GL_m highest weight gamma, common interlaced tail c_j, p=gamma0-gamma1,S=sum(c_j-gamma_j),k=p-S>=0, and u,d>=0,u+d<=k, put h=k-u-d. A unit old-Levi vector w gives <W F^d w,F^h F^u w>=(-1)^(S+d)p!/product_j(gamma1-c_j+j) rising(c_j-gamma_j), which is nonzero.",
+      "English_input": "/tmp/foulkes-general-changed-levi-overlap.tex",
+      "sha256": "d168d9003b78612de79829b75402a3b83ecbb39d4f3cac0c6b4935c8d9920b96",
+      "source_status": "Exact branching/norm factors from Molev math/0211289v2; SU2 moment identity and finite-difference endpoint evaluation are local consequences. No published attribution for the complete packaged theorem or priority claim.",
+      "review_status": "The full local English proof was read in this pass. Independent full accept receipt /tmp/foulkes-general-overlap-english-review-2.json binds this hash and verifies the exact Molev inputs. Root reports its independent derivation. This worker additionally checked general GL4 regressions, not used as proof.",
+      "scope_limit": "Only the specified first-two-omission pair and unweighted root-power overlaps. Does not establish weighted higher-layer couplings or full Foulkes positivity."
+    },
+    {
+      "priority": 3,
+      "endpoint": "Exact depth-quotient/polarized algebra model and inner-cap basis.",
+      "exact_statement": "A_(a,b)(V)=((Sym^{<=a}V)^tensor b)^(S_b)/(diagonal V); its multilinear component is the bounded insertion quotient, and its GL(V) character is the direct sum of S^(tail lambda)(V) in degree ab-lambda1 with Foulkes multiplicities. With no outer overflow, bounded zeta classes on no-singleton partitions form an S_r permutation basis.",
+      "English_inputs": [
+        "/tmp/foulkes-polarized-lefschetz-route.json",
+        "/tmp/foulkes-inner-cap-zeta-route.json",
+        "/tmp/foulkes-actual-depth-quotient-route.json"
+      ],
+      "source_status": "Local orbit-sum/zeta, averaging, PBW and homogenization arguments; actual partition-algebra bridge uses the exact BPW source statements recorded by reviewer1.",
+      "review_status": "Root and this worker independently derived the core identities. No two-endpoint native review or Lean proof is asserted; separate full review of this combined structural endpoint is still needed."
+    },
+    {
+      "priority": 4,
+      "endpoint": "First and second outer-overflow module theorems.",
+      "exact_statement": "At r=b+1 the inner permutation module is quotiented by one explicit invariant vector. At r=b+2,a>=3,r>=6, the exact sequence0\u2192S^(r-1,1)\u2192M_2(r)\u2192P_a(r)\u2192Q_r(a,r-2)\u21920 has relation image S^(r)\u2295S^(r-2,2), with the explicit even/odd classical positive complement.",
+      "English_input": "/tmp/foulkes-second-overflow-route.json",
+      "sha256": "b2c7575a6917b4a67481fe4bacf37e8bb6f923d497a3952ee5c647496972f700",
+      "source_status": "Local partition-Mobius coefficient and syzygy proofs. The positive correction imports classical pair-matching decomposition and Pieri; remaining orbit modules have strictly smaller total degree.",
+      "review_status": "Root independently derived the coefficient/kernel statement; this worker verified the odd projection/complement and exact third-layer regression. This is not a completed native endpoint-review cycle.",
+      "scope_limit": "A positive boundary reduction, not a complete all-depth rule; later syzygies are not solved."
+    }
+  ],
+  "native_boundary": "These are nominations only. No native Step3 action, dispatch, formalization, repository mutation, or new agent was performed during the ten-minute window. The original full-target claim remains unproved and must not be relabeled complete.",
+  "reading_limits": "Only the listed proof sections and statements were read, not complete audits of all three papers. No comprehensive priority search or assertion that no future adaptation can work. No broad finite computation was run in this pass."
+}

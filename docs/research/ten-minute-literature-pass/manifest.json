@@ -1,0 +1,27 @@
+{
+  "startUTC": "2026-11-29 22:48:54",
+  "deadlineUTC": "2026-11-29 22:58:54",
+  "decision": "Five independent reports: no verified concrete full proof path. Full target remains unresolved. Partial-result formalization authorized after deadline.",
+  "reports": [
+    {
+      "file": "docs/research/ten-minute-literature-pass/foulkes-ten-minute-invariant-literature.json",
+      "sha256": "cbd9bd3edf4f91ec8ec4d0a2604847d1670798160439a33461cb53f87e233d96"
+    },
+    {
+      "file": "docs/research/ten-minute-literature-pass/foulkes-ten-minute-specht-literature.json",
+      "sha256": "1d659aecc973fa49ad8c6e16d035730082623568f60dcbeda343725ef0de8ef9"
+    },
+    {
+      "file": "docs/research/ten-minute-literature-pass/foulkes-ten-minute-positive-literature.json",
+      "sha256": "d80fe0016d3f531bafdcfed63d1fdca615543f08745bcbeb73ede991e64fd1ef"
+    },
+    {
+      "file": "docs/research/ten-minute-literature-pass/foulkes-ten-minute-fusion-literature.json",
+      "sha256": "b1beed4bd5ea0c0ef3804e2d1387f868f405fb5107305881f20943f2a4038217"
+    },
+    {
+      "file": "docs/research/ten-minute-literature-pass/foulkes-ten-minute-cancellation-literature.json",
+      "sha256": "d62ecc0a48294207ddb7e4a7ec7ae6626b2620cf603d11ca85593678194b14ff"
+    }
+  ]
+}

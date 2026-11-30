@@ -1,0 +1,11 @@
+{
+  "status": "Faithful wrapper with top\u22600 compiled and standard-axiom checked; no native registration or final endpoint review credit yet",
+  "lean": "leanprover/lean4:v4.36.0-rc2",
+  "mathlib": "048fffa1dbcd080d3058fab41d8c188168595c22",
+  "parentNativeReport": "formalization-branching/evidence/proof-main-5ea47389-fd98-4207-9fba-5c7b6614ce91.json",
+  "files": {
+    "workflow/capelli-scalar-faithful-candidate.json": "edcc37a7974b2617f09432c8f5ee96a73ccc649a6785910c3c9d65f00650a8a3",
+    "docs/research/branching-support/CapelliScalarFaithful.lean": "d3c038abffd1d1b9f60868e5aa81e5aa64e2ef887cf08cc64e4c23e1b644e695",
+    "docs/research/branching-support/CapelliScalarFaithful.log": "169cff61715ecd3511b2ba6550a52d77b5060ce05a090f675d6487665e986233"
+  }
+}

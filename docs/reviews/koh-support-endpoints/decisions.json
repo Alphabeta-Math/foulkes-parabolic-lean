@@ -1,0 +1,74 @@
+[
+  {
+    "reviews": [
+      {
+        "id": "KohExpansionProof.rootIdentity",
+        "accept": true,
+        "reasons": "The displayed one-step English identity faithfully matches the compiled theorem KohExpansionProof.rootIdentity : KohExpansionProof.RootIdentity and its definition dependencies. Both quantify over all natural n and k with the sole numerical hypothesis 2 <= k; n = 0 is included, and neither endpoint asserts the k = 0 or k = 1 cases. There is no domain mismatch between these English and Lean endpoints. The compiled Gaussian is the coefficientwise Int-to-Rat image of the literal recursion G(u,0)=1, G(0,v+1)=0, G(u+1,v+1)=G(u,v)+X^(v+1)*G(u,v+1). This is the standard q-Pascal Gaussian with upper/lower arguments (u,v), so the displayed left side is G(n+k,k), with X representing q. The main article defines the same in-range Gaussian by its usual product; it does not itself display a recursion, so the support document's reference to a recursion specified there is editorially imprecise but does not change the defined polynomial or endpoint. Nat.Partition k consists exactly of multisets of positive natural parts summing to k, with no extra partition restriction. Lean column(parts,h) counts parts p with h < p, hence equals the English conjugate part mu'_(h+1). Consequently range j in columnSum represents exactly English indices 1 through j, and range k in rootShift represents exactly indices 1 through k. All parts are at most k. rootShift is exactly beta, not twice beta: its natural subtraction contributes zero when a column is empty and otherwise equals ordinary subtraction in mu'_h(mu'_h-1). The exponent in RootIdentity is rootShift itself. childWidth is computed entirely in Int as (n+2)j minus twice the natural column sum embedded in Int; there is no natural subtraction or truncation in the validity guard. WidthsValid requires nonnegativity for every j in sizes(parts), and validPartitions filters the full finite universe of partitions of k by exactly that predicate. Thus Int.toNat in each retained Gaussian argument is exact. sizes(parts)=parts.toFinset is precisely the set J of distinct positive part sizes; count j parts is precisely m_j. The product uses each j in J once, with Gaussian arguments (c_j+m_j,m_j), and the outer sum uses exactly Valid(n,k). It does not require nonnegative widths at absent part sizes. Restricting the English displayed product to J agrees exactly with Lean; no all-positive-j guard or product has been substituted. The external Theorem 3.1 excerpt has the corresponding conjugate-column widths and q^(2b(mu)) normalization; the comparison decision rests on the actual English and compiled Lean definitions. No mathematical endpoint repair is required. Optional editorial repair: replace 'defined by the q-Pascal recursion specified in the main article and the Lean module' with 'defined by the usual Gaussian product in the main article and equivalently by G(u,0)=1, G(0,v+1)=0, G(u+1,v+1)=G(u,v)+q^(v+1)G(u,v+1) in the Lean module'."
+      }
+    ],
+    "readingLimits": "Independent endpoint-only review. Read KOH_SUPPORT_ENGLISH.md, the source declarations for rootIdentity/RootIdentity and the Gaussian, partition-indexing, width, validity, shift and product definitions; inspected Nat.Partition's positive-parts/sum definition, the main article's Gaussian definition, and the supplied PPS Theorem 3.1 excerpt. Imported the existing compiled FoulkesThreeRow.KohTreeExpansion through the mandated shared compilation slot, printed the endpoint and relevant definitions, and checked the expanded theorem type and literal Gaussian recursion equations; the check exited successfully. No upstream rebuild, proof-step review, tree-theorem review, source-authority audit, other-reviewer consultation, or source/native-state modification was performed. Only temporary review files were written. Reuse is limited to unchanged bound English and compiled endpoint statements/definitions, including their relevant definition dependencies.",
+    "files": [
+      {
+        "file": "/home/lazyinspirit/Projects/foulkes-parabolic-lean/docs/research/two-row-support/KOH_SUPPORT_ENGLISH.md",
+        "sha256": "1588b602cd1c3892d03c1d79932d609ee32e23b4060f59a88269a5e78c6f4752"
+      },
+      {
+        "file": "/home/lazyinspirit/Projects/foulkes-parabolic-lean/formalization-three-row/FoulkesThreeRow/KohTreeExpansion.lean",
+        "sha256": "501cb34df23f96c3cc90a661a0f647e7591e1103275ca1f4bb007dc1ba52de41"
+      },
+      {
+        "file": "/home/lazyinspirit/Projects/foulkes-parabolic-lean/formalization-three-row/.lake/build/lib/lean/FoulkesThreeRow/KohTreeExpansion.olean",
+        "sha256": "24b4a3f41d95f9b5b7610a0503e424bf88c733576fb3805f9d2033d42225e5fa"
+      },
+      {
+        "file": "/home/lazyinspirit/Projects/.foulkes-cache/package/TauCeti-b2350004c40546f72a9ed4f47921b94b9517174e/.lake/packages/mathlib/Mathlib/Combinatorics/Enumerative/Partition/Basic.lean",
+        "sha256": "dd6f2a9c66b93b0e66c391011edd1033708267cc3f7d5c997d8088f593ed944d"
+      },
+      {
+        "file": "/home/lazyinspirit/Projects/foulkes-parabolic-lean/english/three-row-two.tex",
+        "sha256": "437502b83ab0999c7b9ac80d5ffcf628af3a7f32c52c09136b92ce41ede1669a"
+      },
+      {
+        "file": "/tmp/foulkes-review1-two-row.txt",
+        "sha256": "4b663e32a83fdbbaf8f6eb86014eb2c0edb501a8b29a95271e9a7398c3d35b5c"
+      }
+    ]
+  },
+  {
+    "reviews": [
+      {
+        "id": "KohExpansionProof.rootIdentity",
+        "accept": true,
+        "reasons": "Accept: the displayed one-step English identity matches the compiled RootIdentity, and rootIdentity has exactly that type. RootIdentity quantifies over every natural n and k with only 2 <= k; in particular n = 0 is included, with no extra positivity, parity, or assumed-identity hypothesis. There is no domain mismatch. The literal Gaussian definition first gives integer-coefficient polynomials G(0,0)=1, G(0,v+1)=0, G(u+1,0)=1, and G(u+1,v+1)=G(u,v)+X^(v+1)*G(u,v+1), then maps coefficients through Int.castRingHom Rat. This is the stated q-Pascal Gaussian in Q[q]; X is the English q. The left side is exactly G(n+k,k). Nat.Partition k consists of a multiset of strictly positive natural parts summing to k, so it represents all ordinary partitions of k. sizes is parts.toFinset, hence J contains each positive part size exactly once, and parts.count j is m_j. column parts h counts parts p with h < p, so its zero-based h is precisely the English conjugate column mu-prime_(h+1). columnSum parts j sums h in range j, hence equals the English sum of conjugate columns 1 through j. childWidth is the integer expression (Int.ofNat n + 2)*Int.ofNat j - 2*Int.ofNat(columnSum parts j), exactly c_j, with integer subtraction. WidthsValid requires nonnegativity for every j in J, and validPartitions is the filter of the full finite universe of Nat.Partition k by exactly that predicate. There is no restriction to an arbitrary selection of valid partitions, and no cast to Nat occurs in the validity test. Each factor has arguments childWidth.toNat + m_j and m_j; for every included partition and product index the guard makes this cast exact. The product is over distinct positive part sizes, not all integers or repeated occurrences. Extending it to all positive j adds only factors with m_j=0, whose Gaussian is 1; negative widths at present part sizes are excluded by the same validity condition as in English. rootShift is the natural sum over h in range k of column(h)*(column(h)-1). After the index change this is exactly beta(mu), summed over conjugate columns 1 through k. Natural subtraction is harmless: a zero column contributes zero, and a positive column has ordinary predecessor. The exponent is rootShift itself, not twice rootShift; it agrees with the English beta=2b convention. The resulting equality is an equality of rational-coefficient polynomials with exactly the displayed finite sum and product. No repair is required."
+      }
+    ],
+    "readingLimits": "Independent endpoint-only review. Read context.json and KOH_SUPPORT_ENGLISH.md; inspected the relevant source declarations and printed the imported compiled rootIdentity type, RootIdentity, gaussianInt, gaussian, rootShift, column, columnSum, childWidth, sizes, WidthsValid, validPartitions, and Nat.Partition. Read the Gaussian recursion documentation/definition in GaussianRectangleEnumeration.lean and the Nat.Partition fields in Mathlib. Consulted the supplied PPS text only around Theorem 3.1/equation (7) for notation, not as a substitute for comparing endpoints. A temporary EndpointCheck.lean imported the existing compiled project module, checked the exact expanded endpoint, and verified the literal Gaussian recurrence and base cases; it passed through the required shared compilation-slot wrapper with Lean -j1. No upstream rebuild, source/native-state modification, agent consultation, proof-step review, source-authority audit, or separate tree-theorem review was performed. This acceptance concerns only the displayed one-step identity and its definitions, not the English proof narrative or tree conclusions. Reuse requires unchanged bound English and compiled endpoint statements/definition closure; hashes below bind the inspected files, including the compiled module.",
+    "files": [
+      {
+        "file": "/home/lazyinspirit/Projects/foulkes-parabolic-lean/docs/research/two-row-support/KOH_SUPPORT_ENGLISH.md",
+        "sha256": "1588b602cd1c3892d03c1d79932d609ee32e23b4060f59a88269a5e78c6f4752"
+      },
+      {
+        "file": "/home/lazyinspirit/Projects/foulkes-parabolic-lean/formalization-three-row/FoulkesThreeRow/KohTreeExpansion.lean",
+        "sha256": "501cb34df23f96c3cc90a661a0f647e7591e1103275ca1f4bb007dc1ba52de41"
+      },
+      {
+        "file": "/home/lazyinspirit/Projects/foulkes-parabolic-lean/formalization-three-row/FoulkesThreeRow/GaussianRectangleEnumeration.lean",
+        "sha256": "51a28d87196fcefb04d6725c5a0978f0be9aa1db9420f6a9324561ef0bd7cd5c"
+      },
+      {
+        "file": "/home/lazyinspirit/Projects/.foulkes-cache/package/TauCeti-b2350004c40546f72a9ed4f47921b94b9517174e/.lake/packages/mathlib/Mathlib/Combinatorics/Enumerative/Partition/Basic.lean",
+        "sha256": "dd6f2a9c66b93b0e66c391011edd1033708267cc3f7d5c997d8088f593ed944d"
+      },
+      {
+        "file": "/tmp/foulkes-review1-two-row.txt",
+        "sha256": "4b663e32a83fdbbaf8f6eb86014eb2c0edb501a8b29a95271e9a7398c3d35b5c"
+      },
+      {
+        "file": "/home/lazyinspirit/Projects/foulkes-parabolic-lean/formalization-three-row/.lake/build/lib/lean/FoulkesThreeRow/KohTreeExpansion.olean",
+        "sha256": "24b4a3f41d95f9b5b7610a0503e424bf88c733576fb3805f9d2033d42225e5fa"
+      }
+    ]
+  }
+]

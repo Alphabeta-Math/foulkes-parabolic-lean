@@ -1,0 +1,2 @@
+# Preserve generated compiler and TeX output verbatim.
+docs/validation/* whitespace=-blank-at-eol

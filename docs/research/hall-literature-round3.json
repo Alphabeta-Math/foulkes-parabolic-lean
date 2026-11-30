@@ -1,0 +1,141 @@
+{
+  "task": "Bounded primary-source assessment of c3 Foulkes comparisons and constructive Hall route",
+  "date": "2026-11-30",
+  "global_disposition": "The uniform positive Specht decomposition of F_b^a remains unresolved. No novelty follows from bounded search absence. Hall conjecture remains unproved; odd-gap c3 residual unimodality remains unproved by this agent.",
+  "c3_priority": {
+    "candidate_formula": "For 4<=a<b, d=b-a, n=a+b-3, Q=Gaussian(n,a-1), B=Q-q^d Gaussian(n,a-2), R=[d-1]B. Sibling derives DeltaG3=q^a[d][a-3]Q+q^(2a-2)R. This report does not independently re-prove the sibling full c3 identity.",
+    "equivalent_B": "For M=a+b-4,k=a-1: B=Gaussian(M,k)-q^(M-2k+2)Gaussian(M,k-2). Also B=q^(-k) sum_{T in SYT(b-2,a-1)}q^maj(T).",
+    "exact_prior_art_even_gap": {
+      "source": "V. Reiner and D. Stanton, Unimodality of Differences of Specialized Schur Functions, J. Algebraic Combinatorics 7 (1998), 91-107",
+      "url": "https://www-users.cse.umn.edu/~stant001/PAPERS/vicunim.pdf",
+      "doi": "10.1023/A:1008623312887",
+      "local_pdf": "/tmp/lts-next-problem-20261130/reiner-stanton-differences.pdf",
+      "read_scope": "Full Section2, Section4 theorem/proof route, Section5, Appendix; not every proof in Section3 independently audited.",
+      "locator": "Theorem1 and Eq(2.1), preprint pp2-3; Proposition3 and Theorem4, pp4-5",
+      "theorem": "For odd n and 2k<=n+1, Gaussian(n,k)-Gaussian(n,k-1) is symmetric unimodal; Eq(2.1) rewrites this as q^k( Gaussian(n-1,k)-q^(n-2k+1)Gaussian(n-1,k-2) ). Thus our B is exactly their centered polynomial for n=M+1 odd, i.e. d even.",
+      "explicit_map": "Their proof uses an invariant symplectic bivector w in wedge^2 V, map u->u wedge w from wedge^(k-2)V to wedge^kV, then restricts the quotient to a principal sl2. This is the same proof idea the sibling independently reconstructed.",
+      "positive_weight_objects": "Proposition3: Andrews partitions with Frobenius coordinates (a_i;b_i) satisfying a_1<=M-k-1, b_1<=k-1, a_i-b_i<=M-2k have weight polynomial B. Theorem4 identifies their images as a basis of the symplectic quotient. Weight objects do not alone count successive coefficient differences; a suitable raising/crystal/chain model is still needed for an explicit positive multiplicity rule.",
+      "consequence": "For even d the SU ingredient is established prior art, and R=[d-1]B is SU by products of SU polynomials. Applying this to corrected c3 Foulkes comparisons is not located in the bounded search and is not certified new.",
+      "journal_url": "https://www.maths.tcd.ie/EMIS/journals/JACO/Volume7_1/lq570788673x17gl.fulltext.pdf",
+      "journal_pdf": "/tmp/lts-next-problem-20261130/reiner-stanton-journal-1.pdf",
+      "journal_read": "Journal PDF Section2 pp92-95 checked: theorem, centered identity, symplectic injection, Andrews objects match preprint. PDF17pages. ETH EMIS mirror returned a one-page Not Found PDF, so use TCD mirror."
+    },
+    "gap_two": {
+      "source": "Stanley1989 Theorem16 and Example4 p523; also Ji2022 Theorem1.7",
+      "identity": "For d=2, R=B=((1+q)/(1+q^a)) C_a(q).",
+      "source_url": "https://math.mit.edu/~rstan/pubs/pubfiles/72.pdf",
+      "local_pdf": "/tmp/lts-next-problem-20261130/stanley-unimodality1989.pdf",
+      "visual_read": "Theorem16 journal522/PDF23 and Example4 journal523/PDF24 visually checked. Stanley gives root-system principal-specialization SU and an increasing-sequence coefficient model for the Catalan variant."
+    },
+    "known_Foulkes_boundaries": [
+      {
+        "source": "DIP2020 NSF text Section4, Proposition4.9 and Corollary4.10",
+        "url": "https://par.nsf.gov/servlets/purl/10173796",
+        "scope": "Third row TWO comparisons, including adjacent outer/inner values. This Section4 does not assert a c3 comparison theorem."
+      },
+      {
+        "source": "Evseev-Paget-Wildon2014, Character deflations and a generalization of the Murnaghan-Nakayama rule, Corollary5.2",
+        "doi": "10.1515/jgth-2014-0023",
+        "local_pdf": "/tmp/lts-next-problem-20261130/deflations-journal.pdf",
+        "scope": "All Foulkes comparisons for m<=n and m+n<=19, by finite computation. In particular adjacent (a,a+1) inequalities already known for a<=9. Exact product/counting formula could still give information beyond nonnegativity."
+      },
+      {
+        "source": "Sarkar2026 arXiv2610.07929v2 TheoremA",
+        "scope": "For tail (r,3), stability inner>=r and outer>=r+1. Both adjacent orientations stabilize if r<=a-1, giving difference0. Candidate adjacent product starts at r=a, consistent with known zero region."
+      },
+      {
+        "source": "Published small-inner Foulkes results",
+        "scope": "General Foulkes a<=5 known. A September2026 manuscript claims the sixth case; this agent read introductory scope, not full proof/certificates. No need rely on that claim for adjacent (6,7), covered EPW2014."
+      },
+      {
+        "source": "Langley-Remmel2004 near-hook formulas",
+        "scope": "Near hooks (c,b,1^t) and (c,2^s,1^t) do not cover arbitrary (L,r,3) with r>=3."
+      }
+    ],
+    "odd_gap_remaining": {
+      "claim_not_found": "No exact primary theorem for R=[d-1]B when odd d>=3 was located in this bounded round. This is not proof the theorem is new or open worldwide.",
+      "do_not_assume": "B need not be unimodal; e.g. SYT(4,2) major-index polynomial is not unimodal. Rational q-Catalan polynomials are not generally unimodal. q-log-concavity in n/k is different from coefficient unimodality in q.",
+      "BKS2020": "Tableau posets and fake degrees of coinvariant algebras, Section9 Conjecture9.1 asks parity-unimodality of all fake degrees; this is not a theorem supplying our general residual.",
+      "Stucky2021": "Parity-Unimodality and a Cyclic Sieving Phenomenon for Necklaces, arXiv1812.04578v3 Theorem1.2 proves rational q-Schroeder parity SU for coprime parameters; no general identification of our arbitrary two-row B with those parameters established.",
+      "Reiner_Stanton_section5": "Their generalized KOH centered-difference conjecture retains even ambient dimension and does not supply odd-gap R.",
+      "next_precise_target": "Prove an explicit SU decomposition of [d-1](Gaussian(M,k)-q^(M-2k+2)Gaussian(M,k-2)) for M odd, d=M-2k+2>=3 odd, k>=3, or construct the proposed sl2-equivariant tensor-valued wedge injection. Ordinary numerical testing and nonzero minors in finite examples do not prove that injection universally."
+    }
+  },
+  "hall_graph": {
+    "definition": "At N=ab and dominant lambda of length k, vertices (p,M) have p in S_k and M an unordered multiset of b columns in Z_nonneg^k, each column total a, row sums lambda_i+p_i-i. Sign is sgn(p). An edge swaps consecutive permutation VALUES s,s-1 at their row positions and transfers one unit in one column from the row carrying s to the row carrying s-1 (or reverses this move).",
+    "evidence": "Exhaustive matching tests and no-isolated lemma were supplied by root; this agent did not rerun their graph enumerator. Adjacent-row-only and lex greedy failures supplied by root.",
+    "English_endpoint": "A uniform explicit injective map from all negative vertices to positive vertices, pairing each vertex along an allowed edge and with a precisely recognizable image. Unpaired positives then count the plethysm multiplicity by the already established Weyl alternating character identity. A locally checkable involution with all negative vertices paired is a strong adequate endpoint; Hall inequalities alone establish existence but not the desired explicit counting description.",
+    "Stanley_criterion": {
+      "source": "R. Stanley, Positivity Problems and Conjectures in Algebraic Combinatorics, Problem9",
+      "url": "https://math.mit.edu/~rstan/pubs/pubfiles/116.pdf",
+      "local_pdf": "/tmp/lts-next-problem-20261130/stanley-correct.pdf",
+      "exact_visual_passage": "Find a combinatorial interpretation of the plethysm coefficients <s_m[s_n],s_lambda>, thereby combinatorially proving that they are nonnegative.",
+      "locator": "PDFp12, visually checked /tmp/lts-next-problem-20261130/stanley-p12.png",
+      "limit": "Original Problem9 does not explicitly impose polynomial-time verification. Do not add that as a new user requirement."
+    },
+    "Pak_modern_criterion": {
+      "source": "Igor Pak, What is a combinatorial interpretation?",
+      "url": "https://www.math.ucla.edu/~pak/papers/Polemic6-OPAC.pdf",
+      "local_pdf": "/tmp/lts-next-problem-20261130/pak-interpretation.pdf",
+      "read_scope": "Introduction, Sections2.5-2.6, Section5.6 footnote22, Section8.4.",
+      "content": "Modern formal proposal uses #P: polynomial-length witnesses with polynomial-time verification (standard unary size convention). Footnote22 states that an injection phi and its inverse on the image both polynomial-time make the complement count a #P interpretation. Merely forward-computable injection does not ensure image-complement recognition. FP integer intervals technically count but are uninformative. General plethysm-not-#P discussion is conjectural, not a proved obstruction to this graph."
+    },
+    "BGG_boundary": {
+      "source": "Sam-Weyman2023, Jacobi–Trudi formulas and determinantal varieties, Theorem2.1 (Zelevinsky theorem)",
+      "url": "https://alco.centre-mersenne.org/item/10.5802/alco.299.pdf",
+      "local_pdf": "/tmp/lts-next-problem-20261130/jt-determinantal.pdf",
+      "read_scope": "Introduction and Section2 Theorem2.1.",
+      "exact_content": "For locally finite g-module V and dominant lambda, finite exact sequence with F_i=directsum_(length(w)=i) V_(lambda+rho-w^{-1}rho) ending in V[lambda]. These weight spaces give the same alternating dimensions. Exactness does not provide a monomial matching on the proposed graph.",
+      "newer_primary": "Fan Zhou2026 arXiv2605.09261v1 Theorem7.11 sums differential maps over ALL Bruhat covers. Source explicitly only unwinds first simple maps for S_n; higher maps difficult. A weak-order one-unit graph cannot simply inherit that differential.",
+      "concrete_missing_cancellation": "For k=3 the allowed consecutive-value weak-order path 321->231->132 is unique among allowed two-step paths from321 to132. Its natural unit-transfer operators E21 then E31 can compose nontrivially, e.g. on a column (4,0,0). Full Bruhat has another path321->312->132 whose second cover exchanges values3 and1 and needs a two-unit transfer, absent from the proposed graph. Thus assigning ordinary root maps and permutation signs on only proposed edges does not automatically give d^2=0. This is an obstruction to naive differential identification, not a Hall counterexample."
+    },
+    "constructive_source_routes": [
+      {
+        "source": "Stembridge2002, A Concise Proof of the Littlewood-Richardson Rule, EJC9 N5",
+        "url": "https://www.combinatorics.org/ojs/index.php/eljc/article/download/v9i1n5/pdf/",
+        "read_scope": "All4pages",
+        "mechanism": "Choose rightmost violating column and smallest k, apply Bender-Knuth involution only to protected left prefix, preserve tail which certifies the same first defect after transformation. Gives a sign-reversing involution. Proposed analogue needs a canonical ordering of unordered columns, a stable defect, and compatibility when re-sorting identical columns. Existing tensor-product crystals do not automatically descend to unordered symmetric tensor factors."
+      },
+      {
+        "source": "Reiner-Stanton1998 Appendix Lemma10",
+        "mechanism": "Canonical Boolean subset matching picks an invertible incidence submatrix; split on whether n lies in subset gives block upper-triangular recurrence. This is an actual model for proving local matching via recursive invariant subsets, not a theorem for plethystic multiset vertices."
+      },
+      {
+        "source": "Gutierrez2025/2026, Towards plethystic sl2 crystals, arXiv2412.15006v2",
+        "read_scope": "Introduction pp1-5",
+        "mechanism": "Constructs explicit crystal/SCD models in small fixed dimensions n<=4; general plethystic crystal remains difficult. Our k=2 graph relates to partition rectangle cover matchings. A coherent full SCD is stronger than the requested Hall matching and must not be imposed gratuitously."
+      }
+    ],
+    "actionable_lemma_program": [
+      "Define a deterministic total ordering on columns plus an order-independent defect statistic on (p,M). Prove changing a chosen column preserves the protected tail or moves the defect strictly in a terminating direction.",
+      "For each negative vertex find a bounded deterministic alternating path, with a reversible certificate obtainable from its terminal positive. The path can use currently matched edges; avoid asserting lex greedy sufficient.",
+      "Seek recursive blocks by last column type/multiplicity (analogous to the Boolean canonical matching), prove cross-block edges only go in a triangular direction, then match each diagonal block by smaller (a,b,k) instances. Root tests should first detect whether such block monotonicity is plausible.",
+      "Prove every negative is reached, chosen augmentations do not create ambiguous mates, and survivor membership is a direct finite criterion. Without these lemmas the approach is still a conjectural program, not a complete route to the uniform positive rule."
+    ]
+  },
+  "new_source_defects": [
+    {
+      "source": "Reiner-Stanton preprint Proposition2 PDFp3",
+      "url": "https://www-users.cse.umn.edu/~stant001/PAPERS/vicunim.pdf",
+      "local_pdf": "/tmp/lts-next-problem-20261130/reiner-stanton-differences.pdf",
+      "visual": "/tmp/lts-next-problem-20261130/reiner-stanton-prop2.png",
+      "exact_passage": "Fix w in wedge^2(V), fix k, 2k<=m+2 ... Then phi is an injection from wedge^(k-2)V to wedge^kV if, and only if, w corresponds to a non-degenerate (skew-symmetric) bilinear form.",
+      "counterexample": "m=4,k=2,w=e1 wedge e2. Map wedge^0 V=C -> wedge^2 V sends1 to nonzero w, so injective; w has rank2 and is degenerate. The nondegenerate=>injective implication used for the theorem remains valid. Do not repeat the false converse for a fixed k.",
+      "journal_limit": "Also checked actual journal version: both defects persist on journal p93. VOR PDF from TCD EMIS mirror, local /tmp/lts-next-problem-20261130/reiner-stanton-journal-1.pdf."
+    },
+    {
+      "source": "Reiner-Stanton preprint PDFp3 last line of displayed sl2 character calculation",
+      "defect": "Eq(2.1) gives rawdifference=q^k B(q), hence B(q^2)=q^(-2k) rawdifference(q^2). Their final display drops this q^(-2k) factor relative to the preceding line. Correct final prefactor is q^(k(k-m-2)), not q^(k(k-m)).",
+      "counterexample": "m=4,k=2: quotient character is q^-4+q^-2+1+q^2+q^4. Printed last expression has exponents0,2,4,6,8. This scalar/centering typo does not refute SU theorem, since they repeatedly work up to rescaling.",
+      "journal_limit": "Also checked actual journal version: both defects persist on journal p93. VOR PDF from TCD EMIS mirror, local /tmp/lts-next-problem-20261130/reiner-stanton-journal-1.pdf."
+    },
+    {
+      "source": "Stucky arXiv1812.04578v3 PDFp3 example alpha=(3,4)",
+      "local_pdf": "/tmp/lts-next-problem-20261130/stucky-parity.pdf",
+      "exact_passage": "Both displayed numerical evaluations use 1/2(C(alpha;1)+C(alpha;-1)); first equals4, second equals1.",
+      "counterexample": "C=1+q^2+q^3+q^4+q^6 gives C(1)=5,C(-1)=3, so plus expression is4 in both occurrences. Second sign must be minus to obtain1. The preceding Theorem1.3 correctly has minus for asymmetric bracelets."
+    }
+  ],
+  "prior_defects": "Earlier DIP repeated q-weight, HM formulation/trace, Langley indicator, Hai-Zhu Groebner, and explanatory highest-weight typo are recorded with counterexamples and visual/source paths in /tmp/foulkes-literature-route.json and /tmp/foulkes-novelty-resume.json; not newly re-audited here.",
+  "novelty_limit": "No global novelty claim: inaccessible earlier sources and uninspected later citations remain possible. Exact even-gap SU prior art is established. The corrected c3 Foulkes application and explicit counting interpretation require separate novelty review, independent algebra verification, and an actual positive difference model."
+}

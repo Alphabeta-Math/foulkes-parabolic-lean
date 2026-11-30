@@ -1,0 +1,142 @@
+[
+  {
+    "reviews": [
+      {
+        "id": "MolevNormalizedLowererHighestness",
+        "accept": true,
+        "reasons": [
+          "The rank convention is m=n+2. Fin(n+2) labels the full matrix algebra, Fin(n+1) with castSucc labels the upper-left Levi, and Fin.last(n+1) is the last axis. MatrixAction is a complex-linear Lie algebra homomorphism into endomorphisms, so root D i j is the required matrix-unit action.",
+          "A zero-based index k denotes English index k+1. Thus shift D k is E_(k+1,k+1)-k, exactly h_(k+1). Subsets of Ioi i enumerate the increasing chains strictly between i and the last axis. The zipped row/column lists give E_(i1,i) E_(i2,i1) ... E_(m,is), including E_(m,i) for the empty chain. The complementary shifted diagonal factors multiply on the right. Endomorphism multiplication is composition, (A*B)v=A(Bv), so this does not reverse the written product.",
+          "LeviHighest states precisely the simultaneous integral diagonal-weight equations and annihilation by all upper-triangular Levi roots. The conclusion asks only for that annihilation after lowering, as does the supplied English; it does not silently assert the full weight-shift conclusion of source Lemma 2.5. Equations (2.10) and the relevant positive-root conclusion of Lemma 2.5 agree. No dominance, finite-dimensionality, irreducibility, generation, or nonvanishing assumption is added to this endpoint. The unencoded rank-one case has no lowering index and is vacuous."
+        ]
+      },
+      {
+        "id": "MolevCapelliScalarAction",
+        "accept": false,
+        "reasons": [
+          "The Lean endpoint restricts gamma to Fin(n+2) -> Int, whereas the supplied English specifies a highest weight gamma on a complex module without requiring integral diagonal eigenvalues. This excludes legitimate English inputs. For example, the one-dimensional action D(X)=(1/2) tr(X) has a cyclic highest vector of weight (1/2,...,1/2). Molev's Section 2 explicitly permits complex highest weights with integral successive differences, so the cited source does not supply the missing integrality restriction.",
+          "The smallest correction preserving the English weight scope is to change gamma to Fin(n+2) -> Complex and use its complex entries directly in the diagonal equations and scalar product. If only integral weights were intended, the English must explicitly say so; that would narrow the stated result. Separately, the current common determinant/action definitions encode only m=n+2 >= 2, while this scalar-action English does not exclude m=1. Preserving that full rank scope also requires the rank-one scalar case or an arbitrary-positive-rank formulation; explicitly restricting the English to m>=2 would instead narrow it.",
+          "The rejection concerns those hypothesis/domain restrictions only. The cyclic-generation hypothesis exactly quantifies over complex linear subspaces containing top and stable under every matrix unit. The highest-vector equations use the usual upper-triangular order. capelli uses permutation signs and increasing column order, with diagonal shift u-k for zero-based k, and its scalar product is the corresponding product of u+gamma_k-k. These orders, shifts, universal quantifiers over u and v, and the absence of an irreducibility or finite-dimensionality requirement otherwise match the supplied English."
+        ]
+      },
+      {
+        "id": "MolevCapelliRaiseLowerEvaluation",
+        "accept": true,
+        "reasons": [
+          "Antitone mu on Fin(n+1) is exactly the weakly decreasing integral Levi row required in English, and LeviHighest supplies precisely its diagonal eigenvalue and positive-root conditions. No highest-weight generation assumption on the full module is introduced.",
+          "The raiser enumerates subsets below i in decreasing order, producing E_(i,i1) E_(i1,i2) ... E_(is,m), and puts the complementary h_i-h_j factors on the right, as in (2.9). The lowerer agrees with (2.10). Applying raiser D i to lowerer D i v is z_(i,m) z_(m,i) v with the required operator order.",
+          "For zero-based k corresponding to one-based i=k+1, the argument 1-((mu k : Complex)-k) is exactly 1-(mu_i-i+1). It uses the original vector's diagonal weight. This agrees with (2.25)'s coefficients-left convention: powers of the substituted Cartan element act on v first, allowing replacement by its eigenvalue. The sign exponent n+1 equals m-1. The column-ordered determinant agrees with (2.21), and the first identity in (2.25), obtained from (2.23), has exactly this sign and raise-then-lower product. All displayed indices range over the Levi axes; the unencoded rank-one case has no such index and is vacuous."
+        ]
+      },
+      {
+        "id": "signed_binomial_eval",
+        "accept": true,
+        "reasons": [
+          "The endpoint quantifies over an arbitrary CommRing R, Polynomial R, and natural n with P.natDegree <= n. Finset.range(n+1) is exactly i=0,...,n. Its summand is (-1)^(n-i) times the natural binomial coefficient cast to R times P evaluated at the natural i cast to R. Natural subtraction in the exponent is the intended n-i throughout that range. The right side is n! cast to R times P.coeff n. This matches finiteDifferenceEnglish, including n=0, the zero polynomial, and arbitrary characteristic; there is no field or characteristic-zero hypothesis."
+        ]
+      },
+      {
+        "id": "alternating_binomial_eval",
+        "accept": true,
+        "reasons": [
+          "The endpoint has the same arbitrary commutative-ring, polynomial, natural-number, degree-bound, evaluation, and inclusive summation-range scopes as finiteDifferenceEnglish. The summand uses (-1)^i, and the right side is exactly (-1)^n times n! times the coefficient of X^n, with both natural quantities cast to R. Associativity of multiplication accounts for the displayed parenthesization. No additional hypothesis changes the English endpoint."
+        ]
+      }
+    ],
+    "readingLimits": "Independent endpoint review only. Read the three item statements, both finiteDifferenceEnglish statements, all supplied Lean type definitions and their MatrixAction/root/shift/lowerer/raiser/capelli/LeviHighest dependencies, and the two finite-difference theorem signatures. Checked the local Molev text at Section 2's weight domain, (2.9)-(2.10), Lemma 2.5, and (2.21)-(2.25), including its evaluation convention. Consulted library definitions for endomorphism multiplication, sorted finite sets, and List.ofFn order. No independent PDF rendering or external source retrieval was performed. No Lean compilation was needed or run, and proof steps, proof coverage, and axioms were not assessed. No other reviewer's conclusions were consulted. These are supplemental candidate decisions bound to the supplied file bytes; reuse requires the final authored normalized endpoints and definitions to agree. No project source was modified. This review makes no claim to resolve the full Foulkes problem.",
+    "files": [
+      {
+        "file": "/home/lazyinspirit/Projects/foulkes-parabolic-lean/formalization-branching/evidence/agent-work/proof-main-fe4ce278-cc28-4a5a-9da0-b75f03d28320/PrerequisiteTypes.lean",
+        "sha256": "8cef248dd695a599e7368ec81bbd3fd8104a2187ace1396390b85dced91de040"
+      },
+      {
+        "file": "/home/lazyinspirit/Projects/foulkes-parabolic-lean/docs/research/branching-support/FiniteDifference.lean",
+        "sha256": "c701d78167f451b38ad967138b725ce85f183e3d1c60b58ee8d842b4c0448de5"
+      },
+      {
+        "file": "/tmp/lts-next-problem-20261130/molev-gt.txt",
+        "sha256": "3cde4a7539a2d73edfff8cef2368ec6d18c6e6dfc0671cb315e0925e3c1e3b83"
+      },
+      {
+        "file": "/tmp/lean-agent-6BgX3B/context.json",
+        "sha256": "6f87a748b27ff71c453dc8d61a8d60fc65c8b80942b480806f3b5ef018128037"
+      }
+    ]
+  },
+  {
+    "reviews": [
+      {
+        "id": "MolevNormalizedLowererHighestness",
+        "accept": true,
+        "reasons": [
+          "With m=n+2, Fin(n+2) is the full matrix index set and castSucc embeds Fin(n+1) as the upper-left Levi. MatrixAction is a complex-linear Lie algebra action, and root D i j is the action of E_ij. LeviHighest states exactly the integral diagonal eigenvalues and annihilation by all upper-triangular Levi roots; no dominance or full-module highest-weight hypothesis is added.",
+          "The zero-based shift E_ii-i.val is the one-based h_i=E_ii-i+1. Each subset of Ioi i supplies one increasing chain. The zipped lists give E_(i1,i) E_(i2,i1) ... E_(m,is), or E_(m,i) for the empty chain. The complementary shifted-diagonal product is on the right. Module.End multiplication is composition in this displayed order. These definitions agree with source (2.10), including the example z_31=E_31(h_1-h_2)+E_21 E_32.",
+          "The conclusion is precisely the positive-root highestness condition for every lowerer and every a<b in the Levi, as requested from Lemma 2.5. It does not claim the additional weight conclusion of that lemma. Ranks below two have no lowering index, so the corresponding English condition is vacuous."
+        ]
+      },
+      {
+        "id": "MolevCapelliScalarAction",
+        "accept": false,
+        "reasons": [
+          "The Lean hypothesis restricts gamma to Fin(n+2) -> Int and casts each coordinate to Complex. The supplied English highest weight gamma has no integrality restriction. This excludes legitimate cyclic complex highest-weight modules: for example the one-dimensional character E_ab acting by delta_ab/2 has highest weight (1/2,...,1/2). Molev explicitly defines highest weights as complex tuples in the section preceding (2.1); even finite-dimensional irreducibility requires integral adjacent differences, not integral coordinates. Smallest correction for the weight defect: change gamma to Fin(n+2) -> Complex and remove its integer casts. Adding integrality to the English would instead narrow the requested statement.",
+          "There is also a rank restriction: MatrixAction n V and capelli use m=n+2, hence m>=2, whereas this English scalar-action statement does not exclude m=1. Its rank-one case is nonvacuous. To cover the exact stated rank scope, parameterize the scalar-action endpoint and its determinant by an arbitrary positive matrix size, or supply the rank-one endpoint separately while retaining the current definitions for m>=2.",
+          "The remaining translation matches: generation is exactly the stated condition on every complex subspace stable under every matrix unit; no irreducibility or finite-dimensionality is imposed. The permutation sign, row sigma(j), increasing column order, diagonal correction u-j.val, scalar product, and quantification over every u and every v agree with the English and (2.21)-(2.22). The rejection is confined to the weight and rank domains, not the determinant convention or generation hypothesis."
+        ]
+      },
+      {
+        "id": "MolevCapelliRaiseLowerEvaluation",
+        "accept": true,
+        "reasons": [
+          "Antitone mu is exactly a weakly decreasing integral Levi row. LeviHighest supplies precisely its diagonal eigenvector and upper-Levi annihilation assumptions, with no cyclicity, irreducibility, finite-dimensionality, or last-coordinate weight hypothesis.",
+          "The raiser uses decreasing chains in Iio i and the root product E_(i,i1) E_(i1,i2) ... E_(is,m), followed on the right by the complementary factors h_i-h_j, matching (2.9). The lowerer matches (2.10). Sorting complementary factors increasingly is harmless because the shifted diagonal actions commute.",
+          "Under the zero-based identification, 1-(mu_i-i.val) is exactly 1-(mu_i-i+1), and n+1=m-1 gives the required sign. The nested application raiser D i (lowerer D i v) is z_(i,m) z_(m,i) v. Since the coefficients-left Cartan substitution in (2.25) applies the powers of 1-h_i to the original weight vector first, replacing them by this scalar is the stated evaluation convention. No shifted weight of the lowered vector is substituted. The lower-rank English cases have no i and are vacuous."
+        ]
+      },
+      {
+        "id": "signed_binomial_eval",
+        "accept": true,
+        "reasons": [
+          "The endpoint quantifies over an arbitrary CommRing R, P : Polynomial R, and n : Nat with exactly P.natDegree <= n. Finset.range(n+1) is the inclusive integer range 0,...,n. The summand is (-1)^(n-i) times choose(n,i) times evaluation at the natural-number cast of i, and the right side is the cast of n! times P.coeff n. These are precisely the supplied English assumptions and conclusion, including arbitrary characteristic and n=0. There are no additional hypotheses."
+        ]
+      },
+      {
+        "id": "alternating_binomial_eval",
+        "accept": true,
+        "reasons": [
+          "The endpoint has the same arbitrary commutative-ring, polynomial, natural n, and degree-bound hypotheses. The range is exactly 0,...,n; the sign is (-1)^i on the left and (-1)^n on the right, multiplying n! and the coefficient of X^n. Natural-number casts, evaluation, and multiplication all occur in R, matching finiteDifferenceEnglish without a characteristic or nontriviality restriction."
+        ]
+      }
+    ],
+    "readingLimits": "Independent supplemental endpoint review only. Read all three item statements and both finiteDifferenceEnglish statements from context.json, the exact five endpoint declarations, and every listed MatrixAction/root/shift/lowerer/raiser/capelli/LeviHighest definition. Compared the local extracted Molev text at (2.1), (2.9)-(2.10), Lemma 2.5, and (2.21)-(2.25), including the coefficients-left evaluation convention. The PDF was hashed but not visually rendered. Also inspected the Mathlib endomorphism composition convention and List.ofFn material. No proof steps, proof adequacy, axioms, external Lean suppliers, or full Foulkes claim were reviewed; no Lean compilation was needed or run. Source generalization or proof gaps were not treated as endpoint defects. No project source was modified. Reuse only when the final authored endpoints and their definitions have the same normalized meaning; the full Foulkes problem remains unresolved.",
+    "files": [
+      {
+        "file": "/tmp/lean-agent-WAgbP8/context.json",
+        "sha256": "6f87a748b27ff71c453dc8d61a8d60fc65c8b80942b480806f3b5ef018128037"
+      },
+      {
+        "file": "/home/lazyinspirit/Projects/foulkes-parabolic-lean/formalization-branching/evidence/agent-work/proof-main-fe4ce278-cc28-4a5a-9da0-b75f03d28320/PrerequisiteTypes.lean",
+        "sha256": "8cef248dd695a599e7368ec81bbd3fd8104a2187ace1396390b85dced91de040"
+      },
+      {
+        "file": "/home/lazyinspirit/Projects/foulkes-parabolic-lean/docs/research/branching-support/FiniteDifference.lean",
+        "sha256": "c701d78167f451b38ad967138b725ce85f183e3d1c60b58ee8d842b4c0448de5"
+      },
+      {
+        "file": "/tmp/lts-next-problem-20261130/molev-gt.txt",
+        "sha256": "3cde4a7539a2d73edfff8cef2368ec6d18c6e6dfc0671cb315e0925e3c1e3b83"
+      },
+      {
+        "file": "/tmp/lts-next-problem-20261130/molev-gt.pdf",
+        "sha256": "0bc32869eef4d31c4700ed80b0feda574a737dee014ca5b59b68080c041391b8"
+      },
+      {
+        "file": "/home/lazyinspirit/Projects/foulkes-parabolic-lean/formalization-branching/.lake/packages/mathlib/Mathlib/Algebra/Module/LinearMap/End.lean",
+        "sha256": "7fd22833fc6baa11acd01ffad8482530e7d3e2fe3e9f63dc29656d2445fb8dd2"
+      },
+      {
+        "file": "/home/lazyinspirit/Projects/foulkes-parabolic-lean/formalization-branching/.lake/packages/mathlib/Mathlib/Data/List/OfFn.lean",
+        "sha256": "bcfcfe7bd80c99423e5d62d7848d158684517bc86b15ba9dd75220d075cce4dc"
+      }
+    ]
+  }
+]

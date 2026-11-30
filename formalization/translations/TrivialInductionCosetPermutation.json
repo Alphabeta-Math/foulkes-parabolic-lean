@@ -1,0 +1,10 @@
+{
+  "type": "∀ (G : Type*) [Group G] [Finite G] (H : Subgroup G),\n  Nonempty (CategoryTheory.Iso\n    (TauCeti.indFDRep (S := H) (FDRep.of (Representation.trivial Complex ↥H Complex)))\n    (FDRep.ofShrink (Representation.ofMulAction Complex G (G ⧸ H))))",
+  "value": null,
+  "source": "portal",
+  "sourceReason": "The plan supplies this endpoint through the Alphabeta Math Library statement at lines 29–31. The owner's actual-module convention is reflected in the isomorphism of finite-dimensional complex representations with the left-coset permutation action. The pinned defect ledger's repeated-weight finding concerns a separate formula in the consulted Dörfler–Ikenmeyer–Panova preprints. The English draft records that the publisher PDF was inaccessible. https://github.com/Alphabeta-Math/alphabetamath/blob/4790dfb4c8e98c6f0239da1ed091f7530d32d465/items/thm-induction-of-the-trivial-representation-is-the-permutation-representation-on-left-cosets.md#L29-L31",
+  "artifacts": [
+    "/home/lazyinspirit/Projects/foulkes-parabolic-lean/formalization/evidence/agent-work/translator-fe476b54-5fe4-4e5c-9eba-4a958a99713c/Check.lean",
+    "/home/lazyinspirit/Projects/foulkes-parabolic-lean/formalization/evidence/agent-work/translator-fe476b54-5fe4-4e5c-9eba-4a958a99713c/defect-report.json"
+  ]
+}

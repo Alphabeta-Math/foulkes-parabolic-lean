@@ -1,0 +1,18 @@
+import TauCeti.RepresentationTheory.ClassicalGroups.Branching.Canonical
+import TauCeti.RepresentationTheory.ClassicalGroups.Branching.ContravariantForm
+import TauCeti.RepresentationTheory.ClassicalGroups.WeylModule.ContravariantForm
+import TauCeti.RepresentationTheory.ClassicalGroups.GelfandTsetlin.Basis
+import TauCeti.Algebra.Lie.Sl2.CompleteReducibility
+#print axioms TauCeti.rationalWeylRep
+#print axioms TauCeti.finrank_intertwiningMap_rationalWeylRep_comp_glBlockSucc
+#print axioms TauCeti.existsUnique_subrepresentation_rationalWeylRep_comp_glBlockSucc
+#print axioms TauCeti.weylForm
+#print axioms TauCeti.isSymm_weylForm
+#print axioms TauCeti.weylForm_apply_self_pos
+#print axioms TauCeti.weylForm_rationalWeylRep_apply
+#print axioms TauCeti.weylForm_intertwiningMap_apply_eq_zero
+#print axioms TauCeti.exists_forall_weylForm_intertwiningMap_apply_eq
+#print axioms TauCeti.gtBasis
+#print axioms TauCeti.weylForm_gtBasis_self
+#print axioms TauCeti.weylForm_gtBasis_of_ne
+#print axioms TauCeti.exists_isCompl_sl_fin_two

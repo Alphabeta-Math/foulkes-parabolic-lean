@@ -1,0 +1,6 @@
+{
+  "recordCount": 32,
+  "ledgerSha256": "3371be1893b6c8be03d6c5fbc5b6f5b95527b72a2748ca23101891e81ac17819",
+  "reportSha256": "127b26e6667ac48fb4256975b7d5244cce701abae7ad93b4930a3c23d7d8426f",
+  "method": "Lossless field rendering of all ledger findings, with contextual reading-limit notes; duplicates and historical dispositions preserved."
+}

@@ -1,0 +1,77 @@
+{
+  "role": "koh-support-endpoint-reviewer-1",
+  "context": {
+    "input": {
+      "title": "Three-row Foulkes constituents: faithful formalization of an intermediate family",
+      "request": "The owner's ten-minute final literature pass ended without a concrete full proof route. Stop full-target research and now formalize the strongest established PARTIAL results to completion; the full arxiv-2110.01055 problem remains unresolved. THIS native package formalizes the reviewed INTERMEDIATE family with shape(ab-r-2,r,2); completing it does not solve the full target. Read the entire five-page English article at the exact pinned URL and its TeX in ../english/three-row-two.tex (SHA256437502b83ab0999c7b9ac80d5ffcf628af3a7f32c52c09136b92ce41ede1669a). Two English-only reviews accepted that repaired input; they are not Step3 translation acceptance. Native Step3 must use one translator and TWO fresh independent GPT6.1 Sol/high endpoint reviewers for every main statement and important definition, then the continuing native coordinator and Step4. Other native roles GPT6.2 Sol/high. Project wrapper selects these models and caps native workers at5; one author team, max one compilation, at most5 agents across native and research work. Keep full target and novelty uncertainty explicit. Native Steps1-2 must inventory ALL important definitions/results in THIS English article, not the16 established results in the parent's unrelated original-source prerequisite plan. Preserve parent state.json and all existing repositories. Preserve the rich generic a,b>=4 family, all supporting weight/Weyl/Gaussian identities, exact positive KOH-tree-pair object count, and elementary a=4 integer-pair corollary. The original actual multiplicity is dim_C Hom_(S_ab)(S^lambda,Ind_(S_a wr S_b)^(S_ab)1). Use an ACTUAL complex Specht module and actual permutation/induced module; defining multiplicity as six signed weight counts without proving their correspondence is an endpoint weakening and forbidden. Use reputable exact external Specht/character/Frobenius suppliers where possible; inspect exact definitions, hypotheses and axiom closures. Current preferred stack TauCetiProject/TauCeti b2350004c40546f72a9ed4f47921b94b9517174e, Lean4.36.0-rc2, Mathlib048fffa1dbcd080d3058fab41d8c188168595c22, with downloaded matching cached artifacts when available. Root/owner cached65d730 artifacts belong to a different Mathlib pin: never mix them. Exact earlier Lean proof evidence is mathematically useful but not an importable native module. Investigate source reports ../docs/research/lean-supplier-inventory.json, ../docs/research/three-row-two-prior-art.json and /tmp/foulkes-lean-resume-route.json if available. Older SymmetricGroupRep has unverified residual-axiom/license concerns; prefer inspected TauCeti and actual axiom checks. Do not run broad upstream rebuilds; fetch compatible artifacts and check/import minimal required source closure. Owner's generalized Mackey, parabolic double-coset and intersection constructions explain the weight-orbit reduction; reuse exact verified source declarations at e365e037251b6961dd46aad7dd37066d28745dcf where applicable, compiling only necessary connections if pin adaptation is required. P=S_a^b is parabolic, H=P semidirect S_b generally is not: explicitly justify forgetting column order. The imprimitive permutation wreath uses Fin b positions, not RegularWreathProduct indexed by underlying outer group. State all Nat inequalities faithfully: a,b>=4,r>=2,2*r+2<=a*b; construct partition(ab-r-2,r,2) with these proofs. Gaussian expressions are actual polynomials with intended coefficient ring/indices; counts are actual finite objects. The KOH definition MUST require d>=2 at every nonleaf, d=1 only at leaves, and all child parameters correct. Omitting this condition made the old draft count infinite; both final English reviews bind the repaired source. Prove finiteness and shift parity/nonnegativity rather than taking arbitrary data as assumptions. Do not replace the positive main count by a conditional algebraic relation that assumes its unknown Specht/weight or KOH bridge. English algebra lives in Q(q) only during simplification; final identities are polynomial/coefficient assertions. The source2020 Dörfler-Ikenmeyer-Panova PDF individual formulas have a confirmed repeated-weight error: correct term uses[a]_(q^2). At a=b4,lambda(11,3,2), actual6term sum14-10-9+5+4-3=1 versus printed3. Use corrected owner English statement, retain exact original-source attribution and evidence; do not extend defect to their swap-difference formula or inaccessible publisher version. KOH expansion and marking lemma are established Pak-Panova-Swanson2511.02312v3 Def3.2/Prop3.4/Lemma4.2; use a verified Lean supplier if one exists, otherwise plan and prove them as substantial prerequisites, never import an unproved axiom. Up to5 intermediate results per main chain, shared prerequisites reused. Ordinary local proof decomposition stays internal; important new endpoint statements must receive the owner's requested review. All main/intermediate mathematical statements must have exact English/Lean correspondence and clean standard-axiom checks. No sorry/axiom cheating, no circular novelty/positivity assumptions. Do not publish, push or open PRs. Defer Step5 closeout. Preserve Ian Xiao authorship, AI disclosure/responsibility and precise own-paper citations. Exact compatible environment is ready in this package. The child-context import/axiom probe passed15 critical declarations with only propext,Classical.choice,Quot.sound; receipt /home/lazyinspirit/Projects/.foulkes-cache/environment-receipt.json binds213 source/olean files. Inspect /tmp/foulkes-lean-resume-route.json for actionable bridge details when present. In particular TauCeti.sum_characterPairing_smul_schurPoly works for every alphabet and schurPoly_mul_alternant plus coeff_alternant/beta-number uniqueness yields the genuine Specht coefficient. characterPairing_ofFDRep_eq_finrank V W returns finrank(W→V); explicitly use symmetry/duality to match intended Hom(Specht,F). Never reverse Hom silently. Do not overwrite these exact cache artifacts with another pin. Owner fallback authorization on 2026-11-29 22:58:54 UTC supersedes the earlier full-proof-before-Step3 hold. PLAN REPAIR: the previous child ../formalization stopped before proof authoring because the OPTIONAL portal FrobeniusCharacteristicMap supplier adds an explicit no-choice promise not required by any main article endpoint. Its unproved claim and actual audit remain intact there; do not waive that source promise, relabel it proved, or alter its old source. In this fresh native Step2 plan keep ALL26 exact inventoried main article results unchanged and choose only mathematically necessary suppliers. Use the checked actual TauCeti Frobenius/character definitions directly rather than introducing the optional constructive stable-map claim. Source/API coverage already includes TauCeti.sum_characterPairing_smul_schurPoly and actual Specht/wreath definitions. Inspect old evidence for leads; six accepted translations there are historical and grant NO translation/proof credit in this fresh package; use two fresh independent endpoint reviews normally. The old no-choice helper is outside this new scope, not disproved or discharged. Preserve the complete rich generic family and KOH/a4 corollaries; do not weaken any main or necessary mathematical endpoint. This fresh native plan replaces only prerequisite selection; author authorization to formalize the partial family remains in force.",
+      "article": "https://raw.githubusercontent.com/Alphabeta-Math/foulkes-parabolic-lean/a8819d7d484444e4914a0736dc3ba8b952523fb8/english/three-row-two.pdf",
+      "portal": "https://github.com/Alphabeta-Math/foulkes-parabolic-lean/blob/a8819d7d484444e4914a0736dc3ba8b952523fb8/english/three-row-two.tex",
+      "defectReport": "https://raw.githubusercontent.com/Alphabeta-Math/foulkes-parabolic-lean/a8819d7d484444e4914a0736dc3ba8b952523fb8/docs/research/literature-error-ledger.json",
+      "directory": "/home/lazyinspirit/Projects/foulkes-parabolic-lean/formalization-three-row",
+      "github": "Alphabeta-Math/foulkes-parabolic-lean",
+      "visibility": "public",
+      "lean": "leanprover/lean4:v4.36.0-rc2",
+      "mathlib": "048fffa1dbcd080d3058fab41d8c188168595c22",
+      "moduleRoot": "FoulkesThreeRow",
+      "existing": true,
+      "deferCloseout": true,
+      "imports": [
+        "TauCeti.RepresentationTheory.Symmetric.FrobeniusCharacteristic",
+        "TauCeti.RingTheory.MvPolynomial.Symmetric.Schur.Bialternant",
+        "TauCeti.RepresentationTheory.Induction.Permutation",
+        "TauCeti.RepresentationTheory.Induction.FiniteDimensional.Adjunction",
+        "TauCeti.GroupTheory.Perm.WreathProduct.Basic"
+      ]
+    },
+    "reviewScope": "One substantial compiled KOH support endpoint and their English statements, beyond the original article endpoint reviews. No proof-step review or native state mutation.",
+    "endpoints": [
+      "KohExpansionProof.rootIdentity"
+    ],
+    "files": [
+      {
+        "file": "/home/lazyinspirit/Projects/foulkes-parabolic-lean/docs/research/two-row-support/KOH_SUPPORT_ENGLISH.md",
+        "sha256": "1588b602cd1c3892d03c1d79932d609ee32e23b4060f59a88269a5e78c6f4752"
+      },
+      {
+        "file": "/home/lazyinspirit/Projects/foulkes-parabolic-lean/formalization-three-row/FoulkesThreeRow/KohTreeExpansion.lean",
+        "sha256": "501cb34df23f96c3cc90a661a0f647e7591e1103275ca1f4bb007dc1ba52de41"
+      }
+    ]
+  },
+  "answer": {
+    "reviews": [
+      {
+        "id": "KohExpansionProof.rootIdentity",
+        "accept": true,
+        "reasons": "The displayed one-step English identity faithfully matches the compiled theorem KohExpansionProof.rootIdentity : KohExpansionProof.RootIdentity and its definition dependencies. Both quantify over all natural n and k with the sole numerical hypothesis 2 <= k; n = 0 is included, and neither endpoint asserts the k = 0 or k = 1 cases. There is no domain mismatch between these English and Lean endpoints. The compiled Gaussian is the coefficientwise Int-to-Rat image of the literal recursion G(u,0)=1, G(0,v+1)=0, G(u+1,v+1)=G(u,v)+X^(v+1)*G(u,v+1). This is the standard q-Pascal Gaussian with upper/lower arguments (u,v), so the displayed left side is G(n+k,k), with X representing q. The main article defines the same in-range Gaussian by its usual product; it does not itself display a recursion, so the support document's reference to a recursion specified there is editorially imprecise but does not change the defined polynomial or endpoint. Nat.Partition k consists exactly of multisets of positive natural parts summing to k, with no extra partition restriction. Lean column(parts,h) counts parts p with h < p, hence equals the English conjugate part mu'_(h+1). Consequently range j in columnSum represents exactly English indices 1 through j, and range k in rootShift represents exactly indices 1 through k. All parts are at most k. rootShift is exactly beta, not twice beta: its natural subtraction contributes zero when a column is empty and otherwise equals ordinary subtraction in mu'_h(mu'_h-1). The exponent in RootIdentity is rootShift itself. childWidth is computed entirely in Int as (n+2)j minus twice the natural column sum embedded in Int; there is no natural subtraction or truncation in the validity guard. WidthsValid requires nonnegativity for every j in sizes(parts), and validPartitions filters the full finite universe of partitions of k by exactly that predicate. Thus Int.toNat in each retained Gaussian argument is exact. sizes(parts)=parts.toFinset is precisely the set J of distinct positive part sizes; count j parts is precisely m_j. The product uses each j in J once, with Gaussian arguments (c_j+m_j,m_j), and the outer sum uses exactly Valid(n,k). It does not require nonnegative widths at absent part sizes. Restricting the English displayed product to J agrees exactly with Lean; no all-positive-j guard or product has been substituted. The external Theorem 3.1 excerpt has the corresponding conjugate-column widths and q^(2b(mu)) normalization; the comparison decision rests on the actual English and compiled Lean definitions. No mathematical endpoint repair is required. Optional editorial repair: replace 'defined by the q-Pascal recursion specified in the main article and the Lean module' with 'defined by the usual Gaussian product in the main article and equivalently by G(u,0)=1, G(0,v+1)=0, G(u+1,v+1)=G(u,v)+q^(v+1)G(u,v+1) in the Lean module'."
+      }
+    ],
+    "readingLimits": "Independent endpoint-only review. Read KOH_SUPPORT_ENGLISH.md, the source declarations for rootIdentity/RootIdentity and the Gaussian, partition-indexing, width, validity, shift and product definitions; inspected Nat.Partition's positive-parts/sum definition, the main article's Gaussian definition, and the supplied PPS Theorem 3.1 excerpt. Imported the existing compiled FoulkesThreeRow.KohTreeExpansion through the mandated shared compilation slot, printed the endpoint and relevant definitions, and checked the expanded theorem type and literal Gaussian recursion equations; the check exited successfully. No upstream rebuild, proof-step review, tree-theorem review, source-authority audit, other-reviewer consultation, or source/native-state modification was performed. Only temporary review files were written. Reuse is limited to unchanged bound English and compiled endpoint statements/definitions, including their relevant definition dependencies.",
+    "files": [
+      {
+        "file": "/home/lazyinspirit/Projects/foulkes-parabolic-lean/docs/research/two-row-support/KOH_SUPPORT_ENGLISH.md",
+        "sha256": "1588b602cd1c3892d03c1d79932d609ee32e23b4060f59a88269a5e78c6f4752"
+      },
+      {
+        "file": "/home/lazyinspirit/Projects/foulkes-parabolic-lean/formalization-three-row/FoulkesThreeRow/KohTreeExpansion.lean",
+        "sha256": "501cb34df23f96c3cc90a661a0f647e7591e1103275ca1f4bb007dc1ba52de41"
+      },
+      {
+        "file": "/home/lazyinspirit/Projects/foulkes-parabolic-lean/formalization-three-row/.lake/build/lib/lean/FoulkesThreeRow/KohTreeExpansion.olean",
+        "sha256": "24b4a3f41d95f9b5b7610a0503e424bf88c733576fb3805f9d2033d42225e5fa"
+      },
+      {
+        "file": "/home/lazyinspirit/Projects/.foulkes-cache/package/TauCeti-b2350004c40546f72a9ed4f47921b94b9517174e/.lake/packages/mathlib/Mathlib/Combinatorics/Enumerative/Partition/Basic.lean",
+        "sha256": "dd6f2a9c66b93b0e66c391011edd1033708267cc3f7d5c997d8088f593ed944d"
+      },
+      {
+        "file": "/home/lazyinspirit/Projects/foulkes-parabolic-lean/english/three-row-two.tex",
+        "sha256": "437502b83ab0999c7b9ac80d5ffcf628af3a7f32c52c09136b92ce41ede1669a"
+      },
+      {
+        "file": "/tmp/foulkes-review1-two-row.txt",
+        "sha256": "4b663e32a83fdbbaf8f6eb86014eb2c0edb501a8b29a95271e9a7398c3d35b5c"
+      }
+    ]
+  }
+}

@@ -1,0 +1,95 @@
+{
+  "date": "2026-11-30",
+  "scope": "Targeted follow-up: fixed harmonic compression versus relative Dirac; weighted left inverse; generic weak-edge operators and amplified rank; exact parabolic residual limits",
+  "status": "Q3 injectivity is independently checked; no source found proving natural Q_k injectivity or generic weak-edge full rank for all finite-dimensional polynomial GLk modules. No counterexample to injectivity itself established in this round. Two proposed coercivity bounds are false by sibling exact certificates. General support/Hall and positive survivor rules remain unresolved.",
+  "fixed_Q": {
+    "metric": "Positive U(k)-invariant form on finite polynomial GLk module; Eij*=Eji. Do not assume global unitarity of complex GLk.",
+    "Q3_left_inverse": {
+      "operators": "q0=F_alpha x+F_beta y; q1=E_gamma y+F_alpha z; q2=-E_gamma x+F_beta z, alpha=12,beta=23,gamma=13.",
+      "discarded_row": "R=E_gamma q0+F_alpha q2-F_beta q1=E_alpha y-E_beta x-F_gamma z.",
+      "positive_pivot": "L=F_gamma E_gamma+E_alpha F_alpha+F_beta E_beta on V_(lambda+alpha). Then Lx=E_alpha q0-F_beta R-F_gamma q2. Since E_alpha F_alpha=F_alpha E_alpha+H_alpha, L >= (lambda1-lambda2+2) I >0.",
+      "inverse_formulas": "x=L^-1(E_alpha q0-F_beta R-F_gamma q2); y=(E_beta F_beta)^-1 E_beta(q0-F_alpha x); z=(E_alpha F_alpha)^-1 E_alpha(q1-E_gamma y). The last two inverses are on their respective weight spaces and exist by positive coroot bounds.",
+      "meaning": "This is an explicit natural finite-dimensional weighted left inverse. It proves rank, not a monomial pairing, polynomial PBW row factorization, or positive counting objects. Inverses must not be disguised as already established combinatorial survivor criteria."
+    },
+    "false_bounds": [
+      {
+        "source": "Sibling exact computation, not independently rerun here",
+        "claim_refuted": "C^2 >= D0^2 on even complement",
+        "data": "V=Sym^4 C4,lambda=(1,1,1,1); integer7-term u gives ||Cu||²=318 <326=||D0u||². Full T²=12I independently checked by sibling on26cochains.",
+        "certificate": "/tmp/foulkes-q-complement-even-bound-counterexample-simple.json",
+        "builder": "/tmp/foulkes-q-complement-bound.py"
+      },
+      {
+        "source": "Sibling exact computation, not independently rerun here",
+        "claim_refuted": "C^2 >= I uniformly on even complement",
+        "data": "V=C4 tensor wedge²C4 tensor wedge³C4,lambda=(2,2,1,1), even-to-odd complement matrix [[-1,0,-1,0],[0,-1,-1,0],[0,1,0,-1],[1,1,-1,1]] has least singular-value square2-sqrt2<1. This does not show C singular."
+      }
+    ],
+    "PBW_test_boundary": "Sibling reports no discarded-row U(gl4) factorization with left PBW degree<=2 for all20rows; first row fails throughdegree4. This rules out those degree bounds, not existence with higher degree or rational positive weight denominators."
+  },
+  "primary_relative_Dirac": {
+    "source": "Jing-Song Huang, Pavle Pandzic, David Renard, Dirac operators and Lie algebra cohomology, Representation Theory10(2006)299-313",
+    "url": "https://perso.pages.math.cnrs.fr/users/david.renard/HPR.pdf",
+    "local_pdf": "/tmp/lts-next-problem-20261130/huang-pandzic-renard.pdf",
+    "read_scope": "Theorem5.2 and derivation, pp16-18; Lemma5.4/Cor5.5, pp18-19; Lemma6.1/Theorem6.2, pp19-20. Not full28page audit.",
+    "exact_applicable_hypotheses": "Theorem5.2 decomposes full D(g,r intersect rprime) into D(g,r)+D_delta(r,r intersect rprime), with ANTICOMMUTING summands using a diagonal embedding. Cor5.5 requires anticommuting A,B plus Ker A²=Ker A=H(A), and identifies cohomology of A+B with B RESTRICTED to Ker A. Theorem6.2 supplies Dirac cohomology in stages in that setting.",
+    "failure_of_bridge": "Our coefficient split D0+DA is not this relative split. D0,DA do not anticommute and DA need not preserve kerD0. Hence there is no restriction B|kerA here, only compression, so this exact theorem is inapplicable.",
+    "dominant_counterexample_to_anticommutation": "For gl3, root order alpha,gamma,beta, trivial CE D0 maps alpha wedge beta to a nonzero multiple of gamma. In V=Sym³ C³ at dominant total lambda=(1,1,1), x=x1²x3 at harmonic alpha has DA component -E_beta x·alpha wedge beta with E_beta x=x1²x2 nonzero. D0x_alpha=0, while D0 DA x_alpha is nonzero. Thus {D0,DA}x_alpha !=0 in the actual intended category.",
+    "conclusion": "No relative-Dirac induction theorem read in this source supplies natural Q injectivity or complementary C nonsingularity."
+  },
+  "primary_GT_boundary": {
+    "source": "A. Molev, Gelfand-Tsetlin bases for classical Lie algebras, arXivmath/0211289",
+    "url": "https://arxiv.org/pdf/math/0211289",
+    "local_pdf": "/tmp/lts-next-problem-20261130/molev-gt.pdf",
+    "read_scope": "Theorem2.1 branching, Theorem2.3 generator formulas, Proposition2.4 contravariant norm, Section2.2 definition/extremal projector and start2.3 lowering formulas. Review source; originals cited there include Schur, Gelfand-Tsetlin, Zhelobenko.",
+    "hypotheses": "Finite-dimensional irreducible gln highest weight nu with nu_i-nu_(i+1) nonnegative integers; for the intended polynomial/compact setting take nu a partition. Shifted pattern entries l_ki=nu_ki-i+1 have nonzero pairwise denominators within a row. Proposition2.4 gives an orthogonal compact-contravariant basis with Eij*=Eji and explicit positive factorial norm ratios.",
+    "exact_known_result": "Theorem2.1 gives multiplicity-free GLn->GL(n-1) branching with nu_i>=mu_i>=nu_(i+1). Mickelsson formulas p E_ni with a COMMON Levi extremal projector preserve the space of that Levi highest vectors and expand in multi-root products.",
+    "missing_bridge": "Our removed-row position t changes the Levi subgroup. After row conjugation the branching-line weights differ. No theorem identifies a generic-Q Schur residual with a particular Mickelsson operator; complement inverses also require proof at physical coupling. A known nonzero GT coefficient cannot be substituted for that missing identification."
+  },
+  "largest_value_analysis": {
+    "known_structure": "Internal blocks at fixed position t of largest value k are lower-rank Q at dominant lambda_tprime=(lambda1,...,lambda_(t-1),lambda_(t+1)-1,...,lambda_k-1), with parity offset k-t. On an irreducible coefficient module each lower-rank kernel has dimension<=1 if the lower-rank theorem is assumed. Interlacing admits0or2adjacent t for nu!=lambda; only t=k for nu=lambda.",
+    "new_edge_obstruction": "The kernel-line permutation is p_t=(1,...,t-1,k,t,...,k-1). The permutations p_t,p_(t+1) exchange values k and t, so they have no direct consecutive-value Q edge unless t=k-1. Effective coupling usually begins through higher paths. Thus even the at-most-two-line residual cannot generally be read as one first-order root map.",
+    "exact_nontrivial_family": {
+      "origin": "Sibling global agent supplied family; determinant independently checked here by expansion through sole nonzero row entry.",
+      "module": "V=Sym^N C4, lambda=(N-3,1,1,1), N>=4. Scale all weak edges swapping the largest labels2,3 (zero-based) by epsilon.",
+      "matrix": "Even order(0123,0312,1032,2013), odd order(0132,0213,1023,3012): [[2epsilon,2,N-2,0],[0,-epsilon,0,0],[1,0,-epsilon,0],[0,0,-1,Nepsilon]].",
+      "determinant": "N epsilon²(N-2+2epsilon²). Nonzero for real epsilon!=0, N>=4.",
+      "path": "3012->2013<-1023->0123<-0213->0312, length5, produces the epsilon² residual coupling after internal matching.",
+      "limit": "This validates a concrete higher-path mechanism in a multiplicity-one family, not the arbitrary-module capacity/noncancellation theorem."
+    },
+    "induction_gap": "At epsilon near0, internal complements remain invertible; epsilon1 may have different pivots. Need prove complement nonsingularity/no harmful crossings or exhibit an independent generic leading-minor certificate. Largest-value branching alone does not finish this."
+  },
+  "generic_supported_route": {
+    "target": "Seek SOME supported injective odd-to-even operator, with independent edge weights or hierarchy; natural self-adjoint Q injectivity is stronger than needed for Hall.",
+    "primary_weak_order": {
+      "source": "Christian Gaetz and Yibo Gao, A combinatorial sl2-action and the Sperner property for the weak order, ProcAMS148(2020)1-7, arXiv1811.05501v2",
+      "url": "https://arxiv.org/pdf/1811.05501",
+      "local_pdf": "/tmp/lts-next-problem-20261130/gaetz-gao-weak.pdf",
+      "read_scope": "All8pages.",
+      "exact": "Theorem1.1 weak order S_k is Peck. Raising U(w)=sum_(length(ws_i)=length(w)+1) i ws_i uses only weak edges. Auxiliary lowering D uses all strong Bruhat covers with explicit weights. Lemmas2.1-2.2 prove [U,D]w=(2length(w)-binom(k,2))w, giving rank isomorphisms.",
+      "boundary": "Scalar C[S_k] and Mahonian rank dimensions, not variable fibers V_(lambda+p-i). Their theorem cannot be extended by replacing scalar edges by arbitrary root maps without a new commutator/rank proof.",
+      "actionable_extension": "Try a fiber-valued auxiliary lowering operator using strong-cover multi-root products, but require the injected raising operator itself to remain on weak one-unit edges. The desired commutator/positive pivot must be proved on the actual shifted weight fibers; the source does not supply it."
+    },
+    "higher_cover_expansion": {
+      "rank3_identity": "From p132 to312, a missing strong cover shifts coefficient weight2alpha12. Two allowed weak-unit length3 paths have products E13 E12 F23 and F23 E12 E13. Their difference is E12² because [E13,F23]=E12 and E12 commutes with E13,F23.",
+      "valid_use": "This shows a multi-root strong-cover map can arise as a signed sum of allowed path products. Independent edge parameters can separate their monomials.",
+      "capacity_gap": "Nonzero paths may reuse intermediate directions. To infer full direct-edge rank/Hall, need a determinant/Cauchy-Binet or common row-module factorization ensuring capacity-respecting path families. Do not infer Hall merely from reachability or a nonzero product."
+    },
+    "weaker_amplified_target": {
+      "observation": "A matrix-amplified injection sum_e A_e tensor X_e:C^n tensor C^d ->C^m tensor C^d suffices for ORIGINAL Hall, even if no scalar edge weighting is injective. For any subset S of negative monomial basis vertices, image lies inside span N(S) tensor C^d, so d|S|<=d|N(S)|.",
+      "primary": "Ivanyos-Qiao-Subrahmanyam, Non-commutative Edmonds problem and matrix semi-invariants, arXiv1508.00690, Section1.1 formulations(1)-(2), Theorem5.11; local /tmp/lts-next-problem-20261130/iqs-ncrank.pdf.",
+      "url": "https://arxiv.org/pdf/1508.00690",
+      "read_scope": "Definitions/characterizations Section1.1 and Theorem5.11 with stated consequence. Not full algorithm proof.",
+      "exact_source": "For square matrix spaces, full noncommutative rank is equivalent to no shrunk subspace, and to a nonsingular tensor blow-up over sufficiently large fields; the finite blow-up witness can be constructed. Rectangular full-column problem can be padded by free extra columns, but this reduction should be stated if using the square theorem.",
+      "not_automatic": "Need prove no shrunk subspace of the root-edge matrix space; existing nc-rank theorem supplies no automatic fact for GLk representations. Computing rank/maximum matching alone remains a computational reformulation and not the desired positive survivor rule.",
+      "block_subspace_target": "Because edge variables independently select source/target permutation blocks, a shrunk subspace can be replaced by a source-block-decomposed family U_p. Sufficient next theorem: sum_even_q dim(sum_(odd_p adjacentq) E_(q,p) U_p) >=sum_odd_p dim U_p for every U_p subset V_(lambda+p-i). This is a quiver semistability/Hall-type theorem, stronger than coordinate-subset Hall; it is not established here."
+    }
+  },
+  "new_source_defect": {
+    "source": "Huang-Pandzic monograph2006 Section9.4 first paragraph, printed169",
+    "local_pdf": "/tmp/lts-next-problem-20261130/huang-pandzic.pdf",
+    "exact_passage": "r1 subset r, and hence s superset s1, where s=r-perp and s1=r1-perp.",
+    "counterexample": "In sl3 take r=sl2 plus its central Cartan direction (dimension4) and r1=Cartan (dimension2). Then dim s=4, dim s1=6, so s cannot contain s1. Orthogonal complements reverse inclusion: s subset s1. Their subsequent decomposition g=r1 plus s plus(r intersect s1) uses the correct direction, so this is an explanatory inclusion typo."
+  },
+  "bounded_disposition": "None of the consulted primary sources establishes the proposed all-rank fixed compression, generic scalar supported injection, or amplified semistability assertion. No counterexample to those assertions found here. The next honest mathematical endpoints are an actual weak-support determinant/left-inverse certificate or a root-quiver no-shrunk-subspace theorem, followed separately by constructive matching/survivor work. Full uniform Specht decomposition remains open."
+}

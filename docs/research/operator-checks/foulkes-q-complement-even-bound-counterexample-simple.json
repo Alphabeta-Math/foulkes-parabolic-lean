@@ -1,0 +1,148 @@
+{
+  "module": "Sym^4(C^4)",
+  "lambda": [
+    1,
+    1,
+    1,
+    1
+  ],
+  "inner_product": "Raw monomial x^u has norm squared product u_i!; exterior root wedges orthonormal.",
+  "C_norm_squared": 318,
+  "D0_norm_squared": 326,
+  "difference": -8,
+  "witness": [
+    {
+      "root_subset": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          3
+        ]
+      ],
+      "coefficient_weight": [
+        3,
+        0,
+        1,
+        0
+      ],
+      "coefficient": -5
+    },
+    {
+      "root_subset": [
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          3
+        ]
+      ],
+      "coefficient_weight": [
+        3,
+        1,
+        0,
+        0
+      ],
+      "coefficient": 3
+    },
+    {
+      "root_subset": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          2
+        ]
+      ],
+      "coefficient_weight": [
+        2,
+        1,
+        0,
+        1
+      ],
+      "coefficient": -4
+    },
+    {
+      "root_subset": [
+        [
+          0,
+          3
+        ],
+        [
+          1,
+          2
+        ]
+      ],
+      "coefficient_weight": [
+        2,
+        2,
+        0,
+        0
+      ],
+      "coefficient": -1
+    },
+    {
+      "root_subset": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          3
+        ]
+      ],
+      "coefficient_weight": [
+        2,
+        1,
+        1,
+        0
+      ],
+      "coefficient": -2
+    },
+    {
+      "root_subset": [
+        [
+          0,
+          2
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "coefficient_weight": [
+        2,
+        1,
+        1,
+        0
+      ],
+      "coefficient": 1
+    },
+    {
+      "root_subset": [
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "coefficient_weight": [
+        1,
+        2,
+        1,
+        0
+      ],
+      "coefficient": 2
+    }
+  ]
+}

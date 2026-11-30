@@ -1,0 +1,11 @@
+{
+  "status": "Exact main endpoint compiled and standard-axiom checked; native registration pending normal intake",
+  "time": "2026-11-30T01:32:57.756334+00:00",
+  "files": {
+    "FullTwoRowEndpoint.lean": "6f7c6d504cd357010b675e6421d9ce76ffe9c42a50858c777129ae54f534b9fd",
+    "FullTwoRowEndpoint.log": "73ceb451ff5d6a8f9d278eba22f5de158c9a28b6f16ec9fa5751213f8e151afd",
+    "TwoRowSupport.log": "f6dc8f0dbb558cdb10d78588c279a2c104f31e8f773dd5ec86f0182162c07eeb",
+    "TwoRowSupport.lean": "c15ab813f126921be50b20a346edc2a15824fd47e35665e8eb67332d3bf9a96d",
+    "README.md": "393bba3de33bd3ce898c22e78cc86e6a08a29c94db8377ab7b9c9698431122a5"
+  }
+}

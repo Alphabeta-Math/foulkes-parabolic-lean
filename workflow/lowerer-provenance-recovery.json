@@ -1,0 +1,15 @@
+{
+  "status": "Prepared supported native recover-proposal after active controller drains; not proof registration",
+  "time": "2026-11-30T01:21:58.489167+00:00",
+  "evidence": "/home/lazyinspirit/Projects/foulkes-parabolic-lean/formalization-branching/evidence/proof-main-cc6be47f-097a-45c7-9049-98858022c66f.json",
+  "sha256": "293a110de7ef69a02c847945367e8b515a2616c3d1e5b549a78ecfbcb2fa8e20",
+  "reason": "External repository shorthand TauCetiProject/TauCeti matches the exact full pinned GitHub permalink; recover-proposal already verifies and normalizes this without changing original evidence.",
+  "command": [
+    "node",
+    "tools/tsx-run.mjs",
+    "tools/lean-workflow/cli.mts",
+    "recover-proposal",
+    "/home/lazyinspirit/Projects/foulkes-parabolic-lean/formalization-branching",
+    "/home/lazyinspirit/Projects/foulkes-parabolic-lean/formalization-branching/evidence/proof-main-cc6be47f-097a-45c7-9049-98858022c66f.json"
+  ]
+}

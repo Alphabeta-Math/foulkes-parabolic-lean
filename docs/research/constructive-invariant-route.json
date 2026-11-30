@@ -1,0 +1,212 @@
+{
+  "assignment": "Independent constructive invariant/standard-monomial route for the FULL Foulkes target",
+  "full_target": {
+    "statement": "For arbitrary integers a,b>3 and every partition lambda of ab, give a uniform useful positive combinatorial formula for the multiplicity of S^lambda in Ind_(S_a wr S_b)^(S_ab) 1, equivalently the multiplicity of S_lambda(C^k) in Sym^b(Sym^a(C^k)) for k>=length(lambda).",
+    "status": "unresolved",
+    "complete_english_proof_of_intended_target": false,
+    "lean_or_step3_work": false,
+    "completion_estimate": "No defensible estimate."
+  },
+  "conclusion": {
+    "classification": "precise obstruction plus verified general reduction; not a solution of the full combinatorial target",
+    "main_result": "Ian Xiao's matrix/Mackey model can be combined with standard monomial theory to construct a basis BEFORE taking the final S_b-invariants. The unresolved step is a uniform intrinsic basis/straightening theorem AFTER taking S_b-invariants. This distinction is essential and already occurs in an exact primary source, Kimoto–Lee 2019 §§2.1–2.4.",
+    "concrete_refutation": "For every a,b>3, the tensor highest-weight space of weight (ab-1,1) is the nonzero (b-1)-dimensional standard S_b representation, with zero invariant space. It cannot have an S_b-permuted basis. Consequently no method that simply counts orbits of a tensor highest-weight standard-monomial basis can work for all shapes.",
+    "generic_algebraic_algorithm_limit": "A finite presentation plus Gröbner elimination does give a generic positive algebraic basis enumeration without character alternation or multiplicity-matrix rank. A proof outline is recorded separately below. However its forbidden monomials are computed by general elimination; no uniform intrinsic combinatorial conditions or useful SAGBI/straightening theorem for the full family have been established. Do not relabel generic elimination as the intended full combinatorial solution."
+  },
+  "context_read": [
+    "/home/lazyinspirit/Projects/foulkes-parabolic-lean/research-status.json",
+    "/home/lazyinspirit/Projects/foulkes-parabolic-lean/english/three-row-two.tex (complete in prior independent review; repaired SHA256 437502b83ab0999c7b9ac80d5ffcf628af3a7f32c52c09136b92ce41ede1669a)",
+    "/home/lazyinspirit/Projects/foulkes-parabolic-lean/english/transversal-restriction.tex (complete; used only for context, not a supplier closing arbitrary multiplicities)"
+  ],
+  "verified_english_statements_and_bridges": [
+    {
+      "id": "matrix-polynomial-model",
+      "statement": "Let V=C^k, P=C[x_ij:1<=i<=k,1<=j<=b], Q_a=P_(a,...,a) for the column multigrading, and Q=direct sum_(a>=0) Q_a. Then Q_a is (Sym^a V)^(tensor b), S_b acts by column permutations, and Q_a^(S_b) is Sym^b(Sym^a V). For standard maximal upper unipotent U<=GL(V), (Q_a^(S_b))^U=(Q_a^U)^(S_b).",
+      "proof": "Column-degree-a polynomials form Sym^a V in each column. Permuting columns permutes these tensor factors. In characteristic zero, averaging over S_b identifies invariants with the symmetric tensor power. Row-GL(V) and column-S_b actions commute, so the two fixed-space operations commute. All identifications preserve row weight.",
+      "dependencies": ["Ordinary tensor and symmetric powers over C", "Commuting row/column actions", "Finite-group averaging"],
+      "primary_source": "Kimoto–Lee, Highest weight vectors in plethysms, arXiv:1905.01414v1, §§2.1–2.4, equations (2.1)–(2.8), PDF pp.4–5. Their n is our k; their k is our b; their m is our a.",
+      "status": "verified"
+    },
+    {
+      "id": "owner-parabolic-bridge",
+      "statement": "The column-monomial/orbit basis in Q_a^(S_b) is the same multiset-of-columns weight model obtained from K\\S_ab/(S_a wr S_b), first classifying double cosets against the ordered parabolic base S_a^b and then forgetting column order.",
+      "proof": "For fixed row sums alpha of size ab, Xiao's double-coset classification records nonnegative k-by-b intersection matrices with column sums a and row sums alpha. The top S_b permutes the columns. The same matrix records the exponents of a monomial in P_(a,...,a). Symmetric orbit sums therefore index multisets of a-degree column monomials. Frobenius reciprocity/Mackey supplies the equality between this permutation-character inner product and weight multiplicity.",
+      "dependencies": ["Xiao generalized Mackey decomposition, ordinary finite-group special case", "Xiao explicit parabolic double-coset/intersection-matrix construction", "Right quotient by the block-permuting top S_b"],
+      "primary_source": "Xiao article-revision/mackey-bimodules.tex, generalized Mackey theorem and §Finite parabolic subgroups / Double cosets from tableaux; actual Lean statement ParabolicDoubleCosetRepresentatives inspected in prior review.",
+      "role_limit": "The framework identifies weight spaces and stabilizers. It does not produce a simultaneous highest-weight basis or remove the final S_b-invariant relations. The matrix classification is explicitly attributed to James–Kerber in Xiao's text; no novelty is assigned to it.",
+      "status": "verified"
+    },
+    {
+      "id": "standard-minor-basis-before-Sb",
+      "statement": "For each partition lambda and column content (a^b), products delta_T of flag minors indexed by semistandard tableaux T of shape lambda and content (a^b) form a basis of (Q_a^U)_lambda.",
+      "proof": "For a tableau column I=(i_1<...<i_s), take the determinant of rows 1,...,s and matrix columns I. Define delta_T as the product over tableau columns. Standard monomial theory gives the indicated basis, with distinct explicit leading monomials. Every factor is a highest-weight vector, and row weights add. This is a tensor-product multiplicity basis, not yet the symmetric-power multiplicity basis.",
+      "dependencies": ["Matrix polynomial model", "Standard monomial basis of flag-minor algebra"],
+      "primary_source": "Kimoto–Lee §2.4, Proposition 2.1(ii), equation (2.9), and Corollary 2.2, PDF pp.6–7; the exact statement, leading-term formula, and subsequent use were read.",
+      "dimension_parameters": "Kimoto–Lee states the displayed model for ambient dimension n>=b. This suffices for stable Specht multiplicities by embedding C^k in C^max(k,b) and then restricting Schur lengths. Shapes of length>b have zero multiplicity because tensoring b one-row symmetric powers yields only at most b rows. No target shapes are dropped.",
+      "status": "verified as an exact applicable external English result; not a new theorem here"
+    },
+    {
+      "id": "highest-weight-space-bridge",
+      "statement": "The desired multiplicity is dim ((Q_a^U)_lambda)^(S_b).",
+      "proof": "Over C, polynomial GL(V)-modules are completely reducible, and each irreducible has a one-dimensional highest-weight line of its highest weight. Thus multiplicity is the dimension of the corresponding U-fixed torus-weight space. Commute U and S_b fixed spaces using the first bridge.",
+      "dependencies": ["Polynomial GL highest-weight theory", "Matrix-polynomial model"],
+      "primary_source": "De Boeck–Paget–Wildon, Plethysms of symmetric functions and highest weight representations, §2.5, Lemma 2.13, Propositions 2.14 and 2.15, PDF pp.17–19; also Kimoto–Lee §§2.3–2.4.",
+      "status": "verified"
+    }
+  ],
+  "concrete_obstructions_with_complete_proofs": [
+    {
+      "id": "tensor-highest-weight-basis-is-not-permuted",
+      "mechanism_refuted": "Take a standard monomial basis for the tensor highest-weight space, let S_b permute it, and count its orbits to obtain symmetric-power multiplicities.",
+      "hypotheses": "Every a,b>3, any k>=2, lambda=(ab-1,1)",
+      "construction": "Put f_0=x_1^a, f_1=x_1^(a-1)x_2. In (Sym^a V)^(tensor b), let m_j be f_1 in tensor position j and f_0 in every other position. The weight-lambda space has basis m_1,...,m_b.",
+      "numbered_proof": [
+        "1. The total x_2 exponent is one and there are no other lower-row variables, so exactly one tensor factor has f_1. Thus these b vectors are exactly a basis of that weight space.",
+        "2. Let E_12=x_1 partial/partial x_2. Then E_12 m_j=f_0^(tensor b) for every j. All other simple raising operators annihilate this weight space. Hence its highest-weight subspace W is {sum_j c_j m_j : sum_j c_j=0}, of dimension b-1.",
+        "3. Column permutation sends m_j to m_(sigma(j)), so W is the standard S_b subrepresentation of its b-point permutation representation.",
+        "4. An S_b-invariant vector in the ambient span has all c_j equal. The kernel condition then says b*c_j=0, hence W^(S_b)=0 over C.",
+        "5. If S_b permuted a basis B of the nonzero W, the sum of the elements of B would be a nonzero invariant vector (linear independence prevents its vanishing). This contradicts step 4. Therefore no permuted basis exists at all, regardless of which standard basis is chosen.",
+        "6. In particular at a=b=4 the tensor highest-weight space of weight (15,1) has dimension 3 while Sym^4(Sym^4 V) has multiplicity zero at that shape. This satisfies the full target's a,b>3 hypotheses."
+      ],
+      "disposition": "Confirmed obstruction to the orbit-count shortcut. It does not disprove a more sophisticated signed straightening, SAGBI, or invariant-generator construction."
+    },
+    {
+      "id": "no-positive-raw-orbit-highest-weight-basis",
+      "mechanism_refuted": "Select raw unordered intersection matrices/outer monomials as highest-weight basis vectors, or take their nonnegative real combinations.",
+      "hypotheses": "Any a,b>3, k>=2, non-top weight lambda with a nonzero coordinate below the first",
+      "numbered_proof": [
+        "1. In the monomial basis of Sym^b(Sym^a V), a simple raising operator E_i replaces one x_(i+1) in one inner monomial by x_i. Every resulting coefficient is a positive integer.",
+        "2. If lambda_(i+1)>0, every monomial of weight lambda contains such an entry, so E_i maps every basis vector to a nonzero polynomial with nonnegative coefficients.",
+        "3. Consequently E_i of any nonzero nonnegative real combination is nonzero. Thus no such combination is highest weight at a non-top weight.",
+        "4. Nevertheless non-top highest-weight vectors exist under the full target hypotheses. For f_j=x_1^(a-j)x_2^j, the vector v=f_0^(b-2)(f_0 f_2-f_1^2) is nonzero, has degree b and weight (ab-2,2), and E_12 v=0 because E_12 f_j=j f_(j-1). All other simple raising operators vanish because no x_3,... occurs.",
+        "5. This is a genuine irreducible constituent by highest-weight theory. Its vector needs cancellation in the raw orbit basis. The combinatorial objects of a positive count need not themselves have positive polynomial lifts, so this observation obstructs the proposed raw-basis mechanism rather than all positive counting rules."
+      ],
+      "disposition": "Confirmed; no character alternation or rank algorithm was used."
+    },
+    {
+      "id": "multiplicity-free-SMT-cannot-be-applied-directly",
+      "mechanism_refuted": "Treat the full highest-weight algebra as a multiplicity-free flag/spherical coordinate ring without an additional argument.",
+      "hypotheses": "Every a,b>=4 and k>=2",
+      "construction": "Let q=f_0 f_2-f_1^2. Two vectors of degree b and weight (ab-4,4) are v_1=f_0^(b-2)(f_0 f_4-4 f_1 f_3+3 f_2^2) and v_2=f_0^(b-4)q^2.",
+      "numbered_proof": [
+        "1. E f_j=j f_(j-1), so E(f_0 f_4-4 f_1 f_3+3 f_2^2)=4 f_0 f_3-4 f_0 f_3-12 f_1 f_2+12 f_1 f_2=0. Also E q=0.",
+        "2. Multiplication by f_0 preserves highest-weight vectors, so v_1 and v_2 are highest weight. Other simple raising operators vanish.",
+        "3. The coefficient of f_0^(b-1)f_4 is one in v_1 and zero in v_2, while v_2 is nonzero. Hence they are linearly independent.",
+        "4. Thus this multiplicity is at least two. In particular a=b=4,lambda=(12,4) already rules out a multiplicity-free description. General toric or SAGBI methods can have multiple monomials of the same GL weight, so they are not refuted by this example."
+      ],
+      "additional_minuscule_limit": "Sym^a V is not minuscule for a>1,k>=2: it has weights (a,0,...) and (a-1,1,...) in different symmetric-group/Weyl orbits. Minuscule-only standard monomial results therefore require an additional bridge.",
+      "disposition": "Confirmed applicability obstruction, not a nonexistence theorem for general standard monomial bases."
+    },
+    {
+      "id": "Chow-coordinate-ring-is-a-proper-quotient",
+      "mechanism_refuted": "Replace Sym^b(Sym^a V) by the degree-b coordinate ring of the Chow variety of products of a linear forms, without tracking its defining ideal or parameter reversal.",
+      "hypotheses": "a=4,b=5,k=3, all within the full target",
+      "numbered_proof": [
+        "1. Pullback under multiplication of a linear forms gives the Foulkes–Howe map Sym^b(Sym^a V) -> Sym^a(Sym^b V) in characteristic zero. The ordinary Chow coordinate ring is its image, not the entire source. Its normalization sits in the target with the reversed outer/inner parameters.",
+        "2. For V=C^3, dim Sym^4 V=15 and dim Sym^5 V=21. Thus the source has dimension binomial(19,5)=11628 and the target has dimension binomial(24,4)=10626.",
+        "3. The pullback has a kernel of dimension at least 1002. Hence a basis of that degree of the Chow coordinate ring cannot be a basis of the original Sym^5(Sym^4 V). No injectivity assumption can repair this example.",
+        "4. A normalization model with Chow parameter d=b and graded degree a does give Sym^b(Sym^a V), but its U-highest-weight invariant basis is still exactly the missing S_b-invariant problem. Switching parameters is not a solution."
+      ],
+      "primary_source": "Raicu–Sam–Weyman, On some modules supported in the Chow variety, arXiv:2108.10910v1, equations (2.1a–d), (2.2), Theorem 2.3, and the exact sequence/Foulkes–Howe map after Remark 2.9, PDF pp.2–3 and 6–7.",
+      "disposition": "Confirmed by elementary dimensions and the actual source map. Did not rely on the source's cited Muller–Neunhoeffer computation, whose original paper was not read."
+    }
+  ],
+  "generic_algebraic_basis_route": {
+    "status": "verified abstract finite-algorithm outline; not accepted as the intended useful uniform combinatorial rule",
+    "purpose": "Separate the real missing structural rule from mere computability. This construction does not use character alternation, arbitrary multiplicity-matrix rank, or maximum matching, but it does use unrestricted polynomial elimination.",
+    "steps": [
+      {
+        "step": 1,
+        "statement": "Generate Q^U by balanced products of flag minors.",
+        "argument": "By the exact standard monomial theorem above, Q^U is spanned by products of flag minors whose column incidence vectors sum to (d,...,d). Let e index exponents of the finite list of all flag minors. The admissible e form the monoid M={e in N^r: column sums are equal}. The componentwise-minimal nonzero elements of M are finite by Dickson's lemma. Any other e in M contains one such h<=e, and e-h remains in M. Induction on sum e proves that these finitely many h generate M. Thus the corresponding minor products generate Q^U as an algebra. Equivalently one can compute a Hilbert basis of this explicit rational cone; no unknown multiplicity is used.",
+        "limit": "No closed or useful bound or intrinsic tableaux description of this Hilbert basis was derived here; generic rational-cone algorithms supply one if generic algebraic preprocessing is admitted."
+      },
+      {
+        "step": 2,
+        "statement": "Obtain a finite polynomial presentation compatible with S_b.",
+        "argument": "Take all column-permutation translates of those finitely many minor products, retaining formal labels if signs differ. The resulting finite set spans an S_b-stable generator space, with signed permutation action on its labels. A polynomial ring S=C[y_1,...,y_r] on these formal generators surjects equivariantly onto Q^U. Every generator has positive Q-degree and a dominant GL weight. The kernel is explicit by substituting determinants into matrix variables."
+      },
+      {
+        "step": 3,
+        "statement": "Generate S^(S_b) explicitly using finite orbit polynomials and Reynolds averages.",
+        "argument": "Write G=S_b and m=|G|. For each y_i form F_i(t)=product_(g in G)(t-g y_i); all its coefficients lie in S^G. Let B be generated by these coefficients. The monic relation F_i(y_i)=0 reduces all powers of y_i>=m, so S is generated as a B-module by y^e with 0<=e_i<m. If f in S^G is written f=sum_e b_e y^e with b_e in B, averaging gives f=sum_e b_e R(y^e), where R=|G|^-1 sum_g g. Therefore S^G is generated by the orbit-polynomial coefficients and these finitely many explicit Reynolds averages. This is an elementary complete proof of the required finite generation for this presentation, with no imported Noether bound and no rank test. Since averaging is exact in characteristic zero, S^G surjects onto (Q^U)^G."
+      },
+      {
+        "step": 4,
+        "statement": "Compute relations and standard monomials by elimination.",
+        "argument": "Substitute the explicit invariant generator polynomials p_j(x) into a polynomial presentation C[z_j]. Its relation ideal is I=<z_j-p_j(x)> intersect C[z_j]. An elimination Gröbner basis computes I. Standard monomials outside its initial monomial ideal form a basis of the quotient: division gives spanning, while a nontrivial linear combination of standard monomials cannot lie in I because its leading monomial would then belong to the initial ideal. Each p_j is homogeneous for Q-degree and GL weight; choose a homogeneous presentation/basis so normal forms preserve those grades. In Q-degree a and weight lambda the number of standard monomials is finite because every generator has positive Q-degree, and equals the required multiplicity."
+      }
+    ],
+    "exact_limit": "This recipe transforms the problem into finding generators and a Gröbner initial ideal for each b,k; its admissibility test includes that global elimination. It is a generic algebraic basis algorithm, not a new structural plethysm rule. To close the intended target through this route, one must replace these computed ideals by an explicit uniform combinatorial normal-form system and prove spanning, independence, termination and confluence for all b,k. No such theorem was proved or located in the bounded primary-source reading.",
+    "no_impossibility_claim": "The concrete counterexamples above refute only specified shortcuts. They do not prove that a useful SAGBI degeneration or intrinsic straightening system cannot exist."
+  },
+  "known_overlap_and_source_reading": [
+    {
+      "source": "Kazufumi Kimoto and Soo Teck Lee, Highest weight vectors in plethysms, arXiv:1905.01414v1 (4 May 2019)",
+      "url": "https://arxiv.org/abs/1905.01414",
+      "local_pdf": "/tmp/foulkes-invariant-kimoto-lee.pdf",
+      "sha256": "4caa6cf98f743c10f584c6028cd8e256bed123bce702e028e2d04a734ae1fadf",
+      "actual_reading": "Read introduction and Main Theorem, §§2.1–2.4 in full, the proof of Main Theorem reducing exponents via explicit relations and proving distinct leading monomials, and §5.4/Corollary 5.8. Rendered PDF p.16 for exact source verification.",
+      "overlap": "The matrix invariant/standard-minor reduction is already explicit in this source. Their final invariant-generator/normal-form basis theorem is for outer exponent b=3. It is a genuine completed constructive model in that special case but does not cover the required arbitrary b>3.",
+      "limits": "Did not audit every lemma of §§3–6, nor the publisher version. Standard monomial Prop.2.1 is used as an exact external established input; its earlier cited proofs were not reconstructed."
+    },
+    {
+      "source": "Melanie de Boeck, Rowena Paget and Mark Wildon, Plethysms of symmetric functions and highest weight representations",
+      "local_pdf": "/tmp/lts-next-problem-20261130/highest-weights.pdf",
+      "sha256": "58ce37ab324a293a7ba767c656fe3cb1b7c5a69d4e64fcf04e5e4efed24b6435",
+      "actual_reading": "Read abstract/introduction, Theorem 1.5, §2.5 highest-weight criteria and Proposition 2.15, §2.3 basis/straightening passages and Proposition 2.11, and the maximal-weight application passages in §7.",
+      "overlap": "Plethystic semistandard tableaux already give a full representation weight basis; their Theorem 1.5 turns it into a multiplicity count for maximal weights. It does not assert that arbitrary plethystic tableaux individually form highest-weight bases at all weights.",
+      "limits": "No full paper audit. The direct raw-monomial counterexample independently explains why the maximal-weight conclusion cannot simply be extended to all weights."
+    },
+    {
+      "source": "Claudiu Raicu, Steven V. Sam and Jerzy Weyman, On some modules supported in the Chow variety, arXiv:2108.10910v1",
+      "local_pdf": "/tmp/lts-next-problem-20261130/chow-modules.pdf",
+      "sha256": "fac21be38e9992f25c0d07a5e914b1818e1745a90485399b7283ff8d92eba6d8",
+      "actual_reading": "Read introduction, §2 constructions through the normalization theorem and Foulkes–Howe exact sequence/discussion, PDF pp.1–7, with particular attention to source/target and divided versus symmetric powers.",
+      "overlap": "The normalization/multisymmetric invariant realization is classical and explicitly laid out here. The source distinguishes the ordinary Chow coordinate ring from its normalization, so it does not claim the false identification refuted above.",
+      "limits": "Did not review the rest of the article or the original Muller–Neunhoeffer computation cited on p.7. No source defect is alleged for its correct quotient/normalization distinction."
+    },
+    {
+      "source": "Ian Xiao, Bimodule String Diagrams and the Generalized Mackey Decomposition",
+      "local_tex": "/home/lazyinspirit/Projects/mackey-bimodule-diagrams-lean/article-revision/mackey-bimodules.tex",
+      "sha256": "cf321ee9011c51423719262fffed0eaa4523db1a9333586558fc578b31a68a87",
+      "actual_reading": "Generalized Mackey theorem and parabolic double-coset/intersection passages read in the prior independent review, together with the actual ParabolicDoubleCosetRepresentatives Lean declaration. No upstream rebuild or new Lean work.",
+      "overlap": "Supplies precise orbit/intersection machinery, with the full symmetric-group block permutation tracked separately. It does not remove Specht/highest-weight multiplicity relations."
+    }
+  ],
+  "consulted_literature_error_records": [
+    {
+      "status": "confirmed typographical result-label error in inspected preprint only",
+      "source": "Kimoto–Lee arXiv:1905.01414v1",
+      "locator": "Corollary 5.8(ii), PDF p.16; corresponding last sentence following the Main Theorem on p.3",
+      "claim": "Corollary 5.8(ii) correctly defines B_sgn but then prints the symmetric invariant space and Sym^3(Sym^m C^n) on its left-hand sides, rather than the sign component and Lambda^3(Sym^m C^n). The p.3 consequence sentence repeats B_inv in its second cardinality.",
+      "evidence": "Visually verified Corollary 5.8(ii) against PDF p.16. For m=1,n>=3,D=(1,1,1), gamma_1=det(x_ij) belongs to B_sgn(1,D), so its cardinality is 1; but Sym^3(C^n) is irreducible of highest weight (3) and has no (1,1,1) constituent. Thus the printed symmetric-space equality is false. Lambda^3(C^n) has the intended constituent once.",
+      "correction": "Replace symmetric-invariant space by the sign component and Sym^3 by Lambda^3 in Cor.5.8(ii); replace second B_inv cardinality by B_sgn in the p.3 sentence.",
+      "affected": "Printed sign-case consequence labels only; the actual Main Theorem's two bases and the matrix model used in this route are distinct and consistent.",
+      "disposition": "Do not use the mislabeled sign-case corollary as a supplier. No claim about the publisher version or a general failure of the paper is made."
+    }
+  ],
+  "reproducibility": {
+    "local_symbolic_check": "/tmp/foulkes-invariant-obstructions.py",
+    "output": "/tmp/foulkes-invariant-obstructions-output.json",
+    "checks": "Exact integer symbolic differentiation of the three exhibited highest-weight vectors for a=b=4; independence by a unique f4 monomial; exact binomial dimensions 11628 and 10626 for the Chow example.",
+    "role_limit": "These are checks of explicit local constructions, not arbitrary-rank or matching algorithms for multiplicities. General proofs are supplied above."
+  },
+  "exact_unresolved_gap": {
+    "statement": "For every b,k, give an intrinsic explicitly described graded set of normal forms in (Q^U)^(S_b), or an equally explicit SAGBI/straightening presentation, such that its Q-degree-a and GL-weight-lambda elements form a basis for all a and lambda. Prove a uniform generation/spanning theorem and an independence/confluence theorem without defining the normal forms by a target multiplicity, arbitrary rank, or generic elimination output.",
+    "why_existing_bridges_do_not_close_it": [
+      "Parabolic/Mackey supplies the raw weight basis, whose nontrivial highest-weight vectors require cancellation.",
+      "Standard monomial theory supplies a tensor highest-weight basis before taking S_b-invariants. That S_b action cannot be a permutation action in general, as the standard-representation counterexample proves.",
+      "The checked Kimoto–Lee invariant-basis theorem completes the final step only for b=3.",
+      "An ordinary Chow coordinate ring discards actual components; its normalization realization re-encodes rather than solves the same invariant problem.",
+      "Finite generation and unrestricted Gröbner elimination establish computability but do not furnish the requested intrinsic useful uniform combinatorial rule."
+    ],
+    "next_mathematically_substantive_task": "Find and prove a family-wide S_b-compatible straightening/valuation theorem for balanced flag-minor invariants; any proposal must survive lambda=(ab-1,1), the two independent lambda=(ab-4,4) vectors, and the Chow parameter-reversal check."
+  },
+  "operational_limits": [
+    "No subagents spawned; no frozen article, native workflow state, or project source files edited.",
+    "No Lean translation, endpoint acceptance, proof authoring, gate operation or publication action performed.",
+    "Public primary-source PDF retrieval was read-only; no remote mutations or messages were made.",
+    "This was a bounded source investigation, not an exhaustive prior-art search or proof of nonexistence of a useful general SAGBI/straightening rule."
+  ]
+}

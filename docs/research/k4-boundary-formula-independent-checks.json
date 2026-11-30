@@ -1,0 +1,319 @@
+[
+  {
+    "nu": [
+      7,
+      3,
+      1,
+      0
+    ],
+    "lambda": [
+      4,
+      4,
+      2,
+      1
+    ],
+    "dim": 1000,
+    "channels": [
+      {
+        "mu": [
+          6,
+          3,
+          1
+        ],
+        "amplitude": "1134/5",
+        "cL": "8",
+        "weighted": "567/20"
+      },
+      {
+        "mu": [
+          7,
+          2,
+          1
+        ],
+        "amplitude": "-384/5",
+        "cL": "13",
+        "weighted": "-384/65"
+      },
+      {
+        "mu": [
+          7,
+          3,
+          0
+        ],
+        "amplitude": "-6",
+        "cL": "16",
+        "weighted": "-3/8"
+      }
+    ],
+    "unweighted": "144",
+    "weighted": "2295/104",
+    "mixed_signs": true,
+    "T": "17",
+    "beta": [
+      9,
+      4,
+      1
+    ],
+    "claimed_ratio": "255/1664",
+    "actual_ratio": "255/1664",
+    "formula_verified": true
+  },
+  {
+    "nu": [
+      8,
+      4,
+      1,
+      0
+    ],
+    "lambda": [
+      5,
+      5,
+      2,
+      1
+    ],
+    "dim": 1980,
+    "channels": [
+      {
+        "mu": [
+          7,
+          4,
+          1
+        ],
+        "amplitude": "256",
+        "cL": "9",
+        "weighted": "256/9"
+      },
+      {
+        "mu": [
+          8,
+          3,
+          1
+        ],
+        "amplitude": "-108",
+        "cL": "14",
+        "weighted": "-54/7"
+      },
+      {
+        "mu": [
+          8,
+          4,
+          0
+        ],
+        "amplitude": "-4",
+        "cL": "18",
+        "weighted": "-2/9"
+      }
+    ],
+    "unweighted": "144",
+    "weighted": "1292/63",
+    "mixed_signs": true,
+    "T": "19",
+    "beta": [
+      10,
+      5,
+      1
+    ],
+    "claimed_ratio": "323/2268",
+    "actual_ratio": "323/2268",
+    "formula_verified": true
+  },
+  {
+    "nu": [
+      9,
+      4,
+      2,
+      0
+    ],
+    "lambda": [
+      6,
+      5,
+      3,
+      1
+    ],
+    "dim": 2916,
+    "channels": [
+      {
+        "mu": [
+          8,
+          4,
+          2
+        ],
+        "amplitude": "1760/3",
+        "cL": "10",
+        "weighted": "176/3"
+      },
+      {
+        "mu": [
+          9,
+          3,
+          2
+        ],
+        "amplitude": "-200",
+        "cL": "16",
+        "weighted": "-25/2"
+      },
+      {
+        "mu": [
+          9,
+          4,
+          1
+        ],
+        "amplitude": "-80/3",
+        "cL": "19",
+        "weighted": "-80/57"
+      }
+    ],
+    "unweighted": "360",
+    "weighted": "1701/38",
+    "mixed_signs": true,
+    "T": "21",
+    "beta": [
+      11,
+      5,
+      2
+    ],
+    "claimed_ratio": "189/1520",
+    "actual_ratio": "189/1520",
+    "formula_verified": true
+  },
+  {
+    "nu": [
+      7,
+      2,
+      2,
+      0
+    ],
+    "lambda": [
+      4,
+      3,
+      3,
+      1
+    ],
+    "dim": 420,
+    "channels": [
+      {
+        "mu": [
+          6,
+          2,
+          2
+        ],
+        "amplitude": "3240/7",
+        "cL": "8",
+        "weighted": "405/7"
+      },
+      {
+        "mu": [
+          7,
+          2,
+          1
+        ],
+        "amplitude": "-720/7",
+        "cL": "15",
+        "weighted": "-48/7"
+      }
+    ],
+    "unweighted": "360",
+    "weighted": "51",
+    "mixed_signs": true,
+    "T": "17",
+    "beta": [
+      9,
+      3,
+      2
+    ],
+    "claimed_ratio": "17/120",
+    "actual_ratio": "17/120",
+    "formula_verified": true,
+    "degeneracy": "at least one absent Pieri channel from repeated adjacent prefix rows"
+  },
+  {
+    "nu": [
+      6,
+      2,
+      0,
+      0
+    ],
+    "lambda": [
+      3,
+      3,
+      1,
+      1
+    ],
+    "dim": 360,
+    "channels": [
+      {
+        "mu": [
+          5,
+          2,
+          0
+        ],
+        "amplitude": "1008/5",
+        "cL": "8",
+        "weighted": "126/5"
+      },
+      {
+        "mu": [
+          6,
+          1,
+          0
+        ],
+        "amplitude": "-288/5",
+        "cL": "13",
+        "weighted": "-288/65"
+      }
+    ],
+    "unweighted": "144",
+    "weighted": "270/13",
+    "mixed_signs": true,
+    "T": "16",
+    "beta": [
+      8,
+      3,
+      0
+    ],
+    "claimed_ratio": "15/104",
+    "actual_ratio": "15/104",
+    "formula_verified": true,
+    "degeneracy": "at least one absent Pieri channel from repeated adjacent prefix rows"
+  },
+  {
+    "nu": [
+      4,
+      0,
+      0,
+      0
+    ],
+    "lambda": [
+      1,
+      1,
+      1,
+      1
+    ],
+    "dim": 35,
+    "channels": [
+      {
+        "mu": [
+          3,
+          0,
+          0
+        ],
+        "amplitude": "144",
+        "cL": "6",
+        "weighted": "24"
+      }
+    ],
+    "unweighted": "144",
+    "weighted": "24",
+    "mixed_signs": false,
+    "T": "12",
+    "beta": [
+      6,
+      1,
+      0
+    ],
+    "claimed_ratio": "1/6",
+    "actual_ratio": "1/6",
+    "formula_verified": true,
+    "degeneracy": "at least one absent Pieri channel from repeated adjacent prefix rows"
+  }
+]

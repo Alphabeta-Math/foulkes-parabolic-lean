@@ -1,0 +1,242 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-11-30",
+  "role": "Scratch-only bounded Step2/3 candidate definitions and exact supplier applications; no accepted endpoint or new article theorem.",
+  "workspace": "/home/lazyinspirit/Projects/foulkes-parabolic-lean/formalization",
+  "source": "/home/lazyinspirit/Projects/.foulkes-cache/endpoint-probe/ExactEndpointProbe.lean",
+  "log": "/home/lazyinspirit/Projects/.foulkes-cache/endpoint-probe/ExactEndpointProbe.log",
+  "sourceSha256": "a1ca1d7039dfc2808867362bdb390ab6992f8010e29b7fe34bf0033404b934bf",
+  "logSha256": "2320a74772348fc7bd610d6cc9bb20296dee1686852e59907f51c4a973457cd0",
+  "compiler": {
+    "lean": "leanprover/lean4:v4.36.0-rc2",
+    "mathlib": "048fffa1dbcd080d3058fab41d8c188168595c22",
+    "TauCeti": "b2350004c40546f72a9ed4f47921b94b9517174e",
+    "exitCode": 0,
+    "warnings": false,
+    "errors": false,
+    "command": "bash /home/lazyinspirit/Projects/workflow-engines/tools/lean-workflow/compile-with-slot.sh /run/user/1000/leanworkflow-2accf0ced4c8a57e.compile.lock lake env lean /home/lazyinspirit/Projects/.foulkes-cache/endpoint-probe/ExactEndpointProbe.lean",
+    "upstreamRebuilt": false
+  },
+  "definitions": [
+    {
+      "name": "FoulkesEndpointProbe.lettersEquiv",
+      "type": "(a b : Nat) → Fin b × Fin a ≃ Fin(a*b)",
+      "meaning": "Reindex the imprimitive b blocks of a letters to Fin(ab), via finProdFinEquiv and multiplication commutativity."
+    },
+    {
+      "name": "FoulkesEndpointProbe.imprimitiveHom",
+      "type": "(a b : Nat) → Wreath a b →* Perm(Fin(a*b))",
+      "meaning": "Conjugate TauCeti.WreathProduct.imprimitiveToPerm through lettersEquiv."
+    },
+    {
+      "name": "FoulkesEndpointProbe.wreathSubgroup",
+      "type": "(a b : Nat) → Subgroup(Perm(Fin(a*b)))",
+      "meaning": "The actual image of the imprimitive wreath embedding."
+    },
+    {
+      "name": "FoulkesEndpointProbe.wreathSubgroupEquiv",
+      "type": "(a b : Nat) → [Nonempty(Fin a)] → Wreath a b ≃* wreathSubgroup a b",
+      "meaning": "Existing imprimitive injectivity + MonoidHom.ofInjective. No merely hypothetical wreath identification. Article a>=4 supplies Nonempty(Fin a)."
+    },
+    {
+      "name": "FoulkesEndpointProbe.foulkesInduced",
+      "type": "(a b : Nat) → FDRep Complex(Perm(Fin(a*b)))",
+      "meaning": "TauCeti.indFDRep of the one-dimensional trivial FDRep of the explicit wreathSubgroup."
+    },
+    {
+      "name": "FoulkesEndpointProbe.foulkesCosets",
+      "type": "(a b : Nat) → FDRep Complex(Perm(Fin(a*b)))",
+      "meaning": "Representation.ofMulAction Complex G (G/H), FDRep packaged using finiteness of the quotient."
+    },
+    {
+      "name": "FoulkesEndpointProbe.inducedCosetEquiv",
+      "type": "(a b : Nat) → Representation.Equiv (foulkesInduced a b).rho (foulkesCosets a b).rho",
+      "meaning": "TYPE-CHECKED composition indFDRepForgetEquiv.trans indTrivialEquiv. Thus the two supplied candidate modules really are linked, not just separately named."
+    },
+    {
+      "name": "FoulkesEndpointProbe.threeRowPartition",
+      "type": "(a b r : Nat) → (2<=r) → (r<=(a*b-2)/2) → Nat.Partition(a*b)",
+      "meaning": "Nat.Partition.ofSums of list [ab-r-2,r,2], with its required total-sum obligation discharged in the definition. Under article bounds all parts are positive and in decreasing order. A native translation reviewer still owns agreement with the English row convention."
+    },
+    {
+      "name": "FoulkesEndpointProbe.spechtMultiplicity",
+      "type": "(a b : Nat) → Nat.Partition(a*b) → Nat",
+      "meaning": "Module.finrank Complex (TauCeti.spechtModuleComplex lam → foulkesInduced a b). This is actual Specht Hom multiplicity, NOT a six-weight definition."
+    },
+    {
+      "name": "FoulkesEndpointProbe.threeRowMultiplicity",
+      "type": "(a b r : Nat) → (2<=r) → (r<=(a*b-2)/2) → Nat",
+      "meaning": "Actual Specht Hom multiplicity at the candidate partition."
+    },
+    {
+      "name": "FoulkesEndpointProbe.orderedColour",
+      "type": "(N s c : Nat) → Fin N → Fin3",
+      "meaning": "Thresholds N-s-c and N-c give ordered color fibers; the third fiber is empty when c=0."
+    },
+    {
+      "name": "FoulkesEndpointProbe.colourSubgroup",
+      "type": "(N s c : Nat) → Subgroup(Perm(Fin N))",
+      "meaning": "TauCeti.fiberSubgroup(orderedColour N s c), defined even with empty fibers."
+    },
+    {
+      "name": "FoulkesEndpointProbe.orderedYoungModule",
+      "type": "(N s c : Nat) → FDRep Complex(Perm(Fin N))",
+      "meaning": "Coset permutation module for ordered color subgroup, with no sorting and no positive-fiber assumption."
+    },
+    {
+      "name": "FoulkesEndpointProbe.orderedWeightMultiplicity",
+      "type": "(a b s c : Nat) → Nat",
+      "meaning": "finrank Hom(orderedYoungModule(ab,s,c), foulkesInduced(a,b)); independent actual representation quantity to connect to matrix orbit counts."
+    },
+    {
+      "name": "FoulkesEndpointProbe.signedWeightMultiplicity",
+      "type": "(a b : Nat) → Int → Int → Int",
+      "meaning": "Cast ordered weight Hom dimension when s,c>=0 and s+c<=ab; return0 otherwise. Provides the exact negative-exponent zero convention."
+    },
+    {
+      "name": "FoulkesEndpointProbe.exponent",
+      "type": "(N s c : Nat) → Fin3 →₀ Nat",
+      "meaning": "The vector [N-s-c,s,c] using equivFunOnFinite."
+    },
+    {
+      "name": "FoulkesEndpointProbe.sortedWeightPartition",
+      "type": "(N s c : Nat) → (s+c<=N) → Nat.Partition N",
+      "meaning": "Optional weightPartition route also type-checks including c=0, and drops zero parts. Not used in the preferred ordered-coloring bridge."
+    },
+    {
+      "name": "FoulkesEndpointProbe.cycleAverageThree",
+      "type": "(a b : Nat) → MvPolynomial(Fin3)Complex",
+      "meaning": "(ab)!^-1 times sum_pi chi_F(pi)*psumPart(cycleType pi), with F the actual induced Foulkes module."
+    },
+    {
+      "name": "FoulkesEndpointProbe.sixWeightEndpoint",
+      "type": "(a b r : Nat) → (a>=4) → (b>=4) → (r>=2) → (r<=(ab-2)/2) → Prop",
+      "meaning": "UNPROVED endpoint type m castInt = M2(r)-M2(r-1)-M1(r+1)+M1(r-1)+M0(r+1)-M0(r). No proof or logical supplier is claimed."
+    }
+  ],
+  "exactInstantiatedSupplierApplications": [
+    {
+      "name": "FoulkesEndpointProbe.actualFrobeniusAPI",
+      "supplier": "TauCeti.sum_characterPairing_smul_schurPoly (Fin3) (ClassFunction.ofFDRep(foulkesInduced a b))",
+      "conclusion": "Schur sum with character pairings equals the actual cycle average for F. Works in Fin3 for every N; do not apply the separate n<=alphabet Frobenius linear equivalence."
+    },
+    {
+      "name": "FoulkesEndpointProbe.pairingOrientationAPI",
+      "supplier": "TauCeti.ClassFunction.characterPairing_symm (ofFDRep(Specht lam)) (ofFDRep F)",
+      "conclusion": "Swaps pairing arguments to align the Specht-first Hom direction."
+    },
+    {
+      "name": "FoulkesEndpointProbe.actualMultiplicityPairingAPI",
+      "supplier": "TauCeti.ClassFunction.characterPairing_ofFDRep_eq_finrank F (Specht lam)",
+      "conclusion": "pairing(ofFDRep F, ofFDRep Specht lam) = (finrank Hom(Specht lam,F):Complex). Probe supplies Invertible(cardG:Complex) explicitly with invertibleOfNonzero."
+    },
+    {
+      "name": "FoulkesEndpointProbe.orderedPowerSumAPI",
+      "supplier": "TauCeti.coeff_psumPart_partition (sigma:=Fin3) Complex pi (exponent N s c)",
+      "conclusion": "Coefficient equals number of invariant ordered colorings with prescribed fibers. No degree, positivity, or sorted-shape premise."
+    },
+    {
+      "name": "FoulkesEndpointProbe.orderedFixedCosetsAPI",
+      "supplier": "TauCeti.card_fixedPoints_quotient_fiberSubgroup (orderedColour N s c) pi",
+      "conclusion": "Fixed cosets of the exact ordered fiber subgroup equal invariant colorings with the same fiber sizes."
+    },
+    {
+      "name": "FoulkesEndpointProbe.zeroThirdPowerSumAPI",
+      "supplier": "Same exact coefficient supplier at c=0",
+      "conclusion": "Explicit zero-third-weight instance checked; no fictitious nonempty third block."
+    },
+    {
+      "name": "FoulkesEndpointProbe.zeroThirdFixedCosetsAPI",
+      "supplier": "Same exact fiber-subgroup fixed-coset supplier at c=0",
+      "conclusion": "Explicit empty-third-fiber instance checked."
+    }
+  ],
+  "preferredBridgeProofDependencies": [
+    "Use actualFrobeniusAPI plus pairingOrientationAPI and actualMultiplicityPairingAPI to identify each Schur coefficient with the actual Specht Hom dimension.",
+    "Use cached schurPoly_mul_alternant, coeff_alternant, strictAnti_betaNumber and eq_of_betaNumber_eq to isolate the desired Schur coefficient at lambda+rho and expand six Fin3 permutations.",
+    "For each ordered weight, prove the elementary fiber-cardinality formula of orderedColour under s+c<=N. Existing orderedPowerSumAPI + orderedFixedCosetsAPI then identify its cycle-average coefficient with the ordered coset permutation character pairing.",
+    "Use TauCeti.char_ofMulAction and ClassFunction.characterPairing_ofFDRep_eq_finrank with explicit pairing symmetry where needed, or quotientHomEquivInvariants after forgetting finite dimensionality, to obtain orderedWeightMultiplicity.",
+    "Identify invariants/orbits in the actual coset Foulkes model, then use matrix column-permutation orbits to obtain the multisets of triples in the English article. This is not proved merely by the formulation probe."
+  ],
+  "emptyAndOrderedWeights": {
+    "preferredRoute": "Ordered Fin3 colorings/fiberSubgroup throughout; NO sorted-partition/conjugacy obligation is needed for the coefficient-to-character step.",
+    "zeroThird": "orderedColour N s 0 never uses2; coefficient supplier and fiber-subgroup fixed-point supplier still apply.",
+    "nativeParabolicBoundary": "Native ParabolicDoubleCosetRepresentatives requires nonempty indexed blocks. For M0 use Fin2 row family (or omit empty fibers); for M1/M2 use Fin3. Under article bounds the remaining relevant rows are positive. Do not apply native theorem to an empty third block.",
+    "optionalSortedAlternative": "weightPartition d keeps the nonzero exponent multiset and sorts when forming its Young block map. If using coeff_psumPart_eq_card_fixedPoints instead of ordered API, row reindexing/conjugacy must be proved. The preferred route eliminates that detour."
+  },
+  "axiomResults": [
+    [
+      "FoulkesEndpointProbe.actualFrobeniusAPI",
+      "propext, Classical.choice, Quot.sound"
+    ],
+    [
+      "FoulkesEndpointProbe.pairingOrientationAPI",
+      "propext, Classical.choice, Quot.sound"
+    ],
+    [
+      "FoulkesEndpointProbe.actualMultiplicityPairingAPI",
+      "propext, Classical.choice, Quot.sound"
+    ],
+    [
+      "FoulkesEndpointProbe.wreathSubgroupEquiv",
+      "propext, Classical.choice, Quot.sound"
+    ],
+    [
+      "FoulkesEndpointProbe.sortedWeightPartition",
+      "propext, Classical.choice, Quot.sound"
+    ],
+    [
+      "FoulkesEndpointProbe.inducedCosetEquiv",
+      "propext, Classical.choice, Quot.sound"
+    ],
+    [
+      "FoulkesEndpointProbe.orderedPowerSumAPI",
+      "propext, Classical.choice, Quot.sound"
+    ],
+    [
+      "FoulkesEndpointProbe.orderedFixedCosetsAPI",
+      "propext, Classical.choice, Quot.sound"
+    ],
+    [
+      "FoulkesEndpointProbe.zeroThirdPowerSumAPI",
+      "propext, Classical.choice, Quot.sound"
+    ],
+    [
+      "FoulkesEndpointProbe.zeroThirdFixedCosetsAPI",
+      "propext, Classical.choice, Quot.sound"
+    ],
+    [
+      "FoulkesEndpointProbe.foulkesInduced",
+      "propext, Classical.choice, Quot.sound"
+    ],
+    [
+      "FoulkesEndpointProbe.foulkesCosets",
+      "propext, Classical.choice, Quot.sound"
+    ],
+    [
+      "FoulkesEndpointProbe.threeRowPartition",
+      "propext, Classical.choice, Quot.sound"
+    ],
+    [
+      "FoulkesEndpointProbe.threeRowMultiplicity",
+      "propext, Classical.choice, Quot.sound"
+    ]
+  ],
+  "provenance": {
+    "imports": [
+      "TauCeti.RepresentationTheory.Symmetric.FrobeniusCharacteristic",
+      "TauCeti.RingTheory.MvPolynomial.Symmetric.Schur.Bialternant",
+      "TauCeti.RepresentationTheory.Induction.Permutation",
+      "TauCeti.RepresentationTheory.Induction.FiniteDimensional.Adjunction",
+      "TauCeti.GroupTheory.Perm.WreathProduct.Basic",
+      "Mathlib.Logic.Equiv.Fin.Basic"
+    ],
+    "selectedEnvironmentReceipt": "/home/lazyinspirit/Projects/.foulkes-cache/environment-receipt.json",
+    "sourceStatus": "Scratch candidate only. No child state, source, reviewed English, workflow transition, or remote write changed.",
+    "definitionsChecked": true,
+    "sixWeightTheoremProved": false,
+    "mainMultiplicityTheoremProved": false,
+    "fullOpenProblemSolved": false
+  },
+  "compilerOutput": "FoulkesEndpointProbe.wreathSubgroupEquiv (a b : ℕ) [Nonempty (Fin a)] : Wreath a b ≃* ↥(wreathSubgroup a b)\nFoulkesEndpointProbe.lettersEquiv (a b : ℕ) : Fin b × Fin a ≃ Fin (a * b)\nFoulkesEndpointProbe.imprimitiveHom (a b : ℕ) : Wreath a b →* Sym (a * b)\nFoulkesEndpointProbe.wreathSubgroup (a b : ℕ) : Subgroup (Sym (a * b))\nFoulkesEndpointProbe.foulkesInduced (a b : ℕ) : FDRep ℂ (Sym (a * b))\nFoulkesEndpointProbe.foulkesCosets (a b : ℕ) : FDRep ℂ (Sym (a * b))\nFoulkesEndpointProbe.threeRowPartition (a b r : ℕ) (hr : 2 ≤ r) (hbound : r ≤ (a * b - 2) / 2) : (a * b).Partition\nFoulkesEndpointProbe.threeRowMultiplicity (a b r : ℕ) (hr : 2 ≤ r) (hbound : r ≤ (a * b - 2) / 2) : ℕ\nFoulkesEndpointProbe.orderedYoungModule (N s c : ℕ) : FDRep ℂ (Sym N)\nFoulkesEndpointProbe.sortedWeightPartition (N s c : ℕ) (h : s + c ≤ N) : N.Partition\nFoulkesEndpointProbe.cycleAverageThree (a b : ℕ) : MvPolynomial (Fin 3) ℂ\nFoulkesEndpointProbe.sixWeightEndpoint (a b r : ℕ) (_ha : 4 ≤ a) (_hb : 4 ≤ b) (hr : 2 ≤ r)\n  (hbound : r ≤ (a * b - 2) / 2) : Prop\nFoulkesEndpointProbe.inducedCosetEquiv (a b : ℕ) : Representation.Equiv (foulkesInduced a b).ρ (foulkesCosets a b).ρ\nFoulkesEndpointProbe.actualFrobeniusAPI (a b : ℕ) :\n  ∑ μ,\n      (TauCeti.ClassFunction.characterPairing (TauCeti.ClassFunction.ofCharacter (TauCeti.spechtModuleℂ μ).ρ))\n          (TauCeti.ClassFunction.ofFDRep (foulkesInduced a b)) •\n        TauCeti.schurPoly (Fin 3) ℂ μ =\n    (↑(a * b).factorial)⁻¹ •\n      ∑ π, ↑(TauCeti.ClassFunction.ofFDRep (foulkesInduced a b)) π • MvPolynomial.psumPart (Fin 3) ℂ π.partition\nFoulkesEndpointProbe.pairingOrientationAPI (a b : ℕ) (lam : (a * b).Partition) :\n  (TauCeti.ClassFunction.characterPairing (TauCeti.ClassFunction.ofFDRep (TauCeti.spechtModuleℂ lam)))\n      (TauCeti.ClassFunction.ofFDRep (foulkesInduced a b)) =\n    (TauCeti.ClassFunction.characterPairing (TauCeti.ClassFunction.ofFDRep (foulkesInduced a b)))\n      (TauCeti.ClassFunction.ofFDRep (TauCeti.spechtModuleℂ lam))\nFoulkesEndpointProbe.actualMultiplicityPairingAPI (a b : ℕ) (lam : (a * b).Partition) :\n  (TauCeti.ClassFunction.characterPairing (TauCeti.ClassFunction.ofFDRep (foulkesInduced a b)))\n      (TauCeti.ClassFunction.ofFDRep (TauCeti.spechtModuleℂ lam)) =\n    ↑(Module.finrank ℂ (TauCeti.spechtModuleℂ lam ⟶ foulkesInduced a b))\n'FoulkesEndpointProbe.actualFrobeniusAPI' depends on axioms: [propext, Classical.choice, Quot.sound]\n'FoulkesEndpointProbe.pairingOrientationAPI' depends on axioms: [propext, Classical.choice, Quot.sound]\n'FoulkesEndpointProbe.actualMultiplicityPairingAPI' depends on axioms: [propext, Classical.choice, Quot.sound]\n'FoulkesEndpointProbe.wreathSubgroupEquiv' depends on axioms: [propext, Classical.choice, Quot.sound]\n'FoulkesEndpointProbe.sortedWeightPartition' depends on axioms: [propext, Classical.choice, Quot.sound]\nFoulkesEndpointProbe.orderedPowerSumAPI (N s c : ℕ) (π : Sym N) :\n  (MvPolynomial.psumPart (Fin 3) ℂ (Equiv.Perm.partition π)).coeff (exponent N s c) =\n    ↑{f | f ∘ ⇑π = f ∧ ∀ (i : Fin 3), {a | f a = i}.card = (exponent N s c) i}.card\nFoulkesEndpointProbe.orderedFixedCosetsAPI (N s c : ℕ) (π : Sym N) :\n  Nat.card { q // π • q = q } =\n    {c_1 | c_1 ∘ ⇑π = c_1 ∧ ∀ (i : Fin 3), {a | c_1 a = i}.card = {a | orderedColour N s c a = i}.card}.card\nFoulkesEndpointProbe.zeroThirdPowerSumAPI (N s : ℕ) (π : Sym N) :\n  (MvPolynomial.psumPart (Fin 3) ℂ (Equiv.Perm.partition π)).coeff (exponent N s 0) =\n    ↑{f | f ∘ ⇑π = f ∧ ∀ (i : Fin 3), {a | f a = i}.card = (exponent N s 0) i}.card\nFoulkesEndpointProbe.zeroThirdFixedCosetsAPI (N s : ℕ) (π : Sym N) :\n  Nat.card { q // π • q = q } =\n    {c | c ∘ ⇑π = c ∧ ∀ (i : Fin 3), {a | c a = i}.card = {a | orderedColour N s 0 a = i}.card}.card\n'FoulkesEndpointProbe.inducedCosetEquiv' depends on axioms: [propext, Classical.choice, Quot.sound]\n'FoulkesEndpointProbe.orderedPowerSumAPI' depends on axioms: [propext, Classical.choice, Quot.sound]\n'FoulkesEndpointProbe.orderedFixedCosetsAPI' depends on axioms: [propext, Classical.choice, Quot.sound]\n'FoulkesEndpointProbe.zeroThirdPowerSumAPI' depends on axioms: [propext, Classical.choice, Quot.sound]\n'FoulkesEndpointProbe.zeroThirdFixedCosetsAPI' depends on axioms: [propext, Classical.choice, Quot.sound]\n'FoulkesEndpointProbe.foulkesInduced' depends on axioms: [propext, Classical.choice, Quot.sound]\n'FoulkesEndpointProbe.foulkesCosets' depends on axioms: [propext, Classical.choice, Quot.sound]\n'FoulkesEndpointProbe.threeRowPartition' depends on axioms: [propext, Classical.choice, Quot.sound]\n'FoulkesEndpointProbe.threeRowMultiplicity' depends on axioms: [propext, Classical.choice, Quot.sound]\nTauCeti.indFDRepForgetEquiv.{u, v} {k : Type u} {G : Type v} [Field k] [Group G] {S : Subgroup G} [S.FiniteIndex]\n  (A : FDRep k ↥S) :\n  ((forget₂ (FDRep k G) (Rep.{u, u, v} k G)).obj (TauCeti.indFDRep A)).ρ.Equiv\n    (Rep.ind S.subtype ((forget₂ (FDRep k ↥S) (Rep.{u, u, v} k ↥S)).obj A)).ρ\nTauCeti.indTrivialEquiv.{u, v} (k : Type u) [CommRing k] {G : Type v} [Group G] (H : Subgroup G) :\n  (Representation.ind H.subtype (Representation.trivial k (↥H) k)).Equiv (Representation.ofMulAction k G (G ⧸ H))\nTauCeti.coeff_psumPart_partition.{u_1, u_2, u_3} {σ : Type u_1} (R : Type u_2) [CommSemiring R] {α : Type u_3}\n  [Fintype α] [DecidableEq α] [Fintype σ] (π : Equiv.Perm α) (d : σ →₀ ℕ) :\n  (MvPolynomial.psumPart σ R π.partition).coeff d = ↑{f | f ∘ ⇑π = f ∧ ∀ (i : σ), {a | f a = i}.card = d i}.card\nTauCeti.card_fixedPoints_quotient_fiberSubgroup.{u_1, u_2} {α : Type u_1} {ι : Type u_2} [Fintype α] [Fintype ι]\n  (f : α → ι) (π : Equiv.Perm α) :\n  Nat.card { q // π • q = q } = {c | c ∘ ⇑π = c ∧ ∀ (i : ι), {a | c a = i}.card = {a | f a = i}.card}.card\nTauCeti.quotientFiberSubgroupEquiv.{u_1, u_2} {α : Type u_1} {ι : Type u_2} [Fintype α] (f : α → ι) :\n  Equiv.Perm α ⧸ TauCeti.fiberSubgroup f ≃ { c // ∀ (i : ι), {a | c a = i}.card = {a | f a = i}.card }\nTauCeti.fiberSubgroupMulEquivPiPerm.{u_1, u_2} {α : Type u_1} {ι : Type u_2} (f : α → ι) :\n  ↥(TauCeti.fiberSubgroup f) ≃* ((i : ι) → Equiv.Perm { a // f a = i })\nTauCeti.fiberSubgroup_comp_of_injective.{u_1, u_2, u_3} {α : Type u_1} {ι : Type u_2} {κ : Type u_3} {g : ι → κ}\n  (hg : Function.Injective g) (f : α → ι) : TauCeti.fiberSubgroup (g ∘ f) = TauCeti.fiberSubgroup f\nTauCeti.fiberSubgroup_map_conj.{u_1, u_2, u_3} {α : Type u_1} {ι : Type u_2} {κ : Type u_3} {f : α → ι} {g : α → κ}\n  (e : Equiv.Perm α) (h : ∀ (a b : α), f a = f b ↔ g (e a) = g (e b)) :\n  Subgroup.map (MulEquiv.toMonoidHom (MulAut.conj e)) (TauCeti.fiberSubgroup f) = TauCeti.fiberSubgroup g\nTauCeti.sum_characterPairing_smul_schurPoly.{u_1} {n : ℕ} (σ : Type u_1) [Fintype σ]\n  (f : ↥(TauCeti.ClassFunction ℂ (Equiv.Perm (Fin n)))) :\n  ∑ μ,\n      (TauCeti.ClassFunction.characterPairing (TauCeti.ClassFunction.ofCharacter (TauCeti.spechtModuleℂ μ).ρ)) f •\n        TauCeti.schurPoly σ ℂ μ =\n    (↑n.factorial)⁻¹ • ∑ π, ↑f π • MvPolynomial.psumPart σ ℂ π.partition\nTauCeti.ClassFunction.characterPairing_ofFDRep_eq_finrank.{u, v} {k : Type u} {G : Type v} [Group G] [Fintype G]\n  [Field k] [Invertible ↑(Nat.card G)] (V W : FDRep k G) :\n  (TauCeti.ClassFunction.characterPairing (TauCeti.ClassFunction.ofFDRep V)) (TauCeti.ClassFunction.ofFDRep W) =\n    ↑(Module.finrank k (W ⟶ V))\nFDRep.indResFDRepHomEquiv.{u, v} {k : Type u} {G : Type v} [Field k] [Group G] {S : Subgroup G} [S.FiniteIndex]\n  (A : FDRep k ↥S) (B : FDRep k G) : (TauCeti.indFDRep A ⟶ B) ≃ₗ[k] A ⟶ S.resFDRep B\nFDRep.resIndFDRepHomEquiv.{u, v} {k : Type u} {G : Type v} [Field k] [Group G] {S : Subgroup G} [S.FiniteIndex]\n  (A : FDRep k ↥S) (B : FDRep k G) : (S.resFDRep B ⟶ A) ≃ₗ[k] B ⟶ TauCeti.indFDRep A\nTauCeti.quotientHomEquivInvariants.{u} (k : Type u) [CommRing k] {G : Type u} [Group G] (H : Subgroup G)\n  (Y : Rep.{u, u, u} k G) : (Rep.ofMulAction k G (G ⧸ H) ⟶ Y) ≃ₗ[k] ↥(Rep.res H.subtype Y).ρ.invariants\nTauCeti.weightPartition_parts.{u_1} {σ : Type u_1} [DecidableEq σ] {n : ℕ} (d : σ →₀ ℕ) (h : Finsupp.degree d = n) :\n  (TauCeti.weightPartition d h).parts = Multiset.map (⇑d) d.support.val\n"
+}

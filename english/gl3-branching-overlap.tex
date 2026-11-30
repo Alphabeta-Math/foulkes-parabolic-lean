@@ -1,0 +1,169 @@
+\documentclass[11pt]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amssymb,amsthm,hyperref}
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newcommand{\C}{\mathbb C}
+\newcommand{\fall}[2]{(#1)_{\underline{#2}}}
+\title{A nonvanishing calculation for two $\mathrm{GL}_3$ branching lines}
+\author{Ian Xiao}
+\date{Research note, \today}
+\begin{document}
+\maketitle
+\begin{abstract}
+We prove an explicit positive pairing between two branching highest-weight
+lines in an irreducible polynomial representation of $\mathrm{GL}_3$.
+A harmonic projection has only one term contributing to this pairing.
+The calculation closes a local nonvanishing step in an investigation of the
+general Foulkes-module decomposition problem described by Heged\"us and
+Madireddi; it does not solve that problem. Xiao's parabolic and Mackey
+machinery supplies the weight-orbit reduction in that investigation.
+The present local calculation uses classical Cartan-component and Fischer
+projection methods. No novelty or completed Lean formalization is claimed.
+\end{abstract}
+\paragraph{AI disclosure.}
+Codex was used for ideation, proof development and review, drafting,
+and planning Lean formalization. The Foulkes
+application uses machinery developed by me in \emph{Bimodule String Diagrams
+and the Generalized Mackey Decomposition}~\cite{Xiao}.
+I take full responsibility for correctness.
+
+Let $V=\C^3$ with orthonormal basis indexed by $0,1,2$.
+Write $x_i$ for the standard generators and $y_{ij}$, $i<j$, for the
+generators of $\Lambda^2 V$. On
+\[
+ M_{p,q}=\operatorname{Sym}^p V\otimes
+                 \operatorname{Sym}^q(\Lambda^2 V)
+\]
+use the Fischer Hermitian form: distinct monomials are orthogonal, and
+the squared norm of a monomial is the product of its exponent factorials.
+Matrix units act by derivations on the standard and exterior generators;
+then $E_{ij}^*=E_{ji}$.
+Set
+\[
+ R=x_0y_{12}-x_1y_{02}+x_2y_{01},\qquad
+ \Delta=\partial_{x_0}\partial_{y_{12}}
+       -\partial_{x_1}\partial_{y_{02}}
+       +\partial_{x_2}\partial_{y_{01}}.
+\]
+Multiplication by $R$ has adjoint $\Delta$. Although $R$ transforms by
+the determinant character, the operators $R^j\Delta^j$ are
+$\mathrm{GL}_3$-equivariant endomorphisms of $M_{p,q}$.
+
+\begin{lemma}\label{projection}
+The orthogonal projection onto $H_{p,q}=\ker\Delta\subseteq M_{p,q}$ is
+\[
+ P_{p,q}=\sum_{j=0}^{\min(p,q)}
+ \frac{(-1)^j}{j!\fall{p+q+1}{j}} R^j\Delta^j.
+\]
+Moreover $H_{p,q}\cong S_{(p+q,q,0)}V$.
+\end{lemma}
+\begin{proof}
+The commutator is $[\Delta,R]=\mathcal E_x+\mathcal E_y+3$.
+If $f\in M_{p,q}$, this gives
+\[
+ \Delta(R^j\Delta^j f)
+ =R^j\Delta^{j+1}f+j(p+q+2-j)R^{j-1}\Delta^j f.
+\]
+Successive coefficients in the displayed sum cancel, so $\Delta P_{p,q}=0$.
+The projection fixes $\ker\Delta$, and is self-adjoint because each
+$R^j\Delta^j$ is self-adjoint. It is therefore the orthogonal projection.
+
+For $p,q>0$, injectivity of multiplication by $R$ implies surjectivity
+of its adjoint $\Delta$. Consequently
+\[
+ \dim H_{p,q}
+ =\binom{p+2}{2}\binom{q+2}{2}
+   -\binom{p+1}{2}\binom{q+1}{2}
+ =\frac{(p+1)(q+1)(p+q+2)}2.
+\]
+The same formula holds when $p=0$ or $q=0$, directly.
+The vector $x_0^p y_{01}^q$ is a highest-weight vector in the kernel,
+of weight $(p+q,q,0)$. Complete reducibility and the Weyl dimension
+formula show that its irreducible summand has exactly this dimension.
+Thus it is the entire kernel.
+\end{proof}
+
+\begin{theorem}\label{overlap}
+Let $\gamma_0\ge\gamma_1\ge d\ge0$ be integers, and suppose
+\[
+ \gamma_1\le B,D\le\gamma_0,\qquad d\le C\le\gamma_1.
+\]
+Put
+\[
+ A=\gamma_0+\gamma_1+d-B-C,\qquad h=A-D\ge0,
+ \quad p=\gamma_0-\gamma_1,\quad q=\gamma_1-d,
+\]
+and $u=\gamma_0-B$, $v=\gamma_1-C$, $s=C-d$.
+In $H_{p,q}\otimes\det^d\cong S_{(\gamma_0,\gamma_1,d)}V$ define
+\begin{align*}
+ w_0&=P_{p,q}\bigl(x_0^u x_1^{p-u}y_{01}^v y_{12}^s\bigr)\otimes1,\\
+ w_1&=P_{p,q}\bigl(x_0^{D-\gamma_1}x_1^{\gamma_0-D}
+                              y_{01}^v y_{02}^s\bigr)\otimes1.
+\end{align*}
+Take the determinant factor to have norm one. The vectors are nonzero;
+$w_0$ has weight $(A,B,C)$ and is highest for the Levi on rows $1,2$,
+while $w_1$ has weight $(D,\gamma_0+\gamma_1+d-D-C,C)$ and is highest
+for the Levi on rows $0,2$. For $F=E_{10}$,
+\[
+ \boxed{\displaystyle
+ \langle w_1,F^h w_0\rangle
+ =\frac{(\gamma_0-B)!(\gamma_0-D)!(\gamma_1-C)!(C-d)!
+                    (\gamma_0-C+1)!}{(\gamma_0-d+1)!}>0.}
+\]
+In particular the corresponding two branching lines have nonzero
+root-power overlap.
+\end{theorem}
+\begin{proof}
+All monomial exponents are nonnegative by the hypotheses. Let $m_0,m_1$
+be the two unprojected monomials. Their weights and the equations
+$E_{12}m_0=E_{02}m_1=0$ follow by direct differentiation.
+The projection is equivariant, so these properties pass to $w_0,w_1$.
+The usual multiplicity-free branching rule identifies each nonzero vector
+with the indicated Levi highest-weight line~\cite[Theorem~2.1]{Molev}.
+
+On $m_0$, $F$ acts only by replacing $x_0$ with $x_1$; hence
+\[
+ F^h m_0=\fall{u}{h}
+ x_0^{u-h}x_1^{p-u+h}y_{01}^v y_{12}^s.
+\]
+Since $P=P_{p,q}$ is self-adjoint and equivariant,
+$\langle w_1,F^h w_0\rangle=\langle m_1,PF^h m_0\rangle$.
+In the projector term $R^j\Delta^j$, the derivatives can only remove
+$x_0y_{12}$ pairs. To remove all $y_{12}$ and produce $y_{02}^s$
+requires exactly $j=s$. In that term $R^s$ must contribute
+$(-x_1y_{02})^s$. Its sign cancels the projector sign.
+Thus the coefficient of $m_1$ is
+\[
+ \frac{\fall{u}{h}\fall{u-h}{s}s!}
+                         {s!\fall{p+q+1}{s}}
+ =\frac{(\gamma_0-B)!(\gamma_0-C+1)!}
+        {(D-\gamma_1)!(\gamma_0-d+1)!}.
+\]
+Here $u-h-s=D-\gamma_1\ge0$, so the coefficient is strictly positive.
+Multiplication by
+\[
+ \|m_1\|^2=(D-\gamma_1)!(\gamma_0-D)!(\gamma_1-C)!(C-d)!
+\]
+gives the asserted formula. Positivity also proves $w_0,w_1\ne0$.
+\end{proof}
+
+\paragraph{Scope of the application.}
+The general Foulkes-module problem remains open~\cite{HM}.
+In the current four-row cancellation calculation, a minimal last-row
+branching case reduces to Theorem~\ref{overlap} with $h=3$ and a strictly
+positive scalar factor. General last-row layers, compatibility of the
+higher cancellation paths, and a uniform positive counting rule remain
+unproved here. This note has no completed Lean proof.
+
+\begin{thebibliography}{9}
+\bibitem{HM} P. Heged\"us and S. P. Madireddi,
+\emph{Some Properties of the Generalized Foulkes Module},
+\href{https://arxiv.org/abs/2110.01055v2}{arXiv:2110.01055v2}.
+\bibitem{Xiao} I. Xiao,
+\emph{Bimodule String Diagrams and the Generalized Mackey Decomposition},
+\href{https://github.com/Alphabeta-Math/mackey-bimodule-diagrams-lean}{paper and Lean sources}.
+\bibitem{Molev} A. Molev, \emph{Gelfand--Tsetlin bases for classical Lie algebras},
+\href{https://arxiv.org/abs/math/0211289}{arXiv:math/0211289}, Theorem~2.1.
+\end{thebibliography}
+\end{document}

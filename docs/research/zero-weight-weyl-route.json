@@ -1,0 +1,85 @@
+{
+  "route": "Balanced GL_b weight spaces, canonical SL_b Weyl actions, small representations, Springer correspondence and Kostka data",
+  "full_target": "Uniform useful positive combinatorial m_lambda(a,b) for every a,b>3 and every lambda partitioning ab.",
+  "verdict": "precise obstruction; full target remains unresolved",
+  "complete_english_solution": false,
+  "formalization_performed": false,
+  "correct_bridges": [
+    {
+      "statement": "With permutation matrices P_sigma in GL_b, m_lambda(a,b)=dim(S_lambda(C^b)_(a^b))^(S_b), with zero when length(lambda)>b.",
+      "proof": "Cauchy decomposes the polynomial algebra on k-by-b matrices as direct sum_lambda S_lambda(C^k) tensor S_lambda(C^b), equivariantly for the row and column groups. Its balanced column-degree component (a^b) is (Sym^a C^k)^(tensor b). The column-permutation S_b acts only on the second factor. Taking S_b-invariants gives Sym^b(Sym^a C^k), and comparing irreducible row-group factors gives the displayed formula. Length> b terms are absent from Cauchy, and taking k large handles every target shape without restricting scope.",
+      "primary_input": "Kimoto–Lee arXiv:1905.01414v1 §§2.1–2.4, in particular the GL_n/GL_k matrix model, equation (2.2), and Proposition 2.1/Corollary 2.2; read in preceding investigation. This is the standard equivariant Cauchy bridge, not an extra plethysm rule."
+    },
+    {
+      "statement": "Let mu=lambda-(a^b) and V_mu=det^(-a) tensor S_lambda(C^b). Then V_mu has trivial central character and its balanced weight space is the zero SL_b-weight space. For the canonical W=S_b action, m_lambda(a,b)=dim Hom_W(sgn^a,(V_mu)_0).",
+      "proof": "Subtracting (a,...,a) makes the central weight zero. On a permutation matrix P_sigma the determinant twist multiplies by det(P_sigma)^(-a)=sgn(sigma)^a. Because the center acts trivially on V_mu, its action of GL_b factors through PGL_b, and the normalizer quotient action on zero weight equals the canonical SL_b Weyl action. Therefore the original permutation-matrix action is sgn^a times the canonical action. The invariant multiplicity is the indicated sign^a-isotypic multiplicity.",
+      "convention_check": "At a=5,b=4,lambda=(20), the original balanced weight vector is x_1^5 x_2^5 x_3^5 x_4^5 and is fixed by permutation matrices. Its canonical Weyl action after det^(-5) is sign. Thus original m=1 whereas canonical zero-space W-invariants are zero. Root explicitly adopted this corrected convention; this was an internal research-convention correction, not a published source defect."
+    },
+    {
+      "statement": "V_mu is small in type A_(b-1) exactly when mu_1<=1 OR mu_b>=-1; equivalently lambda_1<=a+1 OR lambda_b>=a-1, up to padding lambda with zeros to length b.",
+      "proof": "The dominant representative of twice a root is (2,0,...,0,-2). A root-lattice dominant type-A highest weight contains twice a root precisely when it dominates this vector, equivalently all proper prefix sums are at least 2. Dominant zero-sum mu has a concave prefix-sum sequence. If mu_1>=2 and -mu_b>=2, all intermediate proper prefix sums are at least 2 by concavity. Conversely if mu_1<=1 or mu_b>=-1 the first or last proper prefix sum is <=1, excluding dominance. Thus the complement is exactly the displayed small region. Reeder's inspected introduction independently identifies all type-A small modules, up to contragredient, with partitions of b after shifting by (1^b), agreeing with the criterion.",
+      "primary_input": "Reeder 1998 Small modules, nilpotent orbits and motives of reductive groups, PDF p.1 introduction; Achar–Henderson–Juteau–Riche arXiv:1304.2642 §5.2 definition of smallness and Example 5.9."
+    }
+  ],
+  "small_region_result": {
+    "statement": "If mu_b>=-1, put tau=mu+(1^b), a partition of b. Then (V_mu)_0 is the Specht representation S^(tau transpose) for the canonical Weyl action. If instead mu_1<=1, apply the same statement to mu dual=(-mu_b,...,-mu_1); its zero Weyl representation is the dual, which in type A has the same Specht label. Hence small-region target multiplicities are 0 or 1, with the sign^a convention above.",
+    "elementary_bridge_proof": "For mu_b>=-1, V_mu=det^(-1) tensor S_tau(C^b). The weight-(1^b) space in S_tau is the ordinary Specht S^tau under permutation matrices by Schur–Weyl duality. The det^(-1) twist tensors it with sign, giving S^(tau transpose). Duality commutes with taking zero-weight spaces and their normalizer action.",
+    "explicit_cases": "Within the small region, if a is even only lambda=(a^b) has multiplicity 1. If a is odd, multiplicity 1 occurs at lambda=(a+b-1,(a-1)^(b-1)), and also at its determinant-centered dual lambda=((a+1)^(b-1),a-b+1) when the last part is nonnegative. All other small-region shapes have multiplicity zero. This is a partial family, not a weakening or resolution of the full target.",
+    "scope_boundary": "For every a,b>3 the top target shape lambda=(ab) has mu_1=a(b-1)>=12 and mu_b=-a<=-4, so it is NON-small. Thus small-representation results miss even the easiest nonzero constituent of every target module."
+  },
+  "primary_Springer_theorems_checked": [
+    {
+      "source": "Achar, Henderson, Juteau and Riche, Weyl group actions on the Springer sheaf, arXiv:1304.2642",
+      "local_pdf": "/tmp/foulkes-zero-springer-small.pdf",
+      "sha256": "e38e3726e2290d1f14a414719ed7272631ed4484f7750da0e70cdde53ef2ecf8",
+      "locator": "§5.2, equation (5.6), Proposition 5.6, Corollary 5.7 and Example 5.9, PDF pp.17–18; introduction Theorem 1.1 for the sign convention",
+      "exact_hypotheses": "Their zero-space formula assumes a simple simply connected geometric group G, the dual adjoint representation group, and a SMALL dominant coweight. Small means the convex hull of W lambda contains no twice-coroot. The two Springer actions differ by sign; equation (5.6) explicitly accounts for their convention.",
+      "actual_result": "For small coweights, the zero-weight space is computed by the Springer functor applied to the finite pushforward from the specified affine-Grassmannian open set. Proposition 5.6 gives one orbit with an isomorphism, or two orbits with a nontrivial double cover. Corollary 5.7 gives one simple or up to two nonisomorphic simples. In type A Example 5.9 is always the one-orbit case and gives the transpose-partition Specht label in characteristic zero.",
+      "reading_limit": "Read these exact passages and their proofs, not all earlier sheaf-theoretic construction proofs. No assertion that the finite-map theorem holds on all non-small strata was found or imported."
+    },
+    {
+      "source": "Mark Reeder, Small modules, nilpotent orbits and motives of reductive groups, August 1998",
+      "local_pdf": "/tmp/foulkes-zero-reeder-small.pdf",
+      "sha256": "fbb94418f072898b7a7e7f8ac66352715ee699e32ad5372eeaaec2488131a5fe",
+      "locator": "Rendered PDF pp.1–2, introduction and Main Theorem",
+      "exact_hypotheses": "Finite-dimensional SMALL modules, meaning twice a root is not a weight; the stated Main Theorem assumes G adjoint of type ADE and V irreducible small.",
+      "actual_result": "The introduction describes zero spaces of small modules via top nonvanishing Springer-fiber cohomology, and the Main Theorem relates the small module to regular functions on its subdual nilpotent orbit with a specified multiplicity-one statement. Neither claim covers arbitrary dominant mu.",
+      "reading_limit": "The PDF's text encoding is unreadable; read actual rendered images of pp.1–2. Did not reconstruct the subsequent proof, nor use the orbit-function Main Theorem as a logical supplier for a full formula."
+    },
+    {
+      "source": "Mark Reeder, Weyl group characters afforded by zero weight spaces, arXiv:1910.02463v3",
+      "local_pdf": "/tmp/foulkes-zero-reeder-characters.pdf",
+      "sha256": "3a28bf7f10c7bc1febdff03e111e5ca288af93fda1034fcd4f232b9fc02c60ec",
+      "locator": "Introduction, especially §1.3 Theorem 1.4/formula (3), and §1.5 earlier work; also the SU4 examples around PDF pp.29–30",
+      "actual_result": "This source supplies an arbitrary-highest-weight character formula for the canonical W action, but it uses an alternating sum with Weyl signs and weighted partition functions, possibly root-of-unity factors. It is a general computational character formula, not a positive invariant-basis theorem. Averaging it against sign^a recovers a signed formula, outside the requested constructive route.",
+      "reading_limit": "Read the displayed general formula and definitions and relevant scope passages, not all 40 pages or all derivations. No mathematical error alleged in those read claims."
+    }
+  ],
+  "Broer_boundary": {
+    "reported_theorem": "Generalized Chevalley restriction Hom_G(V,S(g)) -> Hom_W(V_0,S(h)) is an isomorphism in the small-representation setting (indeed secondary sources state an iff-small criterion).",
+    "original_source": "Abraham Broer, The sum of generalized exponents and Chevalley's restriction theorem for modules of covariants, Indag. Math. 6 (1995), 385–396, DOI 10.1016/0019-3577(96)81754-X.",
+    "primary_reading_limit": "Located bibliographic and later-paper statements but did not obtain/read Broer's original full text in this bounded task. Therefore its precise iff statement is NOT used as a verified primary supplier. The already-read primary Springer smallness boundary and the direct counterexample below suffice to exclude an unrestricted extension.",
+    "complete_counterexample_to_unrestricted_extension": {
+      "parameters": "a=b=4,lambda=(16),mu=(12,-4,-4,-4),V=det^(-4) tensor Sym^16(C^4)",
+      "proof": [
+        "1. Its zero weight is spanned by x_1^4 x_2^4 x_3^4 x_4^4. Permutation matrices fix this vector, and det^(-4) is also trivial on them. Thus V_0 is the trivial S_4 representation.",
+        "2. Therefore the degree-zero part of Hom_W(V_0,S(h)) is Hom_W(1,C), of dimension one.",
+        "3. V is a nontrivial irreducible SL_4 representation, so Hom_G(V,S^0(g))=Hom_G(V,C)=0.",
+        "4. Hence the proposed restriction map cannot be a graded isomorphism for this target parameter. In particular the fake-degree polynomial of V_0 is 1, whereas the generalized-exponent/harmonic multiplicity polynomial of V has zero constant term. An unrestricted identification of these polynomials is false.",
+        "5. The same degree-zero contradiction works for every even a>3 and every b>3 at lambda=(ab)."
+      ],
+      "attribution": "Counterexample to a proposed extension, not a defect in Broer's small-representation theorem."
+    }
+  },
+  "Kostka_and_filtration_obstruction": {
+    "verified_information": "The ordinary Kostka number K_(lambda,(a^b)) is the dimension of the balanced space before taking S_b-invariants. Its positive tableau basis is exact, but the Weyl representation structure is additional data. Scalar Kostka–Foulkes/q-weight-multiplicity information does not acquire a W-stable grading by assertion.",
+    "concrete_balanced_example": "For a=b=4,lambda=(12,4), exactly 15 semistandard tableaux have content (4,4,4,4); direct enumeration is retained at /tmp/foulkes-zero-ssyt-check.json. Every irreducible S_4 representation has dimension 1,2 or 3 (hook-length dimensions of its five partitions). Thus this zero-weight Weyl representation is not the top Springer representation of a SINGLE type-A nilpotent orbit, which would be an irreducible Specht. Assigning a single Springer label outside the small region cannot work.",
+    "other_example": "At lambda=(ab-1,1), the balanced zero-space with literal permutation-matrix action is the (b-1)-dimensional standard S_b representation, with zero invariants. Thus simply counting its Kostka tableaux gives b-1 instead of the actual multiplicity zero. After the determinant twist its canonical action is sign^a times that standard module, and the sign^a-isotypic multiplicity remains zero.",
+    "non_small_Specht_filtration_limit": "Over C every W-module is semisimple, so an abstract Specht filtration always exists. A decomposition V_0=direct sum_tau S^tau tensor M_(mu,tau) would make the target dim M_(mu,(b)) for even a and dim M_(mu,(1^b)) for odd a. Merely naming the unknown M spaces as IC multiplicity spaces does not compute them. A new geometric construction must prove its pushforward/filtration really realizes V_0 with the correct normalizer action and provide an intrinsic positive rule for these multiplicity spaces; no such uniform non-small theorem was established here.",
+    "no_overclaim": "This does not rule out a future generalized Springer, affine-Grassmannian or IC-filtration solution. It rules out dropping smallness, confusing scalar weight polynomials with W-characters, or treating unknown IC coefficients as already-computed positive counts."
+  },
+  "exact_unresolved_gap": "Construct for every dominant root-lattice mu=lambda-(a^b) a W-equivariant intrinsic basis or filtration of V_mu,0 whose trivial/sign^a multiplicity spaces have explicit combinatorial bases. The checked small-representation Springer theorem supplies this only when lambda_b>=a-1 or lambda_1<=a+1. The arbitrary-highest-weight primary formula is signed and does not solve the positive-basis problem.",
+  "source_defect_records": [],
+  "source_defect_note": "No confirmed mathematical defect found in the primary passages used here. The determinant/sign correction concerns an internal research convention and is not attributed to published literature. Broer's unread original is not assessed.",
+  "operational_limits": "No subagents, formalization, publication, workflow state changes, or frozen-file edits. New source downloads and this report are under /tmp. This is a bounded investigation and supplies no full-target solution or novelty claim."
+}

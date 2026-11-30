@@ -1,0 +1,9 @@
+{
+  "status": "resolved convention difference; no mathematical defect",
+  "orbitBasis": "e_rho",
+  "diagramBasis": "T_rho=sum_(sigma coarser than rho)e_sigma",
+  "depthFiveIdentityOrbit": "e_discrete=4 e_(5)-2 sum_(type3,2)e_pi",
+  "depthFiveIdentityDiagram": "e_discrete=24 T_(5)-2 sum_(type3,2)T_pi",
+  "check": "Each of ten type(3,2) diagram elements equals e_pi+e_(5), so 24\u22122*10=4. The two identities are identical.",
+  "proofRole": "The first unstable-layer quotient is unaffected. No source error is alleged."
+}

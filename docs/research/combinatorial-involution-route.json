@@ -1,0 +1,562 @@
+{
+  "task": "Independent combinatorial involution/LGV/growth-diagram and Hall-cut route for full Foulkes Specht multiplicities",
+  "target": "For arbitrary integers a,b>3 and every partition lambda of ab, give explicit finite positive objects counting multiplicity in F_b^a; no generic matching, rank, or survivor-by-linear-algebra rebranding.",
+  "status": "Full target unresolved. Proved: ordered-lift equivariance obstruction, several explicit failed local/potential rules, a restricted arbitrary-rank Hall certificate, elementary maximal-deficiency cut facts, and exact depth-five Specht normal forms. Full unit-graph Hall and positive survivors remain unproved.",
+  "scope_compliance": {
+    "repo_inputs_read_only": true,
+    "native_or_Lean_changes": false,
+    "frozen_English_changes": false,
+    "agents_spawned": false,
+    "novelty_claim": false,
+    "Lean_acceptance_claim": false
+  },
+  "signed_objects": {
+    "conventions": "Rows indexed 0,...,k-1. A vertex is (p,M), p a permutation, M a multiset of b vectors alpha in Z_nonnegative^k with |alpha|=a, row sums w_i=lambda_i+p_i-i, and sign sign(p). Ordered lift replaces M by a b-tuple. S_b acts only by column permutation.",
+    "unit_edge": "Swap consecutive VALUES s+1 and s of p at rows i,j. From high-value row i to low-value row j, change one column alpha to alpha-e_i+e_j, provided alpha_i>0. Its row sums then match the swapped permutation. Distinct choices yielding the same multiset define one graph neighbor."
+  },
+  "proved_obstructions": [
+    {
+      "name": "No equivariant positive-survivor cancellation on the ordered-column lift",
+      "statement": "There is no S_b-equivariant injection from all negative ordered vertices to positive ordered vertices, even allowing arbitrary edges or paths, uniformly for the stated parameter range. Consequently there is no S_b-equivariant sign-reversing involution on that lift with only positive fixed points.",
+      "proof": [
+        "An equivariant image of a vertex fixed by all of S_b must itself be S_b-fixed.",
+        "For lambda=(ab-1,1), k=2, the odd permutation (1,0) has weight (ab,0) and the unique ordered object consists of b identical columns (a,0). It is S_b-fixed.",
+        "Every positive object has identity permutation, row sums (ab-1,1), exactly one column (a-1,1) and the other b-1 columns (a,0). None is S_b-fixed for b>1. Hence the odd fixed object has no possible equivariant image."
+      ],
+      "full_four_row_example": {
+        "a": 5,
+        "b": 4,
+        "lambda": [
+          7,
+          5,
+          4,
+          4
+        ],
+        "fixed_signed_vertices": [
+          {
+            "p": [
+              1,
+              0,
+              2,
+              3
+            ],
+            "sign": -1,
+            "column": [
+              2,
+              1,
+              1,
+              1
+            ]
+          }
+        ],
+        "reason": "An S4-fixed ordered object has four identical columns, so each w_i is divisible by4. Since 0<=p_i<=3, the four congruences force p=(1,0,2,3), which is odd."
+      },
+      "general_positive_part_family": "For 2<=k<=b and a>=k+1, lambda=(b(a-k+1)-1,b+1,b,...,b) is a partition of ab with k positive parts. The same divisibility argument forces the unique fixed permutation (1,0,2,...,k-1), with columns (a-k+1,1,...,1), so the fixed signed count is -1.",
+      "limits": "This does not forbid non-equivariant sorting or an intrinsic multiset involution. Adding arbitrary labels can remove fixed points but changes the covering/counting problem and does not itself give count-preserving descent. It is not a counterexample to Hall on the unordered graph."
+    },
+    {
+      "name": "Burnside terms cannot each become positive LGV counts",
+      "statement": "The cycle-type terms of the ordered-cover Burnside average can have negative signed cardinality.",
+      "example": "For lambda=(ab-1,1), the signed fixed count for a block permutation sigma is fix(sigma)-1: positive fixed objects choose the one altered column among fixed blocks; the negative all-identical object is always fixed. A b-cycle therefore gives -1. Averaging over S_b gives 0 because the average number of fixed points is1.",
+      "consequence": "Any route applying positive cancellation separately to each block-permutation fixed set fails. Cross-cycle cancellation or a genuinely unordered construction is necessary.",
+      "limits": "No assertion that all Burnside or growth-diagram approaches are impossible."
+    },
+    {
+      "name": "Canonical sorting does not repair the ordinary tensor crystal",
+      "definition": "Encode a column (a-j,j) by j. Sort j weakly decreasing, corresponding to lexicographically increasing exponent columns. Use the standard B(a) tensor signature: each block contributes minus^j plus^(a-j), cancel adjacent plus-minus, e changes the rightmost uncancelled minus, f the leftmost uncancelled plus, then sort again.",
+      "counterexample": {
+        "a": 4,
+        "b": 4,
+        "u": [
+          2,
+          2,
+          0,
+          0
+        ],
+        "e_u": [
+          2,
+          1,
+          0,
+          0
+        ],
+        "f_e_u": [
+          3,
+          1,
+          0,
+          0
+        ]
+      },
+      "proof": "For u, the middle plus^2 minus^2 cancels; e lowers the first j=2 to1 and sorting gives (2,1,0,0). In that signature one of the first block plus signs survives; f raises that block from2 to3. Thus f(e(u)) differs from u. The necessary inverse axiom fails.",
+      "limits": "This refutes this precise tensor-signature-and-sort prescription, not every possible multiset crystal."
+    },
+    {
+      "name": "Least-descent, least-donor collision within a single permutation and root",
+      "definition": "For an odd p choose the least s for which p has a consecutive-value inversion, then transfer from the lexicographically least eligible column and sort.",
+      "counterexample": {
+        "a": 4,
+        "b": 4,
+        "lambda": [
+          11,
+          2,
+          2,
+          1
+        ],
+        "p": [
+          1,
+          0,
+          2,
+          3
+        ],
+        "M1": [
+          [
+            0,
+            1,
+            2,
+            1
+          ],
+          [
+            4,
+            0,
+            0,
+            0
+          ],
+          [
+            4,
+            0,
+            0,
+            0
+          ],
+          [
+            4,
+            0,
+            0,
+            0
+          ]
+        ],
+        "M2": [
+          [
+            1,
+            0,
+            2,
+            1
+          ],
+          [
+            3,
+            1,
+            0,
+            0
+          ],
+          [
+            4,
+            0,
+            0,
+            0
+          ],
+          [
+            4,
+            0,
+            0,
+            0
+          ]
+        ],
+        "common_image": {
+          "p": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "M": [
+            [
+              0,
+              1,
+              2,
+              1
+            ],
+            [
+              3,
+              1,
+              0,
+              0
+            ],
+            [
+              4,
+              0,
+              0,
+              0
+            ],
+            [
+              4,
+              0,
+              0,
+              0
+            ]
+          ]
+        }
+      },
+      "proof": "Both inputs have row sums (12,1,2,1)=lambda+p-id. The chosen root is0->1. On M1 the first eligible donor is (4,0,0,0); on M2 it is (1,0,2,1). The two resulting sorted multisets coincide.",
+      "consequence": "Remembering only the chosen root does not recover the donor. A successful involution needs more substantial reversible information or rerouting."
+    },
+    {
+      "name": "Normalized neighborhood expansion is stronger than available Hall",
+      "counterexample": {
+        "a": 5,
+        "b": 5,
+        "k": 2,
+        "lambda": [
+          19,
+          6
+        ],
+        "negative_rank": 5,
+        "negative_rank_size": 7,
+        "positive_rank": 6,
+        "positive_rank_size": 9,
+        "singleton": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "neighbors": [
+          [
+            2,
+            1,
+            1,
+            1,
+            1
+          ]
+        ]
+      },
+      "proof": "For k=2 the odd fiber is partitions of rank5 in the5x5 rectangle and the even fiber rank6. Their sizes are7 and9. All five equal donor columns lead to the same neighbor, so this singleton has one neighbor, less than the normalized bound9/7.",
+      "limits": "Ordinary Hall requires only one neighbor here and is satisfied. This blocks a normalized matching/LYM-style sufficient condition, not the actual conjecture."
+    },
+    {
+      "name": "Uniform donor-letter fractional flow exceeds target capacity",
+      "definition": "For k=2 send total mass1 from each odd object by choosing uniformly one of its high-row letters and transferring it to the other row. Identical donor columns aggregate their probabilities.",
+      "counterexample": {
+        "a": 4,
+        "b": 4,
+        "lambda": [
+          10,
+          6
+        ],
+        "target": [
+          [
+            1,
+            3
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            4,
+            0
+          ]
+        ],
+        "incoming_probabilities": [
+          "4/11",
+          "6/11",
+          "8/11"
+        ],
+        "total_load": "18/11"
+      },
+      "proof": "The three predecessors replace respectively (1,3) by(2,2), (2,2) by(3,1), or(3,1) by(4,0). Their donor types occur twice, carrying respectively2,3,4 high-row letters. Each source has11 high-row letters, giving the stated probabilities. The target capacity1 is exceeded.",
+      "limits": "A different multiset-dependent fractional flow remains possible."
+    },
+    {
+      "name": "Column-energy-monotone transfers have an actual deficient cut",
+      "parameters": "a=b=4,k=2,lambda=(11,5)",
+      "statement": "Restrict each unit move j->j+1 to nonincreasing column energy sum[(4-j)^2+j^2]. This requires j<2. The restricted graph fails Hall.",
+      "S": [
+        [
+          0,
+          0,
+          2,
+          2
+        ],
+        [
+          0,
+          1,
+          1,
+          2
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ]
+      ],
+      "complete_restricted_neighborhood": [
+        [
+          0,
+          1,
+          2,
+          2
+        ],
+        [
+          1,
+          1,
+          1,
+          2
+        ]
+      ],
+      "proof": "List the possible changes of j=0 or1 in the three sources. These produce exactly the two displayed targets. Thus3 sources have only2 allowed targets. Any saturation of the full graph must sometimes transfer j=2 to3 and thereby increase this natural column-balancing potential.",
+      "limits": "This is not a deficient cut of the full unit graph."
+    },
+    {
+      "name": "Tight graph-neighborhood closure does not imply representation-submodule closure",
+      "parameters": "a=b=4,k=2,lambda=(11,5)",
+      "cut": "S contains M0=(3,1)^4. Its unique neighbor is T={(2,2),(3,1)^3}. No other odd vertex has all neighbors contained in {T}, so S is graph-neighborhood-saturated and tight.",
+      "exact_actions": "With F=E_21 and E=E_12 on orbit monomials, F(M0)=12T and E(T)=2M0+3U, where U={(2,2),(3,1)^2,(4,0)}. Thus the GL2 submodule generated by M0 contains U. Its F-image contains 2V with V={(1,3),(3,1)^2,(4,0)} outside span{T}.",
+      "consequence": "Generating a GLk submodule from a graph cut can add even-weight vectors outside its neighborhood. Weyl positivity of that generated submodule therefore cannot simply be charged to the original cut.",
+      "limits": "This refutes closure from tightness and neighborhood saturation alone; it does not rule out an argument using additional positive-deficiency structure of an extremal cut."
+    }
+  ],
+  "crystal_SCD_reduction": {
+    "statement": "A uniformly defined sl2 crystal on all unordered columns whose e/f edges are one-column unit transfers would already give a symmetric chain decomposition by cover edges of the usual rectangle partition poset L(a,b).",
+    "proof": [
+      "For k=2, identify the multiset of j values in[0,a] with a partition in an a by b rectangle. Its rank is sum j.",
+      "A one-column unit transfer changes one j by1, and after sorting is exactly a containment cover.",
+      "A finite sl2 crystal is a disjoint union of strings whose endpoint weights are opposite. With total degree ab, a string runs through every rank from r to ab-r. Thus the strings are disjoint saturated symmetric chains."
+    ],
+    "current_source_verified_status": "General rectangle-containment SCD remains explicitly open in Bingham, D\u00edaz Morera and U\u011furlu, arXiv:2611.12707v1, Open Problem1.2, PDF p2 (9 November2026). Their \u00a74.3 ending on PDF p20 explicitly distinguishes the PPS/O\u2019Hara modified-poset construction. Dorward, arXiv:2606.15891v1, \u00a71 likewise distinguishes O\u2019Hara\u2019s denser-cover L-prime from the original L.",
+    "application": "PPS/KOH positive polynomial decompositions and q-integer marking counts do not supply saturated unit moves on the original multiset objects. Separate rank-one positivity also provides no compatibility between different simple roots.",
+    "important_distinction": "The actual requested positive Specht rule and the unit-graph Hall conjecture do not require a coherent crystal, nor a full SCD. This reduction is a difficulty of a stronger proposed route, not proof that the original target requires solving the SCD problem."
+  },
+  "restricted_Hall_theorem": {
+    "statement": "For arbitrary k,a,b and dominant lambda, every subset S of negative vertices lying in one fixed permutation fiber satisfies |N(S)|>=|S| in the unit graph. More generally the same holds for cuts whose participating odd permutation labels admit distinct even targets obtained by consecutive-value descents.",
+    "proof": [
+      "Fix odd p and a consecutive-value inversion p_i=s+1,p_j=s with i<j; every nonidentity permutation has at least one such inversion. Let q swap these values.",
+      "On the p coefficient weight alpha=lambda+p-id, H=E_ii-E_jj has eigenvalue h=lambda_i-lambda_j+j-i+1>0.",
+      "Equip V=Sym^b(Sym^a C^k) with its positive compact-unitary Hermitian metric. Put E=E_ij,F=E_ji, so E*=F and [E,F]=H. Hence ||Fv||^2=||Ev||^2+h||v||^2, proving F injective on the source weight space.",
+      "In the orbit-monomial basis, F changes exactly one column by-e_i+e_j, with nonzero coefficient whenever its donor coordinate is positive. Its support lies within the stated unit edges to q. For the coordinate subspace spanned by any S, injectivity forces its image span to have dimension|S|, contained in span N_root(S); hence |N(S)|>=|S|.",
+      "If distinct p fibers have distinct chosen q targets, apply these root injections separately and sum dimensions in the disjoint q fibers."
+    ],
+    "limits": "This is a support expansion certificate using an elementary sl2 norm argument. It is not an explicit combinatorial injection or a definition of positive survivors. Overlap between targets of several p fibers remains uncontrolled; already the simple reflections all have identity as their only downward target. No full Hall theorem is claimed."
+  },
+  "remaining_gap": "No full multifiber capacity theorem or deficient subset in the actual unrestricted unit graph was found. Cut saturation and tightness do not imply GL closure; a stronger extremal-cut theorem would need a new argument. The DQ/topological reformulation needs a uniform equivariant Specht straightening beyond the verified depth-five example. Neither general route is complete.",
+  "LGV_and_growth_diagram_assessment": "A standard tail-switching construction on an ordered-column cover cannot simply be made column-permutation-equivariant and descended: the fixed-point obstruction is absolute. Choosing a sorted representative breaks that symmetry, but ordinary tensor signatures then fail reversibility, and least-donor transfers lose donor provenance. A new reversible multiset rule might still exist; no such rule, compatible path network, or local growth rule is proved here.",
+  "sources": [
+    {
+      "title": "On Symmetric Chain Decompositions for Bruhat\u2013Chevalley Posets",
+      "authors": "Aram Bingham, N. Fernando D\u00edaz Morera, \u00d6zlem U\u011furlu",
+      "url": "https://arxiv.org/html/2611.12707v1",
+      "pdf_url": "https://arxiv.org/pdf/2611.12707v1",
+      "local_pdf": "/tmp/foulkes-scd-status-2611.12707v1.pdf",
+      "sha256": "b7bfdfbf847db5a752d21e3e091feff802bf835e3db2e16db7a0a97523d4920d",
+      "read": "Introduction/Open Problem1.2 PDF p2; \u00a74.3 ending PDF p20; relevant HTML passages. No whole-paper correctness audit."
+    },
+    {
+      "title": "On the number of symmetric chain decompositions of the minuscule lattices L(m,n) and M(n)",
+      "author": "Robert Dorward",
+      "url": "https://arxiv.org/html/2606.15891v1",
+      "read": "\u00a71 introduction and Question1.1, including distinction from O\u2019Hara L-prime; not the full paper."
+    },
+    {
+      "title": "Strong sl2 Actions and Symmetric Chain Decompositions",
+      "authors": "Nate Harman, Rylan Rosas, Charles Troutman III, Chris Wu",
+      "url": "https://arxiv.org/html/2610.24148v1",
+      "read": "Introduction/Conjecture1.2 and \u00a72.7.4 on fractional SCD questions; context only, no theorem imported."
+    },
+    {
+      "title": "On the Betti Numbers of Chessboard Complexes",
+      "authors": "Joel Friedman and Phil Hanlon",
+      "version": "author preprint dated14 May1997",
+      "url": "https://www.cs.ubc.ca/~jf/pubs/web_stuff/newchess.pdf",
+      "local_pdf": "/tmp/foulkes-friedman-hanlon-newchess.pdf",
+      "sha256": "5e421480c800442ab19eda3e263c49f24dffb04b6d71c47a297c72d9f8cce51f",
+      "read": "Introduction, Theorem3.9 and Theorem4.4 and surrounding statement/application passages; no complete proof audit."
+    },
+    {
+      "title": "Minimal Resolutions and the Homology of Matching and Chessboard Complexes",
+      "authors": "Victor Reiner and Joel Roberts",
+      "url": "https://emis.de/ft/43247",
+      "local_pdf": "/tmp/foulkes-reiner-roberts-2000.pdf",
+      "sha256": "05aef03650edb3121bfea3c9692b96d1009a961561f574a3fb833ee5397855dd",
+      "read": "Definitions and Theorem3.3 on printedpp148-150, and subsequent reduction to plethysm on pp150-151; no entire-paper audit."
+    },
+    {
+      "title": "Multiple chessboard complexes and the colored Tverberg problem",
+      "authors": "Du\u0161ko Joji\u0107, Sini\u0161a Vre\u0107ica, Rade \u017divaljevi\u0107",
+      "url": "https://arxiv.org/html/1412.0386v3",
+      "local_pdf": "/tmp/foulkes-multiple-chessboard-1412.0386v3.pdf",
+      "sha256": "30ed3f56805131297baa1b7140238f80a03e5330a759b139e7d938d2ac68fe87",
+      "read": "Complex conventions and Theorem4.4 with initial facet encoding and its hypothesis; not a complete shellability-proof audit."
+    }
+  ],
+  "context_read": [
+    {
+      "path": "/home/lazyinspirit/Projects/foulkes-parabolic-lean/docs/research/compact-q3-proof.md",
+      "sha256": "740bec79c96ff5a2678009669eb247e96f48a0872d2785abf0bbe932bead23e0",
+      "use": "Existing k<=3 operator result is background; no claim of a new proof of it."
+    },
+    {
+      "paths": [
+        "docs/research/global-cancellation-round2.json",
+        "docs/research/full-route-round2.json",
+        "docs/research/c3-injection-round3.json"
+      ],
+      "use": "Context reports were partially read, with large sections truncated by output limits. New obstructions and root-fiber theorem were derived independently, not adopted as established from these reports."
+    },
+    {
+      "path": "/tmp/foulkes-actual-depth-quotient-route.json",
+      "sha256": "6e6096e3eb9af3a2ccca8ca3c146bc32dac259312492d80bf36083bdb32056d2",
+      "use": "Read complete local bounded-presentation and exact-simple bridge sections; independently checked local insertion argument and r5 quotient. External BPW source statements were not re-audited here."
+    }
+  ],
+  "source_errors": [
+    {
+      "source": "Friedman-Hanlon author preprint dated14 May1997",
+      "locator": "Theorem4.1, PDFp10",
+      "status": "confirmed omitted exceptional case",
+      "claim": "b_(r-1)=0 iff(m-r)(n-r)>r.",
+      "counterexample": "m=n=r=2: the ordinary2x2 chessboard complex is two disjoint edges, so H_1=0, while(m-r)(n-r)=0 is not greater than2.",
+      "correction": "Include the exceptional case m=n=r. The main Theorem1.2 and Theorem4.4 already state that exception.",
+      "affected": "Only an unqualified use of this subsidiary vanishing statement. The main decomposition and our topological bridge remain unaffected. Publisher version not checked."
+    },
+    {
+      "source": "same author preprint",
+      "locator": "PDFp2, footnote2",
+      "status": "confirmed explanatory slips",
+      "claim": "Calls C(2,2) a single edge and C(2,n),n>2,a complete graph.",
+      "counterexample": "C(2,2) has4 vertices and2 disjoint edges. C(2,n) has2n vertices, with edges only between distinct-column squares in opposite rows; it is K_(n,n) minus a perfect matching. In particular C(2,3) is a6-cycle, not a complete graph.",
+      "correction": "Use those actual graph descriptions.",
+      "affected": "These parenthetical descriptions, not the principal spectral theorem."
+    }
+  ],
+  "source_error_limits": "The earlier consulted SCD sources were used only for their stated current problem status. No whole-paper correctness audit was performed. FH additionally reports a historical BLVZ torsion correction, but the original passage and torsion computation were not independently checked here; that reported erratum is not asserted as a new finding.",
+  "reproducibility": {
+    "script": "/tmp/foulkes-combinatorial-involution-checks.py",
+    "script_sha256": "7f9be1e544fa9260f2822f8b09bf86d9f977c0b85e3ba9f158efe717d17523c0",
+    "output": "/tmp/foulkes-combinatorial-involution-checks.out",
+    "output_sha256": "6515a52a3fb12e985e50f76b24872338b8dd8f0dffd618094e7dcd7823f17328",
+    "command": "python3 /tmp/foulkes-combinatorial-involution-checks.py",
+    "exit_code": 0,
+    "checks": "Exact fixed-point counterexamples; general family on70 parameter triples; Burnside average; canonical-sort inverse failure; genuine four-row least-donor collision; normalized-expansion failure; natural flow load18/11. Python standard library only. These finite checks corroborate explicit proofs rather than establish a full conjecture. Also exact3-to-2 energy-restricted cut and graph-closed tight-cut GL2 failure."
+  },
+  "concrete_next_phase": "Keep full-target native Step3 stopped. Treat the exact route counterexamples and depth-five S5 module as regression constraints. Any proposed cut proof must justify closure beyond neighborhood saturation, and any topology/normalform proof must track Specht action rather than supply only a shelling dimension or a signed permutation critical-cell basis. No formalization is authorized by this report.",
+  "maximal_deficiency_cut_facts": {
+    "statement": "For any finite bipartite graph, let d(S)=|S|-|N(S)| on subsets of the negative side. The following facts are exact but do not imply GLk closure.",
+    "proofs": [
+      "d is supermodular: N(A union B)=N(A) union N(B), and N(A intersection B) is contained in N(A) intersection N(B). Hence the maximizing subsets are closed under union and intersection, giving unique smallest and largest maximizers.",
+      "Every maximum-deficiency set S is neighborhood-saturated: if u outside S had N(u) subset N(S), adding u would increase deficiency.",
+      "In the smallest maximizing set, no positive neighbor is private to a single negative vertex. Otherwise removing that vertex either increases deficiency or preserves it with a smaller maximizing set. Thus every positive neighbor has at least two neighbors in that set.",
+      "In the largest maximizing set, every outside negative vertex introduces at least two new positive neighbors. Zero new neighbors would increase deficiency and one would preserve it while enlarging the maximizer.",
+      "A minimal Hall-violating set, if one exists, has deficiency exactly one and no positive neighbor private to one negative vertex: remove a vertex and apply minimality."
+    ],
+    "unresolved": "No argument was found turning these graph closure conditions into closure under all raising/lowering operators. The explicit tight-cut example shows that additional conditions really are required."
+  },
+  "depth5_normalform_and_Specht_filtration": {
+    "status": "Exact finite example verified independently from the bounded insertion presentation supplied and proved by reviewer1. The all-parameter tensor/partition-algebra proof in that report was read and its orbit-sum/insertion derivation checked; its primary external BPW source statements were not independently re-audited here.",
+    "presentation_context": "Generators are bounded partitions of [r]. Insertion at distinguished i gives sum over adjoining i to each non-full block plus a new singleton if the block-number cap permits, all coefficients1 in orbit-SUM normalization.",
+    "parameters": "a=b=4,r=5,N=16",
+    "independent_reduction": "Eliminate the least singleton by its insertion relation. This terminates by reducing block number. The remaining10 generators are type(3,2), indexed by their2-subsets B. All75 bounded insertion relations were reduced:70 vanish and5 equal2 sum_B u_B. Thus the presentation is exactly P_2subsets/C sum_Bu_B.",
+    "Specht_filtration": "Let A:P_2subsets->C^5 send u_ij to e_i+e_j. Then AA^T=3I+J, so A is onto. The invariant sum maps to4 times the all-ones vector. Hence the quotient has a canonical surjection to C^5/C1=S^(4,1), with kernel ker A=S^(3,2), by the two-row Pieri rule. Over C it splits, giving S^(4,1) direct sum S^(3,2). This tracks the S5 action, not merely total dimension.",
+    "ordinary_DQ_consequence": "Using reviewer1 exact depth bridge: m_(11,5)=0, m_(11,4,1)=1, m_(11,3,2)=1, all other depth-five multiplicities zero.",
+    "strong_monomial_basis_obstruction": "A five-cycle fixes no two-subset, so its character on this quotient is -1. Its sign is +1, so the oriented top cohomology also has character -1. In any signed permutation representation an odd-order element has nonnegative trace: only fixed basis lines contribute, and their +/- scalar must be +1. Thus neither module is even a signed permutation module. An equivariant top-only critical-cell basis, or S5-stable monomial normalform basis, cannot realize it.",
+    "topological_check": "The bounded-partition semisimplicial quotient has augmented cochain dimensions[1,5,20,50,75,50]. Exact rational coboundary ranks are[1,4,16,34,41], so reduced cohomology is zero below top and9-dimensional in degree4. The top action is the sign twist of the partition presentation; the parabolic agent owns the general topological proof.",
+    "limits": "This supplies one exact Specht filtration. It does not extend to a full all-r positive filtration or create a new priority claim."
+  },
+  "literature_topology_boundary": {
+    "Friedman_Hanlon": "The author preprint of On the Betti Numbers of Chessboard Complexes (14 May1997), Theorem3.9 PDFp10 and Theorem4.4 PDFp11, describes ordinary-board Laplacian eigenspaces in S_m x S_n terms. In top degree for board r by N, its decomposition gives the usual tail-labelled S_N representations with the sign-conjugate S_r factor. Taking H=S_a wr S_b invariants then asks for exactly the original Foulkes multiplicities. It is a valid bridge, not a new positive rule.",
+    "Reiner_Roberts": "Minimal Resolutions and the Homology of Matching and Chessboard Complexes (2000), Theorem3.3 printedp149 gives multiplicity-complex homology as GL weight spaces. The authors explicitly explain on printedpp150-151 that decomposing repeated-coordinate permutation actions reduces to plethysm via Gay. Thus their theorem does not already resolve the requested bounded quotient Specht rule.",
+    "multiple_chessboard_shelling": "Joji\u0107-Vre\u0107ica-\u017divaljevi\u0107, arXiv1412.0386v3, Theorem4.4: their complex has n color sets A_i subset[m] of size k_i and is shellable if m>=sum_i k_i+n-1. Under the exact mapping m=r,n=b,k_i=a, this requires r>=ab+b-1, outside our r<=ab range. It cannot be cited to shell our bounded quotient. The ordinary-clone-board lower-homology argument is a separate input.",
+    "actual_target_gap": "Shelling or top-homology dimensions alone do not give Specht multiplicities. A genuinely equivariant Specht-valued straightening or dual-equivalence structure is needed, and the r5 negative character prohibits replacing it by a signed permutation critical-cell basis."
+  },
+  "high_row_support_diagnostics": {
+    "role": "Finite full-unit-graph counterexample search only; maximum matching is not a proposed definition of positive objects.",
+    "implementation": "/tmp/foulkes-unitgraph-highrows.cpp compiled with g++ -O3 -std=c++17; exact enumeration of all four-column multisets, exact permutation/weight conditions and all consecutive-value unit transfers; Hopcroft-Karp diagnostic.",
+    "cases": [
+      {
+        "a": 4,
+        "b": 4,
+        "lambda": [
+          4,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2
+        ],
+        "negative": 365671,
+        "positive": 365671,
+        "edges": 3457529,
+        "matched": 365671,
+        "hall_passed": true
+      },
+      {
+        "a": 4,
+        "b": 4,
+        "lambda": [
+          3,
+          3,
+          2,
+          2,
+          2,
+          2,
+          2
+        ],
+        "negative": 467424,
+        "positive": 467424,
+        "edges": 4540567,
+        "matched": 467424,
+        "hall_passed": true
+      },
+      {
+        "a": 4,
+        "b": 4,
+        "lambda": [
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2
+        ],
+        "negative": 2854318,
+        "positive": 2854318,
+        "edges": 30840854,
+        "matched": 2854318,
+        "hall_passed": true
+      }
+    ],
+    "interpretation": "All passed. These shapes have length>b=4 and are known-zero constituents already, since Sym^b(Sym^a) is a subrepresentation of (Sym^a)^tensor b, whose constituents have at most b rows by Pieri. Hence these test support bijections in high-row zero cases, not new nonzero multiplicities. No broader repetition was run after the three cases.",
+    "memory_limit": "Eight-row process completed and exited; no peak-RSS measurement was retained. The test used adjacency lists for30,840,854 edges; no larger test was launched."
+  },
+  "additional_artifacts": [
+    {
+      "path": "/tmp/foulkes-depth5-independent.py",
+      "sha256": "7ed94121e26b95792b0a76fb1a9c6ba71de59bb769dfac13e6c8727b08874173"
+    },
+    {
+      "path": "/tmp/foulkes-depth5-independent.json",
+      "sha256": "c8aa230810a1b04ce184d9431fdb0b212a6ad746a85db125d44b57565f0c8654"
+    },
+    {
+      "path": "/tmp/foulkes-unitgraph-highrows.cpp",
+      "sha256": "8acd773d7af407a011bf07be9a0522b9f7838f51615f2c1af1a255aa3a76be49"
+    },
+    {
+      "path": "/tmp/foulkes-unitgraph-highrows-4222222.json",
+      "sha256": "1b8fa84eeb18903ef44a13e402125956edc497df49269a3f834219dfe5a321c7"
+    },
+    {
+      "path": "/tmp/foulkes-unitgraph-highrows-3322222.json",
+      "sha256": "e1b0c90308b27797033aea8a9266a57d333bd81fb6ff1f8fef41ef791109ed14"
+    },
+    {
+      "path": "/tmp/foulkes-unitgraph-highrows-22222222.json",
+      "sha256": "553ed172ce193b073c9dfc5e711d74f0925716e2df6348c804ad2a295dc183e2"
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "classification": "Generated proof-comment locator errors; not an error in Molev or in the theorem statements. Original worker evidence remains unchanged.",
+  "source": "A. I. Molev, Gelfand\u2013Tsetlin bases for classical Lie algebras, arXiv:math/0211289v2, section2.5",
+  "sourceUrl": "https://arxiv.org/pdf/math/0211289v2",
+  "corrections": [
+    {
+      "generatedClaim": "Column quantum-minor formula labelled (2.26)",
+      "correctLocator": "(2.35)"
+    },
+    {
+      "generatedClaim": "Equivalent reverse-row quantum-minor formula labelled (2.27)",
+      "correctLocator": "(2.36), with the described row reversal and permutation reindexing"
+    },
+    {
+      "generatedClaim": "Quantum-minor interpretation of normalized raiser/lowerer labelled (2.28)",
+      "correctLocator": "Proposition2.19, equation(2.38)"
+    }
+  ],
+  "keepUnchanged": "Equation(2.28) is correctly cited when it refers to Lemma2.13 and the raising coefficient. The original article bibliography and main endpoints use it correctly. Do not replace that valid citation.",
+  "affected": "CapelliEvaluationBase and helper comments/advice in the retained MolevCapelliRaiseLowerEvaluation reports; repair only the consolidated final support comments and source notes before registration, not immutable worker evidence.",
+  "disposition": "The actual registered consolidated proof already removes the incorrect minor-formula labels and explicitly distinguishes the valid basis/raising meanings of (2.26)-(2.28). Original helper evidence remains preserved. No proof or theorem correction is needed.",
+  "finalRegisteredModule": "formalization-branching/FoulkesBranching/MolevCapelliRaiseLowerEvaluation.lean",
+  "finalSourceSha256": "952804808dcee37d974d8581d24d80bbd50a8e57949a2bcd19fb05ed0b08388b"
+}
