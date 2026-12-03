@@ -34,7 +34,6 @@ The Foulkes weight-orbit reduction uses Ian Xiao's [Bimodule String Diagrams and
 
 Build the combined article with `./tools/build-english.sh` (Python 3, LuaLaTeX, Nimbus Roman and DejaVu Sans Mono fonts and the TeX packages named in its preamble). It regenerates the self-contained LaTeX from the [preserved source notes](english/source-notes) and compiles the single PDF. The [consolidation receipt](english/consolidation-receipt.json) verifies preservation of all five mathematical bodies and binds the PDF/build log. Original standalone PDFs remain in Git history; current `english/` contains one article PDF.
 
-
 Install [elan](https://github.com/leanprover/elan), clone this repository, then run:
 
 ```bash
@@ -61,4 +60,4 @@ Codex was used for ideation, proof development, drafting, review and Lean formal
 
 ## English disclosure revision
 
-The [editorial revision receipt](publication/ai-usage-disclaimer/citation-revision.json) records the current PDF and source hashes. The mathematical bodies and all tracked Lean sources are unchanged. Earlier review, build and publication hashes describe their historical snapshots.
+The [editorial revision receipt](publication/ai-usage-disclaimer/simple-status-revision.json) records the current PDF and source hashes. The mathematical bodies and all tracked Lean sources are unchanged. Earlier review, build and publication hashes describe their historical snapshots.

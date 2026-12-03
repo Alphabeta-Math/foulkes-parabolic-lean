@@ -79,7 +79,7 @@ research status.
 \section*{AI usage disclaimer}
 All proof ideas are generated with the assistance of Codex and GPT-6.1 Sol, using theories developed in \emph{Bimodule String Diagrams and the Generalized Mackey Decomposition}~\cite{Xiao}.
 
-\noindent\(\checkmark\) \textbf{Lean verified} for the two main partial results. Auxiliary English-only calculations retain their stated scope.\par
+\noindent\(\checkmark\) \textbf{Lean verified} for the two main partial results.\par
 
 \paragraph{Scope and reading guide.}
 Chapters~\ref{chapter:three-row-two} and
