@@ -62,5 +62,7 @@
     "log": "publication/ai-usage-disclaimer/foulkes-partial-results-build.log.gz",
     "pdfSha256": "83ba247b292ef61d518d166a8c48c3e81bbce5dac49bcb2608f6a880ab1425d1",
     "logSha256": "967b4e05bc13808b9cef3becfc95b924498ae93806b039888681d38838a0171e"
-  }
+  },
+  "priorVerifiedConsolidationReceipt": "publication/ai-usage-disclaimer/prior-consolidation-receipt.json",
+  "editorialRevisionReceipt": "publication/ai-usage-disclaimer/revision.json"
 }

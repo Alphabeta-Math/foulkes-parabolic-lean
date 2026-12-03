@@ -1,0 +1,212 @@
+{
+  "sourceRevisionBeforeConsolidation": "8c2506a670c2ed0d2dbfd2718571ab89700bc887",
+  "scope": "All five former English PDFs; mathematical bodies preserved, local labels namespaced; unified title/abstract/disclosure/contents/bibliography.",
+  "mathematicalProofsChanged": false,
+  "leanFilesChanged": false,
+  "sources": [
+    {
+      "source": "english/source-notes/three-row-two.tex",
+      "sourceSha256": "7bccba330dce016337df26c97cdbc1554e4707c696d3f6d766e45f91fa0ea253",
+      "chapter": "three-row-two",
+      "preservedBodySha256": "2d1822efc3f06f9715b7f0fce1960809e09f341a3f01cd66d901d2138eea8e53",
+      "generatedBodySha256": "5b000241ab00c09938540ba691505b058eb099a54ed6135a1f71be69caebb5de",
+      "verifiedReversibleTransformation": "Prefix local LaTeX label/reference identifiers only; the full preserved body is otherwise byte-identical."
+    },
+    {
+      "source": "english/source-notes/general-branching-overlap.tex",
+      "sourceSha256": "ab21cf221f04c5152871c5af5d974d9edffb47c021b932e895bad19e7125614d",
+      "chapter": "general-branching-overlap",
+      "preservedBodySha256": "dda7e87f2a543502fea8242318bafff5d92038964f3ca4b9fb2998ed1b4ed6d0",
+      "generatedBodySha256": "b3965d99e6e11e32b7758392611150489f3c1a54245659c9f1fad52c3b1ef81c",
+      "verifiedReversibleTransformation": "Prefix local LaTeX label/reference identifiers only; the full preserved body is otherwise byte-identical."
+    },
+    {
+      "source": "english/source-notes/formalization-support.tex",
+      "sourceSha256": "d95cb7098fb59b5b7a7076df6f82cc02ac83d7976a5b8fba22a615b91445e2f5",
+      "chapter": "formalization-support",
+      "preservedBodySha256": "b7957afe370b45b34bf47cf4f876c28cafdf8d3238573a0c8c9573543aa013ec",
+      "generatedBodySha256": "f570542e4f8c27d09b1470962048a483211d7f03ed285afc0ed3947719e749b2",
+      "verifiedReversibleTransformation": "Prefix local LaTeX label/reference identifiers only; the full preserved body is otherwise byte-identical."
+    },
+    {
+      "source": "english/source-notes/gl3-branching-overlap.tex",
+      "sourceSha256": "d7c5611eebd2a30cde1b78dfe0d5678738e24b4d5aae2eeb3cb3c0aa47df1196",
+      "chapter": "gl3-branching-overlap",
+      "preservedBodySha256": "15bcff606f97c74d20df0af0c3213d38e0b9429952a795970feede43c5b472c1",
+      "generatedBodySha256": "b639b6379dc4aa81689e3b9bbf3aa74c5f8a2aac22c8eb14d88fb3b139185ef7",
+      "verifiedReversibleTransformation": "Prefix local LaTeX label/reference identifiers only; the full preserved body is otherwise byte-identical."
+    },
+    {
+      "source": "english/source-notes/transversal-restriction.tex",
+      "sourceSha256": "7d3dc0d739b43134684e0a72cd27b6280fbb7ac14c1aa416b6b1a9d88554f705",
+      "chapter": "transversal-restriction",
+      "preservedBodySha256": "98b4090e4e94f48e45905f2ea15a66587be5c025a2097037af800311b84de463",
+      "generatedBodySha256": "98b4090e4e94f48e45905f2ea15a66587be5c025a2097037af800311b84de463",
+      "verifiedReversibleTransformation": "Prefix local LaTeX label/reference identifiers only; the full preserved body is otherwise byte-identical."
+    }
+  ],
+  "texSha256": "a33b62524e907c534a6bbc98ca53cd59d22634cf3ad9c05b9ec7e86e5478ae30",
+  "bibliographyKeys": [
+    "HM",
+    "Xiao",
+    "DIP",
+    "PPS",
+    "Molev",
+    "Brennan"
+  ],
+  "labelsUnique": true,
+  "allReferencesResolveStructurally": true,
+  "build": {
+    "engine": "LuaLaTeX",
+    "passes": 3,
+    "log": "docs/validation/combined-english-build.txt",
+    "pdfSha256": "4892a2777577f25f5bf74f33db0a5c45ff4ee4d5eab50f5a81e875db90ade000",
+    "logSha256": "0aff5460680cbddb1294e9133015846938072d641ab59c9319be346285431e32"
+  },
+  "verification": {
+    "status": "passed",
+    "allFiveOriginalSourcesMatchRevision": true,
+    "allPreservedGeneratedBodiesMatch": true,
+    "theoremLemmaCorollaryProofCountsPreserved": true,
+    "nativeLeanSourcesStatesGraphsAndReceiptsUnchanged": true,
+    "pdfPageCount": 22,
+    "pdfMetadata": {
+      "format": "PDF 1.7",
+      "title": "Foulkes Modules: Positive Counts and Parabolic Branching",
+      "author": "Ian Xiao",
+      "subject": "",
+      "keywords": "",
+      "creator": "LaTeX with hyperref",
+      "producer": "LuaTeX-1.22.0",
+      "creationDate": "D:20261130155657+11'00'",
+      "modDate": "D:20261130155657+11'00'",
+      "trapped": "",
+      "encryption": null
+    },
+    "pdfOutline": [
+      [
+        1,
+        "Positive counts for three-row Foulkes constituents",
+        3
+      ],
+      [
+        2,
+        "Precise scope and the coefficient formula",
+        3
+      ],
+      [
+        2,
+        "Parabolic orbits and the low third weights",
+        3
+      ],
+      [
+        2,
+        "A positive rule for all shapes in this family",
+        5
+      ],
+      [
+        2,
+        "An elementary two-integer rule for blocks of size four",
+        6
+      ],
+      [
+        2,
+        "Source correction and limits",
+        6
+      ],
+      [
+        1,
+        "Root-string moments and branching nonvanishing",
+        7
+      ],
+      [
+        1,
+        "Supporting lemmas for the formalizations",
+        10
+      ],
+      [
+        2,
+        "English statements for substantial formalization support",
+        10
+      ],
+      [
+        2,
+        "English statements of the quantum-minor support interfaces",
+        12
+      ],
+      [
+        2,
+        "Three classical Molev interfaces",
+        13
+      ],
+      [
+        3,
+        "MolevNormalizedLowererHighestness",
+        13
+      ],
+      [
+        3,
+        "MolevCapelliScalarAction",
+        14
+      ],
+      [
+        3,
+        "MolevCapelliRaiseLowerEvaluation",
+        14
+      ],
+      [
+        2,
+        "The one-step KOH identity used in the tree expansion",
+        14
+      ],
+      [
+        2,
+        "Generic finite-difference support",
+        15
+      ],
+      [
+        2,
+        "Sources",
+        15
+      ],
+      [
+        1,
+        "A harmonic-projection calculation in rank three",
+        16
+      ],
+      [
+        1,
+        "An auxiliary transversal Mackey component",
+        18
+      ],
+      [
+        2,
+        "Setting and the source question",
+        18
+      ],
+      [
+        2,
+        "Orbit and stabilizer reductions",
+        18
+      ],
+      [
+        2,
+        "The explicit diagonal-induction step",
+        19
+      ],
+      [
+        1,
+        "Formal verification and source records",
+        21
+      ]
+    ],
+    "layoutDiagnostics": {
+      "missingCharacters": false,
+      "overfullLines": false,
+      "undefinedReferences": false,
+      "duplicateDestinations": false,
+      "fontSubstitutions": false
+    },
+    "visualInspection": "Title/abstract/disclosure, contents, representative main/support pages and final bibliography inspected."
+  }
+}

@@ -39,5 +39,6 @@
       "build_log": "publication/ai-usage-disclaimer/foulkes-partial-results-build.log.gz",
       "build_log_sha256": "967b4e05bc13808b9cef3becfc95b924498ae93806b039888681d38838a0171e"
     }
-  ]
+  ],
+  "historical_english_consolidation_receipt": "publication/ai-usage-disclaimer/prior-consolidation-receipt.json"
 }
