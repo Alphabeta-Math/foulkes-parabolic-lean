@@ -2,7 +2,7 @@
 
 ## AI usage disclaimer
 
-All proof ideas are generated with the assistance of Codex and GPT-6.1 Sol, using theories developed in Bimodule String Diagrams and the Generalized Mackey Decomposition.
+All proof ideas are generated with the assistance of Codex and GPT-6.1 Sol, using theories developed in [Bimodule String Diagrams and the Generalized Mackey Decomposition](https://github.com/Alphabeta-Math/mackey-bimodule-diagrams-lean).
 
 **✓ Lean verified**: two main partial results; auxiliary English-only calculations retain their stated scope.
 
@@ -61,4 +61,4 @@ Codex was used for ideation, proof development, drafting, review and Lean formal
 
 ## English disclosure revision
 
-The [editorial revision receipt](publication/ai-usage-disclaimer/revision.json) records the current PDF and source hashes. The mathematical bodies and all tracked Lean sources are unchanged. Earlier review, build and publication hashes describe their historical snapshots.
+The [editorial revision receipt](publication/ai-usage-disclaimer/citation-revision.json) records the current PDF and source hashes. The mathematical bodies and all tracked Lean sources are unchanged. Earlier review, build and publication hashes describe their historical snapshots.

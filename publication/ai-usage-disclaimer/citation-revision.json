@@ -1,0 +1,48 @@
+{
+  "recorded_at_utc": "2026-12-03T12:45:27.358901+00:00",
+  "change": "Add the owner’s GitHub citation to each post-abstract AI usage disclaimer. Replace the Kemp bibliography’s aiXiv URL with GitHub and remove its Scope and provenance paragraph.",
+  "citation_url": "https://github.com/Alphabeta-Math/mackey-bimodule-diagrams-lean",
+  "mathematical_statements_and_proofs_changed": false,
+  "lean_sources_changed": false,
+  "prior_disclosure_revision": "publication/ai-usage-disclaimer/revision.json",
+  "papers": [
+    {
+      "source": "english/foulkes-partial-results.tex",
+      "slug": "foulkes-partial-results",
+      "scope": "the two main partial results; auxiliary English-only calculations are excluded",
+      "before_commit": "fa5a34f4890294ab27d12d4ed9f4dc7b92aa6279",
+      "before_source_sha256": "a33b62524e907c534a6bbc98ca53cd59d22634cf3ad9c05b9ec7e86e5478ae30",
+      "before_pdf_sha256": "4892a2777577f25f5bf74f33db0a5c45ff4ee4d5eab50f5a81e875db90ade000",
+      "mathematical_body_sha256": "d47db8b6bfec3a9c1542445db36cd26ac6fd72e117158bf1c8d9cfea7f3cd2fe",
+      "source_sha256": "902402bff7e0db480904ffea6b4afd6ad41e940e469dc08a67f03f9efa8aafd1",
+      "engine": "lualatex",
+      "pdf_sha256": "bc60dd059db7af7779bd633788b8d38eed1786ddda26f973ca5160e365fa71fa",
+      "pdf_bytes": 178871,
+      "build_command": [
+        "lualatex",
+        "-interaction=nonstopmode",
+        "-halt-on-error",
+        "foulkes-partial-results.tex"
+      ],
+      "passes": 3,
+      "build_warnings": [
+        "Underfull \\hbox (badness 5652) in paragraph at lines 906--913"
+      ],
+      "pages": 22,
+      "pdf_text_disclaimer_verified": true,
+      "pdf_tick_verified": true,
+      "build_log": "publication/ai-usage-disclaimer/foulkes-partial-results-build.log.gz",
+      "build_log_sha256": "967b4e05bc13808b9cef3becfc95b924498ae93806b039888681d38838a0171e",
+      "citation_previous_commit": "83dccb99c547f539c854da08f9341b84d7d1ba79",
+      "citation_previous_source_sha256": "5d481f3f5be9c6474b00666b0c95a542d845d0fd3e5653fe60c5012fc51e1038",
+      "citation_previous_pdf_sha256": "83ba247b292ef61d518d166a8c48c3e81bbce5dac49bcb2608f6a880ab1425d1",
+      "citation_key": "Xiao",
+      "citation_url": "https://github.com/Alphabeta-Math/mackey-bimodule-diagrams-lean",
+      "citation_build_log": "publication/ai-usage-disclaimer/foulkes-partial-results-citation-build.log.gz",
+      "citation_build_log_sha256": "87055227ea9b632a5a3cde60fe3fdc348b4ff0458066579110a9aa9b59495fef",
+      "mathematical_statements_and_proofs_sha256": "786c047f757994c81e8960358959d64786e2d43bf37aba0583498f6147226b32",
+      "disclaimer_citation_verified": true,
+      "github_bibliography_link_verified": true
+    }
+  ]
+}

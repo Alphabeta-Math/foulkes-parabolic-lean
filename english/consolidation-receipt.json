@@ -45,7 +45,7 @@
       "verifiedReversibleTransformation": "Prefix local LaTeX label/reference identifiers only; the full preserved body is otherwise byte-identical."
     }
   ],
-  "texSha256": "5d481f3f5be9c6474b00666b0c95a542d845d0fd3e5653fe60c5012fc51e1038",
+  "texSha256": "902402bff7e0db480904ffea6b4afd6ad41e940e469dc08a67f03f9efa8aafd1",
   "bibliographyKeys": [
     "HM",
     "Xiao",
@@ -59,10 +59,10 @@
   "build": {
     "engine": "LuaLaTeX",
     "passes": 3,
-    "log": "publication/ai-usage-disclaimer/foulkes-partial-results-build.log.gz",
-    "pdfSha256": "83ba247b292ef61d518d166a8c48c3e81bbce5dac49bcb2608f6a880ab1425d1",
-    "logSha256": "967b4e05bc13808b9cef3becfc95b924498ae93806b039888681d38838a0171e"
+    "log": "publication/ai-usage-disclaimer/foulkes-partial-results-citation-build.log.gz",
+    "pdfSha256": "bc60dd059db7af7779bd633788b8d38eed1786ddda26f973ca5160e365fa71fa",
+    "logSha256": "87055227ea9b632a5a3cde60fe3fdc348b4ff0458066579110a9aa9b59495fef"
   },
   "priorVerifiedConsolidationReceipt": "publication/ai-usage-disclaimer/prior-consolidation-receipt.json",
-  "editorialRevisionReceipt": "publication/ai-usage-disclaimer/revision.json"
+  "editorialRevisionReceipt": "publication/ai-usage-disclaimer/citation-revision.json"
 }
