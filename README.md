@@ -1,5 +1,11 @@
 # Foulkes modules and parabolic Mackey methods
 
+## AI usage disclaimer
+
+All proof ideas are generated with the assistance of Codex and GPT-6.1 Sol, using theories developed in Bimodule String Diagrams and the Generalized Mackey Decomposition.
+
+**✓ Lean verified**: two main partial results; auxiliary English-only calculations retain their stated scope.
+
 Research by **Ian Xiao (Alphabeta-Math)** on [the general Foulkes-module decomposition problem](https://lefttosolve.com/p/arxiv-2110.01055).
 
 The full problem remains open: give a uniform positive combinatorial rule for every Specht multiplicity in the permutation module on unordered partitions into b blocks of size a, for arbitrary a,b>3. This repository establishes two partial results with English proofs and Lean formalizations.
@@ -52,3 +58,7 @@ The original [16-item full-target prerequisite plan](state.json) and the [initia
 Primary problem source: P. Hegedüs and S. P. Madireddi, *Some Properties of the Generalized Foulkes Module*, Algebras and Representation Theory 28 (2025), 1303–1314; [DOI](https://doi.org/10.1007/s10468-025-10359-0), [arXiv v2](https://arxiv.org/abs/2110.01055v2). The article bibliographies identify the exact positive-tree and classical branching inputs. No worldwide novelty or accepted LeftToSolve credit is asserted.
 
 Codex was used for ideation, proof development, drafting, review and Lean formalization. The Foulkes application uses machinery developed by Ian Xiao in the cited string-diagram paper. Ian Xiao takes full responsibility for correctness.
+
+## English disclosure revision
+
+The [editorial revision receipt](publication/ai-usage-disclaimer/revision.json) records the current PDF and source hashes. The mathematical bodies and all tracked Lean sources are unchanged. Earlier review, build and publication hashes describe their historical snapshots.

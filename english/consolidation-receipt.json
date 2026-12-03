@@ -45,7 +45,7 @@
       "verifiedReversibleTransformation": "Prefix local LaTeX label/reference identifiers only; the full preserved body is otherwise byte-identical."
     }
   ],
-  "texSha256": "a33b62524e907c534a6bbc98ca53cd59d22634cf3ad9c05b9ec7e86e5478ae30",
+  "texSha256": "5d481f3f5be9c6474b00666b0c95a542d845d0fd3e5653fe60c5012fc51e1038",
   "bibliographyKeys": [
     "HM",
     "Xiao",
@@ -59,154 +59,8 @@
   "build": {
     "engine": "LuaLaTeX",
     "passes": 3,
-    "log": "docs/validation/combined-english-build.txt",
-    "pdfSha256": "4892a2777577f25f5bf74f33db0a5c45ff4ee4d5eab50f5a81e875db90ade000",
-    "logSha256": "0aff5460680cbddb1294e9133015846938072d641ab59c9319be346285431e32"
-  },
-  "verification": {
-    "status": "passed",
-    "allFiveOriginalSourcesMatchRevision": true,
-    "allPreservedGeneratedBodiesMatch": true,
-    "theoremLemmaCorollaryProofCountsPreserved": true,
-    "nativeLeanSourcesStatesGraphsAndReceiptsUnchanged": true,
-    "pdfPageCount": 22,
-    "pdfMetadata": {
-      "format": "PDF 1.7",
-      "title": "Foulkes Modules: Positive Counts and Parabolic Branching",
-      "author": "Ian Xiao",
-      "subject": "",
-      "keywords": "",
-      "creator": "LaTeX with hyperref",
-      "producer": "LuaTeX-1.22.0",
-      "creationDate": "D:20261130155657+11'00'",
-      "modDate": "D:20261130155657+11'00'",
-      "trapped": "",
-      "encryption": null
-    },
-    "pdfOutline": [
-      [
-        1,
-        "Positive counts for three-row Foulkes constituents",
-        3
-      ],
-      [
-        2,
-        "Precise scope and the coefficient formula",
-        3
-      ],
-      [
-        2,
-        "Parabolic orbits and the low third weights",
-        3
-      ],
-      [
-        2,
-        "A positive rule for all shapes in this family",
-        5
-      ],
-      [
-        2,
-        "An elementary two-integer rule for blocks of size four",
-        6
-      ],
-      [
-        2,
-        "Source correction and limits",
-        6
-      ],
-      [
-        1,
-        "Root-string moments and branching nonvanishing",
-        7
-      ],
-      [
-        1,
-        "Supporting lemmas for the formalizations",
-        10
-      ],
-      [
-        2,
-        "English statements for substantial formalization support",
-        10
-      ],
-      [
-        2,
-        "English statements of the quantum-minor support interfaces",
-        12
-      ],
-      [
-        2,
-        "Three classical Molev interfaces",
-        13
-      ],
-      [
-        3,
-        "MolevNormalizedLowererHighestness",
-        13
-      ],
-      [
-        3,
-        "MolevCapelliScalarAction",
-        14
-      ],
-      [
-        3,
-        "MolevCapelliRaiseLowerEvaluation",
-        14
-      ],
-      [
-        2,
-        "The one-step KOH identity used in the tree expansion",
-        14
-      ],
-      [
-        2,
-        "Generic finite-difference support",
-        15
-      ],
-      [
-        2,
-        "Sources",
-        15
-      ],
-      [
-        1,
-        "A harmonic-projection calculation in rank three",
-        16
-      ],
-      [
-        1,
-        "An auxiliary transversal Mackey component",
-        18
-      ],
-      [
-        2,
-        "Setting and the source question",
-        18
-      ],
-      [
-        2,
-        "Orbit and stabilizer reductions",
-        18
-      ],
-      [
-        2,
-        "The explicit diagonal-induction step",
-        19
-      ],
-      [
-        1,
-        "Formal verification and source records",
-        21
-      ]
-    ],
-    "layoutDiagnostics": {
-      "missingCharacters": false,
-      "overfullLines": false,
-      "undefinedReferences": false,
-      "duplicateDestinations": false,
-      "fontSubstitutions": false
-    },
-    "visualInspection": "Title/abstract/disclosure, contents, representative main/support pages and final bibliography inspected."
+    "log": "publication/ai-usage-disclaimer/foulkes-partial-results-build.log.gz",
+    "pdfSha256": "83ba247b292ef61d518d166a8c48c3e81bbce5dac49bcb2608f6a880ab1425d1",
+    "logSha256": "967b4e05bc13808b9cef3becfc95b924498ae93806b039888681d38838a0171e"
   }
 }

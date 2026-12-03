@@ -1,0 +1,43 @@
+{
+  "recorded_at_utc": "2026-12-03T12:04:58.659846+00:00",
+  "change": "Owner-requested AI usage disclaimer immediately after Abstract and tick before Lean verified.",
+  "disclaimer": "All proof ideas are generated with the assistance of Codex and GPT-6.1 Sol, using theories developed in Bimodule String Diagrams and the Generalized Mackey Decomposition.",
+  "editorial_revision_only": true,
+  "lean_sources_changed": false,
+  "tracked_lean_files": 629,
+  "tracked_lean_tree_sha256": "7b35360354f6780753e0f929eb27c00a187223ffd51b6c95b0beb2bd15bd4125",
+  "mathematical_bodies_changed": false,
+  "proof_evidence": "Existing native or standalone compile, axiom and dependency checks; no new proof checks are claimed by rebuilding PDFs.",
+  "historical_hashes": "Earlier source-freeze, English review and publication receipts identify their recorded Git snapshots.",
+  "tex_build_environment": "TeX Live 2025, user-local data packages via TEXMFHOME; SOURCE_DATE_EPOCH=1796256000.",
+  "papers": [
+    {
+      "source": "english/foulkes-partial-results.tex",
+      "slug": "foulkes-partial-results",
+      "scope": "the two main partial results; auxiliary English-only calculations are excluded",
+      "before_commit": "fa5a34f4890294ab27d12d4ed9f4dc7b92aa6279",
+      "before_source_sha256": "a33b62524e907c534a6bbc98ca53cd59d22634cf3ad9c05b9ec7e86e5478ae30",
+      "before_pdf_sha256": "4892a2777577f25f5bf74f33db0a5c45ff4ee4d5eab50f5a81e875db90ade000",
+      "mathematical_body_sha256": "d47db8b6bfec3a9c1542445db36cd26ac6fd72e117158bf1c8d9cfea7f3cd2fe",
+      "source_sha256": "5d481f3f5be9c6474b00666b0c95a542d845d0fd3e5653fe60c5012fc51e1038",
+      "engine": "lualatex",
+      "pdf_sha256": "83ba247b292ef61d518d166a8c48c3e81bbce5dac49bcb2608f6a880ab1425d1",
+      "pdf_bytes": 178806,
+      "build_command": [
+        "lualatex",
+        "-interaction=nonstopmode",
+        "-halt-on-error",
+        "foulkes-partial-results.tex"
+      ],
+      "passes": 3,
+      "build_warnings": [
+        "Underfull \\hbox (badness 5652) in paragraph at lines 906--913"
+      ],
+      "pages": 22,
+      "pdf_text_disclaimer_verified": true,
+      "pdf_tick_verified": true,
+      "build_log": "publication/ai-usage-disclaimer/foulkes-partial-results-build.log.gz",
+      "build_log_sha256": "967b4e05bc13808b9cef3becfc95b924498ae93806b039888681d38838a0171e"
+    }
+  ]
+}
